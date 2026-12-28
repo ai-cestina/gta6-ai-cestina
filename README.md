@@ -30,7 +30,7 @@ Odinstalace: smaž oba soubory. Soubory hry se nijak nemění. Linuxový port Pe
 
 Pokud máš jiný modul, který mění texty, odstraň ho. Oba najednou fungovat nebudou.
 
-Po spuštění se na 20 sekund ukáže proužek s verzí a počtem textů.
+Po spuštění se na 20 sekund ukáže proužek s verzí, počtem textů a adresou téhle stránky.
 
 ## Aktualizace
 

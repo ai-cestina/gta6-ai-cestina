@@ -947,17 +947,21 @@ void StartUpdateCheck() {
 // window beside it holds the button, the only part that can be clicked.
 constexpr wchar_t kBannerClass[] = L"cs_hook_banner";
 constexpr wchar_t kButtonClass[] = L"cs_hook_button";
+constexpr wchar_t kHomePage[] = L"github.com/ai-cestina/gta6-ai-cestina";
 constexpr DWORD kBannerMs = 20000, kBannerWaitMs = 180000;
 constexpr DWORD kOfferMs = 60000, kOfferWaitMs = 1800000;
 std::wstring g_bannerText;
 
 bool Offering() { return g_update.load(std::memory_order_acquire) == kOffer && !g_conflict.load(); }
 
+long Lines(const std::wstring& text) { return text.find(L'\n') == std::wstring::npos ? 1 : 2; }
+
 void PaintBanner(HDC dc, RECT r, bool button) {
     HBRUSH back = CreateSolidBrush(button ? RGB(30, 110, 60) : RGB(20, 20, 24));
     FillRect(dc, &r, back);
     DeleteObject(back);
-    HFONT font = CreateFontW(-(r.bottom * 9 / 20), 0, 0, 0, FW_SEMIBOLD, 0, 0, 0, DEFAULT_CHARSET, 0, 0,
+    const long line = r.bottom / (button ? 1 : Lines(g_bannerText));
+    HFONT font = CreateFontW(-(line * 9 / 20), 0, 0, 0, FW_SEMIBOLD, 0, 0, 0, DEFAULT_CHARSET, 0, 0,
                              CLEARTYPE_QUALITY, 0, L"Segoe UI");
     HGDIOBJ old = SelectObject(dc, font);
     SetBkMode(dc, TRANSPARENT);
@@ -970,7 +974,13 @@ void PaintBanner(HDC dc, RECT r, bool button) {
         const std::wstring text = L"Aktualizovat" + (g_config.hotkey.empty() ? L"" : L" (" + g_config.hotkey + L")");
         DrawTextW(dc, text.c_str(), -1, &r, kFormat);
     } else {
-        DrawTextW(dc, g_bannerText.c_str(), -1, &r, kFormat);
+        const size_t end = g_bannerText.find(L'\n');
+        r.bottom = line;
+        DrawTextW(dc, g_bannerText.substr(0, end).c_str(), -1, &r, kFormat);
+        if (end != std::wstring::npos) {
+            OffsetRect(&r, 0, line * 9 / 10);  // the two lines belong together
+            DrawTextW(dc, g_bannerText.c_str() + end + 1, -1, &r, kFormat);
+        }
     }
     SelectObject(dc, old);
     DeleteObject(font);
@@ -1047,17 +1057,17 @@ std::wstring BannerText() {
         if (const char* v = PackVersion()) MultiByteToWideChar(CP_UTF8, 0, v, -1, version, ARRAYSIZE(version));
         version[ARRAYSIZE(version) - 1] = 0;
         return std::wstring(L"AI Čeština  •  verze textů: ") + version + L"  •  počet textů: " +
-                       std::to_wstring(g_pack.count);
+                       std::to_wstring(g_pack.count) + L"\nNové verze a opravy textů: " + kHomePage;
     }
 }
 
 // Places in a client area of cx * cy pixels. The button is empty unless an update is offered.
 struct Places { RECT banner, button; };  // left, top, width, height
-Places PlaceBanner(long cx, long cy, bool offer) {
+Places PlaceBanner(long cx, long cy, bool offer, long lines = Lines(g_bannerText)) {
     const long h = cy / 24 > 26 ? cy / 24 : 26;
     const long width = h * 17 < cx ? h * 17 : cx, button = offer ? h * 8 : 0;
     const long x = (cx - width) / 2, y = cy / 40;
-    return {{x, y, width - button, h}, {x + width - button, y, button, h}};
+    return {{x, y, width - button, h * lines}, {x + width - button, y, button, h}};
 }
 
 HWND CreateBannerWindow(const wchar_t* name, WNDPROC proc, DWORD style) {
