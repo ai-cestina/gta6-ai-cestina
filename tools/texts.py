@@ -1,0 +1,67 @@
+"""Read the texts folder. Used by build_bin.py and check_texts.py.
+
+texts/<group>-<category>/<first two digits>/<table>.tsv   hash <TAB> text
+texts/double-texts.tsv                                    hash <TAB> key <TAB> text
+
+double-texts.tsv holds the hashes the game uses for two different texts. key is
+FNV-1a(hash + English text); "default" is used when no key matches.
+"""
+import pathlib, re
+
+root = pathlib.Path(__file__).resolve().parent.parent
+folder = root / "texts"
+DOUBLE = "double-texts.tsv"
+TAGS = re.compile(r"~[^~\s]*~")
+HASH = re.compile(r"[0-9A-F]{8}")
+
+
+def key(h, text):
+    k = 0x811C9DC5
+    for b in h.to_bytes(4, "little") + text.encode():
+        k = ((k ^ b) * 0x01000193) & 0xFFFFFFFF
+    return k
+
+
+def parse(name, data):
+    """Return ([(line number, id, text)], [(line number, problem)]). id is the hash, or "hash key"."""
+    rows, bad = [], []
+    try:
+        lines = data.decode("utf-8").split("\n")
+    except UnicodeDecodeError:
+        return rows, [(1, "soubor není v UTF-8")]
+    double = name == DOUBLE
+    header = "hash\tkey\ttext" if double else "hash\ttext"
+    if lines[0].lstrip("\ufeff").rstrip("\r") != header:
+        bad.append((1, "chybí první řádek s názvy sloupců"))
+    last = ""
+    for n, line in enumerate(lines[1:], 2):
+        line = line.rstrip("\r")
+        if not line:
+            if n != len(lines):
+                bad.append((n, "prázdný řádek"))
+            continue
+        cells = line.split("\t")
+        if len(cells) != (3 if double else 2):
+            bad.append((n, "mezi kódem a textem musí být právě jeden tabulátor"))
+            continue
+        if not HASH.fullmatch(cells[0]) or double and cells[1] != "default" and not HASH.fullmatch(cells[1]):
+            bad.append((n, "poškozený kód na začátku řádku"))
+            continue
+        ident, text = " ".join(cells[:-1]), cells[-1]
+        if ident <= last:
+            bad.append((n, "řádek je dvakrát nebo na jiném místě, pořadí se nesmí měnit"))
+        last = ident
+        if not text.strip() and not double:  # one double text is empty in the game
+            bad.append((n, "chybí text"))
+        if re.search(r"[\x00-\x1f\x7f\ufffd]", text):
+            bad.append((n, "neviditelný nebo poškozený znak"))
+        rows.append((n, ident, text))
+    return rows, bad
+
+
+def files():
+    return sorted(p for p in folder.rglob("*") if p.is_file())
+
+
+def rel(path):
+    return path.relative_to(folder).as_posix()

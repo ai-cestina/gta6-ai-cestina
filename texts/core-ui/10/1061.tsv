@@ -1,0 +1,25 @@
+hash	text
+00F0A41B	Hotovost
+10C3730B	Stiskni ~INPUT_SPRINT~, abys běžel.~n~Drž nebo opakovaně mačkej ~INPUT_SPRINT~, abys sprintoval.
+10E0176C	Jdi s ~o~vězeňským dozorcem~s~
+250DDB20	Vzdat se
+2727D89E	Drž ~INPUT_LOOK_BEHIND~, abys kouknul dozadu.
+3346AA6D	Zákazník
+360D9E3F	Vem si ~o~hotovost~s~
+3A6EDC7B	Setřes policii
+47A57986	~o~Počkej na~s~ strážce
+4C3A825D	Mluv s ~o~vězeňským dozorem~s~
+4E2B7942	Hrozit
+511D30DC	Drž ~INPUT_SPRINT~ pro běh.~n~Stiskni ~INPUT_SPRINT~ znovu pro sprint.
+5C8BEE06	Vrať se do ~o~kavárny~s~
+60ED3419	Přistup ke spoluvězeňkyni a promluv si s ní.
+69BA289A	Pokladní
+6C1B8F0A	Vysvoboď se
+97811E4A	Dozorce Wilson
+A2153698	Drž ~INPUT_INTERACT_LOCKON~ pro interakci.
+A334BDB8	~INPUT_VEH_ACCELERATE~ Zrychlit~n~~INPUT_VEH_BRAKE~ Brzdit a couvat
+CDC50AD1	Dozorce Johnson
+DD1874B2	Přistup ke dveřím
+DF4CC435	Použij ~INPUTGROUP_LOOK~, aby ses rozhlédl.~n~Drž ~INPUT_SELECT_RADAR_MODE~ a zmáčkni ~INPUT_NEXT_CAMERA~, abys přešel do pohledu z první osoby.
+E1B74B5B	Drž ~INPUT_SPRINT~ pro běh.~n~Stiskni ~INPUT_SPRINT~ znovu pro sprint.
+F1D42E61	Vejdi do ~o~kanceláře~s~

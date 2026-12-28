@@ -1,0 +1,81 @@
+# Every push and pull request: check the texts, build the DLL and cs_ui.bin, keep the ZIP as an artifact.
+# Tag v1.2.3: the same, then publish a release with that version.
+name: build
+on:
+  push:
+    branches: ["**"]
+    tags: ["v*"]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  texts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 2
+      - name: Check the texts
+        env:  # in a pull request, HEAD^1 is the branch it goes to
+          BASE: ${{ github.event_name == 'pull_request' && 'HEAD^1' || '' }}
+        run: python3 tools/check_texts.py $BASE
+  build:
+    needs: texts
+    runs-on: windows-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v7
+      - name: Build the hook and the texts
+        env:
+          GAME_SITES_B64: ${{ secrets.GAME_SITES_B64 }}
+          # Built-in address, used only when cs_ui.bin is missing. Looking for newer texts must be turned on in cs_hook.ini.
+          UPDATE_URL: https://github.com/${{ github.repository }}/releases/latest/download
+        run: |
+          $env:VERSION = if ($env:GITHUB_REF_TYPE -eq 'tag') { $env:GITHUB_REF_NAME } else { $env:GITHUB_SHA.Substring(0, 7) }
+          # The secret holds game_sites.h. Pull requests from forks do not get it and build without game data.
+          if ($env:GAME_SITES_B64) {
+            $env:GAME_SITES = Join-Path $env:RUNNER_TEMP 'sites'
+            New-Item -ItemType Directory $env:GAME_SITES | Out-Null
+            [IO.File]::WriteAllBytes("$env:GAME_SITES\game_sites.h", [Convert]::FromBase64String($env:GAME_SITES_B64))
+            "HAS_SITES=1" >> $env:GITHUB_ENV
+          } elseif ($env:GITHUB_REF_TYPE -eq 'tag') { throw 'A release needs the secret GAME_SITES_B64' }
+          cmd /c ".\build.bat"
+          if ($LASTEXITCODE) { exit 1 }
+          if ($env:GITHUB_REF_TYPE -eq 'tag') { python tools/check_bin.py build/cs_ui.bin $env:GITHUB_REF_NAME.Substring(1) }
+          if ($LASTEXITCODE) { exit 1 }
+      - name: Load the hook with the texts
+        run: |
+          $extra = if ($env:HAS_SITES) { "--game-data" }
+          python tools/smoke_test.py build/cs_hook.dll build/cs_ui.bin $extra
+      - name: Package
+        run: |
+          $name = if ($env:GITHUB_REF_TYPE -eq 'tag') { $env:GITHUB_REF_NAME } else { $env:GITHUB_SHA.Substring(0, 7) }
+          $extra = if ($env:HAS_SITES) { $null } else { "--texts-only" }
+          python tools/package.py $name $extra
+          if ($LASTEXITCODE) { exit 1 }
+      - uses: actions/upload-artifact@v7
+        with:
+          name: dist
+          path: dist/
+          if-no-files-found: error
+          compression-level: 0
+  release:
+    if: github.ref_type == 'tag'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: read
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Publish the release
+        run: |
+          gh run download "$GITHUB_RUN_ID" --name dist --dir dist
+          (cd dist && sha256sum --check SHA256SUMS.txt)
+          gh release create "$GITHUB_REF_NAME" dist/* --verify-tag --title "AI Čeština $GITHUB_REF_NAME" --generate-notes

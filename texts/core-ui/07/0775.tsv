@@ -1,0 +1,19 @@
+hash	text
+09098C60	Vozidla s příslušenstvím nemůžou vjet do Mosesova autoservisu.
+09AE001B	Prodej svoje vozidlo, nebo s ním odjeď z Mosesova servisu.
+1A4F1693	Moses o tohle vozidlo nemá zájem. Použij ~b~WAiNK ~BLIP_APP_AI_ASSISTANT~~b~, aby ses ujistil, jestli to je model, který si koupí ~1b~
+205CA679	Nemůžeš navštívit Mosese, dokud bojuješ.
+28D07239	Už máš káru v Mosesově servisu.
+524BF5D6	Moses zavřel kvůli hluku. Vrať se, až to utichne.
+63720D4E	Vyndej mrtvolu z kufru, ať můžeš odvézt tohle auto.
+63834482	Tyhle auta patří Mosesovi, nesmí se krást.
+667BAAEB	Díky
+8AB828CF	Když jsi hledanej, Moses poskytuje jen služby k vozidlům. Vrať se autem.
+95F7E200	Moses nebere auta ukradená poblíž.
+A90022CE	Drž ~INPUT_INTERACT_LOCKON~ a pak stiskni ~INPUT_INTERACT_LOCKON_A~, abys prodal Mosesovi vozidlo.
+BC1AE86C	Mosesův denní rozpočet na nákup vozidel se zvýšil.
+BEC372D3	Moses ještě nespravil to poslední auto, co jsi dovezl. Vrať se později.
+D486CD1A	Nemůžeš navštívit Mosese, dokud jsou poblíž policajti nebo tě honí.
+E3A75933	Tenhle vůz Mosesův autoservis nepřijímá.
+F030827C	Moses nekupuje auta se ~b~sledovači ~BLIP_STYLE_VEHICLE_STAT_TRK_INT~~BLIP_STYLE_VEHICLE_STAT_TRK_ADV~~b~. Parametry auta ti ukáže WAiNK ~BLIP_APP_AI_ASSISTANT~.
+FC4F0A82	Moses vyčerpal dnešní rozpočet.

@@ -1,0 +1,38 @@
+hash	text
+0E7B6407	Zastavit (obsazeno)
+28BE0763	Pokračovat v cestě
+28D7819D	Přeskočit jízdu (~1$~)
+28E1A335	Když jsi blízko cíle, nesmíš vynechat cestu.
+405275EE	Cíl je moc blízko.
+4117A161	Rychle!
+4AAA82E1	Negativní reakce
+4CBCE352	Potvrdit
+520CD22F	Pozitivní reakce
+5F320DDD	Nemáš dost peněz na cestu.
+62771874	Stiskni ~INPUT_ENTER~ pro nastoupení do auta.
+639B539C	Nemáš dost peněz na cestu. Policajty budou informovány.
+64C8BB93	Stiskni ~INPUT_ENTER~, abys nastoupil do auta a využil bezplatnou řidičskou službu Y Hotelu.
+7A07DF43	Vystoupil jsi z auta uprostřed jízdy. Policajti budou upozorněni.
+7B4FCE8E	Projevili jste agresivní chování. Policie bude informována.
+81DD18FF	Řidič ~1~
+820DB7EC	Přerušit cestu
+83933A45	Po spáchání zločinu nelze cestu přeskočit.
+8BCD6FAC	Cíl nenalezen.
+9071FBFA	Pospěš si
+920259FD	Přeskočit jízdu
+A22BEBFE	Zpomal
+A3645AE9	Pospěš (~1$~)
+AAB11812	Mluvit
+AD1EF10E	Otevři ~b~mapu~b~ ~INPUT_MAP~ a nastav cíl.
+AED4144E	Kroupy
+BC22035F	Nastavit cíl cesty
+C1B97445	Pohni se! (~1$~)
+C920A15A	Potvrdit (~1$~)
+D34C72CE	Cestu nemůžeš přeskočit, když tě honí policajti.
+DCB0BB0A	Řidič ~1~
+DFC30E54	Nesmíš vynechat cestu, když zrovna zvoní telefon.
+E4C54BF1	Otevři si ~b~mapu~b~ v menu pauzy ~INPUT_FRONTEND_PAUSE~ a nastav si cíl cesty.
+EE75DB93	Zrušit cestu
+FBFE2404	Nedostatek peněz na přeskočení cesty.
+FDD46440	Změnit cíl cesty
+FE7D2842	V oblasti pátrání policie nelze přeskočit cestu.

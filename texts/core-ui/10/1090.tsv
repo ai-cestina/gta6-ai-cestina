@@ -1,0 +1,800 @@
+hash	text
+0099EC76	Z první osoby
+00E1187D	Odpočinout si
+01B34FFC	Nastavuje, jak dlouho kamera zůstane za zády postavy při jízdě v pozemním nebo vodním dopravním prostředku.
+01BCCB0C	Viditelnost zaměřovače používané zbraně
+0236C31F	Ovládání
+026FCE5F	Nastavuje vzdálenost mezi kamerou a postavou.
+02CACA68	Vynořit se
+02D4FFEA	Zvol si, jak s ~INPUT_SPRINT~ běžet rychleji při ~b~klasickém ovládání~b~.~n~~n~Držení: drž ~INPUT_SPRINT~, abys běžel, nebo mačkej několikrát, aby ses rozběhl.~n~~n~Mačkání: mačkej ~INPUT_SPRINT~, abys běžel, nebo drž nebo mačkej několikrát, aby ses rozběhl.
+02F6FB32	Ukazatele boje
+03DA6078	Vzdálenost a výška jsou měřeny v centimetrech, metrech a kilometrech.
+03EF0FB4	Brzdit vpravo
+04110E99	Měřítko a čitelnost
+0411300F	Fahrenheit
+04203605	Při řízení se střely ~b~automaticky zacílí~b~ na blízké cíle.
+051B1C0D	Vertikální rychlost kamery při letu, kdy se kamera vrací za postavu.
+054FE59E	Lineární
+05FB301F	Minimapa
+061231E1	Dálnice
+064FDFAC	Zákaznická podpora
+0688DCD1	Formát hodin
+06AA406C	Vysoký kontrast zvýrazňuje herní objekty a body interakce.
+071C5A80	Ukazuje nápovědy ohledně věcí, se kterými můžeš ve světě interagovat.~n~~n~~b~Varování:~b~ Vypnutím toho se některé části hry stanou těžšími.
+0759F733	Manuální
+07675E82	Jasný
+081452DA	Výchozí
+084D29E6	Jak moc musíte naklopit ~INPUT_17~, aby hra zachytila pohyb. Čím větší mrtvá zóna, tím víc budete muset ~INPUT_17~ naklopit.~n~~n~Pokud se páčka ~b~sama od sebe odchyluje~b~, větší zóna umožní ignorovat malé posuny.~n~~n~Snížením této hodnoty může hra zaznamenat pohyb i bez dotyku páčky.
+08C35FB9	Horizontální rychlost kamery, když se vrací za tvou postavou při řízení pozemního nebo vodního vozidla.
+092F4820	Čte nahlas text na obrazovce ve většině menu a rozhraní.~n~~n~Dostupné jen v ~b~angličtině~b~.
+093AA533	Jak rychle tvá ~b~kamera~b~ dosáhne maximální rychlosti při zaměřování pomocí ~INPUTGROUP_LOOK~.
+09C6EDAA	Vertikální rychlost kamery, když se vrací za záda tvé postavy při chůzi.
+09D2DD27	Kolekce
+09D918D0	Blízká vzdálenost
+09E955CE	Hlasitost čtečky obrazovky.
+0A30E279	Horizontální rychlost kamery
+0A48BC6A	Intenzita efektů stavů hráče
+0A5B37AA	Vyžaduje zapnutý adaptivní odpor spouště
+0A5C3FF2	Rychlost náklonu kamery
+0A97F514	Velikost titulků a zvukových popisů.
+0ADE8518	Držet
+0AFF4982	Velikost značek na minimapě.
+0B001B34	Ukazuje luk, když míříš s ~b~házecím předmětem~b~.~n~~n~~b~Vždy zapnuto:~b~ Luk je vždy zobrazen.
+0B0C1BD2	V centru obrazovky se stále zobrazuje bod, který může usnadnit nevolnost vyvolanou pohybem.
+0B150028	Výchozí
+0B18F99A	Vyber, kdy nad mini mapou zobrazovat blížící se zatáčky.~n~~n~Zapnuto: zobrazují se ukazatele zatáček na všech silnicích.~n~~n~Dálnice: ukazatele zatáček se zobrazují jen na dálnicích.~n~~n~Vypnuto: ukazatele zatáček se nezobrazují.
+0B5F5AA5	Otočit
+0B86FA50	Vzdálený pohled
+0BBBBCB8	Účet
+0C26FE08	Viditelnost výzev, když je zakrývá tvoje postava.
+0C40E9E4	Rychlost pohybu
+0C8D331A	Ukáže zprávu, když bude objeven nový trik.
+0D21B294	Podmínky služby
+0DAB507F	Zobrazuje dodatečné výzvy v HUDu, obvykle používané pro ~b~interakci~b~ a ~b~menu~b~.~n~~n~~b~Upozornění:~b~ Vypnutí může některé části hry ztížit.
+0E9FA605	Pouze hráč
+0EDA95DE	Výchozí
+0F3161F0	Ostrost
+0FEE49E0	Viditelnost nápovědy tlačítek
+0FEEAB8A	Indikátory hrozeb (policie a bezpečnost)
+1024C43F	Horizontální rychlost kamery
+107614F0	Citlivost vertikálního ~b~rychlosti kamery~b~ při zaměřování pomocí ~INPUTGROUP_LOOK~.
+110A93FE	Umožňuje kalibrovat HDR.
+11DDB8A6	Ztlumí veškerou licencovanou hudbu.~n~~n~Pokud máš zapnuté popisky zvuků, zůstanou viditelné i při ztlumené hudbě.
+12111510	Vyber, kdy ukazovat popisy zvuků.~n~~n~~b~Prostředí:~b~ Popisují se jen zvuky ~b~prostředí~b~.
+122E102A	Barvy interaktivních prvků
+12407CF0	Vysoký kontrast vyzdvihuje spojence.
+127819AB	Zamířit / Interagovat
+12A86E63	Trajektorie hodu
+12FF9821	Méně plynu
+13644491	Zpoždění kamery (spolujezdec)
+13944D22	Kilogramy
+13D12272	Libry
+13FA932D	Viditelnost zaměřovače, když je schovaný za tvou postavou.
+140E6375	Vztah
+146F413C	Skočit / šplhat
+1722B3DD	Jednotka pro vážení.
+178C8248	Změny na mapě
+17CFF701	Vyber pozadí titulků a zvukových popisů.~n~~n~~b~Vypnuto:~b~ Bez pozadí.
+183E7DB8	Úkol
+183F113C	Bezpečná zóna
+1A4C8C69	Ukazatele pozornosti policie
+1AFD75D9	Utíkat
+1B79D258	Pohyb
+1BDEF95D	Zvukové efekty
+1C1B49B4	Velikost titulků a zvukových popisů.
+1C784397	Horizontální rychlost kamery, když se vrací za tvou postavou pod vodou.
+1CCADAEB	Jazyk rozhraní.
+1CEB2258	Horizontální citlivost kamery (myš)
+1D3644FC	Ukazuje vizuální efekty, které zvýrazňují ~b~zranitelná místa~b~ na cílech, když využíváš bojové soustředění.
+1DED3633	Předčítání
+1DF68BDF	Plavání
+1E2CEEE0	Držet
+1E50FD58	Zatáhnout
+1F0AB117	Úpravy barev
+1F5179AC	Koukat
+1FB698CB	Podívat se dozadu
+1FC17713	Kymácení kamery
+202A4148	Zobrazit malou mapu ve vozidlech
+20316FC9	Omezení tinnitu
+2056FC9C	Vyber si, jak spustit akce přidržení na směrovkách, třeba rychlou navigaci ~INPUT_REVEAL_HUD~ nebo rádio ~INPUT_VEH_OPEN_VEHICLE_MENU~
+20718561	Náhled
+20E7110D	Zadní brzda / zpátečka
+21461E52	Velikost
+214B229C	Vyber si ~b~řízení navíjení~b~ při rybaření.~n~~n~~b~Otáčení:~b~ Otoč ~INPUTGROUP_MINIGAME_FISHING_RSTICK_ALL~, aby sis přitáhl rybu.
+217E41EE	Velikost textu, ikon a tlačítek na obrazovce.~n~~n~Když zvolíš ~b~„Malý“~b~, některý herní prvky se zmenší, ale menu zůstane beze změny.
+219C9672	Vždy vypnuto
+219EAF5D	Ukázat minimapu, když je nastavený cíl cesty
+21D6C957	Titulky
+22B611A8	Zapnuto
+22BFA248	Složité
+231581DC	Výbava
+231E16B3	Nesplněna věková omezení.
+2350A94F	Běh
+238F7BD3	Nastavení kamery
+2411444C	Četnost kinematografických záběrů při zastřelení
+24472C83	Menu partnera
+2461A5DE	Horizontální rychlost sledování (řidič)
+246490A7	Ukazuje značky zásahů kolem mířidla, když zasáhneš cíle.
+24987BB5	Staň se členem GTA+ a získej přístup k exkluzivnímu obsahu příběhu Jasona a Lucie: unikátní auta, slevy v obchodech, bezplatné služby vozidel a exkluzivní herní výhody.
+24FE2E2C	Podmínky předplatného
+2563343A	Navigace
+25BB9E9D	Změna cíle po zajištění
+25E01563	Značky na dveřích
+2634705D	Boj
+2712DAB2	Zapnuto
+27FF6888	Mezi volbami kamery se ukazuje detailní záběr.
+284CE096	Doba zaměření cíle
+28567C61	Kvalita (4K)
+287C24A7	Na HUDu vidíš počet nábojů ve vytažené zbrani.
+28D06033	Horizontální citlivost myši při zaměřování
+28DB1B3D	Držet
+29021AFE	Automatická jízda tě doveze k vybranému cíli. Ovládá se pomocí ~b~zadní kamery~b~.~n~~n~Limitovaná: funguje jen v bezpečných situacích.~n~~n~Neomezená: funguje kdykoliv, i v nebezpečných situacích, třeba v terénu s možností kolize.
+29DA2B37	Pozastavit náhled
+2AC65D75	Ukazuje upozornění, když je přidáno nové místo nebo úkol.
+2C1EECAB	Rychlost vertikálního sledování (cestující)
+2C65BBE2	Hlasitost reproduktoru ovladače.
+2CC39A7F	Na HUDu se zobrazí název ulice, až vjedeš na jinou ulici.
+2D221311	Klasika
+2D3EE7DB	Bunnyhop
+2DC45E82	Soustředění
+2DEA28C4	Aplikace WAiNK
+2E70A844	Rychlost vertikálního sledování
+2E81CA62	Vyber, kdy se v autě ukazujou blížící se zatáčky.~n~~n~~b~Vypnuto:~b~ Ukazatele zatáček se nikdy nezobrazí.
+2EC86449	Jak je na obrazovce vidět zaměřovač zbraně.~n~~n~~b~Těžké:~b~ Různé typy zbraní mají různé zaměřovače.
+2F6100BA	Ukazatele zásahů u zaměřovače
+2FFD72C8	Dráha projektilu
+3086E5D4	Média
+30A719B0	Zaměření
+314250DA	Oboje
+315F5ECA	Velikost zaměřovače zbraně na obrazovce.
+3183D522	Pohodlí
+31B48413	Rychlost vertikálního sledování
+327B3552	Pauza
+32803AED	24 hodin.
+3290C5DE	Měrné jednotky
+32F2B46A	Hudba
+32F94BB6	Varování na okrajích obrazovky
+348B14C3	Prohledávej kameru v situacích jako ~b~běhání~b~ nebo ~b~autonehoda~b~.
+34C70B3E	Zapnuto
+35168DB3	Ovladač
+355236AC	Když nemáš vytáhnutou zbraň, uprostřed obrazovky je vždycky tečka. Když zbraň vytáhneš, tečku nahradí mířidlo.
+35755DAA	Tóny
+358D6352	Na HUDu se ukazují příchozí a odchozí ~b~hovory~b~, ~b~zprávy~b~ a ~b~notifikace z aplikací~b~.~n~~n~~b~Pozor:~b~ Když to vypneš, některé části hry můžou být těžší.
+359D404F	Pouze příběh
+359E8BD4	Jen při změně stavu zdraví
+35D7B4AB	Přepíná na filmový režim, chvíli nic neděláš.
+35FCECDD	Velikost mrtvé zóny náklonu letadla. Dokud náklon nepřesáhne tuhle hranici, obraz kamery se narovnává podle horizontu.
+36248296	Hlasitost zvukového popisu
+364F6149	Automatická jízda tě doveze do vybranýho cíle. Můžeš ji zapnout jen, když máš zapnutou ~b~filmovou kameru~b~.~n~~n~~b~Omezená:~b~ funguje jen v bezpečnejch situacích.
+3677A33E	Pozemní a vodní doprava
+36D7F85C	Ukázat minimapu, když je zobrazený HUD
+37247DD8	Profil zločince
+375825B1	Velikost světových ukazatelů a kompasových ikon.
+379EBAD2	Zobrazí zprávu, až bude výzva splněná.
+37A2C32B	Názvy ulic
+37E3747F	Vyber si, kdy ukazovat příjezdové směry v HUDu, když jsi v autě.~n~~n~~b~Zapnuto:~b~ Blinkry ukazují směr všude na silnici.
+386C5C3B	Běžné
+388ADFE7	Ukazatele hrozeb
+399521B7	Viditelnost zakrytého zaměřovače
+39DE729B	Hlasitost čtečky obrazovky
+3A516343	Kamera se naklání s letadlem, když rotuje kolem podélné osy.
+3A8ECF51	Tritanopie
+3A92F7DD	Obracení vertikálního pohybu s ~INPUT_VEH_PLANE_PITCH_UD~ při ovládání letadla.
+3AB0AB2C	Pomalý 3
+3AD1F26C	Kamera
+3AEAFB5F	Vyber, co se stane, když nastoupíš do auta.~n~~n~U každého auta se spustí poslední nastavení rádia.
+3B24EA6C	Zvonek
+3C06211F	Ukazuje značku na jakýkoli vnitřní nebo venkovní dveře, které lze otevřít.~n~~n~~b~Vypnuto:~b~ Značky na dveřích se nikdy nezobrazí.
+3C487337	Asistent střelby
+3C5D2FA0	Rychlost kamery sledující náklon letadla.
+3C66FDD9	Kamera
+3CED5F0B	Prodleva držení tlačítka
+3D2827B0	Zvol, kdy zobrazovat skryté titulky.~n~~n~~b~Ne řečové zvuky:~b~ Popisují se jen ~b~ne řečové~b~ zvuky.
+3D8FB5B9	Pod vodou
+3DBAD8D3	Popis hlasem scény z příběhových sekvencí.~n~~n~Pouze v ~b~angličtině~b~.
+3E9A1E2D	Otevřít padák
+3EA85C1F	Jen při pohybu
+3EF2988D	Zvuky policie v rádiu, telefonu, GPS a některých minihrách jdou skrz reprák ovladače.~n~~n~Se sluchátky to nefunguje.
+3F2ABFA4	Zrychlit
+3F304F5A	Koriguje zpoždění zvuku, aby sedělo s obrazem, když nejsou synchronizované.
+3F706CF5	Stav hráče a vozidla
+40851A8D	Menu vozidla
+40EFE693	Jak reaguje zaměřování na ~INPUTGROUP_LOOK~.~n~~n~~b~Agresivní:~b~ Reakce na zamíření je při ~INPUTGROUP_LOOK~ okamžitá, s částečným stiskem jde o menší přesnost.
+41484403	Filtr ostrosti obrazu může zvýraznit kontury a snížit rozmazání.
+41BD9B6D	Viditelnost zaměřovacího kříže, když je zbraň vytáhnutá, ale nemíříš.
+421F12BE	Pohyb
+424339E2	Barva spojenců
+43231A7C	Vyšší jas obrazu pomáhá lépe vidět ve tmě, ale světlá místa mohou být až příliš oslnivá.
+4358C0AE	Žádná zařízení nebyla nalezena
+4390584C	Mapa
+43C3A616	Filmové scény
+441E2581	Vertikální rychlost kamery, když se vrací za tvou postavou při řízení pozemního nebo vodního dopravního prostředku.
+441F4058	Výchozí rychlost pohybu při použití ~INPUTGROUP_MOVE~
+4451EE58	Přístupnost
+445E6A55	HUD zobrazuje informace o seznámení a důležité údaje. Nápovědu najdeš v ~b~Souhrnu~b~.~n~~n~~b~Varování:~b~ Pokud to vypneš, některé části hry mohou být těžší.
+450A9742	Vyber si, kdy se ti má na HUDu ukazovat kompas.~n~~n~Kompas může doplnit minimapu nebo sloužit jako alternativní navigace.~n~~n~~b~Vypnuto:~b~ Kompas se nikdy nezobrazí.
+45207884	Horizontální rychlost kamery
+4522F370	Neprůhledné
+453090C6	Vyber, jestli se rádio zapne po nastoupení do auta.~n~~n~~b~Vypnuto:~b~ Rádio se po usednutí vypne.
+4552DF33	Výchozí komunikační zařízení
+4561181B	Drž a pusť
+4567F5DF	Zobrazí oznámení o změnách v menu „Pokrok“, například o ~b~sběratelských předmětech~b~ a ~b~výzvách~b~, taky o nově objevených místech na mapě a úkolech.
+45E18F5A	Zapnuto
+4613FD9B	Vyber směr kamery, když chceš použít ~INPUTGROUP_LOOK~ pro ohlédnutí.~n~~n~~b~Vertikálně:~b~ Tlač nahoru, abys koukal dolů, a dolů, abys koukal nahoru.
+461A19A5	Ukazuje zprávu, když objevíš nový druh zvířete.
+471F92B8	Rychlá navigace
+47C90B6E	Vibrace impulzních spouští
+49211F6D	Hlasitost policajtskýho rádia.
+49B008C7	Ukazuje ~b~indikátory~b~ policistů, ~b~ochranky~b~ a ~b~strážných~b~. Zbarví se, když mají podezření, že jsi poblíž.
+4A37B85F	Zapnuto
+4B08A262	Zobrazuje pomoc a tipy po neúspěchu, chycení nebo když jsi hledanej.
+4B1B6872	Když jsi v autě, ukazuje GPS trasu na cílové místo.
+4B1C98B7	Musíš držet tlačítko delší dobu, aby se akce nespustila omylem.
+4BA00CCC	Přizpůsob si okraje rozhraní podle svojí obrazovky.
+4C305752	Nejvyšší rychlost pohybu při použití ~INPUTGROUP_MOVE~~n~~n~~b~Chůze:~b~ Když je ~INPUTGROUP_MOVE~ plně nakloněno, postava bude chodit.
+4CB1E08A	Vypnuto
+4CBB2606	Vypnuto
+4CEC8A5B	Vyber si, kdy se má zobrazovat HUD mini mapa.~n~~n~~b~Dynamický:~b~ Mini mapa se ukazuje ~b~jen když je potřeba~b~ nebo po stisku ~INPUT_REVEAL_HUD~.
+4CF14125	Levý blinkr
+4DCDD0F3	Vyber, jestli se rádio zapne při vstupu do auta.~n~~n~~b~Výchozí:~b~ Pokud předchozí řidič poslouchal rádio, to se znovu zapne automaticky.
+4DF29E8F	Velký
+4E064EB7	Maximální rychlost pohybu při použití ~INPUTGROUP_MOVE~~n~~n~~b~Lehký běh:~b~ Když ~INPUTGROUP_MOVE~ nakloníš úplně, dosáhneš lehkého běhu – maximální rychlosti. Páčku nakloň míň, budeš běžet pomaleji.
+4E23EC50	Lehkej běh
+4E858D78	Hlas
+4F40A50D	Zvuk
+4F5ADB01	Na HUDu se zobrazuje název lokace při překročení hranice oblasti.
+4FE126BC	Zobrazuje se oznámení, když poprvé hodíš na basketbalovej koš v nový lokaci.
+517FE19A	Policejní hlášení jdou přes reproduktor gamepadu.
+51D93051	Zjednodušené minihry
+52869AB2	Velmi rychle
+532A3248	Vyber si, jestli se rádio zapne po usednutí do auta.~n~~n~Po usednutí se rádio zapne.
+5363AEC1	Značky ve světě
+536C9BF1	Držet
+541A0B45	Náklon kamery
+546E8CFF	Vyber si, jak má fungovat zaměřování.~n~~n~~b~Zapnuto:~b~ Vždycky se bude snažit zaměřit na nejbližší cíl.~n~~n~~b~Částečně:~b~ Cíl se zaměří, pokud je blízko zaměřovače.~n~~n~~b~Vypnuto:~b~ Pouze volné zaměřování.
+549B9B7F	Filtr na svět, ztlumí ostrý světla a nemění HUD.~n~~n~~b~Varování:~b~ Ovlivní herní a scénický obraz.
+54C388D1	Vibrace a hmatová odezva
+55303E62	Výkon
+5542828B	Jak ~INPUTGROUP_LOOK~ reaguje při míření.~n~~n~~b~Standardní:~b~ Citlivost míření vyvážená mezi rychlostí a přesností.
+55E5F2CB	Jak se na obrazovce ukazuje zaměřovač zbraně.~n~~n~~b~Jednoduchý:~b~ Bod se kruhem, který se mění podle přesnosti.
+56D75052	Vypnout „flex“ chůzi
+5732AB40	Výchozí
+574BE699	Titulky
+57689AC8	Uprav průhlednost celkových značek hráče a koně nad hlavou.
+57A5FFBA	Ukazuje letovou trajektorii, když míříš s ~b~jakýmkoliv házeným předmětem~b~.~n~~n~~b~Výchozí nastavení~b~~n~Letovou trajektorii lze zapnout nebo vypnout pomocí ~INPUT_ACCURATE_AIM~ při míření. Ve výchozím nastavení je trajektorie vypnutá.~n~~n~~b~Invertované~b~~n~Letovou trajektorii lze zapnout nebo vypnout pomocí ~INPUT_ACCURATE_AIM~ při míření. Ve výchozím nastavení je trajektorie zapnutá.~n~~n~~b~Vždy zapnuto~b~~n~Letová trajektorie bude vždy zobrazena.~n~~n~~b~Vždy vypnuto~b~~n~Letová trajektorie nikdy nebude zobrazena.
+57EAEEB5	Libovolný
+584F5FD3	Kalibrace jasu
+58CCE273	Nápověda
+59507A61	Imperiální
+5AD4D827	Zvířata
+5B7B7A56	Hlas čtečky obrazovky.
+5B9B9E2D	Vypnuto
+5BEBFDF9	Přepnout rameno
+5C2F607E	Kvalita
+5C93BD4E	Když je cíl mimo obrazovku, jeho pozice je zobrazena na okraji.
+5CA81229	Zvol směr pohybu, když používáš ~INPUTGROUP_MOVE~ pěšky nebo ve vozidle.~n~~n~~b~Obojí:~b~ Táhni nahoru, abys šel dozadu, a dolů, abys šel vpřed. Táhni doleva, abys šel doprava, a doprava pro pohyb doleva.
+5D3E3723	Vždycky: kompas je vždy vidět, když zmáčkneš ~INPUT_REVEAL_HUD~~n~~n~Pouze ve vozidle: kompas se ukáže jen ve vozidle po zmáčknutí ~INPUT_REVEAL_HUD~.~n~~n~Nikdy: kompas se nikdy neukazuje po zmáčknutí ~INPUT_REVEAL_HUD~
+5D43E54A	Pěšky
+5DEAB779	Zaměřování
+5E28960E	Mono zvuk
+5EC3B095	Zatočit
+5F36E484	Nastaví, jak dlouho zůstane zaměřovač na cíli, než se vrátí do volného režimu.~n~~n~Delší doba zaměření pomáhá sledovat ~b~pohybující se cíle~b~.
+5F7AAC35	Snížené poškození vozidla
+5FA84633	Držet
+601A834F	Vyber, kdy ukazovat popisky zvuků.~n~~n~~b~Zapnuto:~b~ Popisky ~b~ne jazykových~b~ a ~b~okolních~b~ zvuků.
+610C5CA8	Vyber si, jak chceš rychleji lítat s ~INPUT_SPRINT~ použitím ~b~klasického ovládání~b~.~n~~n~~b~Stiskni:~b~ Drž ~INPUT_SPRINT~ pro běh a podrž nebo mačkej víckrát pro sprint.
+611CDE87	Ukazuje aktualizace bodů u aktivit se zaměřovačem, třeba na střelnici.
+611D6CDB	Schovávání zbraně ve vozidle
+614B2D9F	Hratelnost
+6159471D	Ukazatele směru poškození
+616E7C55	Mrtvá zóna (levá páčka)
+621F2867	Intenzita efektů na obrazovce podle stavu postavy, třeba když má málo ~b~životů~b~ nebo ~b~vytrvalosti~b~.
+62488D71	Rychlost pohybu při ~INPUTGROUP_MOVE~ v boji.~n~~n~Pokud máš nastavenou větší výchozí rychlost pohybu, přepíše tento parametr.~n~~n~~b~Běh:~b~ Největší rychlost bude běh, když ~INPUTGROUP_MOVE~ držíš úplně. Menší pootočení páčky = pomalejší pohyb.
+6256F3AF	Intenzita efektů na okrajích obrazovky, co upozorňujou na ~b~policajty~b~ a ~b~hrozby mimo obrazovku~b~.
+6275D1CF	Zdravotní varování
+62B1810D	Velký kontrast zvýraznění neprůhlednosti.
+62FBF9EA	Náhled zbraně
+63704A32	Pod vodou
+64343E0D	Extra rychle
+64678411	Oznámení o postupu
+6478FAF7	Ukazuje jméno postavy v titulcích a popisech zvuků.
+64969FCC	Zbraně
+64B71B6B	Výška (všechna vozidla)
+64C5AE15	Vždycky
+651DCF3E	Podvozek
+657CA521	Vyber směr kamery, až ~INPUTGROUP_LOOK~ pohneš hlavou.~n~~n~~b~Oba:~b~ Táhni nahoru, aby ses koukal dolů, dolů pro pohled vzhůru. Táhni vlevo pro otočení doprava, doprava pro otočení vlevo.
+6592FBFE	Vyber si, jak otevřít výbavu.~n~~n~~b~Podrž a pusť:~b~ Podrž a pusť ~INPUT_OPEN_WHEEL_MENU~, aby ses dostal do výbavy, a znovu stiskni ~INPUT_OPEN_WHEEL_MENU~, aby ses z ní vrátil.
+65A90120	Velmi pomalu
+664E8910	Vyber si ~b~navíjení vlasce~b~ při rybaření.~n~~n~~b~Páčka dolů:~b~ Nakloň ~INPUTGROUP_MINIGAME_FISHING_RSTICK_ALL~ dolů, aby si navinul vlasec.
+666F01F7	Udržuje ~b~rozumnou rychlost~b~ podle cesty, po které jedeš, když držíš ~INPUT_VEH_CAR_ACCELERATE~ až do odporu.
+685DC423	Zaměření
+6994E35B	Rádio
+6A27E0DD	Držet
+6A950260	Váha
+6AC27CAA	Citlivost ~b~vertikálního otáčení kamery~b~, když otáčíš pohledem pomocí ~INPUTGROUP_LOOK~.
+6B1A2513	Prostředí
+6BC3D628	Otočit / naklonit
+6C3F075B	Automatické řízení
+6C458624	Pomoc s mačkáním
+6C4F0475	Jasnost krve a ran, když dostaneš ~b~poškození~b~ a ~b~zranění~b~.
+6D12819C	Jazyk
+6E222546	Zpoždění sledování (řidič)
+6EF068B2	Klakson / Nitro
+6F03D921	Adaptivní omezovač rychlosti
+6F187992	Vertikální citlivost míření
+6F443E8D	Není
+70AF66B7	Vyber, kdy se mini-mapa zobrazuje.~n~~n~Zapnuto: zobrazí se vždy kromě ~b~kinematických momentů~b~ a ~b~příběhových scén~b~.~n~~n~Dynamicky: zobrazí se jen podle potřeby během hry.~n~~n~Vypnuto: nezobrazuje se.~n~~n~S vypnutou mini-mapou bude některé části hry těžší projít.
+711E763E	Aktualizace mise
+71653DC7	Ukazuje zprávu, když najdeš novou zbraň.
+71714B39	Ukazuje trajektorii letu při zaměřování ~b~odhazovaným předmětem~b~.~n~~n~~b~Zapnuto (vypíná se):~b~ Linka je zobrazena ve výchozím nastavení. Dá se vypnout pomocí ~INPUT_ACCURATE_AIM~ při zaměřování.
+71C3BE10	Kaskadérské kousky
+71D23A88	Úder pěstí / Kopnutí
+72D4F170	Citlivost ~b~horizontálního~b~ otáčení kamery, když koukáš ~INPUTGROUP_LOOK~.
+73266082	Rychlost mluvení čtečky obrazovky.
+733329AE	Zapnuto (vypnout)
+73379C9B	Pozadí
+73A0F646	Odpojit padák
+741D4647	Vyber, kdy se zobrazují titulky pro neslyšící.~n~~n~~b~Vypnuto:~b~ Titulky pro neslyšící se nezobrazí.
+74BDEF00	Krýt se
+74E009AC	HUD ukazuje, že máš vytáhnutou zbraň.
+7570B38F	Vzdálenost kamery
+761DC8D5	Automatické ukládání
+762E2279	Zatočit doprava
+7699AC7F	Velikost mini mapy na HUDu.
+76F92536	Horizontální ~b~citlivost otáčení kamery~b~ při zaměřování pomocí ~INPUTGROUP_LOOK~.
+76FFDF29	Ukáže efekty v situacích jako ~b~policie~b~ a ~b~bitka~b~.
+77535376	Tečka
+77E4101E	Rozhraní
+77EEB24F	Vyber si ~b~ruční navíjení~b~ při rybaření.~n~~n~~b~Držení:~b~ Drž stisknutý nebo mačkej ~INPUT_MINIGAME_FISHING_MANUAL_REEL_IN~, abys navinul rybu.
+78382728	Chytit
+78A7390E	Vyžaduje členství GTA+
+78DA3241	Klasika
+79CA1548	Ukazuje značky u určitých předmětů, se kterými můžeš interagovat.
+7A58267C	Kamera a pohyb
+7A8EED37	Postup se automaticky uloží po důležitých momentech.
+7AE1BE30	Brzdit vlevo
+7B00434F	Barva hráče
+7B683684	Schovat se
+7BF96614	Ovládání
+7C536095	Šlapat / Jet vpřed
+7CB92DEF	Mezi možnostmi vzdálenosti kamery se zobrazuje vzdálený výhled.
+7CE2D397	Svislá citlivost myši při zaměřování
+7D065DE1	Zrychlení rozhlížení
+7D23A14C	Vypnuto
+7D35A632	Vyber, kdy má HUD ukazovat značky poblíž. Dočasně je vyvoláš podržením ~INPUT_REVEAL_HUD~~n~~n~~b~Zapnuto:~b~ Značky poblíž budou ukazovány pořád.
+7D383061	Vyber, jestli je HDR zapnutý nebo vypnutý.
+7D3AC448	Přiblížit puškohled
+7D88E53C	Nastavení
+7DB7EA23	Mezi možnostmi nastavení kamery se zobrazuje střední vzdálenost.
+7DDDE8C1	Rychlost předčítání obrazovky
+7DE944B8	Držet
+7E0B6D8A	Vyber, jak otevřít inventář.~n~~n~~b~Držet:~b~ Drž ~INPUT_OPEN_WHEEL_MENU~, aby ses dostal do inventáře.~n~~n~~b~Držet a pustit:~b~ Drž a pusť ~INPUT_OPEN_WHEEL_MENU~, abys otevřel inventář a pro zavření stiskni ~INPUT_OPEN_WHEEL_MENU~ znovu.
+7EFE1024	Jak ~INPUTGROUP_LOOK~ reaguje při míření.~n~~n~~b~Přímá reakce:~b~ Reakce na míření odpovídá surovému vstupu: čím víc držíš ~INPUTGROUP_LOOK~, tím silnější reakce.
+7F041E43	Pohybovat se
+7F8817A0	Ukazuje efekty u okrajů obrazovky, když dostaneš ránu.
+7FC6EFCF	Vypnuto (na přepnutí)
+802558BF	Vyber, kdy se mají zobrazovat blízké známky ve hře. Ty taky můžeš vyvolat držením ~INPUT_REVEAL_HUD~~n~~n~~b~Vypnuto:~b~ Blízké známky ve hře se nikdy nezobrazí.
+8052A94C	Určuje, za jak dlouho se kamera vrátí za postavu řídící auto nebo loď.
+81BAF9F3	Vyber si nastavení fixace zaměření.~n~~n~~b~Volné zaměření:~b~ Při zaměřování nikdy nezaměříš cíl.
+8204AB8B	Automaticky nasadit helmu
+8252FF19	Velikost minimapy
+8272096E	Průhledný
+82734F9E	Když si zaměříš cíl, ~INPUT_LOOK_LR~ ti umožní přepnout na jiné blízké cíle.
+829F8CAA	Ukazuje info během aktivit: ~b~časovače~b~, ~b~medaile~b~ a ~b~průběh~b~.
+82F7A582	Vyber si pozadí pro titulky.~n~~n~Vypnuto: bez pozadí.~n~~n~Průhledné: průhledné pozadí.~n~~n~Neprůhledné: pozadí úplně neprůhledné.
+83983A27	Protanopie
+840E5EE2	Rychlost, jakou se kamera vrací za záda postavy.~n~~n~Pomalejší návrat kamery znamená delší čekání před jejím návratem.
+8439E556	Vyber, jak funguje zafixování záměru.~n~~n~~b~Částečné:~b~ Zaměření se bude přibližovat k blízkému cíli, ale nebude zafixováno.
+850F2306	Tlačítko „Zobrazit“
+854FD7CC	Omezuje efekt pískání v uších po výbuchu.
+8573F427	Zapnuto: zobrazí se automaticky, když jsi hledanej.~n~~n~Vypnuto: nezobrazí se automaticky, když jsi hledanej.
+86300763	Když začneš sprintovat, postava se automaticky postaví, místo aby běžela v podřepu.
+8703756E	Zprávy
+87972318	Metrický
+87A72AA6	Zvol ~b~ovládání tažení~b~ při rybaření.~n~~n~Točit: natáhni ~INPUTGROUP_MINIGAME_FISHING_RSTICK_ALL~~n~~n~Držet: drž nebo párkrát zmáčkni ~INPUT_MINIGAME_FISHING_MANUAL_REEL_IN~~n~~n~Táhnout: táhni ~INPUTGROUP_MINIGAME_FISHING_RSTICK_ALL~
+88689087	Rozsah mrtvé zóny náklonu
+88B58009	Výchozí
+88C15863	Myš a klávesnice
+890CDB85	Ruční brzda
+89145D61	Vyber si, jak provést akci s opakovaným stiskem tlačítka.~n~~n~Jedno stisknutí může být započítáno jako 2, 3 nebo 4 stisky, nebo změněno na podržení.
+8937E53F	Zapnuto: zobrazí se automaticky, když jsi hledanej.~n~~n~Vypnuto: nezobrazí se automaticky, když jsi hledanej.
+893EE9D9	Vyber si, jestli chceš, aby se vytažené zbraně v autě automaticky nebo ručně po chvíli zase strčily zpátky.
+89F55AEB	Zaměřit / úkrok
+89F6A43E	Zapnuto
+8A5702AE	Plavání pod vodou
+8B9CCD5B	Jak zbraňový mířidlo se ukazuje na obrazovce.~n~~n~~b~Není:~b~ Mířidlo není.
+8BF40C69	Aktivuj exkluzivní výhody GTA+, které mohou být dostupné. Platí jen pro aktivní členy GTA+.
+8BFFE049	Těsné sledování vozidla
+8CA8F451	Režim celotělové reakce na náraz
+8CC99F6A	Pohyb
+8D15A10E	Velikost zaměřovače
+8D57886A	Vyber si, kdy ukazovat na mapě blízké značky. Ty taky můžeš vyvolat podržením ~INPUT_REVEAL_HUD~~n~~n~~b~Úkoly:~b~ Blízké značky se zobrazí jen u úkolů a ručně nastavených míst.
+8DFF7C9E	Světla
+8E503105	Zobrazení zaměření
+8E743ED0	Ukazatele hrozeb (mimo policii)
+8E97CD4E	Tlačítka vpravo dole
+8F2903E1	Vyber si, kdy zobrazovat titulky.~n~~n~~b~Zapnuto:~b~ Titulky se zobrazují vždy.
+8F736E9E	Funkce směrového kříže
+8F7A8489	Ukazatel vnímání
+8F9FAA2E	Kompas
+8FA1D780	Interagovat
+8FC267C0	Zapnuto
+8FDDE1EB	Vyber si, jak kamera reaguje na ~INPUTGROUP_LOOK~, když se rozhlížíš.~n~~n~~b~Výchozí:~b~ Stiskni nahoru nebo dolů pro pohled tam. Stiskni vlevo nebo vpravo pro pohled na tu stranu.
+90450E5D	Chůze
+90854206	Vertikální citlivost kamery
+90AFFE19	Při letu ~b~letadlem~b~ ukazuje výškoměr.
+90C758F9	Náboje
+911746CA	Při aktivitách se zobrazuje malá tabulka výsledků.
+91297B4C	Právě nedostupné.~n~Zkontroluj připojení k internetu nebo odejdi a zkus to znova.
+91EEE565	Výchozí
+9201921A	Mrtvá zóna (pravá páčka)
+923990E1	Vertikální rychlost kamery, když se vrací za postavou pod vodou.
+923D5E01	Pokračovat v náhledu
+925BE390	Zapnuto
+927231DA	Propoj svůj Rockstar Games účet nebo si založ účet a získej exkluzivní výhody.
+92D591F6	Připomínky
+92D9157B	Malá výsledková tabule
+92FFC409	Basketbal
+93799874	Intenzita efektů zásahu
+93874781	Velký
+93AAA68F	Vysokokontrastní shadery
+93DB6006	Velikost značek na minimapě
+949813F1	Vyber si, jestli při míření podržíš ~INPUT_AIM~ nebo ho jenom zmáčkneš.
+95114902	Zapnuto: automaticky se zobrazuje ve vozidle.~n~~n~Vypnuto: nezobrazuje se automaticky ve vozidle.
+95150FAD	Šlapat / sprintovat
+95671D5E	Sprintovat
+957CDA03	Vyber, jak se chceš pohybovat s ~INPUT_SPRINT~ pomocí ~b~klasického ovládání~b~.~n~~n~~b~Drž:~b~ Drž ~INPUT_SPRINT~, abys běžel, a stiskni znovu, když chceš sprintovat.
+95B95594	Minimální
+9675F021	Stisknout
+96851F91	Vizuální efekty
+968F4E44	Ztlumit, když není okno aktivní
+96AFC736	Celková hlasitost hry.
+971D433D	Jednotka měření vzdálenosti.
+97672802	Vyber si, kdy se má na HUDu ukazovat mini mapa.~n~~n~~b~Vypnuto:~b~ Mini mapa se nezobrazuje.
+97D78530	HUD oznámení
+97ECE5A7	Pomalu
+9811ECFB	To změní rozsah barev a kontrastu.
+98EEA339	Neprůhledné
+98F119EA	Dřepnout si
+996113A0	Koukat
+99C1576F	Ukazuje informace během aktivit: ~b~obsazené místo~b~, ~b~body~b~ a ~b~medaile~b~.
+9A22F460	Síla vibrací ovladače.
+9A3094A8	Výbava
+9B1D0643	Dřepnout si
+9B3352DE	Horizontálně
+9B99D8F3	Jak se zaměřovač zobrazuje na obrazovce.~n~~n~Komplexní: zaměřovač záleží na tom, ~b~jakou zbraň máš vytáhnutou~b~.~n~~n~Jednoduchý: ~b~bod~b~ s kruhem, který se při míření zužuje.~n~~n~Bod: jeden bod.~n~~n~Vypnuto: žádný zaměřovač.
+9BB2756D	Intenzita efektů na okrajích obrazovky, třeba když létaj ~b~cákance krve~b~, ~b~pískaj kolem kulky~b~ nebo ~b~zasáhnou vestu~b~.
+9BB416F2	Dynamický
+9BBD3BF3	Ukazuje zpřetrhání končetin u určitých ~b~typů poškození~b~ a ~b~zranění~b~.
+9BE4BE9F	Odpočítávání aktivit a statistiky
+9C27E015	Zjednodušený boj
+9CC4F218	Brzdit / couvat
+9D33E39B	Ovládání letadla
+9D781627	Horizontální rychlost kamery při návratu za tvou postavu, když jsi pasažér v pozemním nebo vodním vozidle.
+9D82F526	Zatočit doleva
+9D833942	GPS trasa
+9D8EDC2E	Vyber si, kdy zobrazovat titulky.~n~~n~~b~Jen v úkolech:~b~ Titulky se zobrazí pouze ~b~během hry~b~ a ~b~v důležitých scénách~b~.
+9E471600	Nápovědy ve světě
+9EA29A93	Kolísání zbraně
+9F4F9E9D	Propojil jsi svůj Rockstar Games účet.
+9F9B5C6A	Vlastní
+A056F126	Dialog
+A14A0464	Tlačítka vpravo dole
+A20637EE	Maximální rychlost pohybu při použití ~INPUTGROUP_MOVE~~n~~n~~b~Rychlá chůze:~b~ Když ~INPUTGROUP_MOVE~ je nakloněno naplno, tvá maximální rychlost je rychlá chůze. Menší náklon pákou znamená pomalejší pohyb.
+A228BAE0	Kalibrace HDR
+A24BCD1F	Barvy hrozeb
+A28C86AB	Vertikální rychlost kamery, když se vrací za tvým hrdinou, když jsi pasažérem v pozemním nebo vodním vozidle.
+A2DD276B	Celková hlasitost hry.
+A3828AF5	Hlas 1
+A3842208	Agresivní
+A3E80DA6	Vertikální citlivost kamery (myš)
+A42C7128	Neprůhlednost
+A44C2DCD	Vyber si, jak funguje zaměřování.~n~~n~~b~Zaměřování:~b~ Zaměřování se vždy pokusí zamířit na nejbližší cíl.
+A4551666	Zprávy u zaměřovače
+A45C1DF8	Zbraň se houpá při míření – pocit je mnohem realističtější.
+A4C3C86D	Hustota zaparkovaných vozidel
+A57F558F	Vyber, jestli se nitro zapíná jedním ~INPUT_VEH_HORN~ stiskem, nebo držet tlačítko.
+A5D36BD3	Maximální rychlost pohybu při použití ~INPUTGROUP_MOVE~~n~~n~~b~Běh:~b~ Když ~INPUTGROUP_MOVE~ nakloníš úplně dopředu, tvá maximální rychlost bude běh. Páčku nakloň míň, abys šel pomaleji.
+A5D89052	Třes kamery
+A5E9C5DE	Menu rádia
+A5F43AB9	Vypnuto
+A60F435B	Jak rychle ~b~kamera~b~ dosáhne max. rychlosti při otáčení s ~INPUTGROUP_LOOK~, když se rozhlížíš.
+A67D8C8C	Ukazuje se upozornění, když je objeven nový sběratelský předmět.
+A6803F65	HUD
+A6AAF2D6	Četnost zpomalených filmových záběrů během některých zabití.
+A709E0E3	Rychlost pohybu při ~INPUTGROUP_MOVE~ boji.~n~~n~Pokud máš vyšší výchozí rychlost pohybu, přepíše toto nastavení.~n~~n~~b~Rychlá chůze:~b~ Maximální rychlost je rychlá chůze, když ~INPUTGROUP_MOVE~ je nakloněno naplno. Méně nakloň pákou pro pomalejší pohyb.
+A81C5DE6	Vypnuto
+A833FFC8	Pomoc s ovládáním
+A8533145	Více plynu
+A93779C1	Ukazuje ukazatel ostražitosti nad blízkými hrozbami.
+A9B4F29A	GPS ukazatel odbočení
+A9FB5FF7	Úkol / minimapa
+AAC86E48	Velký kontrast zvýrazňuje objekty, se kterými můžeš jednat.
+AAD265B6	Vyber, co se stane s rádiem, až nastoupíš do auta.~n~~n~Zapnuto: rádio se zapne.~n~~n~Výchozí: rádio zůstane poslední nastavené v tomhle autě.~n~~n~Vypnuto: rádio bude vypnuté.
+AB429897	Pomáhá sledovat cíle, které jsou velmi blízko.
+AB58062C	Titulky a popisy zvuků
+AB92A525	Pozemní / vodní doprava
+AB94E75C	Ukazuje tvé ~b~životy~b~, ~b~výdrž~b~ a ~b~soustředění~b~.~n~~n~Znovu zobrazíš stisknutím ~INPUT_REVEAL_HUD~
+ABF8802D	Rychlá chůze
+AC989FC5	Na obrazovce se ukazuje mířidlo zbraně.~n~~n~~b~Tečka:~b~ Jenom tečka.
+ACB17ED7	Síla rozmazání pohybu
+ACBB87F6	Účet Rockstar Games
+ACC1C8BC	Výchozí
+AD0CA181	Zvol směr pohybu pomocí ~INPUTGROUP_MOVE~ pěšky i ve vozidle.~n~~n~~b~Vertikální:~b~ Stiskni nahoru pro couvání a dolů pro jízdu vpřed.
+AD8F314F	Neřečové zvuky
+ADC349EB	Celková hlasitost
+AE1425C8	Hlasitost hudby.
+AE19AEAB	Právní informace
+AE339CF9	Ovládací schéma
+AE440ED2	Nikdy
+AE4E7D6A	Tvar zaměřovače
+AE795ADF	Hlasitost dialogů.
+AF43A31E	Žádné
+AF5661DF	Ukázat kompas, když je nastaven cíl cesty
+B0EBAECB	Vstát a běžet
+B150D8A8	S velkým kontrastem zvýrazní tvou postavu.
+B1CA184F	Pamatuje si nastavení kamery v různých situacích, třeba ~b~při chůzi~b~, ~b~v autech~b~, ~b~na motorce~b~, ~b~v lodi~b~ nebo ~b~v letadle~b~.
+B1F5BB39	Hrozby
+B1FC3FF2	Střílet
+B21075B1	Přiřaď vstup k použití ~b~soustředění~b~ a ~b~bojového soustředění~b~.~n~~n~~b~Varování:~b~ Použitím ~INPUT_39~ nemusí být ostatní akce na stejný vstup dostupný.
+B2FD675D	Oznámení na telefonu
+B324B5D7	Celsius
+B34EAE49	Barvy stop soustředění pro barvoslepé
+B36EF677	Plavej rychleji
+B374AA9A	Získej pomoc s technickými problémy pomocí našich online nástrojů, nápovědy a podpory operátora.
+B38EAC14	Obrácené ovládání
+B41BEC64	Hlasitost popisu znělého videa
+B4AD2D4A	Hlas 2
+B51C2C8F	Stisknout
+B5999298	Naklonit / otočit
+B5E7C9B9	Horizontální rychlost kamery, když se vrací za pěší postavou.
+B60AF997	Intenzita efektů vnímání
+B6231FD7	Přístupnost
+B631B899	Intenzita krve a násilí
+B659D289	Vyber směr kamery, když otáčíš 3D mapu pomocí ~INPUTGROUP_FRONTEND_MAP_ROTATE_ALL~.~n~~n~~b~Horizontálně:~b~ Tlač doleva, aby se mapa otáčela doprava, a doprava, aby se otočila doleva.
+B6AE7515	Viditelnost zaměřovače při míření.
+B711B4D2	Vypnuto
+B73B919F	V rozhraní se zobrazujou ikony, abys věděl, jak tě může policie poznat z trestnýho činu.
+B7DF0EAB	Ukazuje hvězdy, co značí tvou hledanost.
+B874A0BF	Pravý blinkr
+B882893A	Pouze příběh: zobrazí se k úkolovým účelům.~n~~n~Jen hráč: zobrazí se, když hráč stanoví cíl.~n~~n~Jakýkoli: zobrazí se s jakýmkoli cílem.~n~~n~Nikdy: kompas se nikdy nezobrazí s cíli.
+B89F6669	Snížit jas
+B8F14CB5	Blízký boj
+B9166CAC	Hlasitost
+B938586B	Peníze
+B94BF234	Výběr krytu
+B9F050BF	Zvýraznit poškozený místa
+BA07A7E0	Drž a pusť
+BA40F5E7	Velikost značek na minimapě a na mapě v pauze.
+BA421255	Zobrazuje křivku trajektorie při míření s ~b~hozeným předmětem~b~.~n~~n~~b~Vypnuto (zapíná se):~b~ Křivka se implicitně nezobrazuje. Zapnout ji jde ~INPUT_ACCURATE_AIM~ při míření.
+BAAFCADB	Cílení a citlivost kamery
+BB00ACF4	Autorská práva
+BB7BA0BB	Jednoduché
+BBB5BD5C	Vyber, jestli má být rádio po nastoupení do vozidla zapnuté.~n~~n~~b~Zapnuto:~b~ Rádio se zapne.
+BBC33785	Naskenuj QR kód mobilem nebo se podívej na ~COLOR_THEME_ACCENT_PRIMARY~support.rockstargames.com/~s~
+BC1FE2F6	Ukazuje se ukazatel u všech otevřených dveří uvnitř i venku.~n~~n~~b~Zapnuto:~b~ Při přiblížení k dveřím jsou ukazatele vždy viditelné.
+BC404301	Funkce ovladače
+BD64D323	Vyber, kdy ukazovat směrovky na HUDu, když jsi ve vozidle.~n~~n~~b~Dálnice:~b~ Směrovky se ukážou jen na dálnicích.
+BD9A00A1	Během hry se upozornění zobrazují podle potřeby. Když jsou vypnutá, pořád je můžeš vidět v menu pauzy.
+BDAE1B44	Nastavení HD
+BDB75297	Rychlý hod
+BDDF7180	Na HUDu je aktuální cíl. Znovu zobrazíš stiskem ~INPUT_REVEAL_HUD~~n~~n~~b~Varování:~b~ Pokud to vypneš, některé části hry budou mnohem těžší.
+BED439A7	Čtečka obrazovky - hlas
+BF020A48	Vypnuto
+BF13BA85	Připnutí nápovědy
+BF61ECA3	Rozhraní
+BFC95CFE	Letadlo
+C05ABC47	Ukazuje značku u jakýchkoli otevíraných vnitřních nebo venkovních dveří.~n~~n~~b~Dynamické:~b~ značky dveří se objeví vždy, ale z menší vzdálenosti.
+C05B3398	Vypnuto
+C0D4B98C	Rychlá změna zbraně
+C11F77E6	Rychle
+C1606D33	Snižuje poškození tvého vozu.~n~~n~~b~Varování:~b~ Tohle hodně změní hru a zážitek.
+C23A4A93	Ukazuje ~b~civilní~b~ nebo ~b~gangstery~b~, indikátor se naplní barvou, když tě podezřívaj, že jsi někde blízko.
+C35CA319	Síla pomoci při míření
+C37AC74A	Nastav jasnost obrazu.
+C399A717	Obrazovka
+C3B73890	Kolo
+C4062D6E	Vždycky: minimapa se zobrazí po stisknutí ~INPUT_REVEAL_HUD~~n~~n~Jen ve vozidle: zobrazí se jen po stisknutí ~INPUT_REVEAL_HUD~ ve vozidle.~n~~n~Nikdy: minimapa se nikdy nezobrazí po stisknutí ~INPUT_REVEAL_HUD~
+C4316DD6	Otáčení 3D mapy
+C49E5784	Názvy oblastí
+C568709A	Vypnuto
+C5700105	Velikost zaměřovače zbraně na obrazovce.
+C65C396D	HUD zobrazuje upozornění na jakýkoliv vývoj vztahu mezi Jasonem a Lucií.
+C73C3352	Brzdit / couvat
+C8185479	Vyžaduje myš
+C83DB757	Vyber si, kdy ukazovat značení míst a cílů poblíž.
+C921E7AE	Stále zapnuto
+C9E32F3E	Křivka citlivosti zamíření
+CA388E5B	Zobrazit kompas v autech
+CA423C70	Kamera v nečinnosti
+CA89E7F5	Úkoly
+CAA2C35D	Hlavní zprávy
+CAB23185	Ukázat minimapu při hledání
+CB009A0E	Mapa
+CB2496A0	Omezeno
+CB6215A1	Odtržení končetin
+CB70ED8F	Vozidla
+CBC70FE2	Zobrazuje název úkolu při startu a potvrzení po dokončení.
+CC300BF3	Rádio ve vozidle
+CC61D8CC	První osoba
+CC6BCAAA	Stisknout
+CC833D13	Vystoupit z vozu
+CCDE6AE5	Zpoždění
+CDBBF7F1	Vyber si, jestli bude světlo oslepovací granáty jasný, nebo tmavý.
+CDC3CA4E	Přehraj titulky Grand Theft Auto VI.
+CDC60E3F	Neprůhlednost výplně
+CE1BB007	Blízký boj
+D03D2C24	Zapnuto
+D08C9662	Objevování oblastí
+D0B07923	Vypnout HDR?
+D0B134FC	Ovládání rádia
+D0D907CD	Vertikálně
+D102F5FF	Zapnout HDR?
+D1420C4C	Rybaření
+D179C7A8	Velikost zaměřovače
+D1898648	Ztlumení licencované hudby
+D1C027C3	Vzdálenost
+D1F6806A	Intenzita vibrací a dotykové odezvy
+D21C6877	Tlačítka
+D237EA29	Ukazuje ~b~ukazatel nepřátel poblíž~b~, když s tebou bojujou.
+D23F9300	Ukazuje trajektorii, když míříš s ~b~házecím předmětem~b~.~n~~n~~b~Vždy vypnuto:~b~ Trajektorie se nikdy nezobrazuje.
+D2D9D7F3	Detonovat výbušniny
+D2F60214	Vypnuto
+D3158675	Zvukový popis
+D3635473	Rychlé tasení
+D38FE831	Horizontální rychlost sledování (pasažér)
+D399AC5E	Jména mluvčích
+D402012A	Nastav směr kamery, když chceš koukat pomocí ~INPUTGROUP_LOOK~.~n~~n~~b~Horizontálně:~b~ Stiskni doleva, aby ses koukal doprava, a doprava, aby ses koukal doleva.
+D4A67CB2	Výchozí komunikační zařízení
+D4DEE4A1	Pouze příběh
+D4F5E92C	Tohle je titulek.
+D52C9EC2	Podpora držení tlačítka
+D6156F0A	Aktivity
+D6A3D232	Vyber, jestli se po stisknutí otevře ~b~mapa~b~, nebo přepne ~b~kamera~b~ (~INPUT_39~)
+D6B4B452	Vyber pozadí titulků a zvukových popisů.~n~~n~~b~Poloprůhledné:~b~ pozadí je částečně průhledné.
+D6B74F2D	Hvězdy pátrání
+D77D2CAD	Neomezeno
+D78F8B7E	Držet
+D7E0A167	Horizontální rychlost kamery, když při letu letadlem kamera zaostří dozadu za postavou.
+D811036A	Střední vzdálenost
+D82655BA	Interagovat
+D85B0D0A	Vyber směr kamery při používání ~INPUTGROUP_FRONTEND_MAP_ROTATE_ALL~ k otáčení 3D mapy.~n~~n~~b~Obojí:~b~ Zatlačením nahoru se podíváš dolů a zatlačením dolů se podíváš nahoru. Zatlačením doleva otáčíš doprava a doprava otáčíš doleva.
+D8FFD498	Nastaví, jak často se při některých nehodách ukazují zpomalené, kinematografické záběry.
+D946BB93	Výchozí
+D959B222	Policejní skener přes ovladač
+D99D8E3A	Standardní
+DA12F6BD	Vyber, jak ~INPUTGROUP_MOVE~ mění směr pohybu při chůzi a ježdění.~n~~n~~b~Výchozí:~b~ Potáhni nahoru pro pohyb vpřed, dolů pro pohyb vzad. Potáhni doleva nebo doprava pro pohyb do stran.
+DB185D68	Zpomalí ~b~pohyb zaměřovače~b~ při míření na cíl.
+DB536382	Rychlost pohybu v boji
+DB5B05A5	Vyber si, kdy zobrazovat titulky.~n~~n~Vypnuto: titulky se nezobrazují.~n~~n~Jen u úkolů: titulky se ukazují jen když jsou slova důležitá ~b~pro hru~b~ a ~b~příběh~b~.~n~~n~Zapnuto: titulky se zobrazují vždy, když někdo mluví.
+DBCD3718	Displej telefonu
+DC145F2D	Rychlost pohybu, když bojuješ pomocí ~INPUTGROUP_MOVE~.~n~~n~Tvoje výchozí rychlost pohybu nahradí toto nastavení, pokud je rychlejší.~n~~n~~b~Chůze:~b~ Když ~INPUTGROUP_MOVE~ zatlačíš na maximum, tvoje maximální rychlost bude chůze.
+DC526DCF	Popisy zvuků
+DC59B79B	Zaměření cíle
+DCA0F500	Značky ve světě
+DCA44D5E	Interagovat
+DCFAF17E	Velikost textu rozhraní
+DD100D29	Hlas GPS
+DD98DE80	Přední brzda
+DDD7060F	Pouze ve scénáři: zobrazuje se, když si úkol nastaví cíl cesty.~n~~n~Pouze hráč: zobrazuje se, když si nastavíš cíl cesty.~n~~n~Kdokoliv: zobrazí se po nastavení jakéhokoliv cíle cesty.~n~~n~Nikdy: cíl cesty nezapne mini-mapku.
+DDDB5D09	Vytáhne poslední připravenou zbraň, když držíš ~INPUT_AIM~ a zmáčkneš ~INPUT_DRAW_WEAPON~. Když máš v ruce dvě dlouhé zbraně, vytáhne zbraň z druhý ruky.
+DDDD0090	Velikost značek ve světě
+DE04BBED	Velký kontrasty zvýrazňují hrozby.
+DE13D595	Vyber si, kdy se má kompas zobrazovat v HUDu.~n~~n~Kompas může doplnit minimapu nebo být alternativním způsobem navigace.~n~~n~~b~Zapnuto:~b~ Kompas je vždy vidět, kromě ~b~kinematických momentů~b~ a ~b~mezizáběrů~b~.
+DE3513EB	Vyber, kdy se mají zobrazovat titulky.~n~~n~~b~Vypnuto:~b~ Titulky se nezobrazují.
+DE70533D	Zrychlení míření
+DE99D04B	Citlivost horizontálního zaměřování
+DEA9D476	Výška kamery při chůzi.
+DF221095	Padák
+DF9E053D	Varování před přepsáním automatického uložení
+DFA30A48	Trvalá středová tečka
+DFB61531	Pro leváky
+DFBB2187	Je třeba zapnout reproduktor na ovladači
+E0A27CF7	Hlasitost všech zvukových efektů.
+E0C5279A	Poprvý, když objevíš místo, HUD ukáže jeho stylizovaný název.
+E16A276E	Ukazuje hlášení, když je objeveno nové vozidlo.
+E1CF434E	Nitro
+E2134CFA	Pozemní a vodní doprava
+E22DDE53	Vyber pozadí titulků a zvukových popisů.~n~~n~~b~Neprůhledné:~b~ pozadí úplně neprůhledné.
+E2CB7807	Výkon (1080p)
+E2F9A830	Výškoměr
+E2FA4608	Jak moc musíš naklonit ~INPUT_26~, aby si to hra zapamatovala. Čím větší mrtvá zóna, tím víc musíš naklonit ~INPUT_26~.~n~~n~Jestli páčka ovladače ~b~se sama naklání~b~, větší mrtvá zóna ti pomůže ignorovat drobné pohyby.~n~~n~Když tu hodnotu snížíš, hra může reagovat i na sebemenší pohyb bez dotyku.
+E30571AC	Síla motion blur při rychlém pohybu ~b~postavy~b~ nebo ~b~kamery~b~.
+E34554CD	Navigace
+E3511ED1	Jak se kamera třese při takových situacích jako ~b~chůze~b~, ~b~běhu~b~ nebo ~b~plavání~b~.
+E3584210	Tmavý
+E394C997	Viditelnost mířidla při míření
+E3F76E0C	Obnovit všechna výchozí nastavení
+E40D3A0F	Zaměřovač
+E485E775	Ukazuje návodné tipy při určitých akcích, např. ~b~zrychlení nastartování auta přes stříhání drátů~b~, ~b~otevírání zámků~b~ a ~b~kopírování klíčů~b~.~n~~n~~b~Upozornění:~b~ Vypnutím může být hra hůř hratelná.
+E4DDA9AC	Vyber, jak dlouho držet tlačítko.~n~~n~Na splnění akce stačí držet tlačítko stisknuté 2, 3 nebo 4× kratší dobu než obvykle.
+E4F6A582	Držet
+E50DD3D4	Nikdy
+E52C1832	Zatočit
+E5DBCBD6	Velikost značek na mapě
+E61241CB	Hrozně rychle
+E631FCB9	Vyrovnává zvuk stejně na levém i pravém kanále.
+E6B22101	Deuteranopie
+E6F083A1	Zobrazuje upozornění a potvrzení na HUD displeji o dokončených akcích, třeba ~b~sebráních~b~ a ~b~nákupních transakcích~b~.
+E71E276C	Oddálit optiku
+E73DF2B2	Výška (pěšky)
+E7482975	Vyber směr kamery, když otáčíš 3D mapu pomocí ~INPUTGROUP_FRONTEND_MAP_ROTATE_ALL~.~n~~n~~b~Výchozí:~b~ Posuň nahoru, aby ses podíval nahoru, a dolů, abys viděl dolů. Posuň doleva, aby ses otočil doleva, a doprava, aby ses otočil doprava.
+E78354D2	Reproduktor ovladače
+E7839B69	Vyber, jak budou GPS instrukce znít při řízení.
+E7F16FA8	Běh a sprint
+E807CB9B	Mířit / Úkrok
+E8C3BEF6	Vyber si, jestli při interakci s lidmi a věcmi držíš, nebo mačkáš ~INPUT_INTERACT_LOCKON~.
+E8FBEBB6	Velikost značek na mapě.
+E927B267	Pouze hráč
+E94B7905	Vyber si, kdy se má ukazovat kompas.~n~~n~Zapnuto: kompas se zobrazuje kromě ~b~kinematických scén~b~ nebo ~b~vložených záběrů~b~.~n~~n~Dynamické: kompas se zobrazuje jen, když je to pro hru potřeba.~n~~n~Vypnuto: kompas se nikdy nezobrazuje.~n~~n~Vypnutí může některé části hry ztížit.
+E9CE88A5	12 hodin.
+EA1FF812	Vytáhnout/schovat zbraň
+EB82E135	Po vstupu do vozidla se zobrazí ~b~název vozidla~b~, ~b~palivo~b~ a ~b~stav~b~.~n~~n~Lze vyvolat stiskem ~INPUT_REVEAL_HUD~
+EB8C0011	Vertikální rychlost sledování (při řízení)
+EC281BD4	Ukázat kompas, když jsi hledanej
+EC6ECC62	Zjednodušuje akce v situacích jako ~b~posilování~b~, ~b~zkratování drátů~b~ a ~b~basketbal~b~.
+EC9A1DF0	Když jsi hledanej, ukazuje se kompas.
+ECA518CA	Jednotka měření teploty.
+ECED02C8	Jak ~INPUTGROUP_LOOK~ reaguje při míření.~n~~n~~b~Přesnost:~b~ Při částečném stisku ~INPUTGROUP_LOOK~ je reakce na míření pomalejší, při plném stisku se rychle zvyšuje.
+ED6D9BCC	Pomoc při střelbě z auta
+ED8471B6	Vzdálenost a výška jsou měřeny v palcích, stopách, jardech a mílích.
+ED93DA0F	Částečný
+EDB5BEB7	Zobrazuje dodatečné výzvy v HUDu, obvykle používané pro ~b~interakci~b~ a ~b~menu~b~.~n~~n~~b~Upozornění:~b~ Vypnutí může některé části hry ztížit.
+EDB6D158	Horizontální citlivost kamery
+EDE51427	Vyber, jak otevřít výbavu.~n~~n~~b~Podrž:~b~ Podrž ~INPUT_OPEN_WHEEL_MENU~ pro otevření výbavy.
+EDF0F0B9	Vyber si, kdy se má mini mapa zobrazovat na HUD.~n~~n~~b~Zapnuto:~b~ Mini mapa je vždy vidět, kromě ~b~filmovejch momentů~b~ a ~b~dějovejch scén~b~.
+EEB5939C	Vyber směr pohybu pomocí ~INPUTGROUP_MOVE~ pěšky i v autě.~n~~n~~b~Horizontálně:~b~ Stiskni vlevo, aby ses pohyboval vpravo, a vpravo, abys šel vlevo.
+EEBFFDAC	Blokovat / uhnout
+EFF0BB55	Ukázat kompas, když je zapnuto HUD
+F0682E57	Výzvy
+F07FD0D7	Sesednout
+F0B6444C	Telefon
+F0BD4512	Potopit se
+F153E0D6	Ukazuje peníze na HUDu.~n~~n~Můžeš ho zase zobrazit, když zmáčkneš ~INPUT_REVEAL_HUD~
+F199A137	Nastavení obrazu
+F26CEF77	Snižuje zdraví nepřátel a škody, které dostává tvá postava.~n~~n~~b~Varování:~b~ To výrazně změní herní vyvážení a zážitek.
+F2B82D62	Hlasitost ~b~televize~b~, ~b~rádia~b~ a podobných zdrojů zvuku ve hře.
+F2D63575	Přiblížit / ukázat trajektorii hodu
+F37741ED	Přesná
+F4371BEB	Rozhraní miniher
+F4D9E83A	Automatický
+F4E2CEE7	Značky interakce
+F50C6DEF	Frekvence filmových záběrů nehod vozidel
+F57C0945	Výška kamery v jakýmkoliv vozidle, včetně letadel.
+F5CE254F	Teplota
+F5DD9EE4	Vyber, jestli má hra před přepsáním auto-save ukázat varování v situacích, kdy bys mohl přijít o postup.
+F6324477	Libovolný
+F63D0713	Vyber si, kdy se kompas zobrazuje v HUDu.~n~~n~Kompas může rozšířit minimapu nebo být alternativní navigace.~n~~n~~b~Dynamický:~b~ Kompas se zobrazuje při řízení, když jsi hledaný, nebo po stisknutí ~INPUT_REVEAL_HUD~
+F6FF7AF1	Čtečka obrazovky
+F73406FB	Vyber si směr kamery, když otáčíš 3D mapu pomocí ~INPUTGROUP_FRONTEND_MAP_ROTATE_ALL~.~n~~n~~b~Vertikálně:~b~ Táhni nahoru, abys viděl dolů, a dolů, abys koukal nahoru.
+F7ACDE65	Nikdy
+F7B48F89	Rychlost pohybu při boji s použitím ~INPUTGROUP_MOVE~.~n~~n~Pokud je výchozí rychlost pohybu rychlejší, přepíše tohle nastavení.
+F808EAFE	Velikost
+F8325EEB	Vyber úhel kamery, když používáš telefon.
+F83C1989	Na obrazovce jsou ukazatele o ~b~hrozbách~b~ v blízkosti, nebo když bojují s tebou.
+F850E648	Ultra rychle
+F8995FD3	Zásady ochrany soukromí
+F93CB9AE	Výhody GTA+
+F99540C8	Jen ve vozidle
+F99CBD83	Efekt zábleskových granátů
+FA04DF2F	Vyber si, jestli se rádio zapne při nastoupení do auta.~n~~n~Při nastoupení bude rádio vypnuto.
+FA34D305	Jméno a stav vozidla
+FA5B9355	Automaticky ti dá přilbu, když nastupuješ na některý vozidlo, třeba ~b~motorku~b~ nebo ~b~kolo~b~. Po vystoupení se přilba sundá.
+FA6E3194	Stisknout
+FAC94707	HUD ukazuje zprávy o změnách v trestních profilech Jasona a Lucie.
+FB836C24	Stisknout
+FC32721F	Hlasitost UI.
+FC7D2A63	Životní funkce hráče
+FD3C7960	Volné míření
+FD7B633D	Automatická jízda tě doveze na vybrané místo. Zapneš ji jen když používáš ~b~filmovou kameru~b~.~n~~n~~b~Neomezená:~b~ funguje vždy, i v méně bezpečných situacích, kde může hrozit kolize.
+FD803CC8	Formát zobrazení času.
+FD9B955D	Průhledný
+FD9D1284	Jak kamera sleduje auto.
+FDA27101	Výchozí
+FDAA5EE7	Vyber si, jestli se má při hledání krytí počítat směr kamery.
+FDD15010	Rychlost vertikálního sledování
+FE0C35F7	Členství GTA+
+FE154DAC	Hlasitost reproduktoru ovladače.
+FE2A3A86	Obrací ~INPUT_MOVE_UD~ řízení při plavání pod vodou.
+FECD59EA	Zapnuto: automaticky se zobrazuje ve vozidle.~n~~n~Vypnuto: nezobrazuje se automaticky ve vozidle.
+FF848FA4	Zvýrazňuje barvy stop, aby je bylo snazší vidět a rozeznat i pro lidi s poruchou barevného vidění.

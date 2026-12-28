@@ -1,0 +1,31 @@
+# Allow-list: everything is ignored unless it is named here.
+# Build output (build/, dist/), game files, English texts and other modules' DLLs must never be committed.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/build.bat
+!/CONTRIBUTING.md
+!/SLOVNICEK.md
+!/.portwatch
+!/images/
+/images/*
+!/images/*.png
+!/texts/
+!/.github/
+!/src/
+/src/*
+!/src/cs_hook.cpp
+!/src/game_sites.example.h
+!/tools/
+/tools/*
+!/tools/*.py
+
+# Already covered by /* above, named here to be clear.
+/build/
+/dist/
+game_sites.h
+*.bin
+*.dll
+*.exe
+__pycache__/
