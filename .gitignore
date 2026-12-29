@@ -16,6 +16,10 @@
 !/src/
 /src/*
 !/src/cs_hook.cpp
+!/src/setup.cpp
+!/src/setup.rc
+!/src/setup.manifest
+!/src/setup.ico
 !/src/game_sites.example.h
 !/tools/
 /tools/*

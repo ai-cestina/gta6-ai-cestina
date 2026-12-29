@@ -1,0 +1,23 @@
+#pragma code_page(65001)
+// The files are the ones build.bat has just made, so this is compiled last.
+1 ICON "setup.ico"
+1 24 "setup.manifest"
+1 RCDATA "../build/cs_hook.dll"
+2 RCDATA "../build/cs_ui.bin"
+1 VERSIONINFO
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040504B0"
+    BEGIN
+      VALUE "FileDescription", "AI Čeština – instalace"
+      VALUE "ProductName", "AI Čeština"
+      VALUE "CompanyName", "AI Čeština"
+      VALUE "OriginalFilename", "gta6-ai-cestina-setup.exe"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x0405, 0x04B0
+  END
+END

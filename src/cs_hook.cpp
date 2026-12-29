@@ -2,9 +2,10 @@
 //
 // Replaces the UTF-8 string the game resolved for a text hash with the one from
 // a LAR1 pack. Unknown hashes keep the game's text.
-// No registry, no child processes, no network unless an address is built in or set in cs_hook.ini. Then:
+// No registry, no network unless an address is built in or set in cs_hook.ini (check=0 there turns it off). Then:
 // - no text file at all: it is downloaded, once;
-// - an address from the ini, or check=1: one small request per game start, and new texts only after the player asks.
+// - otherwise one small request per game start, and new texts only after the player asks.
+// A click on the address in the banner opens the project page in the player's browser. Nothing else is started.
 // Files written: the log if the player asks for one (cs_log.txt) and, for such an update, the text file with one backup.
 #define WIN32_LEAN_AND_MEAN
 #include <windows.h>
@@ -12,8 +13,12 @@
 #include <bcrypt.h>
 #include <delayimp.h>
 #include <winhttp.h>
+#include <shellapi.h>
+#include <objbase.h>
 #pragma comment(lib, "user32")
 #pragma comment(lib, "gdi32")
+#pragma comment(lib, "shell32")
+#pragma comment(lib, "ole32")
 #pragma comment(lib, "bcrypt")
 #pragma comment(lib, "delayimp")
 #pragma comment(lib, "winhttp")
@@ -649,7 +654,6 @@ constexpr size_t kMaxPack = 100 << 20;
 
 struct Config {
     std::wstring url;     // folder with cs_ui.version and cs_ui.bin; empty = no network at all
-    bool newer = false;   // look for newer texts, not only for missing ones
     std::wstring hotkey;  // as shown on the button
     UINT modifiers = 0, key = 0;
 } g_config;
@@ -699,10 +703,8 @@ void ReadConfig(const std::wstring& ini = SelfDir() + L"\\cs_hook.ini") {
         GetPrivateProfileStringW(L"update", name, fallback, value, ARRAYSIZE(value), ini.c_str());
         return std::wstring(value);
     };
-    // The built-in address alone only replaces a missing file: mod managers do their own updates.
     const std::wstring url = get(L"url", L""), check = get(L"check", L"");
     g_config.url = !check.empty() && check != L"1" ? L"" : url.empty() ? L"" CS_HOOK_UPDATE_URL : url;
-    g_config.newer = !g_config.url.empty() && (check == L"1" || !url.empty());
     while (!g_config.url.empty() && g_config.url.back() == L'/') g_config.url.pop_back();
     if (!ParseHotkey(get(L"hotkey", L"Ctrl+Alt+U"), g_config)) {
         Log("cs_hook.ini: this hotkey cannot be used, Ctrl+Alt+U stays");
@@ -937,14 +939,13 @@ void StartUpdateCheck() {
         // A damaged file stays as it is, the banner reports it.
         g_missing = GetFileAttributesW(g_packPath.c_str()) == INVALID_FILE_ATTRIBUTES && GetLastError() == ERROR_FILE_NOT_FOUND;
     }
-    if (!g_missing && !g_config.newer) return;
     if (HANDLE t = CreateThread(nullptr, 0, CheckThread, nullptr, 0, nullptr)) CloseHandle(t);
 }
 
 // ------------------------------------------------------------- version banner
 // A small click-through window over the game window. It never takes focus and
-// is hidden while another program is in front. While an update is offered, a second
-// window beside it holds the button, the only part that can be clicked.
+// is hidden while another program is in front. A second window, the only part that can be
+// clicked, holds the update button beside it, or the address of the project under it.
 constexpr wchar_t kBannerClass[] = L"cs_hook_banner";
 constexpr wchar_t kButtonClass[] = L"cs_hook_button";
 constexpr wchar_t kHomePage[] = L"github.com/ai-cestina/gta6-ai-cestina";
@@ -954,33 +955,53 @@ std::wstring g_bannerText;
 
 bool Offering() { return g_update.load(std::memory_order_acquire) == kOffer && !g_conflict.load(); }
 
-long Lines(const std::wstring& text) { return text.find(L'\n') == std::wstring::npos ? 1 : 2; }
+// What the second window holds.
+enum class Extra { kNone, kButton, kLink };
+std::atomic<Extra> g_extra{Extra::kNone};
 
-void PaintBanner(HDC dc, RECT r, bool button) {
-    HBRUSH back = CreateSolidBrush(button ? RGB(30, 110, 60) : RGB(20, 20, 24));
+Extra WantedExtra() {
+    if (Offering()) return Extra::kButton;
+    return g_update.load() == kIdle && !g_conflict.load() && g_pack.count && kGames[0].function.pattern ? Extra::kLink : Extra::kNone;
+}
+
+void PaintLink(HDC dc, RECT r) {
+    constexpr wchar_t kLabel[] = L"Nové verze a opravy textů: ";
+    LOGFONTW look;
+    GetObjectW(GetCurrentObject(dc, OBJ_FONT), sizeof look, &look);
+    look.lfUnderline = TRUE;
+    SIZE label, address;
+    GetTextExtentPoint32W(dc, kLabel, ARRAYSIZE(kLabel) - 1, &label);
+    GetTextExtentPoint32W(dc, kHomePage, ARRAYSIZE(kHomePage) - 1, &address);
+    const int x = (r.right - label.cx - address.cx) / 2, y = (r.bottom - label.cy) / 2 - r.bottom / 10;  // close to the first line
+    TextOutW(dc, x, y, kLabel, ARRAYSIZE(kLabel) - 1);
+    HFONT font = CreateFontIndirectW(&look);
+    HGDIOBJ old = SelectObject(dc, font);
+    SetTextColor(dc, RGB(120, 190, 255));
+    TextOutW(dc, x + label.cx, y, kHomePage, ARRAYSIZE(kHomePage) - 1);
+    SelectObject(dc, old);
+    DeleteObject(font);
+}
+
+void PaintBanner(HDC dc, RECT r, Extra part) {
+    HBRUSH back = CreateSolidBrush(part == Extra::kButton ? RGB(30, 110, 60) : RGB(20, 20, 24));
     FillRect(dc, &r, back);
     DeleteObject(back);
-    const long line = r.bottom / (button ? 1 : Lines(g_bannerText));
-    HFONT font = CreateFontW(-(line * 9 / 20), 0, 0, 0, FW_SEMIBOLD, 0, 0, 0, DEFAULT_CHARSET, 0, 0,
+    HFONT font = CreateFontW(-(r.bottom * 9 / 20), 0, 0, 0, FW_SEMIBOLD, 0, 0, 0, DEFAULT_CHARSET, 0, 0,
                              CLEARTYPE_QUALITY, 0, L"Segoe UI");
     HGDIOBJ old = SelectObject(dc, font);
     SetBkMode(dc, TRANSPARENT);
     SetTextColor(dc, RGB(255, 255, 255));
     constexpr UINT kFormat = DT_CENTER | DT_VCENTER | DT_SINGLELINE | DT_NOPREFIX | DT_END_ELLIPSIS;
-    if (button) {  // the last square closes the offer
+    if (part == Extra::kButton) {  // the last square closes the offer
         RECT close = r;
         r.right = close.left = r.right - r.bottom;
         DrawTextW(dc, L"×", -1, &close, kFormat);
         const std::wstring text = L"Aktualizovat" + (g_config.hotkey.empty() ? L"" : L" (" + g_config.hotkey + L")");
         DrawTextW(dc, text.c_str(), -1, &r, kFormat);
+    } else if (part == Extra::kLink) {
+        PaintLink(dc, r);
     } else {
-        const size_t end = g_bannerText.find(L'\n');
-        r.bottom = line;
-        DrawTextW(dc, g_bannerText.substr(0, end).c_str(), -1, &r, kFormat);
-        if (end != std::wstring::npos) {
-            OffsetRect(&r, 0, line * 9 / 10);  // the two lines belong together
-            DrawTextW(dc, g_bannerText.c_str() + end + 1, -1, &r, kFormat);
-        }
+        DrawTextW(dc, g_bannerText.c_str(), -1, &r, kFormat);
     }
     SelectObject(dc, old);
     DeleteObject(font);
@@ -992,12 +1013,30 @@ LRESULT CALLBACK BannerProc(HWND w, UINT msg, WPARAM wp, LPARAM lp) {
         HDC dc = BeginPaint(w, &ps);
         RECT r;
         GetClientRect(w, &r);
-        PaintBanner(dc, r, false);
+        PaintBanner(dc, r, Extra::kNone);
         EndPaint(w, &ps);
         return 0;
     }
     if (msg == WM_NCHITTEST) return HTTRANSPARENT;
     return DefWindowProcW(w, msg, wp, lp);
+}
+
+// On its own thread, because starting a browser can take a while.
+DWORD WINAPI HomePageThread(void*) {
+    const HRESULT com = CoInitializeEx(nullptr, COINIT_APARTMENTTHREADED | COINIT_DISABLE_OLE1DDE);
+    const auto result = reinterpret_cast<INT_PTR>(
+        ShellExecuteW(nullptr, L"open", (std::wstring(L"https://") + kHomePage).c_str(), nullptr, nullptr, SW_SHOWNORMAL));
+    Log(result > 32 ? "banner: project page opened" : "banner: the project page cannot be opened (error %d)", static_cast<int>(result));
+    if (SUCCEEDED(com)) CoUninitialize();
+    return 0;
+}
+
+void OpenHomePage() {
+    static ULONGLONG last;  // a double click opens it once
+    const ULONGLONG now = GetTickCount64();
+    if (last && now - last < 2000) return;
+    last = now;
+    if (HANDLE t = CreateThread(nullptr, 0, HomePageThread, nullptr, 0, nullptr)) CloseHandle(t);
 }
 
 LRESULT CALLBACK ButtonProc(HWND w, UINT msg, WPARAM wp, LPARAM lp) {
@@ -1007,7 +1046,7 @@ LRESULT CALLBACK ButtonProc(HWND w, UINT msg, WPARAM wp, LPARAM lp) {
     switch (msg) {
     case WM_PAINT: {
         PAINTSTRUCT ps;
-        PaintBanner(BeginPaint(w, &ps), r, true);
+        PaintBanner(BeginPaint(w, &ps), r, g_extra);
         EndPaint(w, &ps);
         return 0;
     }
@@ -1017,7 +1056,8 @@ LRESULT CALLBACK ButtonProc(HWND w, UINT msg, WPARAM wp, LPARAM lp) {
         pressed = true;
         return 0;
     case WM_LBUTTONUP:
-        if (pressed) static_cast<short>(LOWORD(lp)) >= r.right - r.bottom ? DismissUpdate() : AcceptUpdate();
+        if (pressed && g_extra == Extra::kLink) OpenHomePage();
+        else if (pressed) static_cast<short>(LOWORD(lp)) >= r.right - r.bottom ? DismissUpdate() : AcceptUpdate();
         pressed = false;
         return 0;
     case WM_HOTKEY:
@@ -1057,17 +1097,18 @@ std::wstring BannerText() {
         if (const char* v = PackVersion()) MultiByteToWideChar(CP_UTF8, 0, v, -1, version, ARRAYSIZE(version));
         version[ARRAYSIZE(version) - 1] = 0;
         return std::wstring(L"AI Čeština  •  verze textů: ") + version + L"  •  počet textů: " +
-                       std::to_wstring(g_pack.count) + L"\nNové verze a opravy textů: " + kHomePage;
+                       std::to_wstring(g_pack.count);
     }
 }
 
-// Places in a client area of cx * cy pixels. The button is empty unless an update is offered.
-struct Places { RECT banner, button; };  // left, top, width, height
-Places PlaceBanner(long cx, long cy, bool offer, long lines = Lines(g_bannerText)) {
+// Places in a client area of cx * cy pixels.
+struct Places { RECT banner, extra; };  // left, top, width, height
+Places PlaceBanner(long cx, long cy, Extra extra) {
     const long h = cy / 24 > 26 ? cy / 24 : 26;
-    const long width = h * 17 < cx ? h * 17 : cx, button = offer ? h * 8 : 0;
+    const long width = h * 17 < cx ? h * 17 : cx, button = extra == Extra::kButton ? h * 8 : 0;
     const long x = (cx - width) / 2, y = cy / 40;
-    return {{x, y, width - button, h * lines}, {x + width - button, y, button, h}};
+    if (extra == Extra::kLink) return {{x, y, width, h}, {x, y + h, width, h}};
+    return {{x, y, width - button, h}, {x + width - button, y, button, h}};
 }
 
 HWND CreateBannerWindow(const wchar_t* name, WNDPROC proc, DWORD style) {
@@ -1099,7 +1140,9 @@ void ShowBanner() {
             StartUpdateCheck();
         }
         const int state = g_update.load(std::memory_order_acquire);
-        const bool offer = Offering() && button;
+        const Extra extra = button ? WantedExtra() : Extra::kNone;
+        const bool offer = extra == Extra::kButton;
+        if (g_extra.exchange(extra) != extra && button) InvalidateRect(button, nullptr, FALSE);
         if (offered && state == kIdle) break;  // closed by the player
         offered = state == kOffer;
         if (std::wstring text = BannerText(); text != g_bannerText) {  // e.g. a conflict found meanwhile
@@ -1126,7 +1169,7 @@ void ShowBanner() {
         if (!game) {
             ShowWindow(w, SW_HIDE);
         } else if (GetClientRect(game, &c) && ClientToScreen(game, &p)) {
-            const auto [b, k] = PlaceBanner(c.right, c.bottom, offer);
+            const auto [b, k] = PlaceBanner(c.right, c.bottom, extra);
             const RECT now{p.x + b.left, p.y + b.top, b.right, b.bottom};
             if (memcmp(&now, &last, sizeof now) != 0) {
                 InvalidateRect(w, nullptr, FALSE);
@@ -1134,7 +1177,7 @@ void ShowBanner() {
             }
             last = now;
             SetWindowPos(w, HWND_TOPMOST, now.left, now.top, now.right, now.bottom, SWP_NOACTIVATE | SWP_SHOWWINDOW);
-            if (offer) {
+            if (extra != Extra::kNone) {
                 // While the game hides the cursor to look around, clicks belong to the game.
                 CURSORINFO cursor{};
                 cursor.cbSize = sizeof cursor;
@@ -1148,7 +1191,7 @@ void ShowBanner() {
             everShown = true;
             shown += kTick;
         }
-        if (button && (!game || !offer)) ShowWindow(button, SW_HIDE);
+        if (button && (!game || extra == Extra::kNone)) ShowWindow(button, SW_HIDE);
         MSG m;
         while (PeekMessageW(&m, nullptr, 0, 0, PM_REMOVE)) DispatchMessageW(&m);
         Sleep(kTick);
@@ -1197,7 +1240,7 @@ DWORD WINAPI InitThread(void*) {
     return 0;
 }
 
-// WinHTTP and BCrypt are loaded at the first use, and always the ones of Windows: a file with
+// WinHTTP, BCrypt, Shell32 and Ole32 are loaded at the first use, and always the ones of Windows: a file with
 // such a name in the game folder may be some mod loader.
 FARPROC WINAPI DelayLoadHook(unsigned event, DelayLoadInfo* info) {
     wchar_t dir[MAX_PATH];

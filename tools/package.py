@@ -1,8 +1,8 @@
-"""Make dist/: the ZIP for players, the separate files, cs_ui.version and the checksums.
+"""Make dist/: the ZIP and the installer for players, the separate files, cs_ui.version and the checksums.
 
   python tools/package.py v1.0.0 [--texts-only]
 
---texts-only: leave out the DLL, for builds without the game data.
+--texts-only: leave out the DLL and the installer, for builds without the game data.
 cs_ui.version tells installed modules which texts are published (see "Aktualizace" in README.md).
 """
 import hashlib, pathlib, shutil, struct, sys, zipfile
@@ -26,12 +26,16 @@ dist.mkdir(exist_ok=True)
 if any(dist.iterdir()):
     sys.exit("dist is not empty")
 files = [root / "build/cs_hook.dll"] if "--texts-only" not in sys.argv else []
+setup = root / "build/setup.exe"
 files += [root / "build/cs_ui.bin", root / "README.md"]
 with zipfile.ZipFile(dist / f"gta6-ai-cestina-{sys.argv[1]}.zip", "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
     for f in files:
         z.write(f, f.name)
 for f in files[:-1]:
     shutil.copy(f, dist)
+if "--texts-only" not in sys.argv:
+    # Not in a ZIP and never "installer" in the name: launchers choose their file by the extension and the name.
+    shutil.copy(setup, dist / f"gta6-ai-cestina-setup-{sys.argv[1]}.exe")
 data = (dist / "cs_ui.bin").read_bytes()
 (dist / "cs_ui.version").write_text(
     f"version={pack_version(data)}\nsize={len(data)}\nsha256={hashlib.sha256(data).hexdigest()}\n", "utf-8", newline="\n")

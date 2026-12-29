@@ -28,12 +28,29 @@ Nakonec se automaticky kontrolují značky pro tlačítka, barvy a časování. 
 
 Ve hře nastav jako jazyk textů **angličtinu**. Některé texty se podle ní rozlišují.
 
+### Instalátorem
+
+1. Zavři hru a z posledního vydání (**Releases**) stáhni `gta6-ai-cestina-setup-v….exe`.
+2. Spusť ho, zaškrtni porty, do kterých chceš češtinu dát, a klikni na **Nainstalovat**.
+
+Porty najde sám: nejdřív podle nastavení launcherů (Vodka, Tequila, AmericasLauncher, ViceLauncher), pak prohledá disky. Když tvůj port chybí, přidej jeho složku ručně. Stejným programem češtinu i aktualizuješ nebo odebereš. Nepotřebuje práva správce, nic nestahuje a nemění soubory hry.
+
+Instalátor není digitálně podepsaný, takže Windows může před spuštěním varovat. Stahuj ho jen odsud. Jeho kontrolní součet najdeš u vydání v `SHA256SUMS.txt`.
+
 ### Přes ViceLauncher
 
 1. Zavři hru a v záložce **Mods** vyhledej `čeština`.
 2. Mod nainstaluj, zkontroluj, že je zapnutý, a spusť hru.
 
 Když ho v seznamu nevidíš, stáhni si ZIP z posledního vydání (**Releases**), nerozbaluj ho a přidej ho v záložce **Mods** jako mod ze souboru.
+
+### Přes AmericasLauncher
+
+1. Zavři hru a na stránce **Mods** otevři **Browse Portwatch mods**.
+2. Vyhledej `čeština`, vyber svůj port, klikni na **Review install**. Ze souborů vyber `cs_hook.dll` (ZIP tenhle launcher nepřijme) a potvrď tlačítkem **Install**.
+3. Spusť hru. Modul si texty stáhne sám a proužek pak řekne, že máš hru restartovat.
+
+Když mod nevidíš, vypni filtr **Only reported working**. Nový mod se v něm ukáže, až ho dost hráčů označí jako funkční. Launcher stahuj jen z [jeho GitHubu](https://github.com/isaac-btw/AmericasLauncher), jeho autoři varují před falešnou stránkou.
 
 ### Ručně
 
@@ -43,19 +60,21 @@ Když ho v seznamu nevidíš, stáhni si ZIP z posledního vydání (**Releases*
 
 Když `cs_ui.bin` chybí, modul z vydání si ho při spuštění hry jednou stáhne z téhle stránky na GitHubu, zkontroluje a proužek pak řekne, že máš hru restartovat.
 
-Odinstalace: smaž oba soubory. Soubory hry se nijak nemění. Linuxový port PengVIn windowsové moduly nenačítá, tam překlad nefunguje.
+Odinstalace: použij instalátor, nebo smaž oba soubory. Soubory hry se nijak nemění. Linuxový port PengVIn windowsové moduly nenačítá, tam překlad nefunguje.
 
 Pokud máš jiný modul, který mění texty, odstraň ho. Oba najednou fungovat nebudou.
 
-Po spuštění se na 20 sekund ukáže proužek s verzí, počtem textů a adresou téhle stránky.
+Po spuštění se na 20 sekund ukáže proužek s verzí, počtem textů a adresou téhle stránky. Když je vidět kurzor, dá se na adresu kliknout a stránka se otevře v prohlížeči.
 
 ## Aktualizace
 
-Ručně: přepiš oba soubory novými.
+Spusť nový instalátor, nebo přepiš oba soubory novými.
 
-Pokud máš mod z ViceLauncheru, aktualizuj ho tam a zbytek téhle kapitoly přeskoč.
+Pokud máš mod z ViceLauncheru, můžeš ho aktualizovat i tam.
 
-Modul umí nové texty najít a stáhnout i sám. Samo od sebe je to vypnuté. Zapneš to souborem `cs_hook.ini` vedle `cs_hook.dll`:
+Modul při každém spuštění hry sám zjistí, jestli nevyšly nové texty, a nabídne je. Bez tvého potvrzení nic nestáhne. Výjimka je chybějící `cs_ui.bin`, ten si stáhne sám.
+
+Když chceš něco změnit, vytvoř vedle `cs_hook.dll` soubor `cs_hook.ini`:
 
 ```ini
 ; Nastavení modulu AI Čeština
@@ -64,7 +83,7 @@ check=1
 hotkey=Ctrl+Alt+U
 ```
 
-- `check=1`: při každém spuštění zjistí, jestli nevyšla nová verze. `check=0` vypne síť úplně, i stažení chybějících textů.
+- `check`: `1` hledá nové texty (výchozí stav). `0` vypne síť úplně, i stažení chybějících textů.
 - `hotkey`: zkratka pro aktualizaci. Musí v ní být Ctrl nebo Alt, k tomu písmeno, číslice nebo F1 až F24.
 - `url`: jiná adresa, odkud se texty stahují. Vydaný modul má tu správnou v sobě, ve vlastním sestavení je prázdná a bez ní se k síti vůbec nepřipojí.
 
@@ -99,9 +118,10 @@ Našel jsi chybu? Najdi větu na GitHubu a oprav ji přímo v prohlížeči, pos
 ## Pro vývojáře
 
 - `texts/`: české texty, jeden soubor na tabulku hry. Anglické texty tu nejsou.
-- `src/cs_hook.cpp`: celý modul kromě údajů o konkrétní verzi hry (`game_sites.h`), které tu nejsou. Nahrazuje texty podle jejich hashe. Na síť jde jen ve dvou případech: když chybí `cs_ui.bin`, a se zapnutým `check=1`. Pak si jednou za spuštění stáhne `cs_ui.version` a po potvrzení `cs_ui.bin`. O hráči, počítači ani hře nic neposílá, server vidí jen běžné údaje o spojení (IP adresu) a název `ai-cestina`. Zapisuje jen při aktualizaci soubor s texty a log, pokud ho zapne `cs_log.txt`.
+- `src/cs_hook.cpp`: celý modul kromě údajů o konkrétní verzi hry (`game_sites.h`), které tu nejsou. Nahrazuje texty podle jejich hashe. Jednou za spuštění si stáhne `cs_ui.version` a po potvrzení (nebo když texty chybí) `cs_ui.bin`. S `check=0` na síť nejde vůbec. Po kliknutí na adresu v proužku otevře tuhle stránku v prohlížeči. O hráči, počítači ani hře nic neposílá, server vidí jen běžné údaje o spojení (IP adresu) a název `ai-cestina`. Zapisuje jen při aktualizaci soubor s texty a log, pokud ho zapne `cs_log.txt`.
 - `src/game_sites.example.h`: prázdná náhrada těchto údajů. Modul se s ní sestaví, ale ve hře nic nezmění.
-- `build.bat`: zkontroluje texty a sestaví `build/cs_hook.dll` a `build/cs_ui.bin`. Potřebuje Python a Visual Studio C++ tools. Proměnná `UPDATE_URL` nastaví výchozí adresu textů, jinak je prázdná.
+- `src/setup.cpp`: instalátor. Oba soubory má v sobě a jen je zkopíruje do složky s mody.
+- `build.bat`: zkontroluje texty a sestaví `build/cs_hook.dll`, `build/cs_ui.bin` a `build/setup.exe`. Potřebuje Python a Visual Studio C++ tools. Proměnná `UPDATE_URL` nastaví výchozí adresu textů, jinak je prázdná.
 - Každý push a pull request se na GitHubu zkontroluje a sestaví, hotový ZIP je u běhu v **Actions** (z cizího forku jen s texty, bez DLL). Tag `v1.2.3` navíc vydá verzi i s `cs_ui.version`, podle kterého modul pozná nové texty (verze, velikost a SHA-256).
 
 ## English
@@ -110,8 +130,8 @@ Unofficial Czech translation of the GTA 6 texts for PC: menus, subtitles, dialog
 
 - The translation is made with AI and corrected against the other language versions of the game. Part of it comes from weaker models and has not been checked in detail yet.
 - How it is made: the English original is compared with the Polish, Russian, Spanish and French versions of the game to get the meaning, tone and gender right, following fixed style rules and a glossary. About a third of the texts has been rewritten this way so far.
-- Install: put `cs_hook.dll` and `cs_ui.bin` from the ZIP side by side in the folder your port loads DLL mods from, or add the ZIP in ViceLauncher. Keep the game's text language set to **English**.
-- Remove: delete the two files. No game file is changed, and this repository contains none.
+- Install: run `gta6-ai-cestina-setup-v….exe` from the latest release and tick your ports. It is not signed, so Windows may warn you. Or put `cs_hook.dll` and `cs_ui.bin` from the ZIP side by side in the folder your port loads DLL mods from, or add the ZIP in ViceLauncher. In AmericasLauncher, open **Mods**, then **Browse Portwatch mods**, search for `czech` and choose the file `cs_hook.dll`; it downloads the texts itself. Keep the game's text language set to **English**.
+- Remove: use the installer, or delete the two files. No game file is changed, and this repository contains none.
 - Unknown game version: the module changes nothing.
-- Network: if `cs_ui.bin` is missing, a released module downloads it once from this repository. Looking for newer texts is off unless you set `check=1` in `cs_hook.ini`; `check=0` turns the network off completely.
+- Network: if `cs_ui.bin` is missing, a released module downloads it once from this repository. It also looks for newer texts once per game start, but installs them only after you click the button or press the hotkey. `check=0` in `cs_hook.ini` turns the network off completely.
 - The source of the module is in `src/`. Only the data describing the game version (`game_sites.h`) is not public; without it the module builds but changes nothing.

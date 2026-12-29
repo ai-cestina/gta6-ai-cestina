@@ -1,4 +1,4 @@
-# Every push and pull request: check the texts, build the DLL and cs_ui.bin, keep the ZIP as an artifact.
+# Every push and pull request: check the texts, build the DLL, cs_ui.bin and the installer, keep the ZIP as an artifact.
 # Tag v1.2.3: the same, then publish a release with that version.
 name: build
 on:
@@ -32,7 +32,7 @@ jobs:
       - name: Build the hook and the texts
         env:
           GAME_SITES_B64: ${{ secrets.GAME_SITES_B64 }}
-          # Built-in address, used only when cs_ui.bin is missing. Looking for newer texts must be turned on in cs_hook.ini.
+          # Built-in address for missing and newer texts. check=0 in cs_hook.ini turns it off.
           UPDATE_URL: https://github.com/${{ github.repository }}/releases/latest/download
         run: |
           $env:VERSION = if ($env:GITHUB_REF_TYPE -eq 'tag') { $env:GITHUB_REF_NAME } else { $env:GITHUB_SHA.Substring(0, 7) }
@@ -50,7 +50,7 @@ jobs:
       - name: Load the hook with the texts
         run: |
           $extra = if ($env:HAS_SITES) { "--game-data" }
-          python tools/smoke_test.py build/cs_hook.dll build/cs_ui.bin $extra
+          python tools/smoke_test.py build/cs_hook.dll build/cs_ui.bin build/setup.exe $extra
       - name: Package
         run: |
           $name = if ($env:GITHUB_REF_TYPE -eq 'tag') { $env:GITHUB_REF_NAME } else { $env:GITHUB_SHA.Substring(0, 7) }

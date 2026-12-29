@@ -1,14 +1,17 @@
-"""Load the DLL next to the bin, without the game, and check its log.
+"""Let the installer put the DLL and the bin into a new folder, load the DLL there without the game, check its log.
 
-  python tools/smoke_test.py build/cs_hook.dll build/cs_ui.bin [--game-data]
+  python tools/smoke_test.py build/cs_hook.dll build/cs_ui.bin build/setup.exe [--game-data]
 
 --game-data: fail if the DLL was built without the real game_sites.h.
 """
-import ctypes, os, pathlib, shutil, sys, tempfile, time
+import ctypes, os, pathlib, subprocess, sys, tempfile, time
 
-folder = pathlib.Path(tempfile.mkdtemp())
-dll = shutil.copy(sys.argv[1], folder / "cs_hook.dll")
-shutil.copy(sys.argv[2], folder / "cs_ui.bin")
+folder = pathlib.Path(tempfile.mkdtemp()) / "mods"
+subprocess.run([pathlib.Path(sys.argv[3]).resolve(), "/install", folder], check=True, timeout=60)
+for built in sys.argv[1:3]:
+    if pathlib.Path(built).read_bytes() != (folder / pathlib.Path(built).name).read_bytes():
+        sys.exit("the installer holds a different " + built)
+dll = folder / "cs_hook.dll"
 (folder / "cs_log.txt").touch()  # turns the log on
 ctypes.WinDLL(str(dll))
 log = folder / "cs_hook.log"
