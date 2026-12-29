@@ -3,6 +3,9 @@
 texts/<group>-<category>/<first two digits>/<table>.tsv   hash <TAB> text
 texts/double-texts.tsv                                    hash <TAB> key <TAB> text
 
+Dialogue lines whose order is known go first, as they are spoken in the game; the rest is
+sorted by hash. The order does not matter for the build.
+
 double-texts.tsv holds the hashes the game uses for two different texts. key is
 FNV-1a(hash + English text); "default" is used when no key matches.
 """
@@ -33,7 +36,7 @@ def parse(name, data):
     header = "hash\tkey\ttext" if double else "hash\ttext"
     if lines[0].lstrip("\ufeff").rstrip("\r") != header:
         bad.append((1, "chybí první řádek s názvy sloupců"))
-    last = ""
+    seen = set()
     for n, line in enumerate(lines[1:], 2):
         line = line.rstrip("\r")
         if not line:
@@ -48,9 +51,9 @@ def parse(name, data):
             bad.append((n, "poškozený kód na začátku řádku"))
             continue
         ident, text = " ".join(cells[:-1]), cells[-1]
-        if ident <= last:
-            bad.append((n, "řádek je dvakrát nebo na jiném místě, pořadí se nesmí měnit"))
-        last = ident
+        if ident in seen:
+            bad.append((n, "řádek je v souboru dvakrát"))
+        seen.add(ident)
         if not text.strip() and not double:  # one double text is empty in the game
             bad.append((n, "chybí text"))
         if re.search(r"[\x00-\x1f\x7f\ufffd]", text):
