@@ -8,15 +8,32 @@ Neoficiální český překlad textů ve hře GTA 6: nabídky, titulky, dialogy,
 
 > **Kvalita není všude stejná.** Část textů přeložily slabší modely a zatím neprošla podrobnou kontrolou. Můžeš v nich narazit na špatný rod, doslovný překlad nebo jiný význam. Texty se postupně procházejí a [opravit je můžeš i ty](CONTRIBUTING.md).
 
+## Jak překlad vzniká
+
+Základ je anglický originál. Samotná angličtina ale často neřekne, kdo mluví, ke komu a co přesně myslí, proto se porovnává s dalšími jazykovými verzemi hry:
+
+- **polština**: hlavně význam a tón, protože má k češtině blízko,
+- **ruština, španělština a francouzština**: rod mluvčího a oslovené osoby a sporné významy.
+
+Texty procházejí umělou inteligencí po celých tabulkách, řádek po řádku, aby seděly i souvislosti mezi větami. Drží se přitom [pravidel stylu](CONTRIBUTING.md) a [slovníčku](SLOVNICEK.md), například:
+
+- lidé na ulici mluví obecnou češtinou, úřady a personál spisovně a vykají,
+- věty, které můžou zaznít k Jasonovi i Lucii, jsou bez rodu,
+- jména, místa a pojmy se překládají a skloňují všude stejně,
+- nadávky a drsný tón zůstávají jako v originálu.
+
+Nakonec se automaticky kontrolují značky pro tlačítka, barvy a časování. Zatím je takhle přepsaná zhruba třetina textů, zbytek přijde na řadu postupně.
+
 ## Instalace
 
 Ve hře nastav jako jazyk textů **angličtinu**. Některé texty se podle ní rozlišují.
 
 ### Přes ViceLauncher
 
-1. Zavři hru a stáhni si ZIP z posledního vydání (**Releases**). Nerozbaluj ho.
-2. V záložce **Mods** přidej mod ze souboru a vyber stažený ZIP.
-3. Zkontroluj, že je mod zapnutý, a spusť hru.
+1. Zavři hru a v záložce **Mods** vyhledej `čeština`.
+2. Mod nainstaluj, zkontroluj, že je zapnutý, a spusť hru.
+
+Když ho v seznamu nevidíš, stáhni si ZIP z posledního vydání (**Releases**), nerozbaluj ho a přidej ho v záložce **Mods** jako mod ze souboru.
 
 ### Ručně
 
@@ -92,6 +109,7 @@ Našel jsi chybu? Najdi větu na GitHubu a oprav ji přímo v prohlížeči, pos
 Unofficial Czech translation of the GTA 6 texts for PC: menus, subtitles, dialogue, messages and signs. The voices stay English. Not affiliated with Rockstar Games or Take-Two.
 
 - The translation is made with AI and corrected against the other language versions of the game. Part of it comes from weaker models and has not been checked in detail yet.
+- How it is made: the English original is compared with the Polish, Russian, Spanish and French versions of the game to get the meaning, tone and gender right, following fixed style rules and a glossary. About a third of the texts has been rewritten this way so far.
 - Install: put `cs_hook.dll` and `cs_ui.bin` from the ZIP side by side in the folder your port loads DLL mods from, or add the ZIP in ViceLauncher. Keep the game's text language set to **English**.
 - Remove: delete the two files. No game file is changed, and this repository contains none.
 - Unknown game version: the module changes nothing.
