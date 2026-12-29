@@ -40,7 +40,7 @@ Když ho v seznamu nevidíš, stáhni si ZIP z [posledního vydání](https://gi
 
 1. Zavři hru a na stránce **Mods** otevři **Browse Portwatch mods**.
 2. Vyhledej `čeština`, vyber svůj port, klikni na **Review install**. Ze souborů vyber `cs_hook.dll` (ZIP tenhle launcher nepřijme) a potvrď tlačítkem **Install**.
-3. Spusť hru. Modul si texty stáhne sám a proužek pak řekne, že máš hru restartovat.
+3. Spusť hru. Modul si texty stáhne sám a začne je hned používat. Co zůstane anglicky, se přeloží po restartu hry.
 
 Když mod nevidíš, vypni filtr **Only reported working**. Nový mod se v něm ukáže, až ho dost hráčů označí jako funkční. Launcher stahuj jen z [jeho GitHubu](https://github.com/isaac-btw/AmericasLauncher), jeho autoři varují před falešnou stránkou.
 
@@ -50,7 +50,7 @@ Když mod nevidíš, vypni filtr **Only reported working**. Nový mod se v něm 
 2. Zkopíruj `cs_hook.dll` a `cs_ui.bin` do složky, odkud se do hry načítají DLL moduly (obvykle `mods`). Oba soubory musí být vedle sebe.
 3. Spusť hru.
 
-Když `cs_ui.bin` chybí, modul z vydání si ho při spuštění hry jednou stáhne z téhle stránky na GitHubu, zkontroluje a proužek pak řekne, že máš hru restartovat.
+Když `cs_ui.bin` chybí, modul z vydání si ho při spuštění hry jednou stáhne z téhle stránky na GitHubu, zkontroluje a začne hned používat. Co si hra načetla už předtím, zůstane anglicky do restartu.
 
 Odinstalace: použij instalátor, nebo smaž oba soubory. Soubory hry se nijak nemění. Linuxový port PengVIn windowsové moduly nenačítá, tam překlad nefunguje.
 
@@ -81,15 +81,15 @@ Stav k 29. 12. 2026, celkem 558 637 textů. Každý je započítaný jednou, po
 
 | Čí je dnešní znění | Jak vzniklo | Textů | Podíl |
 |---|---|---:|---:|
-| Claude Opus 5.5 a 5.6 | čtení celé tabulky v souvislostech, srovnání s angličtinou a polštinou, u sporných vět i s ruštinou, španělštinou a francouzštinou | 90 473 | 16,2 % |
-| Claude Opus 5.5 a 5.6 | oprava jednotlivých vět, které našla kontrola menším modelem, pravopisem nebo hledáním podobných chyb | 66 606 | 11,9 % |
-| Claude Opus 5.5 a 5.6 | hromadné pravidlo, hlavně rod u Lucie a jednotná jména | 21 750 | 3,9 % |
+| Claude Opus 5.5 a 5.6 | čtení celé tabulky v souvislostech, srovnání s angličtinou a polštinou, u sporných vět i s ruštinou, španělštinou a francouzštinou | 94 403 | 16,9 % |
+| Claude Opus 5.5 a 5.6 | oprava jednotlivých vět, které našla kontrola menším modelem, pravopisem nebo hledáním podobných chyb | 67 615 | 12,1 % |
+| Claude Opus 5.5 a 5.6 | hromadné pravidlo, hlavně rod u Lucie a jednotná jména | 21 749 | 3,9 % |
 | Claude Opus 5.5 a 5.6 | nový překlad textů, které v prvním překladu chyběly | 2 061 | 0,4 % |
-| Qwen 4 (35B, místní) | návrh opravy po jednotlivých větách podle angličtiny, polštiny a ruštiny, schválený Claudem | 18 231 | 3,3 % |
-| první překlad (model neznámý) | přečtený s celou tabulkou a ponechaný beze změny | 27 564 | 4,9 % |
-| první překlad (model neznámý) | zatím nepřečtený v souvislostech, tady je chyb nejvíc | 331 952 | 59,4 % |
+| Qwen 4 (35B, místní) | návrh opravy po jednotlivých větách podle angličtiny, polštiny a ruštiny, schválený Claudem | 17 889 | 3,2 % |
+| první překlad (model neznámý) | přečtený s celou tabulkou a ponechaný beze změny | 27 893 | 5,0 % |
+| první překlad (model neznámý) | zatím nepřečtený v souvislostech, tady je chyb nejvíc | 327 027 | 58,5 % |
 
-V souvislostech je zatím přečteno 219 z 1 227 tabulek, tedy 126 048 textů (23 %).
+V souvislostech je zatím přečteno 301 z 1 227 tabulek, tedy 130 578 textů (23 %).
 <!-- /stats -->
 
 ## Aktualizace
@@ -141,10 +141,21 @@ Až log nebudeš potřebovat, `cs_log.txt` smaž.
 
 Našel jsi chybu? Najdi větu na GitHubu a oprav ji přímo v prohlížeči, postup je v [CONTRIBUTING.md](CONTRIBUTING.md). Nebo založ Issue a napiš větu, jak je ve hře, a kdo ji říká.
 
+Od verze 1.0.2 umí modul před každým textem ukázat jeho kód, třeba `[0B7C21D4] Jejda, nechtěla jsem rušit.` Podle něj řádek najdeš hned. Do souboru `cs_hook.ini` vedle `cs_hook.dll` přidej tohle a spusť hru znovu:
+
+```ini
+[debug]
+hash=1
+```
+
+Čísla a texty bez písmen kód nemají. Delší texty se kvůli kódu nemusí vejít, takže po hledání chyb nastav `hash=0`.
+
+Když do stejné části přidáš `log=1`, modul zapíše texty v pořadí, v jakém si o ně hra řekla. Hodí se to, když chceš vidět celý rozhovor za sebou. Vedle `cs_hook.dll` vznikne při každém spuštění nový soubor `cs_texts_….log` s časem, kódem a textem. Text, který je pořád na obrazovce, je v něm jen jednou. Pomlčka před textem znamená, že v překladu není.
+
 ## Pro vývojáře
 
 - `texts/`: české texty, jeden soubor na tabulku hry. Anglické texty tu nejsou.
-- `src/cs_hook.cpp`: celý modul kromě údajů o konkrétní verzi hry (`game_sites.h`), které tu nejsou. Nahrazuje texty podle jejich hashe. Jednou za spuštění si stáhne `cs_ui.version` a po potvrzení (nebo když texty chybí) `cs_ui.bin`. S `check=0` na síť nejde vůbec. Po kliknutí na adresu v proužku otevře tuhle stránku v prohlížeči. O hráči, počítači ani hře nic neposílá, server vidí jen běžné údaje o spojení (IP adresu) a název `ai-cestina`. Zapisuje jen při aktualizaci soubor s texty a log, pokud ho zapne `cs_log.txt`.
+- `src/cs_hook.cpp`: celý modul kromě údajů o konkrétní verzi hry (`game_sites.h`), které tu nejsou. Nahrazuje texty podle jejich hashe. Jednou za spuštění si stáhne `cs_ui.version` a po potvrzení (nebo když texty chybí) `cs_ui.bin`. S `check=0` na síť nejde vůbec. Po kliknutí na adresu v proužku otevře tuhle stránku v prohlížeči. O hráči, počítači ani hře nic neposílá, server vidí jen běžné údaje o spojení (IP adresu) a název `ai-cestina`. Zapisuje jen při aktualizaci soubor s texty, log, pokud ho zapne `cs_log.txt`, a seznam textů, pokud ho zapne `log=1`.
 - `src/game_sites.example.h`: prázdná náhrada těchto údajů. Modul se s ní sestaví, ale ve hře nic nezmění.
 - `src/setup.cpp`: instalátor. Oba soubory má v sobě a jen je zkopíruje do složky s mody.
 - `build.bat`: zkontroluje texty a sestaví `build/cs_hook.dll`, `build/cs_ui.bin` a `build/setup.exe`. Potřebuje Python a Visual Studio C++ tools. Proměnná `UPDATE_URL` nastaví výchozí adresu textů, jinak je prázdná.
@@ -159,7 +170,8 @@ Unofficial Czech translation of the GTA 6 texts for PC: menus, subtitles, dialog
 - The translation is made with AI and corrected against the other language versions of the game. Part of it comes from weaker models and has not been checked in detail yet.
 - How it is made: the English original is compared with the Polish, Russian, Spanish and French versions of the game to get the meaning, tone and gender right, following fixed style rules and a glossary. About a fifth of the texts has been read this way so far; about a third has been changed in some way since the first translation. The table under "Kdo co přeložil" counts the texts by model and method.
 - Install: run `gta6-ai-cestina-setup-v….exe` from the [latest release](https://github.com/ai-cestina/gta6-ai-cestina/releases/latest) and tick your ports. It is not signed, so Windows may warn you. Or put `cs_hook.dll` and `cs_ui.bin` from the ZIP side by side in the folder your port loads DLL mods from, or add the ZIP in ViceLauncher. In AmericasLauncher, open **Mods**, then **Browse Portwatch mods**, search for `czech` and choose the file `cs_hook.dll`; it downloads the texts itself. Keep the game's text language set to **English**.
+- Found a mistake? Put `hash=1` under `[debug]` in `cs_hook.ini` (since 1.0.2) and the game shows a code before every text; search this repository for it. `log=1` writes the texts to a file in the order the game asks for them.
 - Remove: use the installer, or delete the two files. No game file is changed, and this repository contains none.
 - Unknown game version: the module changes nothing.
-- Network: if `cs_ui.bin` is missing, a released module downloads it once from this repository. It also looks for newer texts once per game start, but installs them only after you click the button or press the hotkey. `check=0` in `cs_hook.ini` turns the network off completely.
+- Network: if `cs_ui.bin` is missing, a released module downloads it once from this repository and starts using it right away. It also looks for newer texts once per game start, but installs them only after you click the button or press the hotkey. `check=0` in `cs_hook.ini` turns the network off completely.
 - The source of the module is in `src/`. Only the data describing the game version (`game_sites.h`) is not public; without it the module builds but changes nothing.

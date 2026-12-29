@@ -27,8 +27,11 @@
 #include <cstdint>
 #include <cstdio>
 #include <cstdlib>
+#include <cctype>
 #include <cstring>
+#include <map>
 #include <string>
+#include <unordered_map>
 #include <vector>
 
 namespace {
@@ -127,6 +130,10 @@ Pack g_pack;        // key = text hash
 Pack g_collisions;  // key = CollisionKey(text hash, original text)
 std::wstring g_packPath;  // the file they came from
 bool g_packFromEnv;
+bool g_noTexts;                // no usable file at the start; written once, by EnsurePack
+bool g_showHashes;             // [debug] hash=1 in cs_hook.ini; written once, by EnsurePack
+bool g_logTexts;               // [debug] log=1, the same
+std::atomic<bool> g_late;      // the missing texts were downloaded and loaded meanwhile
 
 // A few hashes exist in two game tables with different texts. The game picks the
 // table, so the original text tells which one it is. FNV-1a over hash + text;
@@ -217,14 +224,20 @@ bool FindPackFile(const wchar_t* name) {
 }
 
 BOOL CALLBACK LoadPackOnce(PINIT_ONCE, PVOID, PVOID*) {
+    const std::wstring ini = SelfDir() + L"\\cs_hook.ini";
+    g_showHashes = GetPrivateProfileIntW(L"debug", L"hash", 0, ini.c_str()) == 1;
+    g_logTexts = GetPrivateProfileIntW(L"debug", L"log", 0, ini.c_str()) == 1;
+    if (g_showHashes) Log("cs_hook.ini: every text shows its hash");
     static wchar_t env[32768];
     DWORD n = GetEnvironmentVariableW(L"CS_HOOK_PACK", env, ARRAYSIZE(env));
     if (n && n < ARRAYSIZE(env)) {
         g_packFromEnv = true;
-        if (!LoadPackFile(env)) Log("CS_HOOK_PACK could not be loaded");
+        g_noTexts = !LoadPackFile(env);
+        if (g_noTexts) Log("CS_HOOK_PACK could not be loaded");
         return TRUE;
     }
-    if (!FindPackFile(L"cs_ui.bin") && !(kOldPackName && FindPackFile(kOldPackName)))
+    g_noTexts = !FindPackFile(L"cs_ui.bin") && !(kOldPackName && FindPackFile(kOldPackName));
+    if (g_noTexts)
         Log("no usable cs_ui.bin found, texts stay original");
     return TRUE;
 }
@@ -234,6 +247,24 @@ BOOL CALLBACK LoadPackOnce(PINIT_ONCE, PVOID, PVOID*) {
 void EnsurePack() {
     static INIT_ONCE once = INIT_ONCE_STATIC_INIT;
     InitOnceExecuteOnce(&once, LoadPackOnce, nullptr, nullptr);
+}
+
+// False while there are no texts. When they arrive during the game, each thread starts using
+// them only after a pause in its lookups: the game may ask for one text twice in a row, first
+// for its length, and has to get the same answer.
+constexpr LONGLONG kPauseUs = 3000;
+bool TextsReady() {
+    EnsurePack();
+    if (!g_noTexts) return true;
+    static thread_local bool ready;
+    static thread_local LONGLONG last;
+    if (ready) return true;
+    LARGE_INTEGER now, frequency;
+    QueryPerformanceCounter(&now);
+    QueryPerformanceFrequency(&frequency);
+    const bool pause = !last || (now.QuadPart - last) * 1000000 >= kPauseUs * frequency.QuadPart;
+    last = now.QuadPart;
+    return ready = pause && g_late.load(std::memory_order_acquire);
 }
 
 // ------------------------------------------------------------------- detours
@@ -252,13 +283,91 @@ void LogCollisionOnce(const char* entry, const char* result, uint32_t hash, cons
     }
 }
 
+// For translators: the text with its hash in front, "[1A2B3C4D] text". Tags at the start stay
+// first, they set the timing of the whole line. Texts without a letter are left alone. A text
+// gets one copy that is never freed: the game holds on to the pointers.
+char* WithHash(uint32_t hash, char* text) {
+    static SRWLOCK lock = SRWLOCK_INIT;
+    static auto& copies = *new std::map<std::pair<uint32_t, char*>, char*>;
+    const std::pair key{hash, text};
+    AcquireSRWLockExclusive(&lock);
+    auto found = copies.find(key);
+    if (found == copies.end()) {
+        const char* at = text;
+        while (*at == '~') {
+            const char* end = strchr(at + 1, '~');
+            if (!end) break;
+            at = end + 1;
+        }
+        bool letter = false, tag = false;
+        for (const char* c = at; *c; ++c) {
+            if (*c == '~') tag = !tag;
+            else if (!tag && (static_cast<uint8_t>(*c) >= 0x80 || isalpha(static_cast<uint8_t>(*c)))) letter = true;
+        }
+        char* copy = text;
+        const size_t size = strlen(text) + 12;  // "[1A2B3C4D] " and the end
+        if (letter)
+            if (auto* memory = static_cast<char*>(malloc(size))) {
+                snprintf(memory, size, "%.*s[%08X] %s", static_cast<int>(at - text), text, hash, at);
+                copy = memory;
+            }
+        found = copies.emplace(key, copy).first;
+    }
+    char* const result = found->second;
+    ReleaseSRWLockExclusive(&lock);
+    return result;
+}
+
+// Also for translators: the texts in the order the game asks for them, one new file per start.
+// The game asks for a visible text again and again; it is written once, and again only after
+// nobody asked for it for a while. "-" marks a text that is not in our file.
+constexpr ULONGLONG kRepeatMs = 2000;
+void LogText(uint32_t hash, const char* text, bool ours) {
+    static SRWLOCK lock = SRWLOCK_INIT;
+    static auto& asked = *new std::unordered_map<uint64_t, ULONGLONG>;
+    static HANDLE file;
+    const uint64_t key = uint64_t{hash} << 32 | CollisionKey(hash, text);  // one hash may have two texts
+    AcquireSRWLockExclusive(&lock);
+    const ULONGLONG now = GetTickCount64();
+    const auto [last, first] = asked.try_emplace(key, now);
+    const bool write = first || now - last->second >= kRepeatMs;
+    last->second = now;
+    if (write) {
+        SYSTEMTIME t;
+        GetLocalTime(&t);
+        if (!file) {
+            wchar_t name[64];
+            swprintf(name, ARRAYSIZE(name), L"\\cs_texts_%04u-%02u-%02u_%02u-%02u-%02u.log", t.wYear, t.wMonth, t.wDay, t.wHour, t.wMinute, t.wSecond);
+            file = CreateFileW((SelfDir() + name).c_str(), GENERIC_WRITE, FILE_SHARE_READ, nullptr, CREATE_ALWAYS, FILE_ATTRIBUTE_NORMAL, nullptr);
+            if (file == INVALID_HANDLE_VALUE) Log("cannot create the text log (error %lu)", GetLastError());
+            else Log("cs_hook.ini: texts are logged to %ls", name + 1);
+        }
+        if (file != INVALID_HANDLE_VALUE) {
+            char start[64];
+            snprintf(start, sizeof start, "%02u:%02u:%02u.%03u\t%08X\t%s", t.wHour, t.wMinute, t.wSecond, t.wMilliseconds, hash, ours ? "" : "- ");
+            std::string line = start;
+            for (const char* c = text; *c; ++c) line += static_cast<uint8_t>(*c) < 0x20 ? ' ' : *c;
+            line += "\r\n";
+            DWORD written;
+            WriteFile(file, line.data(), static_cast<DWORD>(line.size()), &written, nullptr);
+        }
+    }
+    ReleaseSRWLockExclusive(&lock);
+}
+
+// What the game gets for a text, with the help for translators if it is on.
+char* Shown(uint32_t hash, char* text, bool ours) {
+    if (g_logTexts && *text) LogText(hash, text, ours);
+    return ours && g_showHashes ? WithHash(hash, text) : text;
+}
+
 char* Translate(uint32_t hash, char* original, std::atomic<bool>& seen, const char* site) {
     if (!original) return nullptr;  // the game has no such text; keep that visible to it
-    EnsurePack();
+    if (!TextsReady()) return Shown(hash, original, false);
     if (g_collisions.count) {
         if (char* text = g_collisions.Find(CollisionKey(hash, original))) {
             LogCollisionOnce(text, "ok", hash, original, site);
-            return text;
+            return Shown(hash, text, true);
         }
         // Every colliding hash also has a marker entry, so a text that should have
         // matched but did not (e.g. game not in English) is visible in the log.
@@ -266,10 +375,10 @@ char* Translate(uint32_t hash, char* original, std::atomic<bool>& seen, const ch
             LogCollisionOnce(marker, "NOT MATCHED, main pack used", hash, original, site);
     }
     char* text = g_pack.Find(hash);
-    if (!text) return original;
+    if (!text) return Shown(hash, original, false);
     if (!seen.load(std::memory_order_relaxed) && !seen.exchange(true))
         Log("first translation via %s: %08X", site, hash);
-    return text;
+    return Shown(hash, text, true);
 }
 
 // ----------------------------------------------------------- finding the game
@@ -379,7 +488,7 @@ constexpr size_t kMinCode = 32 << 20;
 
 char* DetourGetText(void* ctx, uint32_t hash) {
     static std::atomic<bool> seen;
-    if (SelfTestActive()) SelfTestStep();
+    if (SelfTestActive() && TextsReady()) SelfTestStep();
     return Translate(hash, g_origGetText(ctx, hash), seen, "hook 1");
 }
 
@@ -645,8 +754,8 @@ void ScanLoadedModules() {
 }
 
 // ------------------------------------------------------------- updating texts
-// Only the text file is ever updated. The new one is used from the next start: the game
-// may ask for the same text twice and expects the same answer, so texts never change under it.
+// Only the text file is ever updated. A newer one is used from the next start: texts that are
+// already in use never change under the game. Only when there were none are they used at once.
 #ifndef CS_HOOK_UPDATE_URL
 #define CS_HOOK_UPDATE_URL ""
 #endif
@@ -886,7 +995,9 @@ const wchar_t* InstallUpdate() {
 
 DWORD WINAPI InstallThread(void*) {
     g_updateError = InstallUpdate();
-    if (!g_updateError) Log("update: installed %s, used from the next start%s", g_new.version.c_str(), g_missing ? "" : "; the old file is kept as .bak");
+    // g_noTexts: nobody reads the texts before g_late is set. If loading fails, the next start uses them.
+    if (!g_updateError && g_missing && g_noTexts && LoadPackFile(g_packPath)) g_late.store(true, std::memory_order_release);
+    if (!g_updateError) Log("update: installed %s, used %s", g_new.version.c_str(), g_late.load() ? "from now on" : g_missing ? "from the next start" : "from the next start; the old file is kept as .bak");
     else Log("update: failed, the old texts stay");
     g_update.store(g_updateError ? kFailed : kDone, std::memory_order_release);
     return 0;
@@ -1087,7 +1198,8 @@ std::wstring BannerText() {
     switch (update) {
     case kOffer: return L"AI Čeština: je nová verze textů " + offered;
     case kRunning: return L"AI Čeština: stahuji texty " + offered + L"  •  " + std::to_wstring(g_percent.load()) + L" %";
-    case kDone: return L"AI Čeština: texty " + offered + L" jsou stažené, začnou platit po restartu hry";
+    case kDone: return L"AI Čeština: texty " + offered + (g_late.load() ? L" jsou stažené, zbytek se přeloží po restartu"
+                                                                       : L" jsou stažené, začnou platit po restartu hry");
     case kFailed: return std::wstring(L"AI Čeština: texty zůstaly původní – ") + g_updateError;
     }
     if (!g_pack.count) {

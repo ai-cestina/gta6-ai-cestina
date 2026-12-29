@@ -2,7 +2,7 @@
 
 Stačí účet na GitHubu a prohlížeč.
 
-1. Do hledání na GitHubu napiš kus české věty v uvozovkách, například `"Jejda, nechtěla jsem rušit"`. Hledej jen v tomto repozitáři.
+1. Do hledání na GitHubu napiš kus české věty v uvozovkách, například `"Jejda, nechtěla jsem rušit"`. Hledej jen v tomto repozitáři. Ještě přesnější je hledat kód textu, ten ti ukáže hra s [`hash=1`](README.md#oprava-překladu).
 2. Otevři nalezený soubor a klikni na tužku (**Edit this file**).
 3. Oprav text a klikni na **Commit changes**, potom **Propose changes** a **Create pull request**.
 4. Napiš, kde ve hře text je, kdo to říká a komu. Bez toho se špatně pozná rod i tykání.
