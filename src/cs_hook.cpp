@@ -6,7 +6,7 @@
 // - no text file at all: it is downloaded, once;
 // - otherwise one small request per game start, and new texts only after the player asks.
 // A click on the address in the banner opens the project page in the player's browser. Nothing else is started.
-// Files written: the log if the player asks for one (cs_log.txt) and, for such an update, the text file with one backup.
+// Files written: the logs if [debug] in cs_hook.ini asks for them and, for such an update, the text file with one backup.
 #define WIN32_LEAN_AND_MEAN
 #include <windows.h>
 #include <psapi.h>
@@ -74,13 +74,15 @@ std::wstring SelfDir() {
     return slash == std::wstring::npos ? L"." : p.substr(0, slash);
 }
 
-// Off unless an empty cs_log.txt lies next to the DLL. The self-test reports only here, so it turns the log on too.
+// A switch in [debug] of cs_hook.ini next to the DLL: on only if it is 1.
+bool DebugSwitch(const wchar_t* name) {
+    return GetPrivateProfileIntW(L"debug", name, 0, (SelfDir() + L"\\cs_hook.ini").c_str()) == 1;
+}
+
+// Off unless log=1. The self-test (collisions=1) reports only here, so it turns the log on too.
 void Log(const char* fmt, ...) {
     static const HANDLE file = [] {
-        auto exists = [](const wchar_t* name) {
-            return GetFileAttributesW((SelfDir() + name).c_str()) != INVALID_FILE_ATTRIBUTES;
-        };
-        if (!exists(L"\\cs_log.txt") && !exists(L"\\cs_selftest.txt")) return INVALID_HANDLE_VALUE;
+        if (!DebugSwitch(L"log") && !DebugSwitch(L"collisions")) return INVALID_HANDLE_VALUE;
         auto open = [](const std::wstring& p) {
             return CreateFileW(p.c_str(), GENERIC_WRITE, FILE_SHARE_READ, nullptr, CREATE_ALWAYS,
                                FILE_ATTRIBUTE_NORMAL, nullptr);
@@ -135,7 +137,7 @@ Pack g_collisions;  // of the first texts, for the self-test; written before g_t
 std::wstring g_packPath;  // the file they came from
 bool g_packFromEnv;
 bool g_showHashes;             // [debug] hash=1 in cs_hook.ini; written once, by EnsurePack
-bool g_logTexts;               // [debug] log=1, the same
+bool g_logTexts;               // [debug] logtexts=1, the same
 std::atomic<bool> g_live;      // downloaded texts were loaded into the running game
 
 // A few hashes exist in two game tables with different texts. The game picks the
@@ -227,9 +229,8 @@ bool FindPackFile(const wchar_t* name) {
 }
 
 BOOL CALLBACK LoadPackOnce(PINIT_ONCE, PVOID, PVOID*) {
-    const std::wstring ini = SelfDir() + L"\\cs_hook.ini";
-    g_showHashes = GetPrivateProfileIntW(L"debug", L"hash", 0, ini.c_str()) == 1;
-    g_logTexts = GetPrivateProfileIntW(L"debug", L"log", 0, ini.c_str()) == 1;
+    g_showHashes = DebugSwitch(L"hash");
+    g_logTexts = DebugSwitch(L"logtexts");
     if (g_showHashes) Log("cs_hook.ini: every text shows its hash");
     static wchar_t env[32768];
     DWORD n = GetEnvironmentVariableW(L"CS_HOOK_PACK", env, ARRAYSIZE(env));
@@ -481,7 +482,7 @@ uint8_t* FindOnly(const std::vector<Range>& code, const char* text) {
 // Code smaller than this is not the game; saves searching every system DLL.
 constexpr size_t kMinCode = 32 << 20;
 
-// Optional self-test of the texts whose hash collides, only with the real game data.
+// Optional self-test of the texts whose hash collides ([debug] collisions=1), only with the real game data.
 #define GAME_SELF_TEST
 #if __has_include("game_sites.h")
 #include "game_sites.h"
@@ -689,7 +690,7 @@ void InstallHooks(const Image& image, const Game& game, uint8_t* first, uint8_t*
         return Log("FAILED: cannot make the stub page executable (error %lu)", GetLastError());
     FlushInstructionCache(GetCurrentProcess(), page, 0x1000);
 
-    InitSelfTest(image);
+    if (DebugSwitch(L"collisions")) InitSelfTest(image);
     bool a = PatchJmp(first, game.function.length, entry1);
     bool b = PatchJmp(second, game.inside.length, entry2);
     Log("hooks: 1 %s, 2 %s (game version %s, image %p, size 0x%zX, at %zX and %zX)", a ? "ok" : "FAILED", b ? "ok" : "FAILED",

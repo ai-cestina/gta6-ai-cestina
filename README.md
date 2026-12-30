@@ -124,7 +124,14 @@ Nabídka se ukáže jen u vydaných verzí (například `1.2.3`), ne u vlastníh
 
 ## Když to nefunguje
 
-Modul umí zapisovat log, ale jen když o něj požádáš. Vedle `cs_hook.dll` vytvoř prázdný soubor `cs_log.txt` a spusť hru znovu. Pak tam vznikne `cs_hook.log`:
+Modul umí zapisovat log, ale jen když o něj požádáš. Do souboru `cs_hook.ini` vedle `cs_hook.dll` (když tam není, vytvoř ho) přidej tohle a spusť hru znovu:
+
+```ini
+[debug]
+log=1
+```
+
+Pak tam vznikne `cs_hook.log`. Modul verze 1.0.2 a starší místo toho potřebuje vedle sebe prázdný soubor `cs_log.txt`.
 
 | V logu je | Co to znamená |
 |---|---|
@@ -135,7 +142,7 @@ Modul umí zapisovat log, ale jen když o něj požádáš. Vedle `cs_hook.dll` 
 | `no usable cs_ui.bin` | Chybí soubor s texty, nebo je v jiné složce. |
 | `update: ...` | Průběh aktualizace textů, u chyby i důvod. |
 
-Až log nebudeš potřebovat, `cs_log.txt` smaž.
+Až log nebudeš potřebovat, nastav `log=0`.
 
 ## Oprava překladu
 
@@ -150,12 +157,12 @@ hash=1
 
 Čísla a texty bez písmen kód nemají. Delší texty se kvůli kódu nemusí vejít, takže po hledání chyb nastav `hash=0`.
 
-Když do stejné části přidáš `log=1`, modul zapíše texty v pořadí, v jakém si o ně hra řekla. Hodí se to, když chceš vidět celý rozhovor za sebou. Vedle `cs_hook.dll` vznikne při každém spuštění nový soubor `cs_texts_….log` s časem, kódem a textem. Text, který je pořád na obrazovce, je v něm jen jednou. Pomlčka před textem znamená, že v překladu není.
+Když do stejné části přidáš `logtexts=1`, modul zapíše texty v pořadí, v jakém si o ně hra řekla. Hodí se to, když chceš vidět celý rozhovor za sebou. Vedle `cs_hook.dll` vznikne při každém spuštění nový soubor `cs_texts_….log` s časem, kódem a textem. Text, který je pořád na obrazovce, je v něm jen jednou. Pomlčka před textem znamená, že v překladu není. Ve verzi 1.0.2 se tohle nastavení jmenovalo `log=1`.
 
 ## Pro vývojáře
 
 - `texts/`: české texty, jeden soubor na tabulku hry. Anglické texty tu nejsou.
-- `src/cs_hook.cpp`: celý modul kromě údajů o konkrétní verzi hry (`game_sites.h`), které tu nejsou. Nahrazuje texty podle jejich hashe. Jednou za spuštění si stáhne `cs_ui.version` a po potvrzení (nebo když texty chybí) `cs_ui.bin`. S `check=0` na síť nejde vůbec. Po kliknutí na adresu v proužku otevře tuhle stránku v prohlížeči. O hráči, počítači ani hře nic neposílá, server vidí jen běžné údaje o spojení (IP adresu) a název `ai-cestina`. Zapisuje jen při aktualizaci soubor s texty, log, pokud ho zapne `cs_log.txt`, a seznam textů, pokud ho zapne `log=1`.
+- `src/cs_hook.cpp`: celý modul kromě údajů o konkrétní verzi hry (`game_sites.h`), které tu nejsou. Nahrazuje texty podle jejich hashe. Jednou za spuštění si stáhne `cs_ui.version` a po potvrzení (nebo když texty chybí) `cs_ui.bin`. S `check=0` na síť nejde vůbec. Po kliknutí na adresu v proužku otevře tuhle stránku v prohlížeči. O hráči, počítači ani hře nic neposílá, server vidí jen běžné údaje o spojení (IP adresu) a název `ai-cestina`. Zapisuje jen při aktualizaci soubor s texty, log, pokud ho zapne `log=1`, a seznam textů, pokud ho zapne `logtexts=1`. `collisions=1` ve stejné části `[debug]` ověří ve hře texty, které sdílejí stejný hash, a výsledek zapíše do `cs_hook.log` (zapne ho samo).
 - `src/game_sites.example.h`: prázdná náhrada těchto údajů. Modul se s ní sestaví, ale ve hře nic nezmění.
 - `src/setup.cpp`: instalátor. Oba soubory má v sobě a jen je zkopíruje do složky s mody.
 - `build.bat`: zkontroluje texty a sestaví `build/cs_hook.dll`, `build/cs_ui.bin` a `build/setup.exe`. Potřebuje Python a Visual Studio C++ tools. Proměnná `UPDATE_URL` nastaví výchozí adresu textů, jinak je prázdná.
@@ -170,7 +177,8 @@ Unofficial Czech translation of the GTA 6 texts for PC: menus, subtitles, dialog
 - The translation is made with AI and corrected against the other language versions of the game. Part of it comes from weaker models and has not been checked in detail yet.
 - How it is made: the English original is compared with the Polish, Russian, Spanish and French versions of the game to get the meaning, tone and gender right, following fixed style rules and a glossary. About a fifth of the texts has been read this way so far; about a third has been changed in some way since the first translation. The table under "Kdo co přeložil" counts the texts by model and method.
 - Install: run `gta6-ai-cestina-setup-v….exe` from the [latest release](https://github.com/ai-cestina/gta6-ai-cestina/releases/latest) and tick your ports. It is not signed, so Windows may warn you. Or put `cs_hook.dll` and `cs_ui.bin` from the ZIP side by side in the folder your port loads DLL mods from, or add the ZIP in ViceLauncher. In AmericasLauncher, open **Mods**, then **Browse Portwatch mods**, search for `czech` and choose the file `cs_hook.dll`; it downloads the texts itself. Keep the game's text language set to **English**.
-- Found a mistake? Put `hash=1` under `[debug]` in `cs_hook.ini` (since 1.0.2) and the game shows a code before every text; search this repository for it. `log=1` writes the texts to a file in the order the game asks for them.
+- Found a mistake? Put `hash=1` under `[debug]` in `cs_hook.ini` (since 1.0.2) and the game shows a code before every text; search this repository for it. `logtexts=1` writes the texts to a file in the order the game asks for them (in 1.0.2 it was called `log=1`).
+- Something does not work? Put `log=1` under `[debug]` in `cs_hook.ini` and the module writes `cs_hook.log` next to itself (1.0.2 and older: an empty file `cs_log.txt` instead).
 - Remove: use the installer, or delete the two files. No game file is changed, and this repository contains none.
 - Unknown game version: the module changes nothing.
 - Network: if `cs_ui.bin` is missing, a released module downloads it once from this repository and starts using it right away. It also looks for newer texts once per game start, but installs them only after you click the button or press the hotkey. `check=0` in `cs_hook.ini` turns the network off completely.

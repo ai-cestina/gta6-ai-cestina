@@ -12,7 +12,7 @@ for built in sys.argv[1:3]:
     if pathlib.Path(built).read_bytes() != (folder / pathlib.Path(built).name).read_bytes():
         sys.exit("the installer holds a different " + built)
 dll = folder / "cs_hook.dll"
-(folder / "cs_log.txt").touch()  # turns the log on
+(folder / "cs_hook.ini").write_text("[debug]\nlog=1\n")  # turns the log on
 ctypes.WinDLL(str(dll))
 log = folder / "cs_hook.log"
 text = ""
