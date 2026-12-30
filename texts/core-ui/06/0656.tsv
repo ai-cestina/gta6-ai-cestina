@@ -5,18 +5,18 @@ hash	text
 01B03E48	Kontrolní bod
 0EC37BCF	Závodníci
 10CBA389	Odstraněno!
-18DB44F0	1
-1B622F2E	Pátý
-1C34DEF8	29. patro
+18DB44F0	1.
+1B622F2E	5.
+1C34DEF8	29.
 1C41EC65	Převrátit se
 1CCA33EE	Opakovat
 1DD0EF3F	Další závod (~1$~)
-1E35C205	21
-1EF8159F	12ka
+1E35C205	21.
+1EF8159F	12.
 1F1E5AE8	Vzdát se
-1FE85179	23. patro
+1FE85179	23.
 264090B9	Veřejný furry č. 1
-283D979B	31
+283D979B	31.
 2A6EFC03	Princezna Wet Wet
 2DF1BB3E	La Güera
 2E28EF23	Burger Shot, podpoř mě, prosímtě
@@ -24,20 +24,20 @@ hash	text
 324E2633	Drž ~INPUT_RACE_RESPAWN~, abys přemístil vozidlo.
 335B7773	Salto dozadu
 342A641C	Krypto miliardář McFuckyou
-348B86E5	11
-363B0853	16. patro
-3641099B	9. patro
+348B86E5	11.
+363B0853	16.
+3641099B	9.
 38EA033B	Opakovat (~1$~)
 459B294C	Zase nasedni na svůj ~o~motorku~s~
-499814C8	druhý
+499814C8	2.
 4A24E91F	Minutý checkpoint
-516AF56C	24. patro
-521AA934	3. místo
-56BE1A7C	32. patro
-5AC55C1D	17
+516AF56C	24.
+521AA934	3.
+56BE1A7C	32.
+5AC55C1D	17.
 5C407322	Body: ~1~
 5E7678C7	Opustit závod
-5EAEE396	22. patro
+5EAEE396	22.
 607070E6	Obnovit
 61C08122	Neznámý závodník
 6272C3FF	Výhra: ~1$~
@@ -45,35 +45,35 @@ hash	text
 6D87A027	~1~
 6F9859F7	Uspání
 70670BB4	Zrychlení (~f~~1~x~s~, ~f~~2~s~s~)
-70FE09D9	19. cesta
+70FE09D9	19.
 7144DBB0	Vozidlo s hodnocením ~1~ by mohlo zvýšit výkon.
 77EDE674	Špatný směr
 7CB0F250	HOTOVO
 7CB79EF3	~1b~ Vrať se k organizátorovi
 8035758C	Marta „Bebé“
-8238E948	13
-836686E4	15tá
+8238E948	13.
+836686E4	15.
 8F946311	Diskvalifikace za ~1~ s.!
-90410D8E	4. patro
+90410D8E	4.
 95AA6E19	+
-961B759A	20. místo
+961B759A	20.
 9B6736F4	Nejlepší kolo
 A398E96D	Otočit
-AC420331	30
-AE6FEF24	28. patro
+AC420331	30.
+AE6FEF24	28.
 AFAADC03	Začít závod znovu
-B200996D	25. patro
+B200996D	25.
 B61FDDBE	Mimo závod
 B6735686	KOLO
-B700EF9D	26
-BBD93AC7	27. patro
-BCA69940	7mý
+B700EF9D	26.
+BBD93AC7	27.
+BCA69940	7.
 BE270AB0	~1~%
 BE560C82	Odstranění je nevyhnutelné!
 BE82BA49	Vrať se do svého ~o~vozidla~s~
 C5B7F2D8	~1~
-C5EAF26B	Desátá
-C661ECBC	14
+C5EAF26B	10.
+C661ECBC	14.
 CD1E49A3	Postup
 D76BF536	Závod skončí za ~1~ sekundu!
 D9F94A61	Krtek z IAA
@@ -81,14 +81,14 @@ DE469CCF	Start
 DEE649BF	s
 E67440DB	Pěšky
 E679819A	Hráčovo vozidlo
-ED80801F	18. patro
-EE0E85A1	6. patro
+ED80801F	18.
+EE0E85A1	6.
 EE1C616F	Další závod
 EE2CC200	Vzdáno
 EE3E1891	~e~~1~~s~ Vyhozen!
 EF25285C	Drž ~INPUT_RACE_QUIT~, abys odešel ze závodu.
 F1A3AEBD	MSEC: Drift
-F26B0E99	8
+F26B0E99	8.
 FC2BB219	Skóre
 FC7B8B48	Start!
 FDAFC908	MSEC:Čas ve vzduchu

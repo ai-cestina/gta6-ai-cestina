@@ -77,17 +77,17 @@ Nakonec se automaticky kontrolují značky pro tlačítka, barvy a časování. 
 ### Kdo co přeložil
 
 <!-- stats -->
-Stav k 29. 12. 2026, celkem 558 637 textů. Každý je započítaný jednou, podle toho, odkud je jeho dnešní znění:
+Stav k 30. 12. 2026, celkem 558 637 textů. Každý je započítaný jednou, podle toho, odkud je jeho dnešní znění:
 
 | Čí je dnešní znění | Jak vzniklo | Textů | Podíl |
 |---|---|---:|---:|
-| Claude Opus 5.5 a 5.6 | čtení celé tabulky v souvislostech, srovnání s angličtinou a polštinou, u sporných vět i s ruštinou, španělštinou a francouzštinou | 94 403 | 16,9 % |
-| Claude Opus 5.5 a 5.6 | oprava jednotlivých vět, které našla kontrola menším modelem, pravopisem nebo hledáním podobných chyb | 67 615 | 12,1 % |
+| Claude Opus 5.5 a 5.6 | čtení celé tabulky v souvislostech, srovnání s angličtinou a polštinou, u sporných vět i s ruštinou, španělštinou a francouzštinou | 94 424 | 16,9 % |
+| Claude Opus 5.5 a 5.6 | oprava jednotlivých vět, které našla kontrola menším modelem, pravopisem nebo hledáním podobných chyb | 68 033 | 12,2 % |
 | Claude Opus 5.5 a 5.6 | hromadné pravidlo, hlavně rod u Lucie a jednotná jména | 21 749 | 3,9 % |
 | Claude Opus 5.5 a 5.6 | nový překlad textů, které v prvním překladu chyběly | 2 061 | 0,4 % |
-| Qwen 4 (35B, místní) | návrh opravy po jednotlivých větách podle angličtiny, polštiny a ruštiny, schválený Claudem | 17 889 | 3,2 % |
-| první překlad (model neznámý) | přečtený s celou tabulkou a ponechaný beze změny | 27 893 | 5,0 % |
-| první překlad (model neznámý) | zatím nepřečtený v souvislostech, tady je chyb nejvíc | 327 027 | 58,5 % |
+| Qwen 4 (35B, místní) | návrh opravy po jednotlivých větách podle angličtiny, polštiny a ruštiny, schválený Claudem | 17 875 | 3,2 % |
+| první překlad (model neznámý) | přečtený s celou tabulkou a ponechaný beze změny | 27 873 | 5,0 % |
+| první překlad (model neznámý) | zatím nepřečtený v souvislostech, tady je chyb nejvíc | 326 622 | 58,5 % |
 
 V souvislostech je zatím přečteno 301 z 1 227 tabulek, tedy 130 578 textů (23 %).
 <!-- /stats -->
@@ -115,7 +115,7 @@ hotkey=Ctrl+Alt+U
 
 Když vyšla novější verze, proužek ji na minutu nabídne:
 
-- **Aktualizovat** nebo zkratka texty stáhne a zkontroluje. Začnou platit po restartu hry.
+- **Aktualizovat** nebo zkratka texty stáhne, zkontroluje a začne hned používat. Co si hra načetla už předtím, zůstane ve starém znění, proto je lepší hru potom restartovat. Modul verze 1.0.2 a starší je použije až po restartu.
 - **×** nabídku zavře. Zavře se i sama a při dalším spuštění se ukáže znovu.
 
 Když hra schová kurzor, tlačítko nereaguje na myš a funguje jen zkratka. Mění se jen soubor s texty, samotný modul nikdy. Předchozí texty zůstanou vedle jako `cs_ui.bin.bak`, vrátíš je přejmenováním na `cs_ui.bin`. Když se něco nepovede, zůstanou původní texty.

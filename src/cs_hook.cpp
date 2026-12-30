@@ -126,14 +126,17 @@ struct Pack {
         return lo < count && entries[lo].hash == hash ? blob + entries[lo].offset : nullptr;
     }
 };
-Pack g_pack;        // key = text hash
-Pack g_collisions;  // key = CollisionKey(text hash, original text)
+struct Texts {
+    Pack main;        // key = text hash
+    Pack collisions;  // key = CollisionKey(text hash, original text)
+};
+std::atomic<const Texts*> g_texts;  // the newest ones, or nullptr; older ones stay in memory
+Pack g_collisions;  // of the first texts, for the self-test; written before g_texts
 std::wstring g_packPath;  // the file they came from
 bool g_packFromEnv;
-bool g_noTexts;                // no usable file at the start; written once, by EnsurePack
 bool g_showHashes;             // [debug] hash=1 in cs_hook.ini; written once, by EnsurePack
 bool g_logTexts;               // [debug] log=1, the same
-std::atomic<bool> g_late;      // the missing texts were downloaded and loaded meanwhile
+std::atomic<bool> g_live;      // downloaded texts were loaded into the running game
 
 // A few hashes exist in two game tables with different texts. The game picks the
 // table, so the original text tells which one it is. FNV-1a over hash + text;
@@ -208,10 +211,10 @@ bool LoadPackFile(const std::wstring& path) {
         if (data) VirtualFree(data, 0, MEM_RELEASE);
         return false;
     }
-    g_pack = main;
-    g_collisions = collisions;
     g_packPath = path;
-    Log("loaded %zu strings and %zu collision entries from %ls", g_pack.count, g_collisions.count, path.c_str());
+    Log("loaded %zu strings and %zu collision entries from %ls", main.count, collisions.count, path.c_str());
+    if (!g_texts.load()) g_collisions = collisions;
+    g_texts.store(new Texts{main, collisions}, std::memory_order_release);
     return true;
 }
 
@@ -232,12 +235,10 @@ BOOL CALLBACK LoadPackOnce(PINIT_ONCE, PVOID, PVOID*) {
     DWORD n = GetEnvironmentVariableW(L"CS_HOOK_PACK", env, ARRAYSIZE(env));
     if (n && n < ARRAYSIZE(env)) {
         g_packFromEnv = true;
-        g_noTexts = !LoadPackFile(env);
-        if (g_noTexts) Log("CS_HOOK_PACK could not be loaded");
+        if (!LoadPackFile(env)) Log("CS_HOOK_PACK could not be loaded");
         return TRUE;
     }
-    g_noTexts = !FindPackFile(L"cs_ui.bin") && !(kOldPackName && FindPackFile(kOldPackName));
-    if (g_noTexts)
+    if (!FindPackFile(L"cs_ui.bin") && !(kOldPackName && FindPackFile(kOldPackName)))
         Log("no usable cs_ui.bin found, texts stay original");
     return TRUE;
 }
@@ -249,22 +250,24 @@ void EnsurePack() {
     InitOnceExecuteOnce(&once, LoadPackOnce, nullptr, nullptr);
 }
 
-// False while there are no texts. When they arrive during the game, each thread starts using
-// them only after a pause in its lookups: the game may ask for one text twice in a row, first
-// for its length, and has to get the same answer.
+// The texts this thread uses, nullptr while there are none. When new ones arrive during the game,
+// each thread changes to them only after a pause in its lookups: the game may ask for one text
+// twice in a row, first for its length, and has to get the same answer.
 constexpr LONGLONG kPauseUs = 3000;
-bool TextsReady() {
+const Texts* CurrentTexts() {
     EnsurePack();
-    if (!g_noTexts) return true;
-    static thread_local bool ready;
-    static thread_local LONGLONG last;
-    if (ready) return true;
-    LARGE_INTEGER now, frequency;
+    static thread_local const Texts* mine;
+    static thread_local LONGLONG last;  // when this thread asked last, 0 = never
+    static const LONGLONG pause = [] {
+        LARGE_INTEGER frequency;
+        QueryPerformanceFrequency(&frequency);
+        return frequency.QuadPart * kPauseUs / 1000000;
+    }();
+    LARGE_INTEGER now;
     QueryPerformanceCounter(&now);
-    QueryPerformanceFrequency(&frequency);
-    const bool pause = !last || (now.QuadPart - last) * 1000000 >= kPauseUs * frequency.QuadPart;
+    if (!last || now.QuadPart - last >= pause) mine = g_texts.load(std::memory_order_acquire);
     last = now.QuadPart;
-    return ready = pause && g_late.load(std::memory_order_acquire);
+    return mine;
 }
 
 // ------------------------------------------------------------------- detours
@@ -363,18 +366,19 @@ char* Shown(uint32_t hash, char* text, bool ours) {
 
 char* Translate(uint32_t hash, char* original, std::atomic<bool>& seen, const char* site) {
     if (!original) return nullptr;  // the game has no such text; keep that visible to it
-    if (!TextsReady()) return Shown(hash, original, false);
-    if (g_collisions.count) {
-        if (char* text = g_collisions.Find(CollisionKey(hash, original))) {
+    const Texts* const texts = CurrentTexts();
+    if (!texts) return Shown(hash, original, false);
+    if (texts->collisions.count) {
+        if (char* text = texts->collisions.Find(CollisionKey(hash, original))) {
             LogCollisionOnce(text, "ok", hash, original, site);
             return Shown(hash, text, true);
         }
         // Every colliding hash also has a marker entry, so a text that should have
         // matched but did not (e.g. game not in English) is visible in the log.
-        if (char* marker = g_collisions.Find(CollisionKey(hash, "\x01")))
+        if (char* marker = texts->collisions.Find(CollisionKey(hash, "\x01")))
             LogCollisionOnce(marker, "NOT MATCHED, main pack used", hash, original, site);
     }
-    char* text = g_pack.Find(hash);
+    char* text = texts->main.Find(hash);
     if (!text) return Shown(hash, original, false);
     if (!seen.load(std::memory_order_relaxed) && !seen.exchange(true))
         Log("first translation via %s: %08X", site, hash);
@@ -488,7 +492,7 @@ constexpr size_t kMinCode = 32 << 20;
 
 char* DetourGetText(void* ctx, uint32_t hash) {
     static std::atomic<bool> seen;
-    if (SelfTestActive() && TextsReady()) SelfTestStep();
+    if (SelfTestActive() && CurrentTexts()) SelfTestStep();
     return Translate(hash, g_origGetText(ctx, hash), seen, "hook 1");
 }
 
@@ -754,8 +758,8 @@ void ScanLoadedModules() {
 }
 
 // ------------------------------------------------------------- updating texts
-// Only the text file is ever updated. A newer one is used from the next start: texts that are
-// already in use never change under the game. Only when there were none are they used at once.
+// Only the text file is ever updated. The new texts are used at once, but the game keeps what it
+// has already copied, so the banner recommends a restart. The old ones stay in memory for that.
 #ifndef CS_HOOK_UPDATE_URL
 #define CS_HOOK_UPDATE_URL ""
 #endif
@@ -995,9 +999,8 @@ const wchar_t* InstallUpdate() {
 
 DWORD WINAPI InstallThread(void*) {
     g_updateError = InstallUpdate();
-    // g_noTexts: nobody reads the texts before g_late is set. If loading fails, the next start uses them.
-    if (!g_updateError && g_missing && g_noTexts && LoadPackFile(g_packPath)) g_late.store(true, std::memory_order_release);
-    if (!g_updateError) Log("update: installed %s, used %s", g_new.version.c_str(), g_late.load() ? "from now on" : g_missing ? "from the next start" : "from the next start; the old file is kept as .bak");
+    if (!g_updateError && LoadPackFile(std::wstring(g_packPath))) g_live.store(true, std::memory_order_release);  // otherwise the next start uses them
+    if (!g_updateError) Log("update: installed %s, used from %s%s", g_new.version.c_str(), g_live.load() ? "now on" : "the next start", g_missing ? "" : "; the old file is kept as .bak");
     else Log("update: failed, the old texts stay");
     g_update.store(g_updateError ? kFailed : kDone, std::memory_order_release);
     return 0;
@@ -1019,7 +1022,8 @@ void DismissUpdate() {
 
 DWORD WINAPI CheckThread(void*) {
     EnsurePack();
-    const char* installed = g_missing ? "" : PackVersion();
+    const Texts* const texts = g_texts.load(std::memory_order_acquire);
+    const char* installed = g_missing || !texts ? "" : PackVersion(texts->collisions);
     if (!g_missing && (!installed || ParseVersion(installed).empty()))
         return Log("update: the installed texts are not a release (%s), not checking", installed ? installed : "no version"), 0;
     uint8_t text[1024];
@@ -1072,7 +1076,7 @@ std::atomic<Extra> g_extra{Extra::kNone};
 
 Extra WantedExtra() {
     if (Offering()) return Extra::kButton;
-    return g_update.load() == kIdle && !g_conflict.load() && g_pack.count && kGames[0].function.pattern ? Extra::kLink : Extra::kNone;
+    return g_update.load() == kIdle && !g_conflict.load() && g_texts.load() && kGames[0].function.pattern ? Extra::kLink : Extra::kNone;
 }
 
 void PaintLink(HDC dc, RECT r) {
@@ -1094,7 +1098,8 @@ void PaintLink(HDC dc, RECT r) {
 }
 
 void PaintBanner(HDC dc, RECT r, Extra part) {
-    HBRUSH back = CreateSolidBrush(part == Extra::kButton ? RGB(30, 110, 60) : RGB(20, 20, 24));
+    const bool restart = g_update.load(std::memory_order_acquire) == kDone && !g_conflict.load();  // a warning
+    HBRUSH back = CreateSolidBrush(part == Extra::kButton ? RGB(30, 110, 60) : restart ? RGB(140, 80, 0) : RGB(20, 20, 24));
     FillRect(dc, &r, back);
     DeleteObject(back);
     HFONT font = CreateFontW(-(r.bottom * 9 / 20), 0, 0, 0, FW_SEMIBOLD, 0, 0, 0, DEFAULT_CHARSET, 0, 0,
@@ -1198,18 +1203,20 @@ std::wstring BannerText() {
     switch (update) {
     case kOffer: return L"AI Čeština: je nová verze textů " + offered;
     case kRunning: return L"AI Čeština: stahuji texty " + offered + L"  •  " + std::to_wstring(g_percent.load()) + L" %";
-    case kDone: return L"AI Čeština: texty " + offered + (g_late.load() ? L" jsou stažené, zbytek se přeloží po restartu"
-                                                                       : L" jsou stažené, začnou platit po restartu hry");
+    case kDone: return L"AI Čeština: texty " + offered + (!g_live.load() ? L" jsou stažené, začnou platit po restartu hry"
+                                                      : g_missing     ? L" jsou stažené, zbytek se přeloží po restartu"
+                                                                      : L" už platí, lepší je ale hru restartovat");
     case kFailed: return std::wstring(L"AI Čeština: texty zůstaly původní – ") + g_updateError;
     }
-    if (!g_pack.count) {
+    const Texts* const texts = g_texts.load(std::memory_order_acquire);
+    if (!texts || !texts->main.count) {
         return L"AI Čeština: texty se nepodařilo načíst, chybí cs_ui.bin?";
     } else {
         wchar_t version[128] = L"neznámá";
-        if (const char* v = PackVersion()) MultiByteToWideChar(CP_UTF8, 0, v, -1, version, ARRAYSIZE(version));
+        if (const char* v = PackVersion(texts->collisions)) MultiByteToWideChar(CP_UTF8, 0, v, -1, version, ARRAYSIZE(version));
         version[ARRAYSIZE(version) - 1] = 0;
         return std::wstring(L"AI Čeština  •  verze textů: ") + version + L"  •  počet textů: " +
-                       std::to_wstring(g_pack.count);
+                       std::to_wstring(texts->main.count);
     }
 }
 

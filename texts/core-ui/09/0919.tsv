@@ -296,7 +296,7 @@ hash	text
 3152A89E	Pestrý
 3191DFEC	Užitkové
 31F56FCD	Koníčky
-32116FF2	Sání
+32116FF2	Systém sání
 32163678	Vintage
 3245E6FA	Prodáš ~1~ ~BLIP_STYLE_PERSONAL_VEHICLE~, už je nedostaneš zpátky.
 324D1FFB	Potraviny
@@ -419,7 +419,7 @@ hash	text
 48C6D7C5	Pokrývky hlavy
 48EE2E89	Zásobníky
 48F89121	Po instalaci to bude smazáno ~1~
-4998B4B8	Modifikace, co zlepšujou průtok vzduchu do motoru.
+4998B4B8	Úpravy, které zlepšují průtok vzduchu do motoru.
 49A7B09D	Ležérní
 49B55989	Šaty
 4A38E7E8	Outdoor
@@ -1006,7 +1006,7 @@ B5EC4A51	Vesty
 B644100F	Možnosti úprav ladění.
 B662B6B0	Pouliční
 B68143F8	Skonči v první trojce ve všech závodech „Keep it PG“
-B6C99696	Než upravíš tenhle vůz, musíš ho opravit.~n~Protože to není tvé, můžeš o peníze přijít.
+B6C99696	Než budeš vozidlo upravovat, musíš ho opravit.~n~Protože ti nepatří, můžeš o utracené peníze přijít.
 B7333D34	Basketbalové šortky
 B76B4A42	Plátěné tenisky
 B7A41ED7	Styl
@@ -1084,7 +1084,7 @@ C4D0BE6C	Prodat
 C5129D5A	Sluchátka
 C53026E1	Vzorovaný
 C542A85E	Sukně
-C55567CE	Zvyš přísun vzduchu do motoru.
+C55567CE	Zvyšuje hustotu vzduchu proudícího do motoru.
 C56221AC	Spoiler
 C62FD794	Horní díly
 C650C9C3	Origins nízké tenisky
