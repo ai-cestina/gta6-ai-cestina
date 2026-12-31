@@ -1,5 +1,5 @@
 hash	text
-01300187	Rozstříkni ten hnůj kolem šéfčina ~o~domu~s~
+01300187	Rozstříkej hnůj kolem ~o~domu~s~ šéfky
 198294C2	Nasedni na ~o~traktor~s~
 276B916D	Sbohem
 29619151	Vystřízlivět
@@ -7,7 +7,7 @@ hash	text
 4624D00B	Zase odmítnout
 5E552C93	Potřebuješ pomoc?
 5F89E83F	Rozmetadlo hnoje
-62EE1747	Opusť šéfčin ~o~dům~s~
+62EE1747	Odejdi z ~o~domu~s~ šéfky
 74C41C48	Hodně štěstí
 774D32FB	Boční stěna domu
 78758DEA	Připni ~o~rozmetadlo hnoje~s~ na traktor
@@ -23,10 +23,10 @@ AC855C0F	Poučil ses...?
 B4A64690	VYSPI SE Z TOHO
 B6B68CC1	Jsi v pohodě?
 BCD4F6A7	Jazyk lásky...
-C24C4930	Jdi do šéfčina ~o~domu~s~
+C24C4930	Jdi do ~o~domu~s~ šéfky
 C8C79BFF	Šéfčin dům
 CE2A5B7C	Řidič traktoru
-EE751CE8	Drž ~INPUT_COVER~ pro rozhazování hnoje.
+EE751CE8	Podržením ~INPUT_COVER~ rozmetej hnůj.
 FA56F403	Dvorek
-FA8FEFEB	Počkej ~o~řidiče traktoru~s~
+FA8FEFEB	Počkej na ~o~traktoristu~s~
 FF5F1ED4	Garáž

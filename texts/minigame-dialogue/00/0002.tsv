@@ -12,8 +12,8 @@ F1679E6A	~sl:0:3.08~Každý, kdo se tam dole ještě nezměnil v mozkožravou zr
 27B68B67	Evakuace byla zahájena.
 C0D43C4A	Asi je poznat, že opatření proti šíření viru katastrofálně selhala.
 0F2658ED	~sl:0:2.86~Jediná šance na únik je dostat se do mrakodrapu~sl:0~v bývalé karanténní zóně.
-2B3C4661	~sl:0:2.32~Všem zbývajícím neinfikovaným obyvatelům oznamujeme,~sl:0~že probíhá evakuace.
-3D0A69FD	~sl:0:3.71~Okamžitě se k ní dostavte do mrakodrapu v karanténním táboře.~sl:0.39~Velmi si vážíme vaší trvalé spolupráce.
+2B3C4661	~sl:0:2.32~Všem zbývajícím neinfikovaným obyvatelům oznamujeme,~sl:0~že probíhá evakuace,
+3D0A69FD	~sl:0:3.71~okamžitě se k ní dostavte do mrakodrapu v karanténním táboře.~sl:0.39~Velmi si vážíme vaší trvalé spolupráce.
 08500D06	~sl:0:1.81~Freedom City oficiálně přestalo existovat.~sl:0.03:2.54~Evakuace z mrakodrapu je vaše jediná možnost.~sl:0.33~Všichni občané se tam musejí okamžitě dostavit.
 31E201DC	~sl:0:4.44~V mrakodrapu nejde proud, takže výtah se musí ovládat ručně.~sl:0.15~Najdi po městě ozubená kola, ať zase jezdí.
 81D3E575	~sl:0:2~Vypadá to, že v mrakodrapu nejde proud,~sl:0~takže výtah budeš muset rozpohybovat ručně.
@@ -24,8 +24,8 @@ B9F135B9	~sl:0:3.36~Najdi po městě šest ozubených kol, rozjeď výtah ručn�
 E0A4E46B	~sl:0:1.9~Když selhala karanténa,~sl:0~padlo rozhodnutí hodit na tuhle zamořenou žumpu atomovku.
 AEEB00F8	Čas běží, tak sebou hni, najdi ta ozubená kola a dostaneme tě odsud.
 8F055C60	~sl:0:1.8~Vidíš, jak ten časovač odtikává?~sl:0:3.48~Přesně tolik času ti zbývá, než musíš najít ta kola a být v mrakodrapu,~sl:0:2.75~protože pak město projde jadernou přestavbou.~sl:0~Žádný stres... teda asi.
-F70E9B8C	~sl:0:2.61~Asi je poznat, že karanténa selhala.~sl:0.15~Až čas vyprší, dopadne na město atomovka.
-28FD7F69	Najdi ta ozubená kola a dostaň se na střechu, než časovač doběhne na nulu.
+F70E9B8C	~sl:0:2.61~Asi je poznat, že karanténa selhala.~sl:0.15~Až čas vyprší, dopadne na město atomovka,
+28FD7F69	najdi ta ozubená kola a dostaň se na střechu, než časovač doběhne na nulu.
 D2719876	~sl:0:2.06~Pamatuj, že máš přesně daný čas.~sl:0:5.22~Až vyprší, armáda celou oblast sterilizuje...~sl:0.32~a tím sterilizuje myslím, že na celý tohle zatracený město hodí atomovku.
 318C19B9	Lpíš na vítězství jako na dávném mýtu, zde však žádná naděje není!
 A39B7DDA	Věčnost ti nikdy nebylo souzeno pochopit. Jen ji snášet a trpět pro mě.
@@ -106,7 +106,7 @@ D0D6CFE9	~sl:0:4.32~Nikdy ti nebylo souzeno tuto říši přežít, ubohý červ
 3E7A1064	~sl:0:3.45~Na konci tohoto tunelu žádné světlo není,~sl:0:4.25~žádné velké odměny, ceny ani pocty.~sl:0~Klidně můžeš hru hned vypnout a odinstalovat.
 89952699	~sl:0:3.56~Kolik hodin už trávíš v mé pekelné říši?~sl:0.18~Vypni to, odpoj se... vezmi si zpátky svou ubohou existenci.
 63D7DB1F	Přestaň... přestaň... přestaň!
-F70F018B	Obrať se, červe, stojíš na okraji něčeho, čemu nerozumíš.
+F70F018B	Obrať se zpět, nešťastníku, stojíš na kraji něčeho, čemu nerozumíš.
 0764A236	Neunikneš!
 1A91C890	Odejdi... okamžitě skonči s tou pošetilostí!
 2CD06D0D	Nikdy ti nebylo souzeno dojít k tomuto prahu.
@@ -348,8 +348,8 @@ E9E6F23D	Víš, tolik jsme toho spolu prožili, a já ani nevím, jak se jmenuje
 D9D633B9	Zatím jsem od tebe neslyšela ani slovo. To je působivé sebeovládání...
 EB0FD62C	~sl:0:4.63~skutečná oddanost roli mlčenlivého a tajemného hlavního hrdiny~sl:0.07~a já jako ta až moc upovídaná a veselá, a přitom otrávená parťačka.
 FD1CFA46	~sl:0:2.43~Vždycky jsem chtěla být parťačka hlavního hrdiny.~sl:0.06:1.96~Asi jsem našla své pravé poslání...~sl:0.19~A zrovna tady, v zombie apokalypse.
-B55758B7	~sl:0:3.66~Došlo mi, že jsem se ti po celé té době vlastně nikdy nepředstavila.~sl:0.24~Mimochodem, jsem Zoe, doktorka Zoe Chiron.
-8AAE0365	~sl:0:2.54~Nejspíš si mě pamatuješ z těch zdravotních hlášení~sl:0.04~na začátku epidemie.
+B55758B7	~sl:0:3.66~Došlo mi, že jsem se ti po celé té době vlastně nikdy nepředstavila.~sl:0.24~Mimochodem, jsem Zoe, doktorka Zoe Chiron,
+8AAE0365	~sl:0:2.54~nejspíš si mě pamatuješ z těch zdravotních hlášení~sl:0.04~na začátku epidemie.
 7C8A671E	~sl:0:2.4~Prý mám uklidňující, a přitom~sl:0:3.7~rozhodný tón, který měl u publika dobré psychometrické výsledky.~sl:0.63~Masy stejně zpanikařily...
 6AF4C3F3	A teď, no... žiješ s následky. Jestli se tomu vůbec dá říkat život.
 FC7A805E	Kdysi jsem měla jiný režim. Káva. Práce. Stěžování si na obojí.

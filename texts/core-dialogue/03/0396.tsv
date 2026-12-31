@@ -1,9 +1,51 @@
 hash	text
+B5E3DCE1	Co to kurva? Jak ses sem dostal?
+4B5507C1	Kdo jsi, kurva? Nějak se zbláznil?
+C9FEF525	Na to seru.
+FF1ADF5C	Prostě... Kašlu na to, vole.
+AAA76346	Španělsky: Hele...
+9B69C4CB	Kdo to je?
+7D5E9181	Jsou blízko, cítím je...
+EE38F334	Španělsky: Vidíš něco?
+CBEAAE98	Kam sakra zmizeli? ...
+02FE67B8	Běž, než přestanu bejt tak milej...
+2C2EBA18	Jdi do prdele, pokud nechceš teď umřít?
+8BD7A2ED	Kde kurva je Diaz? Dneska není den na sraní...
+A304D0CF	Ten borec asi zrovna sere to burrito... Já jdu hned po něm.
+B47673B2	Španělsky: Kurva, kde se ten hajzl poděl?
+6D449983	Španělsky: Řekni to té kurvě!
+5B167527	Jasně, chyťte je!
+2F5860EF	Španělsky: Kurva! Dej si pozor!
+2101C442	Co to, kurva?
+FD8F51E0	Máš v hlavě hovno, kámo? Vypadni odsud.
+205D177F	Nemáme na tenhle sraček čas.
+710719F2	Hej! Hej! Klid!
+82BDBD5F	Hej, co to kurva? Přestaň!
+21BE34A5	Španělsky: Utíkejte! Chyťte je!
+33B3588F	Španělsky: Nedovolte jim utéct.
+6D25FC10	Kde sakra jsi, co?
+7B449885	Vím, že jsem je viděl.
+3A7516AF	Prostě odsud kurva vypadni, brácho, sakra...
+D8B6036C	Vážně, kurva pusť mě!
+C76660C9	Španělsky: Kurva pusť mě.
+EAA86F9E	Sežer si to, hajzle!
+DCE15410	Tak jdeme...
+D681D1AE	Španělsky: Zbloudil jsi nebo co?
+B9D49860	Tady pro tebe místo není...
+1D1B67D2	Co to sakra je?
+307C8E94	Nečekali jsme nic...
+428EF988	Soukromý pozemek. Návštěvníky nepřijímáme...
+12D91A1D	Ne, hosty tu nechceme...
+5014349C	Máme problém?
+3A5E0930	Co je s tebou, kurva?
+07081722	Nesprávné dveře...
+754B73A7	Ne, obejdi to.
+AFEEAC1C	Kde sakra je? Snad nešla do klubu moc brzo...
+82BC51B8	Španělsky: Kde je ta děvka?
 01CBEC40	Španělsky: Vylez ven, ukaž tvář.
 023ADCA9	Ne, brácho. Velká zkurvená chyba...
 02BE3821	Nekecám anglicky... Kurva debil.
 02F608ED	Španělsky: Jseš vážně můj kámoš.
-02FE67B8	Běž, než přestanu bejt tak milej...
 037715C7	Utíkej, vole, utíkej!
 03998B3B	Běž, slepičko!
 04E0FA2D	Španělsky: Proč jsi to udělal?
@@ -11,7 +53,6 @@ hash	text
 05C3E126	Zavři držku, než ti tam narveme ptáka, vole!
 062045B1	Nech nás bejt, jo?
 06E5F900	Počkej... Co to, sakra, chceš?
-07081722	Nesprávné dveře...
 07A0EC5A	Hej! Na co štěkáš?
 07D3BCC0	Chceš vidět moje pohyby? Co? Vím, že chceš vidět moje pohyby...
 07E038A9	Kurva, drž se mých věcí dál! Blbá píčo!
@@ -24,7 +65,7 @@ hash	text
 0AA4793A	Máme tu průšvih...
 0AD3448B	Vidíš je, kámo? Aspoň jednoho?
 0B78CCE6	Španělsky: Co to kurva je? Vrátil se!
-0DAC2BC9	Chytil jsem ho!
+0DAC2BC9	Mám ho!
 0DC61CEE	Jsme zrovna zaneprázdnění, ty vole.
 0DE6DB1C	Hej! Nějakej sráč tady!
 0DFDEF73	Hele, chica, vím, že si myslíš, že to zvládneš, ale holčičko, nezvládneš.
@@ -38,7 +79,6 @@ hash	text
 120D85F5	Říkal jsem ti to!
 124C76CF	Španělsky: Kurva! Už tu nejsou.
 126AA814	Španělsky: Nasral jsi mě, teď to myslím vážně.
-12D91A1D	Ne, hosty tu nechceme...
 15106B97	Jdi do prdele! Jdi do prdele!
 15CF664F	Do prdele! To už je fakt špatný!
 16453F4B	Dělej nebo umři, vole, fakt nemám srandu.
@@ -52,13 +92,9 @@ hash	text
 1C011E40	Všichni vypadněte!
 1C179D05	Páni, máš koule... Kurva s tebou.
 1CB3BF78	Fakt si myslíš, že jsi chlap? Za chvíli zjistíš, že nejsi!
-1D1B67D2	Co to sakra je?
 1EB49569	Vypadáš dost zničeně, celej den kouříš ptáky?
 1FE50222	J-já skončil! Fajn? Dej pokoj!
-205D177F	Nemáme na tenhle sraček čas.
 2091A936	Myslíš, že si hraju, vole?
-2101C442	Co je to, kurva?
-21BE34A5	Španělsky: Utíkejte! Chyťte je!
 232949CD	Španělsky: Vypadněte do hajzlu odsud, neschopníci.
 239C278D	Španělsky: Do prdele, tady jsou gangsteri!
 240009AE	Hej, kde je ten zmrd?
@@ -78,30 +114,24 @@ hash	text
 2AFBE491	Ukaž, co umíš!
 2B288D77	Zalep se tlustým kundou!
 2BF235FE	Španělsky: Koukej kam jdeš.
-2C2EBA18	Jdi do prdele, pokud nechceš teď umřít?
 2C850B43	Španělsky: Vážně, nebo co?
 2D5EB91C	Španělsky: Jdeme na to...
 2D8765EF	Někdo vtrhl dovnitř!
 2DB1E7B1	Španělsky: Hele. To je nějakej šou?
 2E94D344	Hej! Myslíš, že jsi tu jedinej, kdo má zbraň?
 2F43AC8A	Jen se podívej na ty hajzly...
-2F5860EF	Španělsky: Kurva! Dej si pozor!
 2F918A5F	Španělsky: Naser si!
 2FC2C8B4	Hej! Někdo zasáhněte, než toho hajzla zabiju.
 2FF688AB	Poslední šance, než to začne bejt šílený...
 307C3FA9	Dobře...
-307C8E94	Nečekali jsme nic...
 30C38C8A	Teď na něj střelím, vole...
 323F79E4	Už dávno měli bejt mrtvý, kámo!
 3303685E	Ne, tuhle pusu si nech na lízání píčů, tady končíme.
-33B3588F	Španělsky: Nedovolte jim utéct.
 33D3A8E1	Myslíš, že nás porazíš?
 33DD32E1	Španělsky: A kurva, vidím je!
 35D13F40	Španělsky: Jdi do hajzlu. Dolů!
 367A811D	Španělsky: Jdi do prdele!
 3A051E8E	Španělsky: Co to?
-3A5E0930	Co je s tebou, kurva?
-3A7516AF	Prostě odsud kurva vypadni, brácho, sakra...
 3A768DFE	Chceš, abych ti rozbil držku?
 3C78B875	Pomozte najít tu mrchu!
 3DDAAF06	Ne, ne, je to v pohodě... Nic se neděje...
@@ -113,7 +143,6 @@ hash	text
 41586072	Jdi! Jdi! Za nima!
 42054830	Nesej to hovno někam jinam... Tady teď neslavíme.
 42462DD6	Co kurva děláš, co? Protože ses posral.
-428EF988	Soukromý pozemek. Návštěvníky nepřijímáme...
 4300ED31	Hele! Tady!
 43A36F46	Španělsky: Neslyšíš mě?
 43A8128A	Španělsky: Pokračuješ?
@@ -123,7 +152,6 @@ hash	text
 49A98400	Hej, klid... já to zařídím...
 49E554D8	Pomalu! Zpátky!
 49FD52B4	Španělsky: Jdeme!
-4B5507C1	Kdo jsi, kurva? Nějak se zbláznil?
 4D40843D	Vypadni odsud, kámo. To není zasranej návrh...
 4D771EEE	Kam sakra chceš jít?
 4D8DC4C1	Hej, tady je nějakej čurák!
@@ -131,8 +159,7 @@ hash	text
 4F4A67D2	Dej mi všechno, co máš!
 4F51B03C	Španělsky: Na tvým místě bych zmizel.
 500283B3	Upřímně, chci vidět, jak to využiješ...
-5014349C	Máme problém?
-5055F967	Co je to, kurva?
+5055F967	Co to, kurva?
 51E0A59C	Nestojí to za námahu, vole.
 526A67D3	Hej! Dolů, kurva!
 52A83D2D	Kurva... nemůžu... Co to, kurva, děláš?
@@ -144,7 +171,6 @@ hash	text
 56E2C60F	Nikomu tohle neříkej, jasný?
 5A4D3E2B	Utíkají! Dostanete je!
 5A65EE32	Takže to myslíš vážně, že?
-5B167527	Jasně, chyťte je!
 5B17680E	Mají fakt pocit, že mají šanci, vole.
 5B3811B3	Udej jí facku, aby ztichla, nebo to budu muset udělat já?
 5BBD1308	Španělsky: Kurva, co to sakra děláš?
@@ -169,8 +195,6 @@ hash	text
 695ACCCE	Španělsky: Ten týpek vážně štve.
 69B2DBEC	Jo, je po tobě, děvko!
 6B9699B3	Těm pitomcům chybí úplně kurevsky mozek, co?
-6D25FC10	Kde sakra jsi, co?
-6D449983	Španělsky: Řekni to té kurvě!
 6E3A3723	Je to nějaká zasraná párty, na kterou jsem nebyl pozvaný, nebo co?
 6EA3411E	Jdi, než prasknu.
 6EAD7848	Víš, s kým jsi, kurva, začal? Ne, vůbec netušíš...
@@ -178,11 +202,9 @@ hash	text
 70132A53	Španělsky: Dobře...
 7049CC85	Španělsky: Přestaň, kurva!
 70F5EBA3	Španělsky: Kurva, vzali ten zasraný kufr!
-710719F2	Hej! Hej! Klid!
 72885424	Pičo...
 746CD982	Španělsky: Ta kurva, jak kurva štve...
 74876E9D	Španělsky: Jdi do prdele. Tady jsme skončili...
-754B73A7	Ne, obejdi to.
 75F09B0E	Seru na tebe, vypadni hned odsud!
 760F54A1	Jdi k šípku, kámo, vážně!
 765EBFA7	Začal jsi na špatném místě, špatný čas a ještě se špatným hajzlem...
@@ -193,15 +215,11 @@ hash	text
 7A560FA4	Španělsky: Jdeme za Pepem, dluží mi prachy.
 7A8CF958	Španělsky: Jez!
 7B1D255D	Tady je všem u prdele, co řekneš. Jdi.
-7B449885	Vím, že jsem je viděl.
 7C827012	Co kurva ještě tady děláš?
-7D5E9181	Jsou blízko, cítím je...
 7F850F64	Hej! Říkal jsem ti, zmiz vole odsud!
 8101F6EF	Španělsky: Kurva...
 8137FA9A	Vypadni mi z očí, vole.
 821D26F2	Ne, do prdele s tímhle hovnem...
-82BC51B8	Španělsky: Kde je ta děvka?
-82BDBD5F	Hej, co to kurva? Přestaň!
 841E743A	Asi mě neznáš, co?
 8472FE95	Španělsky: Čuráku. Jdi.
 84901F92	Mrdky...
@@ -216,7 +234,6 @@ hash	text
 8AFDB002	Španělsky: Tos posral.
 8B0286AC	Neslyšel jsi?
 8B3A5537	Španělsky: Co to?
-8BD7A2ED	Kde kurva je Diaz? Dneska není den na sraní...
 8CD22CF8	Cože, nechceš se mnou trochu zapařit?
 8CEA08AB	Už mi dochází trpělivost...
 8FA2837A	Španělsky: Podívám se jen na tebe.
@@ -241,7 +258,6 @@ hash	text
 986E3522	Máš pět sekund, než začne to svinstvo.
 98B63CDE	Tohle nesmíme nechat bejt!
 9B393BC5	Španělsky: Do prdele, přestaň mluvit a střílej.
-9B69C4CB	Co to je?
 9CAC62EB	Chceš ještě jeden?
 9E1A07B2	Jo, anglicky nemluvím, kámo.
 9EE46F41	Sakra... Jsem totálně v hajzlu, co? Jasně, jsem na prd, kámo...
@@ -254,7 +270,6 @@ A013D2F1	El Diablo, jo, to je kurevská mrtvola.
 A0E964DB	Ta kurva vůbec netuší...
 A1149536	Vidím je!
 A2B09979	Ukaž těm blbcům!
-A304D0CF	Ten borec asi zrovna sere to burrito... Já jdu hned po něm.
 A3CBB9AE	Neslyšel jsi mě?
 A4571CB2	Šš! Přestaň!
 A4A9B040	Hej! Nesahej na mě, kámo!
@@ -267,7 +282,6 @@ A6CD81FB	Táhni, srabe!
 A8B39040	Španělsky: Pomoz mi!
 A9C30E6F	Ne, prostě vypadni do prdele!
 A9EBE730	Španělsky: Je prý opilá nebo co.
-AAA76346	Španělsky: Hele...
 AB33A40D	Nikdo ti nepřikázal zastavit...
 AB8F7210	Jo, nevracej se, pokud mi nechceš vykouřit péro!
 ABACD638	Mám ho! Chyťte dalšího!
@@ -276,17 +290,13 @@ ACD98AC7	Jo, vidím je...
 ADA19E77	Hej! Tady je nějakej blbej hajzl!
 ADD6D4F3	Hej. Uhni.
 ADFBCC12	Španělsky: Nic nevím.
-AFEEAC1C	Kde sakra je? Snad nešla do klubu moc brzo...
 B0FA4F4C	Španělsky: Jdi do prdele!
 B19E2AEC	Do prdele s tím, mám lepší věci na práci...
 B2DE5AD4	Hej! Za koho mě máš?
 B3B0C2B1	Sakra, kámo... Jak sakra jsme ji mohli ztratit?
-B47673B2	Španělsky: Kurva, kde se ten hajzl poděl?
 B56E82D0	Španělsky: Hledejte, jděte!
-B5E3DCE1	Co to kurva? Jak ses sem dostal?
 B80B8708	Španělsky: Nedovolte jim odejít!
 B89100F1	Španělsky: Vypadni odsud, kurva!
-B9D49860	Tady pro tebe místo není...
 BA2D7567	Španělsky: Chyť to, kurva!
 BB9D0194	Španělsky: Dávej tam na sebe pozor.
 BC4CB18F	Kurva, tohle všechno je na hovno, kámo!
@@ -300,16 +310,13 @@ C2513A6D	Jestli tě ještě jednou uvidím, rozřežu ti ten zasraný krk!
 C313CAAB	Španělsky: Á, kurva, přihodil jsi si.
 C5EAA3D6	Ten týpek vůbec netuší! On, kurva, nemá ani ponětí.
 C739C2AF	Španělsky: Kurva, kam ti hajzlové zmizeli?
-C76660C9	Španělsky: Kurva pusť mě.
 C83D91BF	Španělsky: Čuráku...
 C83F1485	Španělsky: Počkej, ještě jeden!
 C8C5A7F0	Máš pět sekund, než přijdeš o hlavu...
 C962CA41	Španělsky: Myslíš, že jsem debil?
 C96430A1	Vážně! Přestaň! Jsem kurva, vyhrál jsi!
-C9FEF525	Na to seru.
 CA3050BC	Á! Co, kurva, se děje?
 CBA615E0	Hej, slyšel jsi?
-CBEAAE98	Kam sakra zmizeli? ...
 CC11AA21	Co tady čucháš?
 CD91B2CC	Španělsky: Naser si!
 D19C3C8F	Co? Jak jste se sem všichni, kurva, dostali?
@@ -319,18 +326,15 @@ D2F0E323	Španělsky: Už není.
 D3312901	Mami, tady nejde o zábavu pro turisty. To je vážný.
 D34DFF39	Koukejte... Jde sem a vypadá jak srab.
 D42D5CE8	Už to kurva nebudu opakovat!
-D681D1AE	Španělsky: Zbloudil jsi nebo co?
 D6BEFC54	Aha.
 D7BA8032	Ej! Co to-? No tak!
 D8418008	Kam jdeš?
-D8B6036C	Vážně, kurva pusť mě!
 D9CA7052	Hej, co to kurva je? Měl bych tě kurva zabít!
 DA059F97	Španělsky: Do prdele, mám toho dost!
 DABA4780	Kurva, vole... nějakej úchylnej zmrd zabil Gordita!
 DB2F255E	Sakra, kámo, na chvíli jsem tě nepoznal, moje chyba.
 DB6914CE	Deset zkurvených sekund nevydržíš, vole.
 DC2B69B9	Idiote zasranej!
-DCE15410	Tak jdeme...
 DD109CC1	Hej! Co jsem ti minule říkal, co?
 DE37D742	A sakra! Teď sis zavařil!
 DEE95124	Chceš do toho jít?
@@ -351,11 +355,9 @@ E8C4DC40	Jo, kurvo, jsme poslední hajzli, co v životě uvidíš.
 E8DA05E7	Hej, kde jste, hajzlové?
 EA2AEFA1	Doufám, že se máte rádi, protože spolu umřete.
 EA2CE468	Kurva! Nevidím je!
-EAA86F9E	Sežer tu hajzle!
 EC2A70B9	Chceš se rvát? Tak to, kurva, pojď.
 EC7D7160	Jdi dál, kurvo.
 ED711243	Rychle, hajzle!
-EE38F334	Španělsky: Vidíš něco?
 EEC5781B	Kurva, kurva, kurva...
 EEDB2144	Myslíš, že jsi nějakej výjimečnej?
 EEF7B7E9	Španělsky: Rychle!
@@ -372,8 +374,6 @@ FB02ABDD	Teď kurva chápeš, o čem mluvím?
 FB89DECA	Ha... Jdi do prdele, dokud se směju.
 FC2FAFCB	Nabrali jste pěknou náladu, vole.
 FC82D960	Hej! Nedělej nic blbýho...
-FD8F51E0	Máš v hlavě hovno, kámo? Vypadni odsud.
 FE738C34	Španělsky: Co kurva vůbec chceš?
 FEB0FE4A	Hej, ulice je krutá k takovým jako ty...
-FF1ADF5C	Prostě... Kašlu na to, vole.
 FFC2D9E1	Španělsky: Kurva, drž tu zasranou pusu!

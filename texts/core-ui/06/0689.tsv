@@ -1,24 +1,24 @@
 hash	text
 10D4EAB4	Vrať se do ~o~skladu~s~
 1612522E	Jdi do ~o~Riverbank~s~
-2094BC05	Drž ~INPUT_MELEE_BLOCK~, abys blokoval.~n~Stiskni ~INPUT_MELEE_BLOCK~ v pravý moment a kontruj.
-23ED33E6	Opustil jsi Kordella.
+2094BC05	Podržením ~INPUT_MELEE_BLOCK~ blokuj.~n~Ve správnou chvíli stisknutím ~INPUT_MELEE_BLOCK~ kontruj.
+23ED33E6	Kordell zůstal sám.
 399895C1	Nasedni do Kordellova ~o~auta~s~
-4955ED8E	Přivedl jsi tam policajty do skladu.
+4955ED8E	Policie přijela do skladu.
 56ABC1CE	Vyhraj boj
 5C51ACA2	Dovezl jsi Kordella do hotelu Y.
-657D854B	Jeď k ~o~skladu~s~
-6B7CDBE5	Vytočil jsi Kordella do nepříčetnosti.
-6FC8475A	Riverbank je v hajzlu.
-71A4C870	Kordellovo auto bylo zničeno.
+657D854B	Jeď ke ~o~skladu~s~
+6B7CDBE5	Kordell je nasraný.
+6FC8475A	Akce v Riverbank narušena.
+71A4C870	Kordellovo auto zničeno.
 8040C62F	Kordell zemřel.
-85AA3532	Operace ve skladu ztroskotala.
+85AA3532	Akce ve skladu narušena.
 887C7D03	Přivedl jsi Kordella do plánovací místnosti.
-8B7BD608	Přivedl jsi policajty do Riverbanku.
+8B7BD608	Policie přijela do Riverbank.
 AD13354D	Vrať se k ~o~Kordellovi~s~
-CB33F5A5	Ztratil jsi Kordellovu důvěru.
+CB33F5A5	Kordell s tebou končí.
 D1014B6E	Jdi za ~o~Kordellem~s~
 D5CC0F15	Počkej na ~o~Kordella~s~
-DBDEEC1B	Zaparkuj auto na parkovišti Riverbank ~o~stání~s~
+DBDEEC1B	Zaparkuj na ~o~parkovišti~s~ Riverbank
 F14537AB	Dice
-F1FB31CF	Hledej Arla ~o~ve skladu~s~
+F1FB31CF	Hledej ve ~o~skladu~s~ Arla

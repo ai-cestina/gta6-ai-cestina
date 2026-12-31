@@ -7,7 +7,7 @@ hash	text
 0D6D3B10	Celkem úderů
 108397EF	~BLIP_PICKER_LUCIA~ dává birdie
 1255A41E	Double bogey
-1434EE1D	Dokonči minigolfovou hru a vyhraj odměnu ~b~King Gator Adventure~b~.
+1434EE1D	Dohraj hru minigolfu a vyhraj odměnu v ~b~King Gator Adventure~b~.
 1DD13828	Za hranicemi (+1 rána)
 1E229858	Údery: ~1~
 1EB8ACB2	Už žádné údery
@@ -17,7 +17,7 @@ hash	text
 280325C1	~BLIP_PICKER_JASON~ Přes čáru (+1 úder)
 2B263601	Jamka
 33E85EB8	~BLIP_PICKER_JASON~ dává birdie
-35B0A54F	Drž ~INPUT_AIM|PromptId=CTX_AIM,Gutter~, abys uchopil hůl
+35B0A54F	Podržením ~INPUT_AIM|PromptId=CTX_AIM,Gutter~ uchop putter
 35FB1341	13.
 39EF80C8	Celé hřiště (~1$~)
 3C1B4697	Špatný úder
@@ -33,18 +33,18 @@ hash	text
 4B245488	17.
 4CD67229	~BLIP_PICKER_JASON~ dává eagle
 4CFA85C1	Triple Bogey
-4D000BFB	Stiskni ~INPUT_MOVE_UP_ONLY~ pro odpal míčku
+4D000BFB	Pomocí ~INPUT_MOVE_UP_ONLY~ odpal míček
 4F91E596	Počkej na ~c~Jasona~s~
 50C44E9B	Remíza
-57D9B99A	Uvolni místo ~c~Lucii~s~, aby si mohla zahrát
+57D9B99A	Nech místo ~c~Lucii~s~, ať může hrát
 5AEB78B4	5.
-5B809C1A	Stiskni ~INPUT_AIM|PromptId=CTX_AIM,Gutter~, aby ses chopil golfové hole
-5C91BDC8	Dokonči partii minigolfu a získej ~b~odměnu Frontier Adventure~b~.
+5B809C1A	Stisknutím ~INPUT_AIM|PromptId=CTX_AIM,Gutter~ uchop putter
+5C91BDC8	Dohraj hru minigolfu a vyhraj odměnu ve ~b~Frontier Adventure~b~.
 5D0494F7	Přemístit míč
 5EC6A128	~BLIP_PICKER_JASON~ dává bogey
 5ED16FD3	8.
 5F00F2E1	Údery (par ~1~)
-5F2D6708	Před úderem stiskni ~INPUT_SPECIAL_ABILITY~, aby sis prohlídnul reliéf hřiště.
+5F2D6708	Před odpalem stiskni ~INPUT_SPECIAL_ABILITY~ a uvidíš tvar greenu.
 649F6AF3	Prohra
 6B6F0BDF	~BLIP_PICKER_JASON~ Jedním úderem do díry
 6E342F73	Dobrý výstřel
@@ -72,18 +72,18 @@ hash	text
 978CF994	Kamera hráče
 9C9C02A7	Vezmi golfovou hůl z výbavy
 A2FFA616	~BLIP_PICKER_JASON~ dává par
-A697987B	Udělám místo ~c~Jasonovi~s~ hrát
+A697987B	Nech místo ~c~Jasonovi~s~, ať může hrát
 A8FF22F7	Vem ~o~golfovou hůl~s~
 A9194594	6.
 ACEE5E4C	V každý díře můžeš udělat maximálně 6 úderů. To je tvoje poslední úder.
-B4CC91B9	Použij ~INPUTGROUP_MOVE~ na pohyb míče
-B5E8C257	Vrať se na ~o~místo posledního úderu~s~
+B4CC91B9	Pomocí ~INPUTGROUP_MOVE~ posuň míč
+B5E8C257	Jdi k ~o~poslednímu odpalu~s~
 B80C848E	2.
 BE3DBCD0	~1b~ Obsluha
 BE6A0F56	Potvrdit
 C1628CB4	~BLIP_PICKER_LUCIA~ dává condor
-CB800865	Jdi do ~o~místa prvního úderu~s~
-D435A186	Jdi k ~o~volovi~s~
+CB800865	Jdi na ~o~odpaliště~s~
+D435A186	Jdi k ~o~míči~s~
 D7F32F62	Položit míč
 D87B5F05	1.
 DC4D54EB	Kamera jamky
@@ -94,9 +94,9 @@ DE50AF56	~BLIP_PICKER_JASON~ Norma −3
 E034A424	Quadruple bogey
 E3D97D4A	Kamera na míč
 EC0F9F21	Posledních 9 jamek (~1$~)
-F1DC2209	Drž ~INPUT_ATTACK|PromptId=CTX_SWING,Gutter~ a máchni putterem
+F1DC2209	Podržením ~INPUT_ATTACK|PromptId=CTX_SWING,Gutter~ švihni putterem
 F2CA9119	Výhra
 F6A56A49	~BLIP_PICKER_JASON~ Norma +4
-F9AAE8C9	Pusť ~INPUT_ATTACK|PromptId=CTX_SWING,Gutter~, abys trefil míček
+F9AAE8C9	Puštěním ~INPUT_ATTACK|PromptId=CTX_SWING,Gutter~ odpal míček
 FB510EC8	Vyměnit tah
 FE46A205	~1~

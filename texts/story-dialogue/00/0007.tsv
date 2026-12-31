@@ -12,7 +12,7 @@ hash	text
 0BEFAB2E	K nákupu potřebuješ peníze.
 0F302A0C	No tak... ne, nedělej to.
 10B14F93	Kasa prázdná! Podívej se sám!
-1152802C	Sežer tu hajzle!
+1152802C	Sežer si to, hajzle!
 11CF9AA1	Jdu odsud, jasný?
 15C981D9	Haló, 911? Potřebuju pomoc! Pospěšte si!
 16690B6F	Zase loupež! Potřebuju policajty!
@@ -28,10 +28,10 @@ hash	text
 2AF5B079	Prosim tě, nedělej to!
 2D8C05AF	Ach!
 2DE4136B	Hele! Nejsem v náladě!
-2EEF9791	Děkuji.
+2EEF9791	Díky.
 2F3F8B86	No tak, nebuď kretén... prostě to udělej.
 30E274B0	Vážně, přestaň, nebo zavolám fízly!
-3285741D	Ježiši, to ne, to ne...
+3285741D	Tak to teda ne...
 3294A189	Hej, můžeš ustoupit?
 34565A8D	Vyřiďte si to venku!
 346E11E9	Pomozte mi! Někdo pomozte!
@@ -44,17 +44,17 @@ hash	text
 3C376602	N-nenuť mě to udělat!
 3D4E912A	Vzadu jich je víc! Prostě ber!
 3F309E54	No tak...
-43B4B6F1	Wow!
+43B4B6F1	Ty jo!
 44837DBA	Dobře, že jsme si všechno vyjasnili. Teď ven!
 46673A3F	Jestli nevylezeš, postarám se, aby tě ochrankáři přikrmili.
 466AEE91	Tady pro tebe žádnej prostor není.
-478AB20B	He... hej?
+478AB20B	Ehm... čau?
 49798CE8	E. Jen hotovost. Bankomat je v koutě.
 4BAA556F	Jak chceš, ty kreténe.
-4BAE5D8D	Sakra v prdeli!
+4BAE5D8D	Do prdele!
 4D59DD21	Uklidni se! Už jdu!
 4ED9FF6C	Vzala jsi všechno! To je všechno!
-50D93930	No nic.
+50D93930	To je fuk.
 510AE9BF	Sakra, co se děje?
 53E3ACD8	Hej...
 542B4CE8	Tak fajn. Hotovo.
@@ -67,7 +67,7 @@ hash	text
 65BE738F	Nedělej to! Nedělej, vážně.
 65EBB7AB	No tak, prosím, nedělej to! Můžem se domluvit!
 66F9119F	Našel jsem tě.
-69460A3D	Jdi do prdele!
+69460A3D	Jdi do háje!
 694A6A84	Počkej, co děláš?
 6A59D326	V tý seš do prdele! Kurva! Ne!
 6B9AE595	Hotovost je v tý věci, prostě si ji vem.
@@ -77,7 +77,7 @@ hash	text
 71830927	Tady, ber to!
 722E19CE	Ach jo.
 73F9ED69	Proč jsi tak k ničemu?
-7914201A	Debile!
+7914201A	Hajzle!
 7BAE056B	Kurva...
 7CD6AA67	Hej, co to, sakra?
 7FD7858A	Vážně, zmizni odsud!
@@ -87,7 +87,7 @@ hash	text
 873A2A62	Co?
 884D9CD2	S tebou je konec.
 88E869D6	Jen mi dáváš víc důvodů volat policajty.
-8CFA69A1	Dávej si bacha.
+8CFA69A1	Hlídej si záda.
 8FE8D306	Dobře, já prostě půjdu. Co ty na to?
 912968CD	Moje chyba.
 951E757E	Jdi do prdele.
@@ -109,19 +109,19 @@ A77E5DA2	Uf... cože?
 AAE60CA1	Argh! Co kurva?
 AAF8E1D3	Hej.
 ABB2852C	Něco potřeba?
-AC5E73B0	Stůj stranou.
+AC5E73B0	Couvni.
 AF77E1E4	Ne, otoč se.
 AFDD4EA0	Prostě jdi pryč. Prosím.
-B34BA3C9	Můžeš mě prostě nechat být?
+B34BA3C9	Můžeš mě prostě nechat na pokoji?
 B77DC02A	Ne, kurva!
-C19A6669	Sakra.
+C19A6669	Kurva.
 C4112781	Aha! Teď nemáme hotovost...
 C79693CD	Au, kurva!
 C8C0A596	Tam nesmíš jít.
 CAE062C2	Měj se.
 CC133026	Za co, sakra, to bylo?
 CC3DB160	Jo, jo, co chceš.
-CCA9C7D0	No nic.
+CCA9C7D0	To je fuk.
 CCAE9501	Co tu sakra děláš?
 CD0AC6F0	Jdi do prdele!
 CD681BC7	Eee... dobře...
@@ -131,10 +131,10 @@ CF041E05	To mě tak sere...
 D0DE237F	Jasně, jasně, co chceš!
 D1533CD9	Dobře...
 D1545E0A	To se nestává, to není pravda...
-D1E28172	Sakra... sakra...
+D1E28172	Kurva... kurva...
 D3441958	Sdílej tohle zábavně.
 D51ED778	Fakt faktů potřebuji nový job...
-D58BA4AB	Ani krok dál!
+D58BA4AB	Ani hnout!
 D5BAC3A1	Dobře! Vlastně je to jedno...
 D5BFEF70	Ó kurva! Ne! Do prdele práce!
 D884B53A	Počkej.
@@ -154,9 +154,9 @@ E690B0D6	Tam, hajnej!
 EB67183A	Nedělám si prdel! Ustup.
 ED517263	Hej, slez dolů, co to děláš?
 ED919056	Nelíbí se mi, že se tady motáš kolem mě!
-EE2CE288	a kurva...
+EE2CE288	Do prdele...
 EE90EFE7	Ne... ne... ne... ne.
-EEFE02E5	Nemůžu pomoci.
+EEFE02E5	Nemůžu ti pomoct.
 F42192BE	Au!
 F4271248	Hej! Potřebujem ochranu!
 F5694981	Už dost!

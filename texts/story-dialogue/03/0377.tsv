@@ -1,13 +1,24 @@
 hash	text
 0494078D	Hej. Ty jsi ten Yvonnin člověk?
+276C5DFF	Hej. Ty jsi ten chlápek?
 09B92299	Objekt je uvnitř areálu akce,
+6AFFE4F9	v inkubační nádrži na druhým konci parku.
+7E2A0B4D	Objekt?
+8FAAAE4E	Vezmi objekt z nádrže a pak ho dovez
+B1F1F2DC	Jeffu, tady.
+C137916B	Dobře. Kdo je Jeff?
+D34D3596	Nevím.
+E48C5814	Nechápu to.
+FA01897E	Však pochopíš.
+0A432A01	Hej. Ty jsi ten Yvonnin člověk?
+A6B662E1	Objekt je uvnitř areálu akce,
 7C530E1B	v inkubační nádrži na druhým konci parku.
 516F3854	Objekt?
 9935C7E0	Vezmi objekt z nádrže a pak ho dovez
-B1F1F2DC	Jeffu, tady.
+C3B51CE2	Jeffu, tady.
 D168B849	Ehm, a kdo je, sakra, Jeff?~n~~m~Nevím.
 E012D59D	Hm. Nechápu to.
-FA01897E	Však pochopíš.
+EDFD7172	Však budeš.
 EE0105AD	Barbaro, dělej, je to tudy! Mohli bysme propásnout, jak se vylíhne!
 62C16ED8	Zpomal, na tom vejci ti záleží víc než na mně!
 4D184386	Už se vylíhneš?
@@ -42,38 +53,50 @@ E0314AF1	~sl:0:1.16~Hej, hej! Opatrně...~sl:0.06:2.14~To vejce má cenu, jakou 
 7CD5043A	Je to tu uzavřený. Ven se nic nedostane. Ani já, a to bych teď fakt chtěl ven.
 7378333E	Nenechaj tě utéct...
 F91B3E86	~sl:0:1.89~Pro to vejce si přijdou mocný síly...~sl:0:3.89~Zapomeň na ochranku Sprunku... tahle věc vznikla v laborce Mutandis,~sl:0~ti po tobě půjdou.
-A4C29B02	Ehm... Jeffe?
+B7B140DF	Jeffe?
 967CFE77	~tone~ [meditativně vzdychá] ~tone~
+A4C29B02	Ehm... Jeffe?
 71E7354C	Vítám tě, příteli.
+80B5D2E9	Máš, ehm... to vejce?
+57750064	Přímo tady.~n~~m~~tone~ [směje se] ~tone~Výborně!
 6E3F2DF8	Máš, ehm... to vejce?~n~~m~Přímo tady.
 47275FCD	~tone~ [směje se] ~tone~Výborně! Pojď, ehm... pojď... pojď dovnitř.
+499A64B3	Pojď, ehm... pojď... pojď dovnitř.
 86C230F7	Celé měsíce připravuju naše hnízdo.
 58775462	Je to druhej příchod, ne?
 AB0AF988	Všechno musí být... dokonalé.
 7CCD1D0D	Je to taková čest, že jsem k tomu byl vybrán.~tone~ [směje se] ~tone~
 C31729A0	Už se nemůžu dočkat, až ho poznám.
 94D14D15	~tone~ [směje se] ~tone~
+D6E7D141	~tone~ [povzdechne si] ~tone~
+E94575FC	Aha.
+FC5C9C2A	Jak se cítíš?~n~~m~Mně je to celkem jedno.
 06A2B0B6	Jak se cítíš?~n~~m~Hmm, dobře.
+AC1AF86C	Neměl bys v sobě dusit přirozené vzrušení svého těla, Dodo Jasone.
 BE5A9CEB	Neměla bys v sobě dusit přirozené vzrušení svého těla, Dodo Lucio.
 1A6354FB	Akorát to způsobuje zácpu.
 2C2A7889	~tone~ [uznale vydechne] ~tone~
-FAAE1599	O...
 F7048E3E	~tone~ [dlouze sténá] ~tone~
 08BEB1B2	~tone~ [sténání zesiluje] ~tone~
 21926361	~tone~ [otravně sténá] ~tone~
 336F0712	~tone~ [vrčí, řve] ~tone~
+FAAE1599	Aha...
 0BED3817	Co to, kurva?
+B6DA138A	~tone~ [s námahou] ~tone~Nic mě nevzruší tak jako koloběh života!~n~~m~Jasně.
 E89CF70F	~tone~ [s námahou] ~tone~Nic mě nevzruší tak jako koloběh života!
+DA5DDA91	Ahoj. Už na tebe čekám, maličkej.~n~~m~Jé!
 8C26BE24	Ahoj. Už na tebe čekám, maličkej.
 0BDABD8A	~tone~ [řve] ~tone~
-2021E618	Co to kurva je?
+2021E618	Co to, kurva?
 1270CAB6	~tone~ [vzlyká] ~tone~
+C4BEAF53	~tone~ [naštvaně] ~tone~Tebe? On si vybral tebe?
 4653B25F	Jééé!~n~~m~~tone~ [naštvaně] ~tone~Tebe? On si vybral tebe?
 9891D6DA	Emerald Springs... únos mláděte doda, bla bla bla, info.
 DC3C5AEE	Ústředí Sprunku...
 F2068682	Jé, to je Yvonne! Kurva!
 23FCEA76	Musíme jít!
 1A3ED6FA	Hoď doda do tašky a pojď za mnou.
+FF78216D	Nastup do mýho auta.~n~~m~Tak pojď.
 F5B50DE7	Nastup do mýho auta.
 6B1678A0	Oni... oni tě hledaj.
 80DEA430	~tone~ [odfrkne si] ~tone~Tohle jsem si takhle nepředstavoval.
@@ -104,14 +127,14 @@ F7755703	Máme zastavit?
 BE78E83A	~sl:0:4.72~Já jsem si jistej, že teď už si vezme cokoliv. Chudáček umírá hlady!~sl:0.19:5.44~Ale... ale ať je to veganský. Nebo aspoň... vegetariánský.
 F0098140	Na. Chceš jablko?
 01E124EF	Du.
-DB9DD869	Fuj!
+DB9DD869	Uf!
 34E0E0DB	Hej, ovoce není zadarmo.
 26A64466	Ani pro jednoho z nejkrásnějších vzácných hladovějících tvorečků na zemi?
 95F9A41B	Ne.
 842F0086	No tak dobře.
 21316ACB	A co tohle? Mmm...
 B1678B39	Du!
-8D6D4349	Ó, Bože.
+8D6D4349	Ježíši.
 8F53BECA	Ššš, ššš, ššš! Fajn, fajn! Najdeme ti něco jinýho.
 B71924EB	Chutnají ti banány?
 C4E2C07E	Du. Du.
@@ -125,7 +148,7 @@ F56103A9	Du du! Du du du du! Du!
 993CE919	Kdybych chtěl jenom Sprunk, tak bych se zabil.
 0FE57EE5	Du!
 39A2D25F	Dej mu víc! Rychle! Rychle!
-2B5835CA	Do hajzlu.
+2B5835CA	Ale ne.
 67072D2B	Na. Podrž to.
 E8EE819A	Uf! Přestaň!
 22C0753D	Pšt! Drž hubu!
@@ -144,6 +167,8 @@ F67AAC7B	Du du! Du du du du!
 E29A84BB	Neposlouchej ho, ptáčku! Tak dál!
 44495D05	Do prdele, dodo!
 5C26788E	Du... Du du...
+63688716	Du... Du... du...
+71A3238B	Du... du du...
 9B47D750	Ale ne, jsi v pohodě? Do prdele...
 346C6F97	V pohodě, Jeffe?
 1F3E453B	~sl:0:1.83~Á, a teď to najednou chceš vědět, co?~sl:0.29:2.75~Asi ti ten malej incident s melounem unikl?
@@ -169,6 +194,7 @@ FD93B9EA	Hej, nevzdávej to, jo? Pořád žiješ, takže jsi tvrďák.
 6A547832	Du du...
 5C8ADC9F	Je to hezký místo. Myslím, že se ti bude líbit.
 7EE47182	Tady uvnitř.
+31F3659C	Tady dovnitř.
 5B3CB82E	Už jsem připravil pokoj.
 DD6F3C95	Díky.
 E91D53F1	Takže jsi z těch novejch Dodos, jo?
@@ -181,7 +207,7 @@ FA4DF652	~tone~ [směje se] ~tone~Sám mám zlaté členství.
 6255B58B	No, já pro tebe jednu akci mám.
 550A9AF5	Trochu jsme to schytali, měli jsme nehodu.
 FDDA6C92	To je pozoruhodný.~tone~ [směje se] ~tone~
-E360379E	Whoa...
+E360379E	Páni...
 1A7C25D5	Nemůžu tomu uvěřit.
 0BBF085B	Je to... Jé!~tone~ [směje se] ~tone~
 B496DA08	Víš, e...
@@ -190,10 +216,10 @@ D1249327	Omlouvám se za to.
 7B9D64BA	Podržíte mu, prosím, krk?
 44AB76D3	Super, přesně tak.~tone~ [vydechne] ~tone~Dobře.
 5FE0AD41	Výborně, díky.
-92891291	Takže, em...
+92891291	Takže, ehm...
 C452F624	kde jsi našel tohohle maličkýho?
 76ED5B5A	Hele, kámo. Bude ten pták v pohodě, nebo ne?
-A7B03CDF	No, tak...
+A7B03CDF	Ehm...
 00086D8A	Jo, vlastně si myslím, že už máme všechno.
 E9FE4176	Ten límec mu nech pár dní nasazenej.~n~~m~Díky.
 B29852AF	Není zač.
@@ -202,37 +228,94 @@ FF3EF61F	~tone~ [hekne] ~tone~
 93B69F2C	Blbí aktivisti si myslí, že mě můžou vysát do dna!
 6BB7CF2F	~tone~ [roztřeseně dýchá] ~tone~
 79F06BA0	Myslíš si, že jsem nějakej idiot, co?
+474A0654	Ten dodo patří Mutandis!
+558FA2DF	Víš, kdo je to?
 43A07EFD	Zkurvysyn!
 32DADD72	~tone~ [sténá] ~tone~
+1D04B1C6	Kurva.
+0712795E	Do prdele!
 F899DC6D	Víš, co to je?
-1D04B1C6	Sakra.
+9B3621AB	Kurva.
+1ED428E1	Tady uvnitř.
+10A18C7C	Už jsem připravil pokoj.
+342FD398	Díky.
+E621B77D	Takže jsi z těch novejch Dodos, jo?
+2A333F87	~tone~ [směje se] ~tone~Sám mám zlaté členství.
+0B7C0219	Jo aha. Ty přispíváš velkýma prachama, že jo?
+3A80E022	Jo, e, ale, e... víš, oni pořád
+D588176A	odstrkujou mě od všech zábavnejch věcí.~tone~ [tiše se zasměje] ~tone~
+E86E3D36	Teda...
+B6B159C1	Chci bejt u akce, víš?
+3CE3661F	Jo, no, měli jsme nehodu.
+0B21829C	Trochu to schytal.
+2173AF40	Myslíte, že mu pomůžete?~n~~m~Ach...
+EFBECBD7	To je pozoruhodný.~tone~ [směje se] ~tone~
+243434B1	Nemůžu tomu uvěřit.
+F2B851BA	Je to... Jé!~tone~ [směje se] ~tone~~n~~m~Jo, to on dělá.
+08167C76	~tone~ [odkašle si] ~tone~
+AD6CC3C0	Víš, e...
+BC6461AF	Moment. Budu potřebovat límec.~n~~m~Jasně.
+59A09C29	Hodnej dodo.
+D6429567	Omlouvám se za to.
+E47C31DA	Podržíte mu, prosím, hlavu?
+02CC6E7A	Jasně, kámo.~n~~m~Jo, super, přesně tak.~tone~ [vydechne] ~tone~
+90DC0A9F	No vidíš. Dobře.
+CD578399	Takže, ehm...
+EB46BF77	kde jsi sebral tohohle maličkýho?
+F9DB5CA0	Hele, kámo. Bude ten pták v pohodě, nebo ne?
+D1201512	Jo. J-jo, jo.
+E2D6387E	Vlastně si myslím, že už máme všechno.
+A8B7C41E	Ale ten límec by měl pár dní nosit.~n~~m~Díky.
+2A434757	Není zač.
+3BEC6AA9	Co to, kurva?
+0D9D8E0C	Blbí aktivisti si myslí, že mě můžou vysát do dna...
+EF975200	Myslíš si, že jsem nějakej idiot, co?
+4FF09291	Jo!
+6647BF3F	Ten dodo patří Mutandis!
+3476DB9A	Slyšíš?
+CC251128	Hádej, kdo to je?
+EAB74E4C	Jdi do prdele!
+F989EBF1	Jdi do prdele.
+774FE77B	Dobrou, mrcho.
 ED06D58C	Ten objekt patří oddělení výzkumu a vývoje Mutandis! Vydejte ho!
-9D4DB61B	Sakra.
+9D4DB61B	Kurva.
 5E922A9B	Nesmíme poškodit objekt! Pozor, kam střílíte!
-34930C8E	Du du du!
-8A4237EB	Du du du du!
-9C935C8D	Du du du du!
 639FEAA7	Du du!
+8A4237EB	Du du du du!
+3FCC2300	Du du du du du!
+34930C8E	Du du du!
+9C935C8D	Du du du du!
+7262D79F	Du! Du du!
+A030B33A	Du du! Du du!
+49248523	Du du! Du du du!
+85EDFEB5	Du du du!
 2C98CC08	Du! Du du du!
 F175719F	Jay, kde jsi? Dodos mě dostali do pořádnýho průseru. Potřebuju pomoc.
 24E5D883	To sedí. Kde mě potřebuješ?
 16AC3C10	Ta velká vyhlídková věž v Grassrivers... nemůžeš ji minout.
-A030B33A	Du du! Du du!
-7262D79F	Du! Du du!
 DB71CD10	Okamžitě vraťte objekt!
-49248523	Du du! Du du du!
-85EDFEB5	Du du du!
+1FA354F6	Sakra.
+CD3B3023	Tohle je v prdeli.
+FD0F8FCF	Vydrž, kámo.
+2ADD6B6A	Bude to v pohodě.
+F478FE3E	Pij.
+C2AF1AAB	Do prdele. No tak, kámo!
 C7ED2527	Sakra, nevypadáš moc dobře.
 164941E2	Jen vydrž, jo?
 955FC00D	Už tam skoro jsme.
 BE582E3D	Kurva!
 AC898AA0	Dejte nám toho doda, hned teď!
+A23775F4	Do prdele!
 8FC1D109	Do prdele!
 BE8A2E99	Jay!
+AC3F8A04	Lu?
+4B11C7A6	To byl tvůj zasranej Baby Blast?
+38C82313	Jak jsi to uhodla?~n~~m~Zasraný Dodos Rising, kámo.
+8708BF97	Všichni jsou, kurva, blbí jak hovno.
 59416405	To je tvůj Baby Blast?
 5EB6FE2C	Jak jsi to uhodl?~n~~m~Zasraný Dodos Rising, kámo.
-E3CA422C	Ti chlapi z tebe moc nadšený nejsou, Lu!
 4CE25A83	Všichni jsou blbí jak hovno.
+E3CA422C	Ti chlapi z tebe moc nadšený nejsou, Lu!
 79078291	Pozor, kam střílíte! Nepoškoďte objekt!
 A1A3A659	Ten objekt je majetek Mutandis! Pusť ho!
 1B2F5C19	Zbytek zvládnu, Lu! Běž předat Dodos to jejich... ať je to, co je to.
@@ -248,6 +331,9 @@ D9A46B9C	~sl:0:4.89~Jo, bolí jak svině, ale časem se z toho dostanu.~sl:0.39:
 F0645BD3	Už jsi skoro tam.
 95D52674	Yvonne?
 18812BCE	Ty, Dodo Lucio, jsi zázrak! A ty taky...
+6B1F6A19	Yvonne?
+595D4695	Ty, Dodo Lucio, jsi zázrak.
+87A02316	A ty taky...
 B45F7C94	Můj nejkrásnější tvore.
 A47ADCCB	Za tuhle planetu bojuju už od doby, než ses narodila, Dodo Lucio.
 D244B85E	A mám strach!
@@ -261,8 +347,9 @@ F93E9AA6	dělají všechno na efekt,
 67D977DE	můj nejdražší Dodo,
 5EFAE605	ty mi dáváš naději.
 4D4D42AA	Rozpřáhni křídla!
-03F0AFEE	Vzlétni!
+03F0AFEE	Povstaňte!
 F21C0C45	Leť na svobodu!
+9873D8F6	Povstaňte!
 B130096A	Hm.
 DC99603C	Ony nelítají?
 CEC3C491	Myslela jsem si to.
@@ -274,6 +361,39 @@ A56BF1E2	A prachy?~n~~m~Jo,
 43C52E96	A teď mi přines ptáka, co umí lítat!
 FA599BA8	Hej,
 6C977F1E	vypadněme odsud.
+20BDE764	Chceš mi říct, co se tam nahoře právě stalo?
+EE8702F7	Ne, Jay, fakt ne.
+C440AE6B	Tak pojď, vypadnem odsud.
+13D1CD8C	Yvonne?
+E7D47592	Ty, Dodo Jasone, jsi zázrak!
+B5FF91E9	A ty taky...
+8B0D3C05	Můj nejkrásnější tvore.
+D9545892	Za tuhle planetu bojuju už od doby, než ses narodil, Dodo Jasone.
+FF8BA4F4	A mám strach!
+5B5C5B88	Bojím se víc než kdy dřív.
+2BFD7CC3	Nikdo už nemá na to, aby vedl válku s krutostí lidstva.
+FA3E9946	No a potřeba nikdy nebyla tak velká.
+C0A0260A	Mladí jsou moc sobečtí,
+0EEB429F	dělají všechno na efekt,
+E50D6EE4	posedlí uznáním na sociálních sítích.
+B2A38A11	Ale ty...
+786F15A9	můj nejdražší Dodo,
+8634B134	ty mi dáváš naději.
+9A35D936	Rozpřáhni křídla!
+72652CB5	Povstaňte!
+4EB4E555	Leť na svobodu!
+E02B0843	Povstaňte!
+293E1A68	Hm.
+3B6BBEC3	Ony nelítají?
+17CB7783	Myslela jsem, že jo?
+A9239A35	Neříkal jsi, že lítaj?
+F286ACFA	Tak co, máš moje prachy?~n~~m~Víš, já vlastně nevím.
+044AD082	Jo, pošlu ti to převodem.~n~~m~Fajn.
+605888A0	Co jsem ti říkala o výzkumu?
+77A1360D	A teď mi přines ptáka, co umí lítat!
+4186C9D9	Chceš říct, co se tam nahoře právě stalo, Jay?
+534C6D64	Spíš ne.
+202D0726	Jdeme odsud, kurva.
 F7FB969D	Myslíš, že Dodos mají po tomhle ještě nějaký velký plány?
 524E4B41	Říkat tomu „plány“ je celkem velkorysý. Myslím, že únos vyhynulýho ptáka je zatím to nejlepší, co mají.
 963FD31B	Tohle je to nejlepší, co vymysleli? Myslím, že planeta je asi v prdeli...
@@ -281,513 +401,393 @@ AC04FEA5	Určitě by můj táta řekl, že mají srdce na správným místě a h
 37C595F0	No, aspoň něco vyletělo do vzduchu. To není málo.
 4221AAA8	Jo. Po tom frakovacím vrtu a postřílení hromady chlapů z Mutandis jsem teď už asi definitivně ekoteroristka.
 54744F4D	Co se týče teroristů, tohle je asi ten nejlepší druh.
-0010E67D	Moc růstových hormonů během inkubace.
-00DF5D84	Neposlouchej ho, maličkej! Jde ti to skvěle!
-01821779	Radši zajdi za Yvonne. Nemá ráda čekání.
-02CC566F	Vsadím se, že je v tom jen slepice. Asi ji jen nastříkali na sprunkově zeleno nebo tak něco.
-02CC6E7A	Jasně, kámo.~n~~m~Jo, super, přesně tak.~tone~ [vydechne] ~tone~
-02EEADB3	Ale ne! Ne, ne, ne! Srazili jsme vzácnýho tvora! Jé, to je pro moji energii strašný! Možná z toho budu mít později průjem.
-02F05F94	To znamená hodně.
-0416653C	Du du...
-044AD082	Jo, pošlu ti to převodem.~n~~m~Fajn.
-05B4F16E	~sl:0:1.95~Jo, to je škoda.~sl:0.52:3.16~Hele, ten pták tvrdě přistál, možná má něco zlomenýho.~sl:0.37~Máte veterináře, ke kterýmu ho můžu vzít?
-06BCB8DC	Ten nezpomalí.
-06F88625	Du du...
+F9464CA8	Nezůstaneš se podívat, co se stane?
 0704E825	Ne, já toho moc nenamluvím.
-0712795E	Do prdele!
-08167C76	~tone~ [odkašle si] ~tone~
-084D54B9	Co si myslíte o tý věci s vejcem?
-08B48759	Půjdete se podívat na tu věc od Sprunku?
-0A432A01	Hej. Ty jsi ten Yvonnin člověk?
-0A438104	To se budeš dívat jen odsud? Divná volba.
-0A4F4467	Du du!
-0A89FE4D	Dej mu víc! Rychle! Rychle!
-0AF56C4B	Mmm... krásně voní, co?
-0B21829C	Trochu to schytal.
-0B7C0219	Jo aha. Ty přispíváš velkýma prachama, že jo?
-0C223F8D	Ta velká vyhlídková věž v Grassrivers... nemůžeš ji minout.
-0D4E2EBD	~sl:0:1.34~Věř mi, rád bych!~sl:0.03:1.68~Ale ten podstavec reaguje na tlak.~sl:0~Když na něm není vejce, alarm nepřestane... a dveře zůstanou zamčený.
-0D9D8E0C	Blbí aktivisti si myslí, že mě můžou vysát do dna...
-0DA274F8	A pak s tím Baby Blastem asi každej v Leonidě, kdo se za posledních pár minut podíval na telefon.
-0E2F6DB6	~sl:0.76:3.38~V Capri je veterinář, co naší organizaci pořád posílá obrovský dary.~sl:0.22:2.38~Je to takovej neoficiální Dodo, ale pomůže.~sl:0.69:1.53~Řeknu mu, že už jedeš.
-0E890409	Není špatný výhled.
-0E9B76EE	Kolik lidí toho ptáka podle tebe hledá?
-0EEB429F	dělají všechno na efekt,
-1040E504	Zatím je to dobrý. Běž nahoru, Jay. Pozdravuj ode mě Dodos.
-104924A0	Jako fakt slavnej. Ale ať ti to nestoupne do hlavy.
-10A18C7C	Už jsem připravil pokoj.
-111D0846	Dobře. Všechno v pohodě, Jeffe?
-113152B3	Je to pták, Jeffe. Uklidni se. Nemáš bejt náhodou zen?
-11378C9A	~sl:0:1.1~Mhm.~sl:0:3.84~Na vejšce jsem byl tři roky v juniorským ornitologickým spolku,~sl:0~mám odznak s křídlama a všechno.
-115ECFD9	Du...
-129BC82C	Du du du! Du!
-13529761	No jo. Nevím, co ty korporace chystají. Držím si odstup.
-1376C89B	Du! Du!
-13D1CD8C	Yvonne?
-13E5C0C3	Du!
-14C91F06	Á, přestaň! Prosím, prostě běž ode mě pryč!
-1607D3E5	Do prdele! Srazili jsme to nádherný stvoření. Nemáme se vrátit? Umíš první pomoc? Ne... Musíme jet dál.
-16BA7785	Ty jo, ty už jsi jako úplně dospělej.
-17CB7783	Myslela jsem, že jo?
-18137EBB	Du du du du du...
-183374F1	Počkám tady dole. Běž vyřídit tu věc s dodem.
-1835BA3F	Takže ty vybíráš svoje hovna ze záchodu a dáváš si je do nádrže.
-185093BE	Hele, takhle vyvádí jen na značkových akcích, takže skoro každej den...
-198AAB49	Vím, že tě to bolí, maličkej. Neboj, seženu ti pomoc.
-19E3DA98	Do prdele, co bylo v tý zasraný stříkačce?
-1A1A7853	Neupozorňuj na mě. Čekám na šanci připlížit se a udělat si selfie.
-1B0413BE	To je fakt...
-1B3C8228	Drž se, malý. Najdu někoho, kdo tě dá dohromady.
-1C20C991	~sl:0:0.75~Jo...~sl:0.22:2.89~Vyhodil jsem do vzduchu frakovací vrt a postřílel hromadu chlapů z Mutandis.~sl:0.65~Jsem si celkem jistej, že jsem teď ekoterorista.
-1C8135DE	Těšíte se na tu akci?
-1CC995CD	O tom nežertujte. Tohle je seriózní operace. Musíte ustoupit.
-1CF5CE60	Ty jo, ten pták nevypadá moc dobře. Radši si pospěš.
-1E3887EB	Takže tobě to stačí odsud, jo?
-1E7E9369	Ten nezpomalí.
-1ED3FF74	Du! Du du!
-1ED428E1	Tady uvnitř.
-1F290911	Hej, Jeffe, všechno v pohodě?
-1F349B78	Teď se ti to tak zdá, já vím, ale jsi silnější než ta bolest.
-1FA354F6	Do prdele.
-1FE529F5	Páni, ty máš fakt rád ptáky, co?
-1FE725DA	Ne, nejsem v pohodě! Moje energie je úplně rozhozená a mám alergii na meloun. Za chvíli mě bude všechno strašně svědit.
-202D0726	Jdeme odsud, kurva.
-20BDE764	Chceš mi říct, co se tam nahoře právě stalo?
-2173AF40	Myslíte, že mu pomůžete?~n~~m~Ach...
-22917368	Stojí docela za hovno.
-23CD6A8F	Co to s ním je?
-243434B1	Nemůžu tomu uvěřit.
-24B3D50E	Přijde mi, že s tvým ptákem není něco v pořádku, kámo.
-25884736	Sprunk dokázal nemožné! Nemyslíte, že máte povinnost vychutnat si jeho osvěžující nápoje?
-26A7C830	Dobře, tady musí bejt něco, co tenhle malej otravnej... roztomilej úžasnej tvoreček sní.
-26EBD7AB	~sl:0:2.92~Jestli myslíš na galon lidskejch výkalů, tak jo!~sl:0.14:3.03~Tenhle drobeček jezdí výhradně na výživnej odpad~sl:0.02~z mý stoprocentně veganský stravy.
-27067E5D	Du du, du?
-273C764E	Á! Prosím, nezabíjej bezbranný tvory! Teď už můžeme jen uctít jeho oběť.
-276C5DFF	Hej. Ty jsi ten chlápek?
-278C070B	Du du! Du du du du du du!
-28602970	S tou věcí něco není v pořádku! Drž ji ode mě dál!
-293E1A68	Hm.
-299F150E	Du du!
-29BA1540	Du du du! Du!
-2A01ADB6	Dobře, jo, fajn, možná si pouto nevytvořil se mnou. Ale s tebou jo. Mám z tebe takovou radost.
-2A11A6A6	Vypadáš jako ideální zákazník Sprunku. Moc toho v tý hlavě neprobíhá.
-2A333F87	~tone~ [směje se] ~tone~Sám mám zlaté členství.
-2A434757	Není zač.
-2A55691F	Drž se tady, Dodo.
-2ADD6B6A	Bude to v pohodě.
-2B1A456F	Jo, asi jo. Jsi na prášcích proti bolesti, nebo co?
-2B854F3E	Du... Du du...
-2BFD7CC3	Nikdo už nemá na to, aby vedl válku s krutostí lidstva.
-2CF9870E	Du du...
-2D1BCAF3	Takže tobě to stačí odsud, jo?
-2D899F27	Ať ty korporace plánujou cokoliv, chci to vidět, ale taky mít možnost zdrhnout.
-2DE65C95	Možná jo!
-2E83C0A9	Dobře.
-2ECA4141	Bože, ti se s ničím neserou.
-2FC535F6	Vždycky takhle vyvádí. Klidně by mě hodil pod autobus, aby se dostal na značkovou akci.
-303E4627	Půjdeš se tam podívat?
-30C17834	Hmm. Asi bys potřeboval veterináře nebo tak něco...
-30F33EF5	Du...
-31C9A558	Je mi líto, že to nepřežil. Vypadal jako milej... Co to vlastně bylo?
-31D9AF62	Du du du du du...
-31F3659C	Tady dovnitř.
-325EB614	Poslouchej, potřebuju pro toho ptáka veterináře. Znáš někoho?
-33BA4024	Prostě si vem toho zasranýho zmutovanýho ptáka a nech mě bejt!
-33E6F1A1	Jé, Dominator, jo? To musí žrát, kolik, takovejch třicet čtyři litrů na sto?
-3427C202	Ukousl ti prst, brácho.
-342FD398	Děkuji.
-3444F703	Do prdele, ti chlapi jsou nasraný, Jay!
-3476DB9A	Slyšíš?
-35452CD2	Už jste viděli to vejce?
-3693880F	Přijde mi, že s tvým ptákem není něco v pořádku, kámo.
-37B3B133	Du du du!
-37BE9F31	Počkej, takže ty vybíráš svoje hovna ze záchodu a dáváš si je do nádrže?
-3858B281	Du du du!
-38C82313	Jak jsi to uhodla?~n~~m~Zasraný Dodos Rising, kámo.
-39442A7B	Nedovolím mu, aby tě sebral, maličkej!
-394BE1D2	No jo. Ale to nemění nic na tom, že jsme to fakt dokázali.
-39520534	Tak co si myslíte o tý věci s vejcem?
-39630489	Vypadáš, že jsi do fotky s vejcem dost nedočkavej.
-3A3C8E8D	Co to dělám?
-3A80E022	Jo, e, ale, e... víš, oni pořád
-3AD5A5FF	Ty malej zmrde...
-3AD7C447	~sl:0:2.32~Hele, poslouchej, nesmíš to vzdát, jo?~sl:0.17:3.83~Dělej, co musíš: kousej, křič, breč, zabíjej,~sl:0.25:1.93~ale jedno udělat nesmíš, a to je vzdát se.
-3B4E8DB9	Asi je to docela hezkej výhled.
-3B626341	Není to divný. Já už vím, že je to slepice. Divný je tam jít a stát a zírat na ni.
-3B6BBEC3	Ony nelítají?
-3BC1F84C	Du du du!
-3BEC6AA9	Co to, kurva?
-3CE3661F	Jo, no, měli jsme nehodu.
-3D69D889	~sl:0:2.72~To teda ne. Teda pokud nemyslíš to, jak se serou~sl:0:1.95~do zdraví a blahobytu celýho národa~sl:0.07:3.29~tím, že otravujou jídlo, v tom případě...~sl:0.31:1.3~to dělají hodně.
-3E4B5CD4	Ty teda spěcháš.
-3F11AB3E	Jo, já vím. Seženu ti pomoc, jo?
-3F1E43C4	Jo, už to máš v malíku.
-3FCC2300	Du du du du du!
-400441CD	Byl to bojovník...
-40CE52F3	~sl:0:1.72~Ze vší tý šťávy jsem dostal kopřivku.~sl:0:4.49~A o včelách ani nemluvím. Úplně jsem se...
-413D15BE	Du!
-4186C9D9	Chceš říct, co se tam nahoře právě stalo, Jay?
-418A1463	To je v pohodě. To je asi ten nejpohodovější druh teroristy.
-43287E9B	Jako fakt slavnej. Ale ať ti to nestoupne do hlavy.
-45C32962	Kurva! Pták!
-45EC3B8C	~sl:0:2.92~Jestli myslíš na galon lidskejch výkalů, tak jo!~sl:0.14:3.03~Tenhle drobeček jezdí výhradně na výživnej odpad~sl:0.02~z mý stoprocentně veganský stravy.
-466DE58B	Ten pták je úplně zmrvenej! Je to urážka přírody!
-4705D9BA	Du du...
-474A0654	Ten dodo patří Mutandis!
-477DA18B	Neupozorňuj na mě. Čekám na šanci připlížit se a udělat si selfie.
-48762B00	Du du...
-48D52C92	Kámo, myslím, že s tím tvým ovocem něco není v pořádku.
-490660A4	Jo, jsi tvrdej ptáček. Až tohle překonáš, nic tě nezastaví.
-499A64B3	Pojď, ehm... pojď... pojď dovnitř.
-4A1F6CBA	Du du du.
-4AACC274	Du... du du...
-4B11C7A6	To byl tvůj zasranej Baby Blast?
-4C0AA8A0	Vypadáš jako ideální zákazník Sprunku. Moc toho v tý hlavě neprobíhá.
-4C22A2B4	Aha, takže se tu nikdo nerad kouká, jak se něco líhne?
-4CEB4B80	Vypadáš jako velkej fanoušek Sprunku. Teda soudě podle toho, jak, kurva, smrdíš.
-4D299B1B	Do prdele, myslím, že mě ta věc chce zabít!
-4D764664	Chceš objetí?
-4EB4E555	Leť na svobodu!
-4F486B94	~sl:0:4.89~Jo, bolí jak svině, ale časem se z toho dostanu.~sl:0.39:3.14~Mohlo to bejt horší, mohly by patřit mrtvýmu.~sl:0.46:2.94~Díky za záchranu. Jsi z nás ze všech nejlepší.
-4FF09291	Jo!
-4FFA5B52	Fuj! Du du.
-508C8156	Aha, takže se tu nikdo nerad kouká, jak se něco líhne?
-50A4B298	Ty jo. Jestli jsou oni největší naděje, co planeta má, tak jsme všichni v prdeli.
-510B6B55	To se budeš dívat jen odsud? Divná volba.
-5115B7A2	Je to tu uzavřený. Ven se nic nedostane. Ani já, a to bych teď fakt chtěl ven.
-519400D9	Zasraný Mutandis? Ti se s ničím neserou.
-524D7A6C	No tak, Jeffe, je to pták. Uklidni se. Vrať se k tomu svýmu zenu.
-52BA813D	Au! Přestaň mě kousat, ty malá příšero!
-534C6D64	Spíš ne.
-55325A30	Ššš! Ticho!
-5582933E	Ne, já toho moc nenamluvím.
-558FA2DF	Víš, kdo je to?
-56C544A6	Jo, já to vidím stejně.
-570C7F6F	~sl:0:1.83~Á, a teď to najednou chceš vědět, co?~sl:0.29:2.75~Asi ti ten malej incident s melounem unikl?
-57750064	Přímo tady.~n~~m~~tone~ [směje se] ~tone~Výborně!
-58181F66	Hej, Steve.
-582C600C	To je hnus, brácho.
-5895DC99	Vždycky takhle vyvádí. Klidně by mě hodil pod autobus, aby se dostal na značkovou akci.
-595D4695	Ty, Dodo Lucio, jsi zázrak.
-59A09C29	Hodnej dodo.
-5A856225	Není to moc dobrý, že?
-5AA223BE	Asi dává smysl, že chceš Sprunk...
-5B0D11B9	Tady uvnitř.
-5B30D80A	Jo, pokud nechceš tohle řešit celej zbytek cesty.
-5B585D39	Už to nebudu opakovat! Opusťte ochrannou zónu vejce!
-5B5C5B88	Bojím se víc než kdy dřív.
-5C91857F	~sl:0:2.72~Mutandis! Ten velkej agrochemickej konglomerát...~sl:0.03:3.6~vyrábí polovinu toho, co jíš, a všechno je to jed vypěstovanej v laborce.~sl:0.03~Vyhledej si je!
-5D901FAC	Nejsem odsud.
-5DEA8B9F	Už to tam máš? Protože maličkej tu umírá hlady.
-5F6BCF62	Jo, jediný, čeho v životě dosáhnem, je kupování věcí. Ale doufám, že seženu tričko.
-5FDE8CEE	Chodit na akce Sprunku je docela trapný.
-6039A393	Stojí docela za hovno.
-604C8F30	Du du...
-605888A0	Co jsem ti říkala o výzkumu?
-60C5A52C	Možná později...
-623FFFDD	Koukej! Je hezkej...
-624FA0A4	Kolik to vejce asi tak stojí, co myslíš?
-62D1ADF0	Hej, klid, jo? Stále se zotavuju.
-63688716	Du... Du... du...
-646B28A3	Vy jste si fakt zabili den, abyste se koukali na vejce? To je šílený.
-649FE05B	Du du.
-65A82121	Všechny ty přípravy, všechen ten výzkum...
-65E2BAFB	Dodo Jasone! To je radost tě vidět! Podívej, jak krásně tam ta země vypadá. I to, co zbylo z vrtu, je nádherný.
-6616DD7C	~sl:0:2.79~Určitě by můj táta řekl, že Dodos mají srdce na správným místě,~sl:0:2.04~ale hlavu ve vlastní prdeli.~sl:0.45~Ale svůj díl práce jsi udělal.
-6647BF3F	Ten dodo patří Mutandis!
-66FBFDC3	Uf! Přestaň!
-671B5FF9	~sl:0:3.4~To je fuk. Já mám víc hustejch selfíček, než ty kdy budeš mít.~sl:0.41:1.81~Mám selfie z havárie letadla.~sl:0.36~Byl jsem jeden z deseti přeživších a jedinej, kdo měl selfie.
-67352CC6	Poslouchej... jsi slavnej.
-674B3322	Ty odsud teda pěkně pádíš.
 67BD37B3	Nezůstaneš se podívat, co se stane?
-689C3B62	Hej. Můžu se podívat na jeho nohy?
-68F98C96	Dobře.
-69521D56	Ehm, jo, jo, v Capri je veterinář, co naší organizaci pořád posílá obrovský dary.
-6AC6DD6A	Du du du!
-6ADF642A	Ty jo, ty prášky na bolest jsou docela silný...
-6AFF4FF1	Du.
-6AFFE4F9	v inkubační nádrži na druhým konci parku.
-6B1F6A19	Yvonne?
-6B48B0D7	Je to víc než jen vejce! Je to značková vaječná akce a za chvíli se vylíhne!
-6BA6D368	Ani jsem nevěděl, že se to koná. Nejsem trapnej, kreténe.
-6C725DD2	Koukej, ať je ten pták v pohodě, hajzle!
-6DE4C2BF	Jo, myslím, že máš pravdu.
-6DF77D97	Kousek po cestě by měl bejt stánek s ovocem. Stoprocentně místní a ultra bio.
-6DFF94D4	Vy jste si fakt zabili den, abyste viděli vejce?
-6E6A8C88	~sl:0.37:4.03~Cože? Ne! Kadím venku do kýble, ty divnej.~sl:0.13:3.05~Pak přidám trochu speciálně upravenýho bacillus subtilis,~sl:0~a bum: biopalivo. Hnědá je nová zelená, příteli!
-6E95C751	~sl:0:2.24~Jako holub, ale ten zobák!~sl:0.45~Musím říct, že mě mate. Skoro jako...
-6EAC2BEF	Du du du...
-702CB023	Super, jsi zpátky. Prosím, nenechávej mě s ním moc dlouho samotnýho. Má v očích tolik vzteku.
-7052F3E9	Co takhle pomeranč?
-70932A64	Není to divný. Já už vím, že je to slepice. Divný je tam jít a stát a zírat na ni.
-711FDA72	Jo, mám tě. Budeš v pořádku.
-714ED810	Prosím, přestaň! Proč to děláš? Prostě běž pryč!
-71A3238B	Du... du du...
-7245CC0E	Ten nejdražší, ať je jakejkoliv.
-72652CB5	Vzlétni!
-72A14250	Proč takhle mluvím?
-72C24549	~sl:0:2.58~Jo. A ani nás k němu nepustěj blíž.~sl:0:1.79~Jako, táhnul jsem se sem takovou dálku,~sl:0.02~měl bych si ho aspoň moct trochu líznout.
-73BB5FAC	Zbytek zvládnu, Jay! Běž to předat Dodos, ať je to, co je to!
-762B800F	Ať ty korporace plánujou cokoliv, chci to vidět, ale taky mít možnost zdrhnout.
-774FE77B	Dobrou, mrcho.
-779D2FA8	Kolik ti platěj za hlídání vejce?
-77A1360D	A teď mi přines ptáka, co umí lítat!
-77C489B8	Jo, zatím jsi to teda neměl lehký, co?
-7825E5BE	Přestaň, Dodo! Tolik jsme toho spolu prožili! Běž pryč!
-786CBB8B	Je to takovej neoficiální Dodo, ale pomůže. Řeknu mu, že už jedeš.
-786F15A9	můj nejdražší Dodo,
-7897EB22	Chceš to?
-78B1793B	Možná jo!
-7A25A5F4	~sl:0:2.36~No, já vlastně nefandím žádný korporaci,~sl:0:2.14~co se mi pokouší změnit geny, ale,~sl:0:3.63~víš, s jinejma genama bys možná nebyla taková kráva?~sl:0~Já nevím, jen... jen říkám.
-7B6A60FA	~sl:0:2.69~Hej! Máš tam hustýho ptáka.~sl:0.2~Hmm... vysoký čelo, holá kůže kolem očí...
-7BCB61C0	Promiň. Je stydlivej. Musím jít.
-7C010D9C	Je mi líto toho ptáka, Jay. Nemáme si pořídit papouška nebo tak něco?
-7CFE60F2	Du du.
-7DDC191E	Hej. Můžu se podívat na jeho nohy?
-7DE577E5	Chodit na akce Sprunku je docela trapný.
-7E2A0B4D	Objekt?
-7EEAE95A	Dobře, počkej. Najdeme ti něco jinýho.
-80B5D2E9	Máš, ehm... to vejce?
-80DE674A	Ztráta času. Je to slepice. Slepici už jsem viděla.
-80F0158D	Hej. Ty jsi ten chlápek?
-815B7984	~sl:0:1.34~Věř mi, rád bych!~sl:0.03:1.68~Ale ten podstavec reaguje na tlak.~sl:0~Když na něm není vejce, alarm nepřestane... a dveře zůstanou zamčený.
-81BC5FB4	Ty jsi do fotky s vejcem nějak moc nedočkavej.
-824A07AF	Du!
-82761A5E	O čem to mluvíš?
-837862B8	Du du! Du du du du!
-83984A7B	Zatím je to dobrý, Lu. Běž nahoru, než pošlou další.
-83FE2562	Kra kra!
-8422C8B3	Dost na to, abych ti nakopal prdel. Couvni.
-84A18442	Dobře, nakrmíme maličkýho, ať přestane bejt tak... aby jeho energie mohla bejt pozitivnější.
-8583A536	Du du...
-85CFD651	Ne, nejsem v pohodě! Moje energie je úplně rozhozená a mám alergii na meloun. Za chvíli mě bude všechno strašně svědit.
-860C3367	Jasně, že jo. Kde se sejdeme?
-8634B134	ty mi dáváš naději.
-867D3A20	Ó! Jak se máš, ptáčku?
-86DABE08	Všechny ty přípravy, všechen ten výzkum...
-8708BF97	Všichni jsou, kurva, blbí jak hovno.
-871B1EDA	Běž nahoru, Lu. Budu hlídat, jestli nejdou další. Pozdravuj ode mě Dodos.
-8796A2E5	To jdeš takovou dálku a pak se díváš přes vodu?
-87A02316	A ty taky...
-87FEF780	Hej, jaký ovoce by chutnalo vyhynulýmu ptákovi?
-8835A1B1	~sl:0:1.73~Myslím, že únos reklamní kampaně Sprunku~sl:0~bude na nějakou dobu to nejlepší, co vymyslí.
-88AD9CFC	Kámo, myslím, že s tím tvým ovocem něco není v pořádku.
-89C37CC2	Du!
-89EF41CA	Páni... Kurva, co to bylo v tý stříkačce?
-8A7B9EC9	Fuj, to je, kurva, nechutný.
-8A840CEE	Ten objekt patří oddělení výzkumu a vývoje Mutandis! Vydejte ho!
-8B0D3C05	Můj nejkrásnější tvore.
-8B2E8C4F	Ne. Přesně to po nás chtěj. Ale jestli chceš, běž bejt hodná malá konzumentka.
-8BAAE023	Čisto, Jay! Běž nahoru, než se jich objeví víc!
-8BF9AC1A	Vypněte tu sračku! Hned teď!
-8E631DEF	Sakra, snad ho to nezabilo...
-8EA96FE0	Jo, jediný, čeho v životě dosáhnem, je kupování věcí. Ale doufám, že seženu tričko.
-8FAAAE4E	Vezmi objekt z nádrže a pak ho dovez
-9054A3C4	Chutnají ti papriky?
-9098CD60	Ne, vrať se, kvalitnější ovoce nikde nenajdeme.
-90DC0A9F	No vidíš. Dobře.
-91789A22	Vypněte tu sračku!
-9252DC9B	Drž hubu, ty malej kreténe!
-9282F07E	No jo. Nevím, co ty korporace chystají. Držím si odstup.
-932570FC	Dobře, no, ten pták ošklivě spadl, možná má něco zlomenýho, neznáte nějakýho veterináře, ke kterýmu ho můžu vzít?
+5582933E	Ne, já toho moc nenamluvím.
+B7573207	Ty odsud teda pěkně pádíš.
 933DE9D5	Nejsem odsud.
-93790CF8	Ehm, jo, jo, v Capri je veterinář, co naší organizaci pořád posílá obrovský dary.
-94564A5C	A co teď?
-949CE3DC	Možná později.
-95953EE3	Stůj! Dej nám toho ptáka!
-9595818D	Fuj! Du du.
-95AC3891	Vypadáš jako velkej fanoušek Sprunku. Teda soudě podle toho, jak smrdíš.
-95E9BC77	Já to tu dole zvládnu, kdyby se ukázali další. Běž předat Dodos toho jejich ptáka.
-96EF455D	Kéž bys tohle viděl, Tylere. Vím, že bys řekl něco divnýho a depresivního.
-97369BDD	Jé... To je, ehm... To je konstrukční vada...
-9796399E	Ty teda spěcháš.
-97D1D6F2	Hej. Nemám moc čas to vysvětlovat, ale, ehm, Dodos mě dostali do průseru. Hodila by se mi posila.
-9815C91D	Papriky jsou mňam, že jo?
-98313A34	~sl:0.37:4.03~Cože? Ne! Kadím venku do kýble, ty divnej.~sl:0.13:3.05~Pak přidám trochu speciálně upravenýho bacillus subtilis,~sl:0~a bum: biopalivo. Hnědá je nová zelená, příteli!
-9873D8F6	Vzlétni!
-98918C96	Jo, je tam hezky, bude se ti to líbit.
-98A930C5	Dobře. To by snad mělo stačit...
-98E828B0	Bože, já to nesnáším.
-994FD005	~sl:0:1.1~Mhm.~sl:0:3.84~Na vejšce jsem byl tři roky v juniorským ornitologickým spolku,~sl:0~mám odznak s křídlama a všechno.
-9A35D936	Rozpřáhni křídla!
-9A65C45F	Jo, je až támhle. Měli by nás nechat si na něj sáhnout nebo tak. Trochu si ho pohladit. Aspoň k němu přičichnout.
-9B3621AB	Sakra.
-9E67CE15	Takže... co myslíš, že bude s Dodos dál?
-9F098B65	To by mělo stačit...
-9FBB0B1B	Jo, já se o tebe postarám, takhle tě nenechám.
-A0C9CAB6	~sl:0:4.72~Já jsem si jistej, že teď už si vezme cokoliv. Chudáček umírá hlady!~sl:0.19:5.44~Ale... ale ať je to veganský. Nebo aspoň... vegetariánský.
+674B3322	Ty odsud teda pěkně pádíš.
+5D901FAC	Nejsem odsud.
+3BC1F84C	Du du du!
+4D299B1B	Do prdele, myslím, že mě ta věc chce zabít!
+6AC6DD6A	Du du du!
+B4547084	Do prdele, myslím, že mě ta věc chce zabít!
+837862B8	Du du! Du du du du!
+52BA813D	Au! Přestaň mě kousat, ty malá příšero!
+129BC82C	Du du du! Du!
+23CD6A8F	Co to s ním je?
+F61A8F2A	Má hlad!
+278C070B	Du du! Du du du du du du!
+9252DC9B	Drž hubu, ty malej kreténe!
+8E631DEF	Sakra, snad ho to nezabilo...
+6C725DD2	Koukej, ať je ten pták v pohodě, hajzle!
+45C32962	Kurva! Pták!
+C87DC14D	Líbí se ti na předním sedadle? Je to zábava, co?
+27067E5D	Du du, du?
+3AD5A5FF	Ty malej zmrde...
+C537F0C4	Proč tak rychle roste?
+0010E67D	Moc růstových hormonů během inkubace.
+519400D9	Zasraný Mutandis? Ti se s ničím neserou.
+3D69D889	~sl:0:2.72~To teda ne. Teda pokud nemyslíš to, jak se serou~sl:0:1.95~do zdraví a blahobytu celýho národa~sl:0.07:3.29~tím, že otravujou jídlo, v tom případě...~sl:0.31:1.3~to dělají hodně.
+2ECA4141	Bože, ti se s ničím neserou.
+0E9B76EE	Kolik lidí toho ptáka podle tebe hledá?
+FC25D203	Takže Sprunk, všichni, koho najmou na ochranku, Mutandis...
+0DA274F8	A pak s tím Baby Blastem asi každej v Leonidě, kdo se za posledních pár minut podíval na telefon.
+02F05F94	To znamená hodně.
+F207BDC3	No, ano, ale s tímhle úžasným tvorem jsme si vytvořili pouto, Dodo.
+DFDD196E	Když budeme to pouto živit a vlijeme do něj svou lásku, staneme se fyzicky a duchovně neoddělitelnými.
+3427C202	Ukousl ti prst, brácho.
+2A01ADB6	Dobře, jo, fajn, možná si pouto nevytvořil se mnou. Ale s tebou jo. Mám z tebe takovou radost.
 A183F2BA	Dominator, jo? To musí žrát, kolik, takovejch třicet čtyři litrů na sto?
-A23775F4	Do prdele!
-A24AA008	Du du...
-A2FC600B	Je to... víš... Je to tu těžký. Ale jsi tvrdší, než si myslíš, jasný?
-A380D7A5	Tady je to dobrý, Lu. Běž ho předat Dodos.
-A42A5F73	Půjdete na akci?
-A5C190FD	Až uslyšíš výstřely, skrč se, ptáčku.
-A6B662E1	Objekt je uvnitř areálu akce,
-A708EFC1	Má hlad... Samozřejmě.
-A77832C3	Kurva...
-A77F2560	Á, sakra!
-A7EBDB61	Fajn! Tak vás vyvedu násilím!
-A8B7C41E	Ale ten límec by měl pár dní nosit.~n~~m~Díky.
-A9239A35	Neříkal jsi, že lítaj?
+45EC3B8C	~sl:0:2.92~Jestli myslíš na galon lidskejch výkalů, tak jo!~sl:0.14:3.03~Tenhle drobeček jezdí výhradně na výživnej odpad~sl:0.02~z mý stoprocentně veganský stravy.
+37BE9F31	Počkej, takže ty vybíráš svoje hovna ze záchodu a dáváš si je do nádrže?
+6E6A8C88	~sl:0.37:4.03~Cože? Ne! Kadím venku do kýble, ty divnej.~sl:0.13:3.05~Pak přidám trochu speciálně upravenýho bacillus subtilis,~sl:0~a bum: biopalivo. Hnědá je nová zelená, příteli!
+582C600C	To je hnus, brácho.
+33E6F1A1	Jé, Dominator, jo? To musí žrát, kolik, takovejch třicet čtyři litrů na sto?
+26EBD7AB	~sl:0:2.92~Jestli myslíš na galon lidskejch výkalů, tak jo!~sl:0.14:3.03~Tenhle drobeček jezdí výhradně na výživnej odpad~sl:0.02~z mý stoprocentně veganský stravy.
+1835BA3F	Takže ty vybíráš svoje hovna ze záchodu a dáváš si je do nádrže.
+98313A34	~sl:0.37:4.03~Cože? Ne! Kadím venku do kýble, ty divnej.~sl:0.13:3.05~Pak přidám trochu speciálně upravenýho bacillus subtilis,~sl:0~a bum: biopalivo. Hnědá je nová zelená, příteli!
+8A7B9EC9	Fuj, to je, kurva, nechutný.
+CEF0023B	Jo, byl to jen blbej pták...
+E45F2D19	Chceš objetí?
+FA8E2091	Ten blbej ptáček neměl vůbec šanci...
+4D764664	Chceš objetí?
+949CE3DC	Možná později.
+68F98C96	Dobře.
+60C5A52C	Možná později...
+2E83C0A9	Dobře.
+31C9A558	Je mi líto, že to nepřežil. Vypadal jako milej... Co to vlastně bylo?
+400441CD	Byl to bojovník...
+7C010D9C	Je mi líto toho ptáka, Jay. Nemáme si pořídit papouška nebo tak něco?
 A960E85B	Nebylo by to stejný. Ale díky...
-AB84F840	Hej, hej! Co se děje, chceš pustit nějakou hudbu?
+9E67CE15	Takže... co myslíš, že bude s Dodos dál?
+8835A1B1	~sl:0:1.73~Myslím, že únos reklamní kampaně Sprunku~sl:0~bude na nějakou dobu to nejlepší, co vymyslí.
+50A4B298	Ty jo. Jestli jsou oni největší naděje, co planeta má, tak jsme všichni v prdeli.
+6616DD7C	~sl:0:2.79~Určitě by můj táta řekl, že Dodos mají srdce na správným místě,~sl:0:2.04~ale hlavu ve vlastní prdeli.~sl:0.45~Ale svůj díl práce jsi udělal.
+1C20C991	~sl:0:0.75~Jo...~sl:0.22:2.89~Vyhodil jsem do vzduchu frakovací vrt a postřílel hromadu chlapů z Mutandis.~sl:0.65~Jsem si celkem jistej, že jsem teď ekoterorista.
+418A1463	To je v pohodě. To je asi ten nejpohodovější druh teroristy.
+5B585D39	Už to nebudu opakovat! Opusťte ochrannou zónu vejce!
+A7EBDB61	Fajn! Tak vás vyvedu násilím!
+E83EF760	Vraťte vejce na podstavec! Opatrně! A vyjděte ven s rukama nahoře!
+F4025E97	Policie je na cestě! Nepoškozujte majetek společnosti Sprunk!
+779D2FA8	Kolik ti platěj za hlídání vejce?
+8422C8B3	Dost na to, abych ti nakopal prdel. Couvni.
+624FA0A4	Kolik to vejce asi tak stojí, co myslíš?
+1CC995CD	O tom nežertujte. Tohle je seriózní operace. Musíte ustoupit.
+F5E812CA	Ježiš! Kurva! Neoprávněná osoba v ochranné zóně vejce!
+C26AFC14	Těšíte se na tu akci?
+E175BA65	Nemáš někdy pocit, že jediným smyslem tvýho života je kupovat věci? No, každopádně jo, těším se. Doufám, že seženu tričko.
+1C8135DE	Těšíte se na tu akci?
+D943AF64	Nemáš někdy pocit, že jediným smyslem tvýho života je kupovat věci? No, každopádně jo, těším se. Doufám, že seženu tričko.
+39520534	Tak co si myslíte o tý věci s vejcem?
+477DA18B	Neupozorňuj na mě. Čekám na šanci připlížit se a udělat si selfie.
+084D54B9	Co si myslíte o tý věci s vejcem?
+1A1A7853	Neupozorňuj na mě. Čekám na šanci připlížit se a udělat si selfie.
+F256F440	Už jste viděli to vejce?
+9A65C45F	Jo, je až támhle. Měli by nás nechat si na něj sáhnout nebo tak. Trochu si ho pohladit. Aspoň k němu přičichnout.
+35452CD2	Už jste viděli to vejce?
+FB5838E9	Jo, je až támhle. Měli by nás nechat si na něj sáhnout nebo tak. Trochu si ho pohladit. Aspoň k němu přičichnout.
+9796399E	Ty teda spěcháš.
+4C22A2B4	Aha, takže se tu nikdo nerad kouká, jak se něco líhne?
+3E4B5CD4	Ty teda spěcháš.
+508C8156	Aha, takže se tu nikdo nerad kouká, jak se něco líhne?
+08B48759	Půjdete se podívat na tu věc od Sprunku?
+8B2E8C4F	Ne. Přesně to po nás chtěj. Ale jestli chceš, běž bejt hodná malá konzumentka.
 ABAD331D	Půjdete se podívat na tu věc od Sprunku?
-ABEFF20E	Du...
-AC1AF86C	Neměl bys v sobě dusit přirozené vzrušení svého těla, Dodo Jasone.
-AC3F8A04	Lu?
+E0B21D26	Ne. Přesně to po nás chtěj. Ale jestli chceš, běž bejt hodnej malej konzument.
+1E3887EB	Takže tobě to stačí odsud, jo?
+9282F07E	No jo. Nevím, co ty korporace chystají. Držím si odstup.
+2D1BCAF3	Takže tobě to stačí odsud, jo?
+13529761	No jo. Nevím, co ty korporace chystají. Držím si odstup.
+303E4627	Půjdeš se tam podívat?
+80DE674A	Ztráta času. Je to slepice. Slepici už jsem viděla.
+CB2E99A0	Půjdeš se tam podívat?
+DE453FCD	Ztráta času. Je to slepice. Slepici už jsem viděla.
+1E7E9369	Ten nezpomalí.
+2FC535F6	Vždycky takhle vyvádí. Klidně by mě hodil pod autobus, aby se dostal na značkovou akci.
+06BCB8DC	Ten nezpomalí.
+5895DC99	Vždycky takhle vyvádí. Klidně by mě hodil pod autobus, aby se dostal na značkovou akci.
+BF029C4D	Půjdete na akci?
 AD33F8A8	Ve skutečnosti je to inkubátor na virus, co mění geny, takže ne, asi se na to koukat nepůjdu.
-AD6CC3C0	Víš, e...
-AE61D2D9	~sl:0:2.89~Nepropásněte vylíhnutí tajemství! Utíkejte k vejci!~sl:0.03:1.96~Vstupem na akci zbavujete Sprunk~sl:0:3.22~veškeré odpovědnosti za fyzickou i psychickou újmu!
+A42A5F73	Půjdete na akci?
+B250FBC0	Ve skutečnosti je to inkubátor na virus, co mění geny, takže ne, asi se na to koukat nepůjdu.
+2A11A6A6	Vypadáš jako ideální zákazník Sprunku. Moc toho v tý hlavě neprobíhá.
+8EA96FE0	Jo, jediný, čeho v životě dosáhnem, je kupování věcí. Ale doufám, že seženu tričko.
+4C0AA8A0	Vypadáš jako ideální zákazník Sprunku. Moc toho v tý hlavě neprobíhá.
+5F6BCF62	Jo, jediný, čeho v životě dosáhnem, je kupování věcí. Ale doufám, že seženu tričko.
+81BC5FB4	Ty jsi do fotky s vejcem nějak moc nedočkavej.
 AF733B21	~sl:0:3.4~To je fuk. Já mám víc hustejch selfíček, než ty kdy budeš mít.~sl:0.41:1.81~Mám selfie z havárie letadla.~sl:0.36~Byl jsem jeden z deseti přeživších a jedinej, kdo měl selfie.
+39630489	Vypadáš, že jsi do fotky s vejcem dost nedočkavej.
+671B5FF9	~sl:0:3.4~To je fuk. Já mám víc hustejch selfíček, než ty kdy budeš mít.~sl:0.41:1.81~Mám selfie z havárie letadla.~sl:0.36~Byl jsem jeden z deseti přeživších a jedinej, kdo měl selfie.
+6DFF94D4	Vy jste si fakt zabili den, abyste viděli vejce?
+DFAF7832	~sl:0:2.58~Jo. A ani nás k němu nepustěj blíž.~sl:0:1.79~Jako, táhnul jsem se sem takovou dálku,~sl:0.02~měl bych si ho aspoň moct trochu líznout.
+646B28A3	Vy jste si fakt zabili den, abyste se koukali na vejce? To je šílený.
+72C24549	~sl:0:2.58~Jo. A ani nás k němu nepustěj blíž.~sl:0:1.79~Jako, táhnul jsem se sem takovou dálku,~sl:0.02~měl bych si ho aspoň moct trochu líznout.
+ECA6E6FC	Klid, kámo, tohle je jen vejce.
+D5EFB98E	Je to víc než jen vejce! Je to značková vaječná akce a za chvíli se vylíhne!
+BA344EC1	Klid, kámo, tohle je jen vejce.
+6B48B0D7	Je to víc než jen vejce! Je to značková vaječná akce a za chvíli se vylíhne!
+5FDE8CEE	Chodit na akce Sprunku je docela trapný.
+B73DBBAF	Ani jsem nevěděl, že se to koná. Nejsem trapnej, kreténe.
+7DE577E5	Chodit na akce Sprunku je docela trapný.
+6BA6D368	Ani jsem nevěděl, že se to koná. Nejsem trapnej, kreténe.
+F87A3509	To jdeš takovou dálku a pak se díváš přes vodu?
+2D899F27	Ať ty korporace plánujou cokoliv, chci to vidět, ale taky mít možnost zdrhnout.
+8796A2E5	To jdeš takovou dálku a pak se díváš přes vodu?
+762B800F	Ať ty korporace plánujou cokoliv, chci to vidět, ale taky mít možnost zdrhnout.
+510B6B55	To se budeš dívat jen odsud? Divná volba.
+70932A64	Není to divný. Já už vím, že je to slepice. Divný je tam jít a stát a zírat na ni.
+0A438104	To se budeš dívat jen odsud? Divná volba.
+3B626341	Není to divný. Já už vím, že je to slepice. Divný je tam jít a stát a zírat na ni.
+22917368	Stojí docela za hovno.
+D9EC6253	Hele, takhle vyvádí jen na značkových akcích, takže skoro každej den...
+6039A393	Stojí docela za hovno.
+185093BE	Hele, takhle vyvádí jen na značkových akcích, takže skoro každej den...
+95AC3891	Vypadáš jako velkej fanoušek Sprunku. Teda soudě podle toho, jak smrdíš.
+D15E2FF8	~sl:0:2.36~No, já vlastně nefandím žádný korporaci,~sl:0:2.14~co se mi pokouší změnit geny, ale,~sl:0:3.63~víš, s jinejma genama bys možná nebyl takovej kretén?~sl:0~Já nevím, jen... jen říkám.
+4CEB4B80	Vypadáš jako velkej fanoušek Sprunku. Teda soudě podle toho, jak, kurva, smrdíš.
+7A25A5F4	~sl:0:2.36~No, já vlastně nefandím žádný korporaci,~sl:0:2.14~co se mi pokouší změnit geny, ale,~sl:0:3.63~víš, s jinejma genama bys možná nebyla taková kráva?~sl:0~Já nevím, jen... jen říkám.
+25884736	Sprunk dokázal nemožné! Nemyslíte, že máte povinnost vychutnat si jeho osvěžující nápoje?
+AE61D2D9	~sl:0:2.89~Nepropásněte vylíhnutí tajemství! Utíkejte k vejci!~sl:0.03:1.96~Vstupem na akci zbavujete Sprunk~sl:0:3.22~veškeré odpovědnosti za fyzickou i psychickou újmu!
+EA99D837	Fakt musíš přestat.
+18137EBB	Du du du du du...
+3AD7C447	~sl:0:2.32~Hele, poslouchej, nesmíš to vzdát, jo?~sl:0.17:3.83~Dělej, co musíš: kousej, křič, breč, zabíjej,~sl:0.25:1.93~ale jedno udělat nesmíš, a to je vzdát se.
+0416653C	Du du...
+F250C1B1	Neboj, maličkej, nebude to bolet věčně.
+30F33EF5	Du...
+1F349B78	Teď se ti to tak zdá, já vím, ale jsi silnější než ta bolest.
+8583A536	Du du...
+77C489B8	Jo, zatím jsi to teda neměl lehký, co?
+ABEFF20E	Du...
+A2FC600B	Je to... víš... Je to tu těžký. Ale jsi tvrdší, než si myslíš, jasný?
+31D9AF62	Du du du du du...
+1B3C8228	Drž se, malý. Najdu někoho, kdo tě dá dohromady.
+4705D9BA	Du du...
+9FBB0B1B	Jo, já se o tebe postarám, takhle tě nenechám.
+D224EFEE	Du du...
+BAB04105	Žádný problém.
+2B854F3E	Du... Du du...
+198AAB49	Vím, že tě to bolí, maličkej. Neboj, seženu ti pomoc.
+06F88625	Du du...
+711FDA72	Jo, mám tě. Budeš v pořádku.
+4AACC274	Du... du du...
+867D3A20	Ó! Jak se máš, ptáčku?
+2CF9870E	Du du...
+5A856225	Není to moc dobrý, že?
+115ECFD9	Du...
+3F11AB3E	Jo, já vím. Seženu ti pomoc, jo?
+FC952646	Du du...
+EA80821D	Jo, už tě mám. Budeš v pořádku.
+67352CC6	Poslouchej... jsi slavnej.
+58181F66	Hej, Steve.
+65E2BAFB	Dodo Jasone! To je radost tě vidět! Podívej, jak krásně tam ta země vypadá. I to, co zbylo z vrtu, je nádherný.
+2B1A456F	Jo, asi jo. Jsi na prášcích proti bolesti, nebo co?
+394BE1D2	No jo. Ale to nemění nic na tom, že jsme to fakt dokázali.
+C9290122	Něco jsme... udělali.
+EA54A1AA	Budou ty tvoje nohy v pohodě?
+4F486B94	~sl:0:4.89~Jo, bolí jak svině, ale časem se z toho dostanu.~sl:0.39:3.14~Mohlo to bejt horší, mohly by patřit mrtvýmu.~sl:0.46:2.94~Díky za záchranu. Jsi z nás ze všech nejlepší.
+96EF455D	Kéž bys tohle viděl, Tylere. Vím, že bys řekl něco divnýho a depresivního.
+6ADF642A	Ty jo, ty prášky na bolest jsou docela silný...
+0E890409	Není špatný výhled.
+7CFE60F2	Du du.
+6DE4C2BF	Jo, myslím, že máš pravdu.
+3B4E8DB9	Asi je to docela hezkej výhled.
+649FE05B	Du du.
+56C544A6	Jo, já to vidím stejně.
+C3F2F987	Až uslyšíš výstřely, drž hlavu dole, maličkej.
+D04A1235	Du.
+DF63B068	Jo, už víš, jak to chodí.
+A5C190FD	Až uslyšíš výstřely, skrč se, ptáčku.
+D77F7478	Du.
+3F1E43C4	Jo, už to máš v malíku.
+D7A507CF	Ty jo, ty už jsi teda velkej, co?
+4A1F6CBA	Du du du.
+FC2950D7	Zařídíme, aby ses dožil stáří.
+16BA7785	Ty jo, ty už jsi jako úplně dospělej.
+E4889322	Du du du.
+F165ACDC	Já se postarám, aby ses dožil stáří, maličkej.
+C50DD84B	Hej, jaký ovoce by chutnalo vyhynulýmu ptákovi?
+D362F4F5	Ten nejdražší, ať je jakejkoliv.
+87FEF780	Hej, jaký ovoce by chutnalo vyhynulýmu ptákovi?
+7245CC0E	Ten nejdražší, ať je jakejkoliv.
+48D52C92	Kámo, myslím, že s tím tvým ovocem něco není v pořádku.
+3693880F	Přijde mi, že s tvým ptákem není něco v pořádku, kámo.
+88AD9CFC	Kámo, myslím, že s tím tvým ovocem něco není v pořádku.
+24B3D50E	Přijde mi, že s tvým ptákem není něco v pořádku, kámo.
+97D1D6F2	Hej. Nemám moc čas to vysvětlovat, ale, ehm, Dodos mě dostali do průseru. Hodila by se mi posila.
+860C3367	Jasně, že jo. Kde se sejdeme?
+0C223F8D	Ta velká vyhlídková věž v Grassrivers... nemůžeš ji minout.
+B3CDFD0D	~sl:0:1.16~Hej, hej! Opatrně...~sl:0.06:2.14~To vejce má cenu, jakou si ani nedokážeš představit.~sl:0.04~Bezpečnostní systém tě s ním odsud nepustí.
+82761A5E	O čem to mluvíš?
+5115B7A2	Je to tu uzavřený. Ven se nic nedostane. Ani já, a to bych teď fakt chtěl ven.
+91789A22	Vypněte tu sračku!
+815B7984	~sl:0:1.34~Věř mi, rád bych!~sl:0.03:1.68~Ale ten podstavec reaguje na tlak.~sl:0~Když na něm není vejce, alarm nepřestane... a dveře zůstanou zamčený.
+8BF9AC1A	Vypněte tu sračku! Hned teď!
+0D4E2EBD	~sl:0:1.34~Věř mi, rád bych!~sl:0.03:1.68~Ale ten podstavec reaguje na tlak.~sl:0~Když na něm není vejce, alarm nepřestane... a dveře zůstanou zamčený.
+97369BDD	Jé... To je, ehm... To je konstrukční vada...
+02CC566F	Vsadím se, že je v tom jen slepice. Asi ji jen nastříkali na sprunkově zeleno nebo tak něco.
+F5923BFB	~sl:0:2.01~Jo, jen korporátní kecy.~sl:0.41~Slepici může nastříkat každej, já to dělám pořád.
+8A840CEE	Ten objekt patří oddělení výzkumu a vývoje Mutandis! Vydejte ho!
+D4BEA162	Kurva.
+19E3DA98	Do prdele, co bylo v tý zasraný stříkačce?
+89EF41CA	Páni... Kurva, co to bylo v tý stříkačce?
+F67D102F	Do prdele... Jsi v pohodě?
+B2A16E65	Dobře, maličkej... co bys chtěl jíst?
+A0C9CAB6	~sl:0:4.72~Já jsem si jistej, že teď už si vezme cokoliv. Chudáček umírá hlady!~sl:0.19:5.44~Ale... ale ať je to veganský. Nebo aspoň... vegetariánský.
+D705FF60	Jeffe. Jsi v pohodě, kámo?
+570C7F6F	~sl:0:1.83~Á, a teď to najednou chceš vědět, co?~sl:0.29:2.75~Asi ti ten malej incident s melounem unikl?
+40CE52F3	~sl:0:1.72~Ze vší tý šťávy jsem dostal kopřivku.~sl:0:4.49~A o včelách ani nemluvím. Úplně jsem se...
+325EB614	Poslouchej, potřebuju pro toho ptáka veterináře. Znáš někoho?
+0E2F6DB6	~sl:0.76:3.38~V Capri je veterinář, co naší organizaci pořád posílá obrovský dary.~sl:0.22:2.38~Je to takovej neoficiální Dodo, ale pomůže.~sl:0.69:1.53~Řeknu mu, že už jedeš.
+111D0846	Dobře. Všechno v pohodě, Jeffe?
+1FE725DA	Ne, nejsem v pohodě! Moje energie je úplně rozhozená a mám alergii na meloun. Za chvíli mě bude všechno strašně svědit.
+05B4F16E	~sl:0:1.95~Jo, to je škoda.~sl:0.52:3.16~Hele, ten pták tvrdě přistál, možná má něco zlomenýho.~sl:0.37~Máte veterináře, ke kterýmu ho můžu vzít?
+93790CF8	Ehm, jo, jo, v Capri je veterinář, co naší organizaci pořád posílá obrovský dary.
+E9383875	Je to takovej neoficiální Dodo, ale pomůže. Řeknu mu, že už jedeš.
+F6F653F1	Potřebuju fyzickou, emocionální a vibrační očistu...
+1F290911	Hej, Jeffe, všechno v pohodě?
+85CFD651	Ne, nejsem v pohodě! Moje energie je úplně rozhozená a mám alergii na meloun. Za chvíli mě bude všechno strašně svědit.
+932570FC	Dobře, no, ten pták ošklivě spadl, možná má něco zlomenýho, neznáte nějakýho veterináře, ke kterýmu ho můžu vzít?
+69521D56	Ehm, jo, jo, v Capri je veterinář, co naší organizaci pořád posílá obrovský dary.
+786CBB8B	Je to takovej neoficiální Dodo, ale pomůže. Řeknu mu, že už jedeš.
+C725D8FC	Potřebuju fyzickou, emocionální a vibrační očistu...
+F625C7BD	Dobře, až tě dají do pořádku, jedeme na vyhlídkovou věž v Grassrivers.
+A24AA008	Du du...
+98918C96	Jo, je tam hezky, bude se ti to líbit.
+3444F703	Do prdele, ti chlapi jsou nasraný, Jay!
+73BB5FAC	Zbytek zvládnu, Jay! Běž to předat Dodos, ať je to, co je to!
+E66FDC46	Okamžitě položte objekt na zem!
+98E828B0	Bože, já to nesnáším.
+5AA223BE	Asi dává smysl, že chceš Sprunk...
+FC40E6FD	Kdybych chtěl jenom Sprunk, tak bych se zabil.
+95953EE3	Stůj! Dej nám toho ptáka!
+8BAAE023	Čisto, Jay! Běž nahoru, než se jich objeví víc!
+83984A7B	Zatím je to dobrý, Lu. Běž nahoru, než pošlou další.
+43287E9B	Jako fakt slavnej. Ale ať ti to nestoupne do hlavy.
+104924A0	Jako fakt slavnej. Ale ať ti to nestoupne do hlavy.
+30C17834	Hmm. Asi bys potřeboval veterináře nebo tak něco...
+CCDA8466	To je jedno. Seru na to.
+F61455BB	Asi tě budu muset vzít k veterináři nebo tak něco...
+0A4F4467	Du du!
+B08D10E4	Hej! Stůj!
+623FFFDD	Koukej! Je hezkej...
+4FFA5B52	Fuj! Du du.
+01821779	Radši zajdi za Yvonne. Nemá ráda čekání.
+2A55691F	Drž se tady, Dodo.
+1CF5CE60	Ty jo, ten pták nevypadá moc dobře. Radši si pospěš.
+ED4EC186	Dobře, tohle jsou pro maličkýho formující okamžiky, musíš u něj zůstat.
+EA9BBC20	~sl:0:3.42~Aha, dobře, já fakt nevěděl, co budu dělat.~sl:0.14~Kdybych se pokusil řídit, maličkej by mi asi sebral další prst.
+D8EB18BF	Dobře, jo, chvilka na sebrání byla, a teď musíme naši energii udržet v pohybu.
+DE5DDA30	Ehm, měli by jíst ovoce.
+C8912E97	~sl:0:2.69~Hej! Máš tam hustýho ptáka.~sl:0.2~Hmm... vysoký čelo, holá kůže kolem očí...
+B1DA0129	~sl:0:2.24~Jako holub, ale ten zobák!~sl:0.45~Musím říct, že mě mate. Skoro jako...
+B11CFF9F	Ty jsi teda fakt na ptáky.
+994FD005	~sl:0:1.1~Mhm.~sl:0:3.84~Na vejšce jsem byl tři roky v juniorským ornitologickým spolku,~sl:0~mám odznak s křídlama a všechno.
+83FE2562	Kra kra!
+7DDC191E	Hej. Můžu se podívat na jeho nohy?
+D283C26C	Ne. Je stydlivej. Musíme jít.
+DA401EAC	Měli by jíst ovoce.
+7B6A60FA	~sl:0:2.69~Hej! Máš tam hustýho ptáka.~sl:0.2~Hmm... vysoký čelo, holá kůže kolem očí...
+6E95C751	~sl:0:2.24~Jako holub, ale ten zobák!~sl:0.45~Musím říct, že mě mate. Skoro jako...
+1FE529F5	Páni, ty máš fakt rád ptáky, co?
+11378C9A	~sl:0:1.1~Mhm.~sl:0:3.84~Na vejšce jsem byl tři roky v juniorským ornitologickým spolku,~sl:0~mám odznak s křídlama a všechno.
+B7D059C9	Kra kra!
+689C3B62	Hej. Můžu se podívat na jeho nohy?
+7BCB61C0	Promiň. Je stydlivej. Musím jít.
+9054A3C4	Chutnají ti papriky?
+824A07AF	Du!
+C35BB2ED	Počkej, kam jdeš? Tady je všechno krásný přírodní jídlo, co by mohl potřebovat.
+B1AD8F91	Ehm, ne, ještě nemůžeme jet, maličkej má pořád hlad. A když má hlad, tak kouše.
+9098CD60	Ne, vrať se, kvalitnější ovoce nikde nenajdeme.
+F137F628	Yvonne?
+F70181BF	Ty, Dodo Jasone, jsi zázrak! A ty taky...
+14C91F06	Á, přestaň! Prosím, prostě běž ode mě pryč!
+7825E5BE	Přestaň, Dodo! Tolik jsme toho spolu prožili! Běž pryč!
+714ED810	Prosím, přestaň! Proč to děláš? Prostě běž pryč!
+D0171FA6	Chutnají ti banány?
+D971325A	Du. Du.
+89C37CC2	Du!
+0A89FE4D	Dej mu víc! Rychle! Rychle!
+F8FB5B30	Kurva.
+9815C91D	Papriky jsou mňam, že jo?
+13E5C0C3	Du!
+F221C147	Du du...
+72A14250	Proč takhle mluvím?
+3858B281	Du du du!
+299F150E	Du du!
+37B3B133	Du du du!
+29BA1540	Du du du! Du!
+1ED3FF74	Du! Du du!
+5B30D80A	Jo, pokud nechceš tohle řešit celej zbytek cesty.
+6DF77D97	Kousek po cestě by měl bejt stánek s ovocem. Stoprocentně místní a ultra bio.
+6EAC2BEF	Du du du...
+B10CB0A3	Co to dělám?
+02EEADB3	Ale ne! Ne, ne, ne! Srazili jsme vzácnýho tvora! Jé, to je pro moji energii strašný! Možná z toho budu mít později průjem.
+1607D3E5	Do prdele! Srazili jsme to nádherný stvoření. Nemáme se vrátit? Umíš první pomoc? Ne... Musíme jet dál.
+273C764E	Á! Prosím, nezabíjej bezbranný tvory! Teď už můžeme jen uctít jeho oběť.
+66FBFDC3	Uf! Přestaň!
+55325A30	Ššš! Ticho!
+FB66A696	No tak! Dělej!
+E9D80379	~sl:2.39~Dodo poznám na první pohled!
+183374F1	Počkám tady dole. Běž vyřídit tu věc s dodem.
+1040E504	Zatím je to dobrý. Běž nahoru, Jay. Pozdravuj ode mě Dodos.
+FE834189	Budu hlídat, jestli nejdou další. Běž nahoru a předej Dodos toho jejich ptáka.
+466DE58B	Ten pták je úplně zmrvenej! Je to urážka přírody!
+33BA4024	Prostě si vem toho zasranýho zmutovanýho ptáka a nech mě bejt!
+28602970	S tou věcí něco není v pořádku! Drž ji ode mě dál!
+C07AD0B6	~sl:0:1.68~Dobře, super, super,~sl:0.15:2.12~můžeme, prosím, maličkýmu sehnat nějaký jídlo?~sl:0.19~Čím má větší hlad, tím víc se bojím o svoje prsty.
+702CB023	Super, jsi zpátky. Prosím, nenechávej mě s ním moc dlouho samotnýho. Má v očích tolik vzteku.
+5DEA8B9F	Už to tam máš? Protože maličkej tu umírá hlady.
+62D1ADF0	Hej, klid, jo? Stále se zotavuju.
+FBD9E002	Můžeš toho nechat? Prosím?
+EE20448F	Necítím se zrovna úžasně, Dodo, přestaň, prosím.
+7897EB22	Chceš to?
+6AFF4FF1	Du.
+84A18442	Dobře, nakrmíme maličkýho, ať přestane bejt tak... aby jeho energie mohla bejt pozitivnější.
+26A7C830	Dobře, tady musí bejt něco, co tenhle malej otravnej... roztomilej úžasnej tvoreček sní.
+D56125A4	Super, tak mu rychle najdeme nějaký jídlo. Fakt se mi nelíbí, jak na mě kouká, když má hlad.
+48762B00	Du du...
+3A3C8E8D	Co to dělám?
+1376C89B	Du! Du!
+94564A5C	A co teď?
+A708EFC1	Má hlad... Samozřejmě.
 AFE40177	Máme zastavit?
+A380D7A5	Tady je to dobrý, Lu. Běž ho předat Dodos.
+95E9BC77	Já to tu dole zvládnu, kdyby se ukázali další. Běž předat Dodos toho jejich ptáka.
+871B1EDA	Běž nahoru, Lu. Budu hlídat, jestli nejdou další. Pozdravuj ode mě Dodos.
+604C8F30	Du du...
+490660A4	Jo, jsi tvrdej ptáček. Až tohle překonáš, nic tě nezastaví.
+0AF56C4B	Mmm... krásně voní, co?
+9595818D	Fuj! Du du.
+A77F2560	A kurva!
+7052F3E9	Co takhle pomeranč?
+413D15BE	Du!
+00DF5D84	Neposlouchej ho, maličkej! Jde ti to skvěle!
+113152B3	Je to pták, Jeffe. Uklidni se. Nemáš bejt náhodou zen?
+1B0413BE	To je fakt...
+2DE65C95	Možná jo!
+39442A7B	Nedovolím mu, aby tě sebral, maličkej!
+524D7A6C	No tak, Jeffe, je to pták. Uklidni se. Vrať se k tomu svýmu zenu.
+5B0D11B9	Tady uvnitř.
+5C91857F	~sl:0:2.72~Mutandis! Ten velkej agrochemickej konglomerát...~sl:0.03:3.6~vyrábí polovinu toho, co jíš, a všechno je to jed vypěstovanej v laborce.~sl:0.03~Vyhledej si je!
+65A82121	Všechny ty přípravy, všechen ten výzkum...
+78B1793B	Možná jo!
+7EEAE95A	Dobře, počkej. Najdeme ti něco jinýho.
+80F0158D	Hej. Ty jsi ten chlápek?
+86DABE08	Všechny ty přípravy, všechen ten výzkum...
+98A930C5	Dobře. To by snad mělo stačit...
+9F098B65	To by mělo stačit...
+A77832C3	Kurva...
+AB84F840	Hej, hej! Co se děje, chceš pustit nějakou hudbu?
 B0759950	Hej, hej! Neubliž si, co je? Chceš pustit hudbu, nebo co?
 B085C049	Hej, hej! Neubliž si, co je? Nelíbí se ti ta hudba?
-B08D10E4	Hej! Stůj!
-B10CB0A3	Co to dělám?
-B11CFF9F	Ty jsi teda fakt na ptáky.
-B1AD8F91	Ehm, ne, ještě nemůžeme jet, maličkej má pořád hlad. A když má hlad, tak kouše.
-B1DA0129	~sl:0:2.24~Jako holub, ale ten zobák!~sl:0.45~Musím říct, že mě mate. Skoro jako...
-B250FBC0	Ve skutečnosti je to inkubátor na virus, co mění geny, takže ne, asi se na to koukat nepůjdu.
-B2A16E65	Dobře, maličkej... co bys chtěl jíst?
-B2A38A11	Ale ty...
-B3CDFD0D	~sl:0:1.16~Hej, hej! Opatrně...~sl:0.06:2.14~To vejce má cenu, jakou si ani nedokážeš představit.~sl:0.04~Bezpečnostní systém tě s ním odsud nepustí.
-B4547084	Do prdele, myslím, že mě ta věc chce zabít!
-B5FF91E9	A ty taky...
-B6B159C1	Chci bejt u akce, víš?
-B6DA138A	~tone~ [s námahou] ~tone~Nic mě nevzruší tak jako koloběh života!~n~~m~Jasně.
-B73DBBAF	Ani jsem nevěděl, že se to koná. Nejsem trapnej, kreténe.
-B7573207	Ty odsud teda pěkně pádíš.
-B7B140DF	Jeffe?
-B7D059C9	Kra kra!
 B821BC9E	Dobře...
-BA344EC1	Klid, kámo, tohle je jen vejce.
-BAB04105	Žádný problém.
-BC6461AF	Moment. Budu potřebovat límec.~n~~m~Jasně.
-BF029C4D	Půjdete na akci?
-C07AD0B6	~sl:0:1.68~Dobře, super, super,~sl:0.15:2.12~můžeme, prosím, maličkýmu sehnat nějaký jídlo?~sl:0.19~Čím má větší hlad, tím víc se bojím o svoje prsty.
-C0A0260A	Mladí jsou moc sobečtí,
-C137916B	Dobře. Kdo je Jeff?
-C26AFC14	Těšíte se na tu akci?
-C2AF1AAB	Do prdele. No tak, kámo!
 C321EA16	~sl:0:2.72~To teda ne. Teda pokud nemyslíš to, jak se serou~sl:0:1.95~do zdraví a blahobytu celýho národa~sl:0.07:3.29~tím, že otravujou jídlo, v tom případě...~sl:0.31:1.3~to dělají hodně.
-C35BB2ED	Počkej, kam jdeš? Tady je všechno krásný přírodní jídlo, co by mohl potřebovat.
-C3B51CE2	Jeffu, tady.
-C3F2F987	Až uslyšíš výstřely, drž hlavu dole, maličkej.
-C440AE6B	Tak pojď, vypadnem odsud.
-C4BEAF53	~tone~ [naštvaně] ~tone~Tebe? On si vybral tebe?
-C50DD84B	Hej, jaký ovoce by chutnalo vyhynulýmu ptákovi?
-C537F0C4	Proč tak rychle roste?
-C725D8FC	Potřebuju fyzickou, emocionální a vibrační očistu...
-C87DC14D	Líbí se ti na předním sedadle? Je to zábava, co?
-C8912E97	~sl:0:2.69~Hej! Máš tam hustýho ptáka.~sl:0.2~Hmm... vysoký čelo, holá kůže kolem očí...
-C9290122	Něco jsme... udělali.
-CB2E99A0	Půjdeš se tam podívat?
-CC251128	Hádej, kdo to je?
-CCDA8466	To je jedno. Seru na to.
-CD3B3023	Tohle je v prdeli.
-CD578399	Takže, em...
-CEF0023B	Jo, byl to jen blbej pták...
 CFA1F373	Hej, hej! Co se děje? Nelíbí se ti tahle písnička?
-D0171FA6	Chutnají ti banány?
-D04A1235	Du.
-D1201512	Jo. J-jo, jo.
-D15E2FF8	~sl:0:2.36~No, já vlastně nefandím žádný korporaci,~sl:0:2.14~co se mi pokouší změnit geny, ale,~sl:0:3.63~víš, s jinejma genama bys možná nebyl takovej kretén?~sl:0~Já nevím, jen... jen říkám.
-D224EFEE	Du du...
-D283C26C	Ne. Je stydlivej. Musíme jít.
-D34D3596	Nevím.
-D362F4F5	Ten nejdražší, ať je jakejkoliv.
-D4BEA162	Sakra.
 D4C892CB	Na, vem si ho.
-D56125A4	Super, tak mu rychle najdeme nějaký jídlo. Fakt se mi nelíbí, jak na mě kouká, když má hlad.
-D588176A	odstrkujou mě od všech zábavnejch věcí.~tone~ [tiše se zasměje] ~tone~
 D58C081C	~sl:0:2.22~Brzo zase budeš dělat všechny svoje oblíbený věci.~sl:0.13~Pít Sprunk a, kurva... asi ukusovat prsty.
-D5EFB98E	Je to víc než jen vejce! Je to značková vaječná akce a za chvíli se vylíhne!
-D6429567	Omlouvám se za to.
-D6E7D141	~tone~ [povzdechne si] ~tone~
-D705FF60	Jeffe. Jsi v pohodě, kámo?
-D77F7478	Du.
-D7A507CF	Ty jo, ty už jsi teda velkej, co?
-D8EB18BF	Dobře, jo, chvilka na sebrání byla, a teď musíme naši energii udržet v pohybu.
-D943AF64	Nemáš někdy pocit, že jediným smyslem tvýho života je kupovat věci? No, každopádně jo, těším se. Doufám, že seženu tričko.
-D9545892	Za tuhle planetu bojuju už od doby, než ses narodil, Dodo Jasone.
-D971325A	Du. Du.
-D9EC6253	Hele, takhle vyvádí jen na značkových akcích, takže skoro každej den...
-DA401EAC	Měli by jíst ovoce.
-DA5DDA91	Ahoj. Už na tebe čekám, maličkej.~n~~m~Jé!
 DD57A10B	Ti divoši ze Sprunku to do toho vejce museli pumpovat nonstop. Nejspíš to dostali od Mutandis...
-DE453FCD	Ztráta času. Je to slepice. Slepici už jsem viděla.
-DE5DDA30	Ehm, měli by jíst ovoce.
-DF63B068	Jo, už víš, jak to chodí.
-DFAF7832	~sl:0:2.58~Jo. A ani nás k němu nepustěj blíž.~sl:0:1.79~Jako, táhnul jsem se sem takovou dálku,~sl:0.02~měl bych si ho aspoň moct trochu líznout.
-DFDD196E	Když budeme to pouto živit a vlijeme do něj svou lásku, staneme se fyzicky a duchovně neoddělitelnými.
-E02B0843	Vzlétni!
-E0B21D26	Ne. Přesně to po nás chtěj. Ale jestli chceš, běž bejt hodnej malej konzument.
-E175BA65	Nemáš někdy pocit, že jediným smyslem tvýho života je kupovat věci? No, každopádně jo, těším se. Doufám, že seženu tričko.
-E2D6387E	Vlastně si myslím, že už máme všechno.
-E45F2D19	Chceš objetí?
-E47C31DA	Podržíte mu, prosím, hlavu?
-E4889322	Du du du.
-E48C5814	Nechápu to.
-E50D6EE4	posedlí uznáním na sociálních sítích.
-E621B77D	Takže jsi z těch novejch Dodos, jo?
-E66FDC46	Okamžitě položte objekt na zem!
-E7D47592	Ty, Dodo Jasone, jsi zázrak!
-E83EF760	Vraťte vejce na podstavec! Opatrně! A vyjděte ven s rukama nahoře!
-E86E3D36	To jako...
-E9383875	Je to takovej neoficiální Dodo, ale pomůže. Řeknu mu, že už jedeš.
-E94575FC	Aha.
-E9D80379	~sl:2.39~Dodo poznám na první pohled!
-EA54A1AA	Budou ty tvoje nohy v pohodě?
-EA80821D	Jo, už tě mám. Budeš v pořádku.
-EA99D837	Fakt musíš přestat.
-EA9BBC20	~sl:0:3.42~Jé, dobře, já fakt nevěděl, co budu dělat.~sl:0.14~Kdybych se pokusil řídit, maličkej by mi asi sebral další prst.
-EAB74E4C	Jdi do hajzlu!
-EB46BF77	kde jsi sebral tohohle maličkýho?
-ECA6E6FC	Klid, kámo, tohle je jen vejce.
-ED4EC186	Dobře, tohle jsou pro maličkýho formující okamžiky, musíš u něj zůstat.
-EDFD7172	Však budeš.
-EE20448F	Necítím se zrovna úžasně, Dodo, přestaň, prosím.
-EE8702F7	Ne, Jay, fakt ne.
-EF975200	Myslíš si, že jsem nějakej idiot, co?
-EFBECBD7	To je pozoruhodný.~tone~ [směje se] ~tone~
-F137F628	Yvonne?
-F165ACDC	Já se postarám, aby ses dožil stáří, maličkej.
-F207BDC3	No, ano, ale s tímhle úžasným tvorem jsme si vytvořili pouto, Dodo.
-F221C147	Du du...
-F250C1B1	Neboj, maličkej, nebude to bolet věčně.
-F256F440	Už jste viděli to vejce?
-F286ACFA	Tak co, máš moje prachy?~n~~m~Víš, já vlastně nevím.
-F2B851BA	Je to... Jé!~tone~ [směje se] ~tone~~n~~m~Jo, to on dělá.
-F4025E97	Policie je na cestě! Nepoškozujte majetek společnosti Sprunk!
-F478FE3E	Pij.
 F4DCD0D3	„Esence života...“ Dobře...
-F5923BFB	~sl:0:2.01~Jo, jen korporátní kecy.~sl:0.41~Slepici může nastříkat každej, já to dělám pořád.
-F5E812CA	Ježiš! Kurva! Neoprávněná osoba v ochranné zóně vejce!
-F61455BB	Asi tě budu muset vzít k veterináři nebo tak něco...
-F61A8F2A	Má hlad!
-F625C7BD	Dobře, až tě dají do pořádku, jedeme na vyhlídkovou věž v Grassrivers.
-F67D102F	Do prdele... Jsi v pohodě?
-F6F653F1	Potřebuju fyzickou, emocionální a vibrační očistu...
-F70181BF	Ty, Dodo Jasone, jsi zázrak! A ty taky...
-F87A3509	To jdeš takovou dálku a pak se díváš přes vodu?
-F8FB5B30	Sakra.
-F9464CA8	Nezůstaneš se podívat, co se stane?
-F989EBF1	Jdi do hajzlu.
-F9DB5CA0	Hele, kámo. Bude ten pták v pohodě, nebo ne?
-FA3E9946	No a potřeba nikdy nebyla tak velká.
-FA8E2091	Ten blbej ptáček neměl vůbec šanci...
-FB5838E9	Jo, je až támhle. Měli by nás nechat si na něj sáhnout nebo tak. Trochu si ho pohladit. Aspoň k němu přičichnout.
-FB66A696	No tak! Dělej!
-FBD9E002	Můžeš toho nechat? Prosím?
-FC25D203	Takže Sprunk, všichni, koho najmou na ochranku, Mutandis...
-FC2950D7	Zařídíme, aby ses dožil stáří.
-FC40E6FD	Kdybych chtěl jenom Sprunk, tak bych se zabil.
-FC5C9C2A	Jak se cítíš?~n~~m~Mně je to celkem jedno.
-FC952646	Du du...
-FD0F8FCF	Vydrž, kámo.
-FE834189	Budu hlídat, jestli nejdou další. Běž nahoru a předej Dodos toho jejich ptáka.
 FF0B462E	„Esence života“, co?
-FF78216D	Nastup do mýho auta.~n~~m~Tak pojď.
-FF8BA4F4	A mám strach!
 FFA076C4	„Esence života“, co?

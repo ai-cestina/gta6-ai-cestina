@@ -1,12 +1,12 @@
 hash	text
 12414888	Jdi do ~o~restaurace~s~
-16EBA677	Jeď k ~o~skladu~s~
+16EBA677	Jeď ke ~o~skladu~s~
 173F5510	Loděnice
 18BBFEE9	Denní ryba, smažená na oleji nebo na grilu, podávaná v měkké tortille s listy salátu, pico de gallo a pikantní omáčkou.
-1F113E31	~b~Použij soustředění ~INPUT_SPECIAL_ABILITY~~b~, abys našel důležité věci.
+1F113E31	~b~Soustředěním ~INPUT_SPECIAL_ABILITY~~b~ najdeš důležité předměty.
 23398426	Personál
-27F5CF4F	Vyprostit auto z kontejneru
-2E7BE9E7	Hledej kontejnery Scoop v ~o~dokové zóně~s~
+27F5CF4F	Dostaň auto z kontejneru
+2E7BE9E7	Hledej v ~o~docích~s~ kontejnery Scoop
 2F98C691	Nejlepší ribeye steak a právě ulovený humří ocas s česnekovým a bylinkovým máslem.
 44B7CBB8	Použij ~b~Scooter Bros~b~ aplikaci ~BLIP_APP_VEHICLE_MANAGEMENT~, aby ti spravila a dovezla tvoje dopravní prostředky.
 59758D8D	Obléct se
@@ -16,29 +16,29 @@ hash	text
 765A4756	Prohlédnout oblečení
 789B8C41	Přijmout
 7E8AF2E5	Počkej na Lucii
-7E934F4C	Jdi na ~o~doky~s~
-829CB872	Otevři ~o~zadní dveře dodávky~s~
+7E934F4C	Jdi do ~o~doků~s~
+829CB872	Otevři ~o~zadní dveře~s~ dodávky
 82A8E477	Přidej se k ~o~Brianovi~s~ na balkoně
-8B4DC5C0	Podrž ~INPUT_VEH_QUICK_ABILITY_TAP~, abys zapnul nitro ~BLIP_STYLE_VEHICLE_STAT_BST_ON~
+8B4DC5C0	Podržením ~INPUT_VEH_QUICK_ABILITY_TAP~ zapni nitro ~BLIP_STYLE_VEHICLE_STAT_BST_ON~
 997DB003	Domácí ravioli plněné čerstvými mořskými plody. Podávané s bohatou krémovou omáčkou z bílého vína a bylinek. Ozdobené slanorožcem a parmezánem.
 99F640D4	Zamítnout
-9AA6DE73	Jdi za ~o~číšníkem~s~ k stolu
+9AA6DE73	Jdi za ~o~číšníkem~s~ ke stolu
 9B8B8671	Posaď se ke ~o~stolu~s~
 9BBC93DE	Objednej si jídlo
-9FA2CB7D	Auto opuštěno.
+9FA2CB7D	Auto zůstalo stát.
 A2D2779B	Rychleji
-ABCDD5DC	Jdi do ~o~vymezené oblasti~s~
+ABCDD5DC	Jdi do ~o~areálu~s~
 AF597BD6	Strážný
-B697515E	Jdi na ~o~doky~s~
+B697515E	Jdi do ~o~doků~s~
 B727A38B	Kontejnery
 BD11E75D	Čerstvá mořská paella se šafránovou rýží, slávkami, krevetami a chobotnicí. Promíchaná s paprikovou směsí a zelenými fazolkami.
 CE71ECA7	Barman
-D1F90103	Otevři ~o~Scoop kontejnery~s~
-D6B47ABF	Setkej se ~o~s Lucií~s~ v restauraci
+D1F90103	Otevři ~o~kontejnery Scoop~s~
+D6B47ABF	Sejdi se s ~o~Lucií~s~ v restauraci
 E32F2553	Číšník
 E74DFE94	Kontejner byl zničen.
 E901F1BA	Dodávka zničena.
 EC229ED3	Setkej se s ~o~Brianem~s~ v baru
-F23FCA2E	Stiskni ~INPUT_VEH_QUICK_ABILITY_TAP~, abys zapnul nitro ~BLIP_STYLE_VEHICLE_STAT_BST_ON~
+F23FCA2E	Stisknutím ~INPUT_VEH_QUICK_ABILITY_TAP~ zapni nitro ~BLIP_STYLE_VEHICLE_STAT_BST_ON~
 F9779487	Číst menu
-F9866FF7	Jdi k ~o~furgonu~s~
+F9866FF7	Jdi k ~o~dodávce~s~

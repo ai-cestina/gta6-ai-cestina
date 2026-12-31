@@ -1,71 +1,71 @@
 hash	text
+DAE37A21	01:00
+CD47DEEA	02:00
+499CD792	03:00
+F2D62A06	04:00
+E210887B	05:00
+0F6BE331	06:00
+27749346	07:00
+596A7731	08:00
+489FD59C	09:00
+BCC6C16C	10:00
+AB869EEC	11:00
+19E5FBA9	Poledne
+980FF7FF	13:00
+8258CC91	14:00
+70132806	15:00
+5EE505AA	16:00
+20458864	17:00
+8E346430	18:00
+7C73C0AF	19:00
+21FC8F1E	20:00
+50B36C8B	21:00
+F27AB01B	22:00
+752D3582	23:00
+F9FE6EC7	Termín doručení zásilky: ~b~~1~~b~.
+E7D0CA6C	Balíčky se musí brzo doručit. Termín: ~b~~1~~b~.
+7A316E17	Balíčky se musí brzo doručit. Termín: ~b~~1~~b~.
+6881CAB8	Zásilky musejí být doručeny okamžitě. Termín: ~b~~1~~b~.
 03320C90	Letadlo zničeno.
 0BC01984	Čas na dodávku vypršel
-0F6BE331	06:00
 16E71BD7	Taška
-19E5FBA9	Poledne
-20458864	17:00
-21FC8F1E	20:00
 22FB055C	Kontrabandista – doručovací úkol
-27749346	07:00
 29370B0B	Shodit balík
-2B3329B7	Dodavatelé ujeli.
+2B3329B7	Dodavatelé utekli.
 2F4F7057	Pobřežní stráž
 32C9B9A3	Místo doručení
 3990200C	Letadlo
-489FD59C	09:00
-499CD792	03:00
 4DA642D0	Taška
-50B36C8B	21:00
 52833DB2	Vrať letadlo do ~o~hangáru~s~
-596A7731	08:00
-5C34F08F	Stiskni ~INPUT_VEH_QUICK_ABILITY_TAP~ pro zatažení podvozku.
-5C965FBF	Letadlo opuštěné.
-5EE505AA	16:00
+5C34F08F	Stisknutím ~INPUT_VEH_QUICK_ABILITY_TAP~ zasuň podvozek.
+5C965FBF	Letadlo ponecháno osudu.
 66871247	Dodavatel
-6881CAB8	Zásilky musejí být doručeny okamžitě. Termín: ~b~~1~~b~.
-6A2DC365	Najeď nad místo doručení ~BLIP_STYLE_OBJECTIVE~ a stiskni ~INPUT_VEH_DROP_PROJECTILE~, abys doručil zásilky.
-6A5756BB	Vezmi si ~o~pytlík kokainu~s~
-70132806	15:00
-74260ADB	Přivez zásilky ~o~kupujícím~s~
-752D3582	23:00
-7A316E17	Balíčky se musí brzo doručit. Termín: ~b~~1~~b~.
-7C73C0AF	19:00
-7CC200D6	Odstraň ~e~členy nepřátelské bandy~s~
+6A2DC365	Leť nad místy doručení ~BLIP_STYLE_OBJECTIVE~ a stisknutím ~INPUT_VEH_DROP_PROJECTILE~ shoď balíky.
+6A5756BB	Vezmi ~o~pytlík~s~ s kokainem
+74260ADB	Doruč zásilky ~o~kupujícím~s~
+7CC200D6	Zlikviduj ~e~členy konkurenčního gangu~s~
 7CD4E3D2	Doručeno
 806468E9	Lítej níž, aby si tě policajti v radaru nevšimli.
-8258CC91	14:00
-8E346430	18:00
 8EF00208	~1T~
 92CB3859	Doba dodání prodloužena
-92F519A8	Přistaň k ~o~dodavateli~s~
-980FF7FF	13:00
-A10AE889	Nedodal jsi ani jednu zásilku.
+92F519A8	Přistaň poblíž ~o~dodavatele~s~
+A10AE889	Nic nebylo doručeno.
 A3FFEFCA	Hangár
-AB869EEC	11:00
 AB88CD1C	Lítej níž, aby tě policajti neviděli a radar tě nezachytil.
 B09C2593	půlnoci
-B4A28055	Stiskni ~INPUT_VEH_QUICK_ABILITY_TAP~, abys vysunul podvozek.
-B50D5BA3	Vyhýbej se radarům pobřežní stráže ~BLIP_NPC|COLOR_ENEMY~
-BCC6C16C	10:00
+B4A28055	Stisknutím ~INPUT_VEH_QUICK_ABILITY_TAP~ vysuň podvozek.
+B50D5BA3	Vyhni se radaru pobřežní stráže ~BLIP_NPC|COLOR_ENEMY~
 BE3578B2	Vyhýbej se zakázané vzdušné zóně, aby tě policajti nezachytili na radaru.
-C0725313	Doruč zásilky ~o~zákazníkům~s~. Termín: ~1~
-C644C7F1	Nasedni do ~o~letadla~s~
-CC268F65	Vezmi si ~o~pytlík kokainu~s~
-CD47DEEA	02:00
-D0193853	Vrať zásilky do ~o~skladu~s~
+C0725313	Doruč zásilky ~o~kupujícím~s~ do ~1~
+C644C7F1	Nastup do ~o~letadla~s~
+CC268F65	Vezmi ~o~pytlík~s~ s kokainem
+D0193853	Vrať balíky do ~o~hangáru~s~
 D92F3C0D	Neúspěch
-DAE37A21	01:00
 DCA7488C	Termín doručení zásilky: ~b~~1~~b~.
 DCEFF4A8	Čas vypršel, ale poslední kupci tě vidí a počkají. Konec čekání: ~b~~1~~b~.
-E1089FA4	Zemřel jsi.
+E1089FA4	Jsi po smrti.
 E1C8E407	Vše doručeno
-E210887B	05:00
-E7D0CA6C	Balíčky se musí brzo doručit. Termín: ~b~~1~~b~.
 EC746A1C	Doručeno (zbývá ~1~)
 EE371F4C	Doručeno ~1~ / ~2~
-F27AB01B	22:00
-F2D62A06	04:00
-F9FE6EC7	Termín doručení zásilky: ~b~~1~~b~.
-FB134523	Doruč balíčky zákazníkům ~BLIP_STYLE_OBJECTIVE~ Do ~b~~1~~b~ doruč co nejvíc zásilek.
+FB134523	Shazuj balíky kupujícím ~BLIP_STYLE_OBJECTIVE~ Do ~b~~1~~b~ jich shoď co nejvíc.
 FE408BF4	Neúspěch (zbývá ~1~)

@@ -1,61 +1,61 @@
 hash	text
+BC74555A	Zaparkuj na ~o~místě vyzvednutí~s~
+AE16389E	Zaparkuj na ~o~místě předávky~s~
+DEE23C7F	Jeď na ~o~místo vyzvednutí~s~
+CA8313C1	Jeď na ~o~místo předávky~s~
+8A07C9FF	Obrovský prsa
+3B2FAC4C	Prst v mé prdeli
 0266D6F5	Hoď míč
 035A295F	Vyřeš konflikt
 0412F2C0	Ziskovost
-054DEEBD	Vyber si, jaký ~o~produkt~s~ vezmeš
+054DEEBD	Vyber, který ~o~produkt~s~ vezmeš
 0985154C	Moje chyba, polovina ceny? ($)
 0DF25D64	Člen gangu
 0E4FFF84	~1~ peněz
 10892091	Podívat se
-132FF619	Policajti byli přivoláni na místo transakce.
+132FF619	Na místo obchodu dorazila policie.
 184620B4	Bojuj s ~e~tulákem~s~
 246C797B	Zeptej se někoho jiného
-24DCE07A	Předat zboží ~o~kupujícímu~s~
+24DCE07A	Předej zboží ~o~kupujícímu~s~
 27981126	Produkt
 28E6DD43	Hotovost
-297CE508	Drž ~INPUT_AIM~ na zamíření, pak zmáčkni ~INPUT_ATTACK~ pro výběr síly a znovu zmáčkni, abys hodil míč.
+297CE508	Podržením ~INPUT_AIM~ zamiř, pak stisknutím ~INPUT_ATTACK~ zvol sílu a dalším stisknutím hoď míč.
 2F16FD6D	Vrať se k Dreho ~o~autu~s~
 332C8A28	Nabídnout peníze
 3483A309	Kupující
-3988406E	Stiskni ~INPUT_AIM~, abys zamířil, pak stiskni ~INPUT_ATTACK~, abys zvolil sílu, a znovu stiskni, abys hodil míč.
-39F88A6E	Drž ~INPUT_AIM~, abys zamířil, pak drž ~INPUT_ATTACK~, a nakonec pusť, abys hodil míč.
-3B2FAC4C	Prst v mé prdeli
+3988406E	Stisknutím ~INPUT_AIM~ zamiř, pak stisknutím ~INPUT_ATTACK~ zvol sílu a dalším stisknutím hoď míč.
+39F88A6E	Podržením ~INPUT_AIM~ zamiř, pak podržením ~INPUT_ATTACK~ zvol sílu a puštěním hoď míč.
 3C2961EB	(Nepovinné) Vyndej peněženku z auta
 3CBFBBD4	Zlikviduj ~e~dealery~s~
 3DF4C1CC	Vzít peníze
-426245C8	Počkej na obchod
+426245C8	Počkej na předávku
 451E5074	Nasedni do Dre'Quanova ~o~auta~s~
 4852F9BB	Braň se
 5AAFA0F5	Vem nebo nech ($$$$)
-5D873C52	Stiskni ~INPUT_AIM~, abys zamířil, pak drž ~INPUT_ATTACK~, abys zvolil sílu, a pusť, abys hodil míč.
+5D873C52	Stisknutím ~INPUT_AIM~ zamiř, pak podržením ~INPUT_ATTACK~ zvol sílu a puštěním hoď míč.
 69B13876	Vezmi ~o~peníze~s~
 6F3E674D	Ředěný
-795DEDE7	Zbav se členů gangu
-80297D7D	Dealer opustil území kvůli průseru.
+795DEDE7	Setřes členy gangu
+80297D7D	Dealer kvůli rozruchu zmizel.
 848AB4CA	Najít auto
-8A07C9FF	Obrovský prsa
-8C0F1617	Gang odmítl obchod.
-8DB252BF	Dre'Quan je mrtvý.
+8C0F1617	Gang od obchodu odstoupil.
+8DB252BF	Dre'Quan zemřel.
 917FAE4B	Přidej se k ~o~Dre'Quanovi~s~
 94BF7839	Jdi za ~o~Dre'Quanem~s~
-95B8A5A6	Promluv si s ~o~potlukem~s~
+95B8A5A6	Promluv si s ~o~bezdomovcem~s~
 9FF5A012	Počkej na ~o~Dre'Quana~s~
 A3614BBD	Tester
 A500DCDD	Předat zboží
 ADE455B5	Dům
-AE16389E	Zaparkuj auto ~o~na místě dohody~s~
 B420AA3E	Navštívit Boobieho
-BBD78479	Dre'Quanovo auto bylo zničeno.
-BC74555A	Zaparkuj auto na ~o~místě vyzvednutí~s~
+BBD78479	Dre'Quanovo auto zničeno.
 C07A3BE6	Vybrat produkt
 C689C953	Prachy?
-CA8313C1	Jedeš na ~o~místo transakce~s~
-D13E8DD4	Zrušil jsi obchod.
+D13E8DD4	Obchod přerušen.
 D7FCD8C9	Co zboží?
-D8E95B0E	Zaveď Dre'Quana do ~o~Southside~s~.
-DEE23C7F	Jedeš na ~o~místo vyzvednutí~s~
+D8E95B0E	Odvez Dre'Quana na ~o~Southside~s~
 E9D2F3D7	~o~Vystup~s~ z auta
-EF3AC7F5	Dovez Dre'Quana do ~o~Stockyard~s~
+EF3AC7F5	Odvez Dre'Quana do ~o~Stockyardu~s~
 F3747AE4	Čistý
 F4751D2A	Tulák
 FC0CABAB	Počkej na Dre'Quana

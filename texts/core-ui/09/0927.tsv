@@ -1,4 +1,76 @@
 hash	text
+56A8BBCB	Neoriginální
+2C2966C9	Taktický
+58B67D62	2" standardní
+2AEE21D2	2" těžký
+47E8B229	19" standardní
+3BAE99B5	16.5" krátký
+3ADA1B5B	16,5" Standardní
+824F2A44	14,5" karabina
+CE2CC1FE	10,5" krátká
+4C175AA8	Kolimátor Stiff Tip
+5F578128	Zaměřovač Stiff Tip Ranger
+9599EDAC	Flexor kolimátor
+B7AF74ED	16" standard
+816E086B	18" dlouhý
+F19AFA3A	17" standardní
+7F5C15BE	12,5" krátká
+EA18E520	Tlumič plamene
+DC56C99C	Úsťová brzda Vom Feuer
+76C78D85	Tlumič plamene
+79AE92FF	Úsťová brzda
+C470AE9D	18" standard
+DC6F5E9A	14" krátké
+E84AF651	22,5" dlouhý
+C070ACB0	Brighthour Micro
+88E5BD9B	Mikro kolimátor Convert
+68F95D4F	Tlumič plamene
+173639CA	Úsťová brzda Kozlov
+AAED2F06	16" standard
+993F8BAB	12" karabina
+0671660D	10" krátký
+F4BAC2A0	6" pistolový
+276D19EB	16,5" Standardní
+EDA1A655	14,5" karabina
+3BF0C2F2	10,5" krátká
+0D9EE64F	7" pistole
+DBB90284	18" dlouhý
+3A7594D0	Deever Tech tlumič
+285B70B8	Aftermath tlumič
+112B6605	Holografický zaměřovač Convert
+56C17130	Brighthour holografický zaměřovač
+B63D9647	Kompaktní Brighthour
+EC8982DE	Kompaktní Convert
+FF4DF941	20" standardní
+8E0A16BB	18" krátká
+4E2D2C4C	9" standart
+1AE3C596	4,5" krátký
+449BB9D2	Tlumič plamene
+565D5D55	Úsťová brzda
+F83A78A8	Klasika
+8A8D1D4B	Vojenské
+15DDE7F6	Tlumič
+E5B1079D	Tlumič
+7C1C7F3F	Taktický Treadbound
+0A511BAA	Kompaktní Treadbound
+2910C2CC	Taktická karabinová
+4482F9B0	Taktická středně dlouhá
+2F384F1F	Taktická dlouhá
+390B62C5	Taktická pistolová
+AEEEB143	24" standardní
+A49B9C9D	26" dlouhý
+9C827970	Dřevěná s polstrováním
+B2C3A5F2	Polymerová s polstrováním
+4CFCD07E	Aftermath tlumič
+8C8F4FA6	Deever Tech tlumič
+DEA37424	Taktická Brighthour
+71539982	Taktická Aftermath
+D2E3FFEC	Standardní zahrdlení
+634D20C0	Úsťová brzda
+C21E9695	Tlumič plamene Duke
+A7E6E222	Kompenzátor LAB
+9DC3CDDC	Úsťová brzda Aftermath
+85A71D9F	Úsťová brzda Deever Tech
 0074F271	Couch Potato Mustang .357 revolver
 0094BE96	Stříbrná 1922
 00E292B5	GRX 556
@@ -10,22 +82,18 @@ hash	text
 0574A516	8" těžkej
 0590676E	Útočná puška Marabunta Grande KZ-59
 06576CC9	Samopal Furry DW-9
-0671660D	10" krátký
 06EF72CC	Star Spangled 556 útočná puška
 07FE4103	Samopal Roxy's W-10
 08E3C214	Těžká
-0A511BAA	Kompaktní Treadbound
 0A640294	Vnitřní zásobník na 5 nábojů
 0B366CE4	Standardní
 0B9536FA	Redneck W-22 malorážka na drobnou zvěř
 0BDC9000	30 nábojů
 0D686890	Rozšířený
-0D9EE64F	7" pistole
 0E91565E	Standardní
 0EC4790A	Nitepower AZ1200 brokovnice
 0F44DF15	Russova pistole 1922
 0F93457C	Double Cross Vatra pistole-kulomet
-112B6605	Holografický zaměřovač Convert
 116F3463	Unikátní verze určená jen pro Woodhatch.
 12B69766	Dřevěná se zvýšením
 139914B8	Standardní polymerová
@@ -33,14 +101,11 @@ hash	text
 144FD451	Unikátní kousek, prodává se jen v Pawn & Gun v Port Gellhornu.
 156B2082	Cargo H&L .38 revolver
 15D77A5B	200 nábojů
-15DDE7F6	Tlumič
 16816ADD	The Patriarch DRX pistole
 169D84B4	9 palců dlouhý
-173639CA	Úsťová brzda Kozlov
 17C83C8D	Guma
 19C66212	Vestavěný zaměřovač
 1A73839C	Rovný
-1AE3C596	4,5" krátký
 1B31DB19	22" standardní
 1C29B99E	50 nábojů
 1E275158	15 nábojů
@@ -52,26 +117,20 @@ hash	text
 25711C1F	19,5" Standardní
 25D19ECB	4" krátký
 2724356A	Unikátní model jenom pro Black Eagle.
-276D19EB	16,5" Standardní
 281F9174	Odstraněná
-285B70B8	Aftermath tlumič
 285C3ACB	Samopal Conspiracist Type 9
 2884A16D	Držák na náboje
 289CE2CB	19 nábojů
-2910C2CC	Taktická karabinová
 2956E165	Unikátní varianta, prodává se jen v „Chuck's Tackle & Shot“.
 29967947	Standardní
 29CE70C1	Dřevěná se zvýšením
 2A85801C	Basher Gorse 425 brokovnice
-2AEE21D2	2" těžký
 2B1630E6	Kompatibilní s předními klikami.
 2B9760AE	Automatická puška „Clunker 556“
-2C2966C9	Taktický
 2CCAA71E	16,5" dlouhý
 2E92D6ED	Těžká
 2EE72713	Polymer
 2F343106	8 nábojů
-2F384F1F	Taktická dlouhá
 2F9082D7	Speciální edice, jen pro Big Shots.
 2FA90EEC	Tlumič
 30CFB7F1	Standardní dřevěná
@@ -84,17 +143,12 @@ hash	text
 36B46B40	Taktický
 377864D9	Taktický
 37F1FD05	Polymerová s polstrováním
-390B62C5	Taktická pistolová
 3923660B	20" krátký
 39DDC11D	Standardní
 3A3C17A8	Standardní
-3A7594D0	Deever Tech tlumič
 3AB8FF26	Drug Mule KZ-59 automatická puška
 3AC06A8C	Samopal Dazzler DW-9
-3ADA1B5B	16,5" Standardní
 3B07612A	2.5" krátká
-3BAE99B5	16.5" krátký
-3BF0C2F2	10,5" krátká
 3E6B2BF6	Montyho pistole 1922
 3F1BDCFD	25 nábojů
 3F69A34E	8" standard
@@ -108,12 +162,9 @@ hash	text
 4323321A	Brokovnice Throttler Verro
 434A3852	Sportovní styl
 43BF0891	Vnější zásobník na 10 nábojů
-4482F9B0	Taktická středně dlouhá
-449BB9D2	Tlumič plamene
 454BD1B9	Polymer
 4576698D	7 nábojů
 47CC8615	Neon Sunset Type 9 pistole-samopal
-47E8B229	19" standardní
 47EA7DB1	Upilovaná
 4830E63F	Aftermath 3–9× proměnlivý zoom
 483D54B5	Modulární
@@ -123,11 +174,8 @@ hash	text
 4A54C2BB	18.5" Standardní
 4A8B0948	Kompenzátor Schlamm
 4BB7B050	Moderní
-4C175AA8	Kolimátor Stiff Tip
 4C727943	Neonový západ slunce Type 9
 4C8209B3	18.5" Standardní
-4CFCD07E	Aftermath tlumič
-4E2D2C4C	9" standart
 4EAE3139	Pistole San4San K17
 4EFA14F8	8 palců dlouhé
 4FCD4837	10,5" standardní
@@ -140,15 +188,11 @@ hash	text
 537F9977	Standardní polymer
 53F4B29C	6 palců dlouhý
 54E47A53	Pistole Low Point Nipper .38
-565D5D55	Úsťová brzda
 56A22320	Standardní
-56A8BBCB	Neoriginální
-56C17130	Brighthour holografický zaměřovač
 56F1E28C	Vnější zásobník na 5 nábojů
 57478199	Moderní polymer
 57BD7E99	Unikátní kousek, dostupný jen u Guns Aplenty!
 5853C7A6	Polymer
-58B67D62	2" standardní
 58BF7931	Eris Fresh DSG pistolka-samopal
 58E6BD92	Assassin Nipper .38 pistole
 59FFCFF5	Krátké
@@ -157,10 +201,8 @@ hash	text
 5CFCC989	EJova pistole K17
 5E3F9508	Kolt & Associates 556 útočná puška
 5E5FD04F	Pistole The Silver 1922
-5F578128	Zaměřovač Stiff Tip Ranger
 5FE21C1E	Unikátní varianta dostupná jen v „Martez Empeños“.
 60ABD50D	12" standardní
-634D20C0	Úsťová brzda
 6352131D	14" standard
 63CCA63E	Taktický
 644E96CB	7" standard
@@ -173,7 +215,6 @@ hash	text
 6813E78F	21 nábojů
 6824017A	Pistol-kulomet Kolt & Associates Vatra
 686BAC50	Samopal Marabunta Grande Type 9
-68F95D4F	Tlumič plamene
 69626461	Hellspawn Comshot 12 brokovnice
 6C6C68C1	Mikrokolimátor Stiff Tip
 6D470AD9	Brokovnice Gorse 425 Smuggler
@@ -187,7 +228,6 @@ hash	text
 70CB9AF5	18.5" Standardní
 71014384	Standardní
 7149C682	9palcový integrovaný tlumič
-71539982	Taktická Aftermath
 719AC389	Alternativní poloha optiky.
 724C4BB0	Větrané
 72CEBE1D	San4San Gorse 425 brokovnice
@@ -200,15 +240,12 @@ hash	text
 74F65FDB	Honky Tonk Mustang .357 revolver
 760FEC57	Odstřelovačka Laird 350 od Dvojčete
 769D442B	Ladí se světly.
-76C78D85	Tlumič plamene
 7717A659	Pistole Mahi Nipper .38
 77EE3876	Kompatibilní se světly a předními klikami.
 78A77DF0	26" standard
 793DC87A	Little Cuba Hind útočná puška
-79AE92FF	Úsťová brzda
 7A1CD67E	Unikátní model, prodává se jen v „Vice City Gun & Pawn“.
 7ACD9424	Samopal W-10 Chromium
-7C1C7F3F	Taktický Treadbound
 7C7C7E7C	Jedinečná verze, prodává se jen v Barrage Gun Supply.
 7CD74AFF	Standardní
 7CE863FF	Iron & Oak WCR1 revolver
@@ -217,13 +254,10 @@ hash	text
 7ED80AA8	Exkluzivní edice jen pro Rodgers Ranch.
 7EE9F937	14,5" krátká
 7F096F90	Tlumič plamene Goodwin
-7F5C15BE	12,5" krátká
 8053C4D7	Standardní
 80F57CC2	5 nábojů
 815A120D	Final Chapter KVGA-12 brokovnice
-816E086B	18" dlouhý
 818DC706	Unikátní kousek, prodává se jen v „Griffin Shooting Range“.
-824F2A44	14,5" karabina
 82536A08	Kingfishers Laird 350 odstřelovací puška
 829972CE	Kingpin Heathen automatická puška
 832548F8	Unikátní verze, jen pro „Iron & Oak“.
@@ -231,22 +265,17 @@ hash	text
 83C4ECC5	Nůž Tallaloko
 8550178B	14" krátké
 857C8E7F	Raulova pistole 1922
-85A71D9F	Úsťová brzda Deever Tech
 867CBADF	Jack Sheepe H&L .38 revolver
-88E5BD9B	Mikro kolimátor Convert
-8A8D1D4B	Vojenské
 8A9149C2	Samopal Scrapper VF5C
 8ACB903E	CPD Moreland 850 brokovnice
 8BFBD115	Unikátní variant, co najdeš jen u Gellhorn Outfitters.
 8C469F6B	14" karabina
-8C8F4FA6	Deever Tech tlumič
 8CB45D10	Peteova útočná puška KZ-59
 8D0AB25F	Modulární
 8D73E454	Žraločí nůž
 8DAD100A	Dřevěná s polstrováním
 8DE7172D	Pistole Stoner K17 MCD
 8DF9C969	9 palců dlouhý
-8E0A16BB	18" krátká
 8EB1F711	Cruel Huntsman SM-69 odstřelovací puška
 8F13D93B	Pistole PTT Youngin$ K17
 9003BB49	Bruiser Super400 brokovnice
@@ -261,14 +290,12 @@ hash	text
 9437603B	Brokovnice Drifter Dirty
 94411D8A	FIB SM-69 sniperka
 94D17B46	5" standart
-9599EDAC	Flexor kolimátor
 95C3EC9A	Pistole Martha's 1922
 96FE937F	Kovový zásobník na 10 nábojů
 9745D31D	5,5" krátká
 97C8AA2A	Exkluzivní kousek, prodává jen Zenon's Pawn Shop.
 983419D6	Polymer
 99153E00	Standardní
-993F8BAB	12" karabina
 997D72BE	Fincredible Laird 350 odstřelovací puška
 998F165B	Taktický Deever Tech
 9A6A41BF	22" standardní
@@ -277,37 +304,30 @@ hash	text
 9B4BD939	6" standard
 9BE28E51	Moderní
 9C511527	Moderní dřevěná
-9C827970	Dřevěná s polstrováním
 9D08069C	Raulova CQB 556 útočná puška
 9D685D75	Tlumič plamene
-9DC3CDDC	Úsťová brzda Aftermath
 9EB710FF	Taktický
 9F363622	Mister Mangrove Laird 350 sniper
 9F98FF96	Dřevěné
 A140AD7E	28" standard
 A25FC9C2	Moderní
-A49B9C9D	26" dlouhý
-A4C38369	Nucené přiblížení při zaměřování; nastavíš s ~INPUTGROUP_SNIPER_ZOOM_SECONDARY~
+A4C38369	Pevné přiblížení při míření, upravíš ho pomocí ~INPUTGROUP_SNIPER_ZOOM_SECONDARY~
 A4D5876A	Standardní
 A563F4ED	Krytka závitu
 A582EDA9	Puška Mossy Mediator
-A639F7FD	Přepni pohled na ~INPUT_ACCURATE_AIM~ a upravuj s ~INPUTGROUP_SNIPER_ZOOM_SECONDARY~
+A639F7FD	Pohled přepneš pomocí ~INPUT_ACCURATE_AIM~ a upravíš pomocí ~INPUTGROUP_SNIPER_ZOOM_SECONDARY~
 A6AAB22E	Standardní
 A6E961E5	Lehký
 A7519614	Unikátní kousek, prodává jen „Richardson Hunting Supplies“.
 A76F4BB5	Pistole Kalinga .50 Trestanec
 A77FB324	Značková pistole K17 od Caminos
-A7E6E222	Kompenzátor LAB
 A97C49F0	Swamp Bait Akulus revolver
-AAED2F06	16" standard
 ACAB9FE3	Standardní
 ACC192B1	Tlumič
 AEA97691	Vice City Heathen útočná puška
-AEEEB143	24" standardní
 B042CA80	Laird 350 od Dvojčete
 B0D3A8D3	Pistole Money Bag 1922
 B19A9114	Odstřelovačská puška IAA SMS-01
-B2C3A5F2	Polymerová s polstrováním
 B3A99468	Standardní dřevěná obušku
 B3ABEFDD	Lícnice
 B3C86F7F	Odstřelovačka Killtelligence SM-69
@@ -317,9 +337,7 @@ B4F613BD	Dlouhé
 B5397CB9	Unikátní varianta, prodávaná jen v Phil's Ammu-Nation.
 B58A25DF	Midlife Crisis VF5 pistole-kulomet
 B58E2471	Samopal Vatra s hvězdami
-B63D9647	Kompaktní Brighthour
 B66998BC	10 nábojů
-B7AF74ED	16" standard
 B8C92E0F	Prokletý nůž
 B8FAA9B3	Flexor 3× pevné zvětšení
 B9B8643E	Girardi přední držadlo
@@ -329,15 +347,12 @@ BF3D0DA2	La Polilla Negra VF-G1 samopal
 BF44A364	La Polilla Negra KZ-59 samopal
 BFAF7CC4	Polymerová se zvýšením
 BFEEA3B8	ES9 pistole „Písečná bouře“
-C070ACB0	Brighthour Micro
 C0BD5BC8	Dřevěný
 C0BDD838	AdB tlumič plamene
 C11620D7	Taktický
 C1AAB681	17 nábojů
-C21E9695	Tlumič plamene Duke
 C3AFC9E7	Odstraněný
 C3C4FD47	Samopal Pocketblast DSG
-C470AE9D	18" standard
 C4ED1317	Little Friend W-10 pistole-automatik
 C7EAA549	Tlumič
 C81450E7	Na zakázku
@@ -350,7 +365,6 @@ CBD9D028	7" krátká
 CCA0A486	Firebreak SM-69 odstřelovačka
 CDBA5E7A	Pistole
 CE1A61FF	Úsťová brzda
-CE2CC1FE	10,5" krátká
 CE4C9768	Revolver „Donnie's H&L .38“
 CEC338F8	Samopal Vatra Chronic
 CF165E5D	Samopal W-10 Moneymaker
@@ -359,7 +373,6 @@ D0095C5C	12" ostříhané
 D0310203	Exkluzivní model, prodává se jen v „Prestige Firearms“.
 D083DFC2	Tlumič záblesku Wortham
 D0EA2030	Krytka závitu
-D2E3FFEC	Standardní zahrdlení
 D2F842E1	7,5" dlouhý
 D31698D9	Unikátní model jenom pro Black Eagle.
 D48FDF60	Watcher Pro Moreland 850 brokovnice
@@ -369,16 +382,12 @@ D9C532A7	Polymerová se zvýšením
 DA2FC475	Moderní
 DB385B42	4,5" standard
 DB585319	Upravený choke
-DBB90284	18" dlouhý
-DC56C99C	Úsťová brzda Vom Feuer
-DC6F5E9A	14" krátké
 DD07FFE8	Guardia Brothers VF5 pistole-kulomet
 DD5ED790	Nite Raptor K17 pistole
 DD72BC5B	8,5" krátká
 DE12EEEE	Unikátní varianta jen pro Quickscope.
 DE566AD2	Odstřelovací puška Island Poacher FF-50
 DE9499F8	Puška Black Eagle Import M306 TMR
-DEA37424	Taktická Brighthour
 DEE0A5A5	Standardní dřevěná obušku
 DF31255C	Zodiac Nipper .38 pistole
 DF5549D1	Unikátní verze, prodávají ji jen v „Tactical Outlet Guns“.
@@ -387,44 +396,36 @@ E0282DE9	Pistole K17 DWNPLY
 E060BE6E	Tlumič plamene Hillinger
 E081080E	Puška Copperheads W-14
 E1084067	Polymerový zásobník na 20 nábojů
-E2936478	Při míření přepni pohled pomocí ~INPUT_ACCURATE_AIM~.
+E2936478	Při míření přepneš pohled pomocí ~INPUT_ACCURATE_AIM~.
 E4546343	40 střel
 E45A9C68	14" uříznutá
 E45D49B8	Samopal Bae-Luxe W-10
 E4719BC8	Úsťová brzda
-E5B1079D	Tlumič
 E699DA8B	Taktický
-E70DB29E	Přepni zbraně ~INPUT_WEAPON_SPECIAL~ při zaměřování.
+E70DB29E	Při míření přepneš pomocí ~INPUT_WEAPON_SPECIAL~.
 E74B1F1B	36 kulek
 E7E03E6D	Přidává pojistku světel.
 E81E7570	Standardní
-E84AF651	22,5" dlouhý
 E8C229A8	Standardní
 E8E1F0DF	Kompensátor Klose
 E9109BB6	Taktický Aftermath
 E953AFEB	16" dlouhý
 E999EC3F	Unikátní model, prodává se jen v „Rusty Willis Jr. Hunting Supplies“.
-EA18E520	Tlumič plamene
 EAFE1260	100 nábojů
 EC18CC37	Útočná puška GRX 556
 EC3EDF2A	16" standard
-EC8982DE	Kompaktní Convert
 ECED5BCF	Taktický
 ED3600D8	Standardní
-EDA1A655	14,5" karabina
 EE0F036A	Pistole Quarter Mile ES9
 EFBB93B2	Darknite Drifter brokovnice
-F19AFA3A	17" standardní
 F21089B2	Polymerový zásobník na 40 nábojů
 F226022A	Skládací
 F2580644	3" krátká
 F336A913	Moderní
-F4BAC2A0	6" pistolový
 F58E7677	Guardia Brothers FRA automatická puška
 F6D1254A	Zvětšená polymerová
 F70F9646	20 nábojů
 F7B15436	Dřevěné
-F83A78A8	Klasika
 FA841D1A	Exkluzivní edice, prodává ji jen „Biff's Gun Supply“.
 FA88DB8A	Standardní 10"
 FB1B79CD	Standardní pryskyřicová
@@ -436,5 +437,4 @@ FD024D94	Klasika
 FDBEF0BF	Kompensátor
 FDC36AA4	Proměnný zoom 4–12×
 FF110BD9	Automatická puška San4San KZ-59
-FF4DF941	20" standardní
 FF56155E	Speciální edice, jen pro Big Shots.

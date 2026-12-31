@@ -1,4 +1,57 @@
 hash	text
+927082C7	Poslouchej, ztrácíš můj čas. Potřebuješ zmizet.
+5D92190B	No tak, kámo, je čas zmizet.
+1FE3C1B8	Cože tu máme?
+11A6253D	Hmmf.
+A8377069	Co máš, kurva, za problém?
+BA8114FC	Co je s tebou, kurva?
+82C8F1A4	Kdo, kurva, jsi?
+8D4A86A3	Hele, otoč se, tady nejsi vítanej.
+8062923B	Dávejte jim do držky! Rychle!
+57A9C0CA	Ukážeme jim, co umíte!
+FC636322	Hej... hej!
+06ED783A	Hej, co to, kurva?
+9002485A	Kdo, kurva, jsi?
+813BAACD	Jak ses sem dostal?
+87EAF3AE	Pokračuj ve hře a vážně si zaděláš na průser.
+767C50D1	Nerozhoduješ se dobře, kámo.
+7AE5B592	Kam, kurva, zmizel?
+68AB111D	Kde je G?
+2659773C	Kde jsou?
+F460934B	Kámo, oni jsou fakt někde blízko.
+AF410911	Kde jsou, kurva?
+E0CBA417	Hmm...
+3C9C5BB7	Hej, počkej chvilku...
+21758B34	Jo, v pohodě.
+3738B6BA	Dobře, kámo.
+2D03EFA1	Co jsi sem přitáhl, hajzle?
+72C0FB1A	Ztratil ses, kámo?
+1156C75C	Stojí ti Dre za to všechno?
+BEC4A239	A jejich hudba se mi taky líbí. Tak to máš svinstvo, co?
+72483D5B	Hej! Hej! Co to děláš?
+5420010B	Stůj, kámo, stůj!
+261EA55E	Kde sakra jsou..
+38E3CAE8	No tak, nenutíš nás, abychom tě hledali!
+91A7FC77	Chytíme tě!
+62DED02C	Poděkuj všem zasraným hvězdám, že to vyšlo.
+752174B1	Hodně štěstí, blbče...
+51DDBF3A	Přivolal sis ten průser sám.
+3E661847	Myslel sis, že to nebude mít následky?
+A9B10B05	Ukažme, že to myslíme vážně!
+1C1D6FE0	Po tomhle nás nikdy nezapomenou!
+7E2AF1C9	Zmrde!
+70005574	Kámo...
+3B63FBC4	Co to, kurva?
+08D996B0	Co to, kurva, bylo?
+2851E59A	Kdo je tady ten?
+F613011D	Znáš je?
+29C26285	Tak co teď, kurva, uděláš? Máš koule, nebo ne?
+1B9CC63A	Tak co, ty couro?
+BEB63F47	Většinu času sedím doma. Když jsem s váma, nejsem doma.
+E7B0913B	Vodku moc nepiju, ale tequilu, whisky, gin, pivo – prakticky cokoli kromě vodky.
+DA3EF658	Víte, kámo, nikam nechodím. Ani do posilky. Nesnáším, když na mě někdo kouká. Cvičím s vlastní vahou. Jen já, já a zase já.
+4F1BB056	Vůbec nic nevidíš, ty blbe?
+1CF64C10	Sakra, kámo, co máš za problém?
 005BC813	Hej, volejte mi posily, dřív než si tu kurvu sám vyřídím!
 01DEC23F	Kvůli týhle sračce spát nepřestanu.
 0295A8B2	Příště rovnou střílíme.
@@ -6,7 +59,6 @@ hash	text
 04BD3227	Hej, někdo by se tu měl rozhlídnout!
 0582A749	Hej, zakopte ho!
 05DCE043	Asi jsou hodně nacpaný, když sem přišli.
-06ED783A	Hej, co to sakra?
 0761FC49	Nikoho jiného nevidím.
 078911F1	Hele, vidím jednoho zpátečníka.
 07FA165B	Ugh, sračka, kámo.
@@ -14,21 +66,18 @@ hash	text
 0848B4F4	Vím, můžeš se hnout rychleji.
 08CA2995	Potřebuju tu trochu pomoct!
 08D8B890	Kurva.
-08D996B0	Co to do prdele tady bylo?
-09A8DD67	Ah, sakra!
-0A7561BD	Co to kurva řekl?
+09A8DD67	A kurva!
+0A7561BD	Cos to, kurva, řek?
 0A93EAF2	Co teď?
-0AF81238	Zmrdi!
+0AF81238	Čuráku!
 0B3CBCC4	Ty na něčem jedeš, co?
 0BE28461	Do prdele... co jsem to sakra zase nakydal?
 0C5CD4B4	Nic se nestalo.
 0F8017DD	O čem to, kurva, mluví?
 106E4DFE	Radši poslouchej!
 111E1628	Jedu, klidně!
-1156C75C	Stojí ti Dre za to všechno?
 11992BD3	Co se děje?
-11A6253D	Hmmf.
-11D02BE6	Chytil jsem ho!
+11D02BE6	Mám ho!
 123EE242	Hej, všichni sem!
 12433EE3	Radši zmizni.
 128660D5	Ty hajzle.
@@ -38,7 +87,7 @@ hash	text
 14E1A14A	Opravdu si myslíš, že nás porazíš?
 15AAFF0B	Na mým tričku je napsáno „přátelský“ nebo co?
 16ADD742	Myslí si, že jsou bůhvíco, co?
-179F4790	Vypadni k čertu!
+179F4790	Jdi do prdele!
 17B45430	Dobře, vrať ten šrot!
 17E7D66E	Nemám tušení, kámo...
 1873EA32	Kurva.
@@ -46,33 +95,24 @@ hash	text
 190487C6	Jak chceš, kámo.
 1A121210	Lehni, zmrdku!
 1B39FF90	Pozor, vole.
-1B9CC63A	Tak co, ty couro?
 1BE97FC2	On ukradl!
-1C1D6FE0	Po tomhle nás nikdy nezapomenou!
-1CF64C10	Sakra, kámo, co máš za problém?
 1D5B50F4	Chceš, abych ti tu věc strčil do prdele?
 1D9758A4	Vůbec ne! Tohle jsem si neobjednal.
 1E526152	Aby ta blbka už nikdy nepřišla zpátky...
 1ED88A84	Do prdele, kámo, kámoš to dostal!
 1FA9A11E	Nevíte, s kým sakra jste to začali, co? Za chvíli vás rozmažou!
-1FE3C1B8	Cože tu máme?
 20415F26	Jo, to jsem si myslel.
 20AF093F	Rychle!
-21758B34	Jo, v pohodě.
-2357EC43	Kámo!
+2357EC43	Děvko!
 237BE371	Kradneš od nás?
 2467FA4F	Jak to jde?
-261EA55E	Kde sakra jsou..
-2659773C	Kde jsou?
-27DE52E8	Jdi za mnou!
+27DE52E8	Ke mně!
 27FA5742	Nesahej na mě, kurva, co ti je?
 2813BDEC	Proklínám, vás všechny zabiju, ty kámo.
 281CC9CE	Kámo, úplně blbneš. Co tady vyvádíš?
 283ED14B	A kurva, málem jsem tě zabil! Co je novýho?
-2851E59A	Kdo je tady ten?
 28D41F9A	Ty vážně chceš tady krást?
 28E20716	Tady si jen děláte prdel. Radši skončete, dokud ještě dýcháte.
-29C26285	Tak co teď, kurva, uděláš? Máš koule, nebo ne?
 2A56DD1B	Holka, prodáváš píču nebo co? Nikdo to nekupuje.
 2A62B8AE	Ty vole, zmiz z tady. Tohle není sranda.
 2B0B7743	Ne, oni si chtěj začínat, co?
@@ -82,12 +122,11 @@ hash	text
 2C79EE13	Nejsme tu, abychom s tebou kecali.
 2C9B354A	Po tomhle žádný kecy, jen facky!
 2CA13F53	Hej... všechno v pohodě?
-2D03EFA1	Co jsi sem přitáhl, hajzle?
 2E6DCE1E	Cítíš ten zápach?
 2E98BF03	Hej, někdo vnikl!
 2EE6E9DF	Za chvíli tě srovnám, kámo.
 3029B677	Kámo, nejsi takovej drsňák, drž pusu.
-3045513D	Vylekals se?
+3045513D	Bojíš se?
 326E3154	Kundo, co jsi to sakra myslela?
 327E0122	Kurva, kde se sakra ztratila?
 32E7A927	Hej, sem vlezla nějaká píča!
@@ -100,17 +139,12 @@ hash	text
 35506F61	Jo, on mě kryje.
 35A0E1AD	Přijeli jste sem na školní výlet nebo co?
 36E54682	Co děláš, do prdele?
-3738B6BA	Dobře, kámo.
 38C96EA8	Zbraně mě nevyděsí, kámo, jen mě otravujou.
-38E3CAE8	No tak, nenutíš nás, abychom tě hledali!
 396AE0FA	Holka, drž hubu!
 397CAF36	Už dostaneš na prdel!
 398352BB	Co teď budem dělat?
-39F388C6	Jdi do hajzlu!
-3B63FBC4	Co je to, kurva?
-3C9C5BB7	Hej, počkej chvilku...
+39F388C6	Jdi do prdele!
 3E055F74	Sakra, vole, zmizel.
-3E661847	Myslel sis, že to nebude mít následky?
 3ED68609	A, vole ty!
 3F8B6315	Jdeme, kurevsky!
 4083665C	Malá, radši couvni.
@@ -125,17 +159,14 @@ hash	text
 47C33A7C	Jste divní, zmizte.
 49C45A30	Kurva, zmizeli, kámo.
 49D03056	Dobře, teď musíš odejít.
-4A561258	Jdi dál!
-4AB769CB	Co je to, kurva?
+4A561258	Pokračuj!
+4AB769CB	Co to, kurva?
 4C7D6CE3	Na sto procent.
 4CC8CBDE	No, kámo, co to kurva děláš?
 4D900491	Hej, tady už to začíná jít do tuhého.
 4EE562C2	Co to kurva? Kámo... jdi do prdele!
-4F1BB056	Vůbec nic nevidíš, ty blbe?
-51DDBF3A	Přivolal sis ten průser sám.
 520A1DE3	Příště budu mířit líp.
 527FB214	Kámoš tady jde velkýma krokama, co?
-5420010B	Stůj, kámo, stůj!
 55063E7E	Co to, kurva, děláš?
 55291FDF	Hej, nefoukej na mě tím horkým čurákem!
 55B551F7	Jeden vtip...
@@ -143,7 +174,6 @@ hash	text
 55E34B96	Jo?
 5689FE62	Vyskoč z auta, kurva!
 5723DB18	Wow, kde jsou posily?!
-57A9C0CA	Ukážeme jim, co umíte!
 57DC7A2B	Poslechni, začínáš mě štvat.
 5828EFB5	Dám ti hned pěstí do držky!
 58B095C6	Už nechci vidět tu tvou blbou tlamu.
@@ -156,16 +186,14 @@ hash	text
 5B75CE91	Co tu kurva děláš?
 5CAF88F8	Aha.
 5CE24DBB	Hele, tady se neparkuje! Jeď dál.
-5D92190B	No tak, kámo, je čas zmizet.
 5D9BEDFB	Ty fakt? Zase?
 5F03AB61	Hej, ty debile.
 60BA2417	Moc se o sobě myslíš, vole.
-60F79D4A	Kdo kurva jsi?
+60F79D4A	Kdo, kurva, jsi?
 61C933F3	Ne, nechci.
 62012B7B	Hej! No tak, jedem.
 624399E7	Hej, pojď se podívat na tohle.
 627F3C20	Hej...
-62DED02C	Poděkuj všem zasraným hvězdám, že to vyšlo.
 62F901B2	Chyťte je!
 6347DD14	Tenhle pičus se zbláznil.
 6355DC3D	Kam kurva zmizel?
@@ -174,7 +202,6 @@ hash	text
 66DC67A4	Dobře, dobře!
 679B570E	Drž se dál od nás.
 68461DAE	Ne, já to zařídím.
-68AB111D	Kde je G?
 694F26B5	Co děláš, do prdele?
 6A3CAFB9	Vzali nám věci!
 6A9A7558	Kámo, tady nic není.
@@ -183,39 +210,29 @@ hash	text
 6E7C27D3	Vpřed!
 6F771318	Hej, něco se děje...
 6FE60DC8	Mozky ti zčernaly, co?
-70005574	Ty vole...
 70B1810D	Jo, jdi dál!
-719171E0	Co ti je do prdele?
+719171E0	Co máš, kurva, za problém?
 71C8D650	Jen do toho, skoč.
-72483D5B	Hej! Hej! Co to děláš?
-72C0FB1A	Ztratil ses, kámo?
 736F6779	Aha.
 74AB7ACE	Platí.
-752174B1	Hodně štěstí, blbče...
-767C50D1	Nerozhoduješ se dobře, kámo.
-78889569	Psisko!
+78889569	Zmrde!
 796CD8CC	Kámo, já jsem taky ozbrojenej. Co s tim?
 7A5F4360	Teď to fakt schytáš.
 7A63CD22	Jdi si dál, čoveče!
 7AA245A1	Chyťte toho hajzla!
-7AE5B592	Kde, k čertu, zmizel?
 7B14DA0A	Hej, hej, hej, zmizni odsud do prdele.
 7B40C599	Hej, prď! Chyt' je!
 7B7836E3	Co je těm lidem, kurva, sakra?
 7BA0EB3E	Hele, pomůžeš mi trošku tady.
-7E2AF1C9	Psisko!
 7E2DDA3B	Rychle, než to použiju, hajzle!
 7E826833	Hele, táhni s tou blbostí jinam!
 7F7601CC	Hej, ty!
 801AE224	Zastav hned tam, do prdele!
-8062923B	Dávejte jim do držky! Rychle!
 809D96B2	Ten debil...
-813BAACD	Jak ses sem dostal?
-8167086F	Co to kurva je?
-81C560CA	VPŘED!
+8167086F	Co to, kurva?
+81C560CA	Běž!
 826E06AE	Zablokujte všechno!
 826E3A7A	Klidně!
-82C8F1A4	Kdo kurva jsi?
 83B53A13	Tak co vybereš?
 84C8F3D5	Odjížděj!
 84FD4533	Stále se to nenaučíš, co? Chceš dostat přes držku?
@@ -223,26 +240,21 @@ hash	text
 85CDDD33	Do posilky, kurva!
 85FBC669	Kurva, kde jsou?
 861B697D	Hej, potřebuju tady lidi!
-8656C5DC	Kdo kurva jsi?
-87EAF3AE	Pokračuj ve hře a vážně si zaděláš na průser.
+8656C5DC	Kdo, kurva, jsi?
 89B0F5F8	Vidím je!
 8BD1423B	Vole, na ulici mě takhle nenachytáš.
 8D2FB207	Neříkej, že mě ignoruješ.
 8D3A58E6	Jó, začíná to!
 8D443432	Hele, ty parchanti si fakt myslí, že na to nemáme.
-8D4A86A3	Hele, otoč se, tady nejsi vítanej.
 8DB5E909	Kurva, zmizeli.
 8EBC938F	Zamluv si pusu, děvko!
-9002485A	Kdo kurva jsi?
 90399B2C	Vzdávej se, kámo!
 9047CB23	Koukej vypadnout!
 909F32F0	Blázní, kámo, kdo jim to řekne?
 90A004BF	No tak, kámo, nejsi na jejich úrovni, ustup.
-91A7FC77	Chytíme tě!
 91D78747	Poslední šance vyrazit, kámo.
 92586AC5	Nedopusťte, aby se dostali do úkrytu!
-927082C7	Poslouchej, ztrácíš můj čas. Potřebuješ zmizet.
-94071AE1	Sračkový kus!
+94071AE1	Hajzle!
 9491470C	Nenechte je utéct s našimi věcmi!
 950F1CF9	Do prdele, někdo střílí!
 9627D9F1	Dobře, asi si myslíš, že dělám srandu, ale tím si zaděláš na průšvih. Fakt průšvih!
@@ -256,21 +268,19 @@ hash	text
 A0AB8336	Jdi do prdele!
 A0E40591	Jseš hluchej, hajzle?
 A0E5269D	Vzala to!
-A24F71EC	Jdi do prdele, hajzle!
+A24F71EC	Jdi do prdele, děvko!
 A3FFCF31	Najděte toho hajzla.
-A418D7E7	Dobře, později.
+A418D7E7	Dobře, zatím.
 A4C0CB14	Malá mrcha.
 A4DCEEBA	A nevracej se.
 A5D47193	Nežertuju.
-A66A4C2B	Bouchni!
+A66A4C2B	Prašť ho!
 A68CA963	Jsi debil?
 A6D35EA2	Kámo, kopni tu děvku do vaječníků!
 A6FB965D	Míň nervů, lidi, mezi náma je všechno v cajku.
-A8377069	Jaký, do prdele, máš problém?
 A88976E4	Jak chceš, kámo.
 A9079CF3	Podívám se, jak umíráš, mladej.
 A972F2C6	Ty vole, posereš se!
-A9B10B05	Ukažme, že to myslíme vážně!
 AA0D2509	Džangas, zmizni teď hned, nebo do tvý zbabělý prdele vystřelím.
 AA2BF94A	Kámo, radši zmizni, dokud můžeš.
 AA9A0651	Co ta tvoje blbá kunda tady zas dělá?
@@ -279,10 +289,9 @@ ABF38212	Hej, ty nula, vážně říkám.
 AD1D13DC	Radši mu řekni, aby držel hubu.
 AF2036E3	Jo, kurva!
 AF338803	Ty vole, hajzle!
-AF410911	Kde jsou, kurva?
 AFC35B3B	Ta kurva je sešlá, kámo.
 B06E8A7C	Co je, kluku?
-B4003808	Co ti je do prdele?
+B4003808	Co máš, kurva, za problém?
 B49226E1	Ustup z cesty, do prdele!
 B4A5FBF0	No, mám dost... Končíme.
 B68D1EB1	Radši zmiz, než ti někdo ublíží, jdi!
@@ -291,7 +300,6 @@ B7E8A739	Kámo, fakt si žádáš, aby tě někdo nakopal. Ještě si na nás n�
 B8C4FB3F	Jé, on se vrátil!
 B9A771C5	Sakra, další nepřítel!
 BA012F5E	Ukážu ti něco?
-BA8114FC	Co to sakra je s tebou?
 BA98B9A1	Teď je konec, tyhle!
 BAD13D9C	Jdi dál, kámo.
 BB6DA010	Nic ses nenaučil z prvního pokusu?
@@ -300,8 +308,6 @@ BCDEF586	Kámo, oni jsou tady kvůli svýmu kámošovi.
 BD4E669A	Jestli tě zase uvidím, bude průser!
 BE3EDC2E	Vím, že tu nikoho neznáš.
 BE82D714	Jdeme!
-BEB63F47	Většinu času sedím doma. Když jsem s váma, nejsem doma.
-BEC4A239	A jejich hudba se mi taky líbí. Tak to máš svinstvo, co?
 BF4E0323	Kamaráde, jsi v pořádku?
 BF95B359	Jděte chytit ty zloděje.
 C1D86A71	Říkal jsem, ať hlídáš hlavu! Blbče...
@@ -339,19 +345,17 @@ D34FD584	Vypadni, do prdele!
 D47A8289	Radši vypadni stejnou cestou, jak jsi přišel!
 D4D3C485	Co to, kurva, děláte?
 D5093B57	Najděte je, jedem.
-D54E1E94	Zmrde kurvy!
+D54E1E94	Zmrde!
 D81E42DC	Hej, jsi v pohodě? Co?
 D8CC11D9	Jo... chytil jsem tvý zbabělý zadek.
 D8DE599B	Jo, budeš mít brzo průšvih, kámo.
 D91B4D06	Do prdele, tak dobře, sám sis za to mohl.
-DA3EF658	Víte, kámo, nikam nechodím. Ani do posilky. Nesnáším, když na mě někdo kouká. Cvičím s vlastní vahou. Jen já, já a zase já.
 DA43D37E	Kašlu na to všechno.
 DAC1C9F8	Jdi nebo se budeme mlátit.
 DC4434FC	Couvejte se!
-E0CBA417	Hmm...
 E149430C	Udělej něco, zmrde.
-E1A6C04D	Co ti je do prdele?
-E1B12A9F	Zmrde kurvy!
+E1A6C04D	Co máš, kurva, za problém?
+E1B12A9F	Zmrde!
 E2255893	Co?
 E237368C	Kámo, asi máš rád bolest, protože jí dostaneš pořádně přes hubu.
 E43E0166	Co to kurva, kdo sakra jste?
@@ -359,7 +363,6 @@ E58591EA	Slyšel jsi mě?
 E684EBAC	Postarám se o to, děvko.
 E6DC8E0B	A co teď?
 E76E08C1	Nehraj si se mnou, varuju tě!
-E7B0913B	Vodku moc nepiju, ale tequilu, whisky, gin, pivo – prakticky cokoli kromě vodky.
 E8D00504	Kluku, vůbec nemáš tušení, co tu děláš.
 E94CFB67	Hej, chceš problémy? Já ti je zařídím.
 EA4DBA52	Jseš zmrd, co naděláš? Žádný hovno, jak jsem čekal.
@@ -371,7 +374,7 @@ ED4CFBE6	Jestli tě uvidím, kurvo!
 ED57DF97	Vykuř mi ho!
 EECC2FA3	Hmm...
 EFCA039F	Hajzlové!
-EFFE161C	Zmrde kurvy!
+EFFE161C	Zmrde!
 F033AE78	Kdo je ten hajzl?
 F037DB82	Hele, vážně? Tenhle zkurvený nesmysl?
 F043277C	Ty seš ale srab.
@@ -380,13 +383,10 @@ F1940011	Vidím je!
 F2295AF8	Kam se poděla?
 F37B4690	Dávej bacha, aby tě nezabili, kámo.
 F3DA383B	Jo.
-F460934B	Kámo, oni jsou fakt někde blízko.
 F4A6B265	Táhni i s tou tlustou prdelí, tlustým ksichtem a smradlavou hubou někam jinam!
-F613011D	Znám je?
 F62E3952	Chyťte je!
 F678CFC0	Lezou ke káře!
 F82908C7	Ona tam nějak blbne, kámo.
 F84E9498	Kurva, pes je mrtvej!
 F8CE4460	Slyšel jsi to?
-FC636322	Hej... hej!
-FD7089A8	Jejda!
+FD7089A8	Ale ne!

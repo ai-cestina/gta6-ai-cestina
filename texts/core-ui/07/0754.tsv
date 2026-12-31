@@ -1,11 +1,11 @@
 hash	text
-092CFCBC	Drž a pusť ~INPUT_REVEAL_HUD~, koukajíc na lombard, abys požádal ~1~ o pomoc.
-095A2900	Drž ~INPUT_SHOW_SWITCH_CHARACTER~ a požádej Lucii, aby počkala jako tvá úniková řidička, ne aby šla s tebou jako posila.
-16308910	Podrž a pusť ~INPUT_SHOW_SWITCH_CHARACTER~, aby ~1~ tě vzal.
-1A753F80	Drž ~INPUT_SHOW_SWITCH_CHARACTER~ a požádej Jasona, ať počká jako tvůj řidič na únik, nebo ho nech jít s tebou jako posilu.
-516B0C83	Drž ~INPUT_SHOW_SWITCH_CHARACTER~, aby sis pozval ~1~, ať tě vyzvedne.
-5ED82426	Oloupej ~o~zástavárnu~s~
-809E8678	Drž ~INPUT_SHOW_SWITCH_CHARACTER~ a pusť a požádej Jasona, ať počká jako řidič na útěk, nebo ho vezmi se sebou jako posilu.
-A614412A	Drž ~INPUT_REVEAL_HUD~ když budeš koukat na zastavárnu, abys požádal o ~1~ pomoc.
-D0804357	Drž a pusť ~INPUT_SHOW_SWITCH_CHARACTER~ a řekni Lucii, ať počká jako tvoje řidička na útěk, místo aby šla s tebou jako posila.
-F34AE962	Okrást zastavárnu
+092CFCBC	Při pohledu na zastavárnu podrž a pusť ~INPUT_REVEAL_HUD~ a požádej o pomoc postavu ~1~.
+095A2900	Podrž ~INPUT_SHOW_SWITCH_CHARACTER~ a požádej Lucii, ať na tebe počká v únikovém autě, místo aby šla s tebou jako posila.
+16308910	Podrž a pusť ~INPUT_SHOW_SWITCH_CHARACTER~ a požádej ~1~ o odvoz.
+1A753F80	Podrž ~INPUT_SHOW_SWITCH_CHARACTER~ a požádej Jasona, ať na tebe počká v únikovém autě, nebo ho vezmi s sebou jako posilu.
+516B0C83	Podrž ~INPUT_SHOW_SWITCH_CHARACTER~ a požádej ~1~ o odvoz.
+5ED82426	Vykraď ~o~zastavárnu~s~
+809E8678	Podrž a pusť ~INPUT_SHOW_SWITCH_CHARACTER~ a požádej Jasona, ať na tebe počká v únikovém autě, nebo ho vezmi s sebou jako posilu.
+A614412A	Při pohledu na zastavárnu podrž ~INPUT_REVEAL_HUD~ a požádej o pomoc postavu ~1~.
+D0804357	Podrž a pusť ~INPUT_SHOW_SWITCH_CHARACTER~ a požádej Lucii, ať na tebe počká v únikovém autě, místo aby šla s tebou jako posila.
+F34AE962	Vykraď zastavárnu

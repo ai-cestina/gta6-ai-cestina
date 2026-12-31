@@ -1,29 +1,35 @@
 hash	text
-03B5E8DC	Nemůžu se pohnout!
-058BE26B	Jdi do hajzlu!
+743A512E	On zabil Toma?
+6AF83EAA	Proč, k čertu, tu přišel?
+D95ACBB5	Kde, sakra, jsi?
+CA902E20	Jestli uvidíš něco, střílej!
 06543BF0	Chraň si hlavu!
+F482984D	Nekláněj hlavu!
+1301D438	Ahoj...
 08B3BF9C	Možná tam...
+CA043A60	Drž tu sračku tam!
+1FC5E5E2	Co to hledaj?
+03B5E8DC	Nemůžu se pohnout!
+058BE26B	Jdi do prdele!
 0A57518D	Jdi si vykouřit tlustý péro!
 0E12DB97	Rozumíš?
 0F619EA3	Ne! Za to zaplatíš!
-1301D438	Ahoj...
 17EA4124	Pomoc! Tady!
 19C193FA	Zaujměte roh!
 1A54DF11	Co se děje?
 1D726A42	Do prdele...
 1E03AC0D	Hej!
-1FC5E5E2	Co to hledaj?
 21F11927	Do prdele! Vypadli!
 242F0315	Wow!
 2593A305	Už není kam utéct!
-28DDD0A0	Jo, přesně tak!
+28DDD0A0	To si piš!
 29801411	Kam půjdeš, co?
 30355B31	Počkáme tady. Není kam jít.
 3540797B	Co je to, kurva?
 381A5213	Uf, kurva!
 39474E02	Oho! Ne, do prdele!
 3A383370	Když něco uvidíš, hned hlas.
-3BF208BD	Debile!
+3BF208BD	Hajzle!
 419B9A87	Jdu, jdu!
 42CDC9CE	Pojď sem!
 43D3C896	Může klidně hned! Já jdu do toho...
@@ -34,7 +40,7 @@ hash	text
 4D07CCC4	Chraň tu sračku, do prdele!
 4E926D31	Kam se, kurva, poděl?
 4F6FAC95	Už dost od tebe!
-527977FB	Ó, do prdele!
+527977FB	A kurva!
 53AC2A52	Já se taky chci zapojit!
 554EF73A	Ztrácíme čas. Do hajzlu.
 56AEF824	Všechny nás nechytnou!
@@ -45,13 +51,11 @@ hash	text
 6312C2FE	Lehni si!
 65E6536D	Zasraná sračka...
 68600246	Kde je?
-6AF83EAA	Proč, k čertu, tu přišel?
 6C45061A	Ježíši, bolelo to...
 6DA1ACEE	Bože můj!
 6DDD1E07	Zdrhají s tím!
 6EA6D35E	Zpátky! Za kryt!
 7251A798	Dožeň je!
-743A512E	On zabil Toma?
 75A59988	Hele! Tady!
 77702FCB	K čertu s tím!
 77AF01B6	Nic. Tady nic není.
@@ -69,7 +73,7 @@ hash	text
 8D985A00	Někdo tady je!
 8E214CEF	Nikdo dovnitř ani ven!
 8E771792	Běž! Dožeň ho!
-8EF8183B	Mrdky...
+8EF8183B	Magor...
 8F201828	Jo... uteč, do prdele!
 913F5B6C	Nedotýkej se mě, do prdele!
 9328FB71	Kurva!
@@ -84,22 +88,20 @@ A41FB828	Nakop si koule!
 A8EF7C34	Teď jsi můj!
 AFDE942A	No tak! Už dost toho opatrnýho flákání!
 B323CEFF	Ještě věříš, že máš šanci?
-B5AD7D4D	Ty vole, udělal jsi průšvih!
+B5AD7D4D	Tos posral!
 B62626C4	Ne! Tam nepůjdu!
 B9BFFAF6	Někdo vtrhl dovnitř!
 BAB5E5D2	To je ale pitomec...
 BBAE9F0E	Jak mohl ten hajzl utéct?
 BBE1CFF1	Nedělej to!
 C0C9FCC7	Jó, vau!
-C4C41A4D	Co to do prdele?
-C5A91ABE	Co to sakra je...
+C4C41A4D	Co to, sakra?
+C5A91ABE	Co to...?
 C66D15EF	Ale no tak!
 C6A1E35A	Tam!
 C7607BE8	Kus hovno.
 C786BF15	Dobře... dobře...
-C8DA2B4B	Jé, ne, to nepůjde!
-CA043A60	Drž tu sračku tam!
-CA902E20	Jestli uvidíš něco, střílej!
+C8DA2B4B	Ale ne, to nepůjde!
 CC33E9F1	Ne! Bože, střelili mě!
 CD39021C	Kdo do prdele jsi?
 CD9A0AA5	Do vody!
@@ -112,7 +114,6 @@ D5C0F269	Do tý křoví!
 D6C20645	Tady to je!
 D7EF2953	Zbláznil ses?
 D8977478	Ne, ty dostaneš!
-D95ACBB5	Kde, sakra, jsi?
 DC758298	Nedělej to!
 DE0ECFC6	Jdi do prdele!
 DEA6A4A7	Kurva!
@@ -123,15 +124,14 @@ E68F33DC	Všichni dovnitř! Nemají kam utéct!
 E7772E93	Ó! Ó, ne!
 E97EF474	Hledej se mnou.
 EA760B9C	Hej, hej, hej!
-EBCE3F20	Klapni!
-EF14B5EE	Do prdele...
+EBCE3F20	Chcípni!
+EF14B5EE	A kurva...
 EF711059	Ty jo! Ty to máš vzadu rád, co?
 EFD90833	Hned ti to nacpu.
 F092E7F3	V žádném případě!
 F0A244B1	Do prdele. Mrtvola!
 F24225FE	Sledujte vodu!
 F45A2666	Jsem naživu... asi...
-F482984D	Nekláněj hlavu!
 F5FC59AB	Oba víme, že jsi v prdeli. Vzdávej se už!
 F7205DF0	Hej! Co to sakra je?
 F9C3FD0F	Blíž!

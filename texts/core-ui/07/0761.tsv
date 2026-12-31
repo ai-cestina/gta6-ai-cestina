@@ -1,27 +1,27 @@
 hash	text
 02F11767	Obsluha
 074C6A5A	Vstup do ~o~laboratoře~s~
-15646DA8	Stiskni ~INPUT_PHONE~, aby ses dostal do telefonního menu, a zavolej Brianovi.
+15646DA8	Pomocí ~INPUT_PHONE~ vytáhni telefon a zavolej Brianovi.
 1B8F65C4	Vejdi do ~o~obchodu~s~
 2550AF02	Schovej LSD v Brianově skladu
-41361CE6	Promluv s ~o~obsluhou~s~
-43E3CC12	Drž ~INPUT_REVEAL_HUD~ pro rychlé nastavení vlastního cíle poblíž.
+41361CE6	Promluv si s ~o~prodavačem~s~
+43E3CC12	Podrž ~INPUT_REVEAL_HUD~ a kdykoliv si rychle nastav vlastní cíl v okolí.
 4F162DFC	Vezmi ~o~sáček~s~ s LSD
 4FDD0D1C	Najdi LSD
 50E943F0	Vrať se do ~o~obchodu~s~
-5142221F	Vyber Brianovi nájem
+5142221F	Vyzvedni pro Briana nájem
 65C5A5D3	Použít
 7B3BE444	Opusť sklad
 AA4B4C28	Vyhrožovat
-ABFAE794	~b~Použij soustředění ~INPUT_SPECIAL_ABILITY~~b~, abys našel důležité věci.
-B3696CCF	Hoď nebo dej tašku do svého ~b~osobního auta ~BLIP_STYLE_PERSONAL_VEHICLE~~b~, abys sesbíral LSD.
+ABFAE794	~b~Soustředěním ~INPUT_SPECIAL_ABILITY~~b~ najdeš důležité předměty.
+B3696CCF	Než sebereš LSD, polož tašku nebo ji dej do svého ~b~osobního vozidla ~BLIP_STYLE_PERSONAL_VEHICLE~~b~.
 BBAE8209	Popadnout
-C6B5DAFA	Sehnat Brianovi peníze na nájem
+C6B5DAFA	Sežeň nájem pro Briana
 CB164A91	Uklidnit
 D3D81CAF	Nájem
 D7298CAF	Prohlédnout
-DD85057A	Vyndej tašku s LSD z ~o~kufru~s~
+DD85057A	Vyndej z ~o~kufru~s~ sáček s LSD
 EB6CFC7B	Nájem
 EF06B389	Vem si ~o~LSD~s~
 F27D3921	~o~Zavolej~s~ Brianovi
-F3A46C04	Drž a pusť ~INPUT_REVEAL_HUD~ a kdykoliv rychle označ cílové místo v okolí.
+F3A46C04	Podrž a pusť ~INPUT_REVEAL_HUD~ a kdykoliv si rychle nastav vlastní cíl v okolí.

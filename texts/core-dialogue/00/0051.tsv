@@ -1,18 +1,64 @@
 hash	text
+868400E8	Nech mě bejt!
+B4445C68	Hele, přestaň!
+1A15B750	Nic zajímavýho neříkám, kámo, jasný? Můžeš jít.
+E862D3EB	Hej, brácho, víme, že posloucháš.
+B90B62A5	Kurva, ty ale kazíš náladu, kámo!
+D4DD9A6D	Máš zatraceně ubohej život!
+97C80084	Můžu ti s něčím pomoct?
+B7123F18	Hej, kámo, co potřebuješ?
+7BE91240	Najdi si mě později, jo?
+E913EC94	Promiň, kámo.
+D5D66560	Život je moc krátkej na tyhle sračky.
+669806E5	Prostě jdu dál.
+FDEB0271	Kámo, nesnáším, co ze mě vytahuješ!
+701C66D2	Brácho, přišel jsem sem, abych se vyhnul potyčce!
+E010FA2E	~sl:1.42~Je ti líp teď?
+AB6E90EA	Je mi to fuk, brácho.
+6BACBC04	Co to, kurva, bylo?
+EBC23C2D	Tobě úplně hráblo, kurva!
+8FEBC9EA	Žádný šťourání, amigo.
+9D3AE488	Není to dobrý. Fakt ne.
+3A882A9C	Hej, brácho.
+8C474E19	Hej.
+D781E35F	Brácho, co se děje?
+3B64AB0F	Máš něco s cabezou, co?
+B5220346	Co... co děláš?
+345D81BF	Pusť mě!
+4E03E874	Řeknu to ještě jednou, kámo. Couvni.
+06E5DA39	Brácho! Snažím se ti to usnadnit!
+C02EDE04	~sl:0:2.04~Hej, hej, hej, hej, hej, ty to nechceš dělat.~sl:0.04~Jsem tu vážně důležitý člověk.
+D3770494	Hej! Brácho, no teda! Kde je ta dobrá atmosféra?
+46EF8D22	Můžeš jít.
+513DA1BE	Pozor.
+C0AAC0F0	Počkej, co jsi teď řekl?
+C78B4EB1	Tak, kámo, co se tu dělo?
+541ACC26	Ale strč si to někam.
+9F0161FA	Jseš nula!
+D7167867	~sl:0:4.2~Fajn, fajn, žádný problém. Žádný problém. Našel jsem je takhle.~sl:0.14~Jo. Jo, tady máš. Žádný problém, jo... Kurva.
+A5AB1591	Jo, to je špatný.
+AA4B4EC6	Hele, ty vole, jdi do prdele!
+5B37B0A0	Hej, ne, běž do prdele!
+0CC9A970	Hej, kámo, nemusíš takhle.
+FAFF85DC	Co?
+F3C71FC3	Jo, dobře! Nic jsem neviděl.
+5EE2F5F9	Víš co? Ty si jedeš svoje, já svoje.
+3A7ECA5D	Zdrhej, dávej pozor!
+B6EDC335	Nauč se jezdit!
+01D06CF1	Prosim! Nestojí to za to, kámo!
+ED06435D	Nedělej to. Hele. Prosím tě, brácho.
+059B96EF	Brácho, proč já?
+3003EBBF	Kámo, couvni, jasný?
 0011184E	Pokud do toho nevlezeš ty, já taky ne.
 00937251	Brácho, vytočil jsi mě! Zavolám ty zmrdy z policie!
-01D06CF1	Prosim! Nestojí to za to, kámo!
 039AEA62	Brácho, radši to nedělej.
 04B8B8F3	Prosím! Jsme jen naplavený dřevo, kámo. Nech nás odplout.
-059B96EF	Brácho, proč já?
 06B16235	Sestro, chápu tě, ale uklidni se.
 06C4B669	Brácho, ty jsi asi nahloulenej nějakýma dobrýma sračkama. Vůbec mě slyšíš?
-06E5DA39	Brácho! Snažím se ti to usnadnit!
 0811D5EC	Kurva, brácho! Nech nás na pokoji!
 09E81C8C	Končíme s plýtváním dne tvými pitomostmi, vole.
 0ADD36CA	Ah, prostě mizíme.
 0BE9894C	Hej, hej, hej, hej.
-0CC9A970	Hej, kámo, nemusíš takhle.
 0D0C31C3	Brácho, fakt mi kazíš klid. Potřebuju si odpočinout.
 0D6E0D22	Poslouchej, vytáhni si tu hůl z prdele a vpusti tu ostrovní pohodu.
 0F00E188	Vzdávám to, brácho! Vzdávám to!
@@ -23,7 +69,6 @@ hash	text
 1744C6A7	Musíme, ehm, musíme na schůzku. V baru. Máme zpoždění...
 17509A09	Hej, brácho, cesta všem!
 1A1033F1	Poslouchej, nechci nic víc než dobrou náladu. Comprende?
-1A15B750	Nic zajímavýho neříkám, kámo, jasný? Můžeš jít.
 1D2F28D3	Promiň, kámo, paměť mi neslouží. Známe se?
 1E0F4C24	Můžeš přestat? Do prdele!
 1F114C04	Hele! Dost!
@@ -39,26 +84,21 @@ hash	text
 2678FFB0	Hele, kámo. Myslel jsem, že jsme to už probrali!
 275320FE	Kámo!
 28237476	Zvrhlíku! Kurva, zvrhlíku!
-285FF3E7	Velké díky.
+285FF3E7	Velice děkuji.
 28B779F5	Brácho, tlačíš mě. Nechtěl jsem, aby to tak dopadlo!
 2966CE2D	Slyšíš to?
 2DD42CD0	Adios, kámo.
 2E08BBEA	Já za nic nemůžu, jasný? Teď ty máš problém s policajtama.
 2FE4A205	Hele, ustup, kámo. Tu planetu musíme sdílet.
-3003EBBF	Kámo, couvni, jasný?
 307AA6D5	Vážím si toho.
 31C4E3D9	Brácho, nemohl bys už přestat s těma sračkama?
-345D81BF	Sundej ze mě ruce!
 354E0C56	Nekoukej, kámo.
 35F2741A	Jo?
 37BEA572	Brácho! No tak. Tady všichni nosí zbraně.
 37C3D993	Hej brácho, kdybys chtěl surfovací lekce, znám jednoho!
 37FD5713	To je hodně šlechetné. Opravdu.
 38FAA00C	Brácho, potřebuju prostor.
-3A7ECA5D	Zdrhej, dávej pozor!
-3A882A9C	Hej, brácho.
-3B62339D	Jistě.
-3B64AB0F	Máš něco s cabezou, co?
+3B62339D	Jasně.
 3C1BEC2A	Už jdeme takhle. Takže...
 3C77AF51	Jo, jdi otravovat nějakýho turistu!
 3D6A5F6F	~sl:0:2.35~Ne, ne, ne, ne, nehrál bych tuhle divnou hru.~sl:0.06~Mám lepší místa, kam jít.
@@ -69,19 +109,15 @@ hash	text
 439AA326	Tak pojď, amigo, vyskoč z auta, promluvíme si.
 43CCBC58	Hele, nemusíme to dělat znova, comprende?
 43F0BD14	Můžeš mi dát trochu prostoru?
-46EF8D22	Můžeš jít.
 489F147B	Brácho, vzpamatuj se!
 48CF1B9D	Mami, přestaň s tím hovnem.
 496CF935	Nebo, víš, můžeme prostě... to nedělat.
 49CE9B58	Co je za problém, slečno?
 4C47741E	No tak, mami.
 4D841C35	Dobře, tak jo!
-4E03E874	Řeknu to ještě jednou, kámo. Couvni.
 4F1D655C	Moje chyba, amigo.
 4FD220DA	Ještě mám formu, kámo!
-513DA1BE	Pozor.
 53CC360E	Hej, kámo! Tady to nehraje!
-541ACC26	Ale strč si to někam.
 5516097D	Co uděláš?
 564DC945	Hej, aa... nespadni! Nebo... jestli spadneš, bude to možná k smíchu.
 56595498	Brácho, já se snažím dostat k oceánu.
@@ -89,7 +125,6 @@ hash	text
 5685280B	Díky za auru, ale jsi moc blízko.
 58227FB9	Dobrý výběr. Fakt dobrej. Vlastně jsem s tebou nechtěl rvát.
 5ABBBBBE	Kamaráde! Přestaň blbnout!
-5B37B0A0	Hej, ne, běž do prdele!
 5BA2DEE8	~sl:0:3.61~Co kdybychom si to hodili a vzali si ledový pití? ~sl:0.44~Zapíšu to mýmu kámošovi na účet.
 5BBC6F1B	Hej, hej, hej, kámo, jsem tu jen na zábavu.
 5BDEED7C	Ne. Na tvoji negativitu nepřistoupím.
@@ -97,7 +132,6 @@ hash	text
 5D76E1B2	Brácho, nech nás bejt!
 5E2CD328	Nenuť mě k tomu, brácho! Mám dobrej den!
 5EA7EF4B	Nechceme problémy, amigo.
-5EE2F5F9	Víš co? Ty si jedeš svoje, já svoje.
 5F5C4ABD	Pozor!
 5F8A8604	Au! Kdo tu někoho mlátí?
 618AD9DD	Dělej si svoje, já půjdu.
@@ -107,7 +141,6 @@ hash	text
 656E76B5	No tak, brácho! Vrať mi auto!
 6601B509	Hej, mluvím s tebou!
 6691FFB8	Hej, mami.
-669806E5	Prostě jdu dál.
 66FFF533	Ustup!
 677582D9	~sl:0:2.15~Poslouchej, jsem z lidu.~sl:0.1~Ale zavolám policajty, jestli budeš dál dělat tyhle blbosti.
 689D7E49	Hej.
@@ -117,12 +150,10 @@ hash	text
 6AA9FDE7	Pusť ho!
 6B8E03C5	Koukni, jak přitáhnu policajty. Koukni!
 6B9F0851	Dobře, končíme. Musíme jít!
-6BACBC04	Co to, kurva, bylo?
 6EF46392	Na tohle jsem moc zhulenej!
-701C66D2	Brácho, přišel jsem sem, abych se vyhnul potyčce!
 7081A23F	Hele, nech mě, já to zvládnu.
 7094D2F1	Brácho, ty... co? Co se ti děje?
-70D3E363	Jo, přesně tak!
+70D3E363	To si piš!
 7276E1BB	Mám toho dost!
 7362CE28	Hele, kámoši, potřebuju sakra silnej drink.
 7395B608	Hej, nejsem udavač, ale seser se na zem.
@@ -133,7 +164,6 @@ hash	text
 76DD5B38	Hej, já jen... já půjdu. Už nebudu tvůj problém, chápeš?
 784C7022	Už odpuštěno, už zapomenuto.
 7A12F760	Musíme prchnout. No tak! No tak!
-7BE91240	Najdi si mě později, jo?
 7D0BD651	Vím, je to nádherný výhled, že?
 7D309129	Poslouchej, brácho, dneska ne.
 7D8B5183	Měl jsi štěstí, že jsem takovej klidnej, ty hajzle!
@@ -148,7 +178,6 @@ hash	text
 85FD806A	Vím, že někam spěcháš. Tak jdi.
 863354CD	Nic ti neudělala!
 864F4908	A jo, pravda.
-868400E8	Nech mě bejt!
 86A0C936	Brácho, jen se snažím žít dobře. Chápeš, ne? Ne?
 86A958BF	Jo, brácho, zvládneš to? Já jsem na to moc nasraný.
 8947EE62	Do prdele, mrkl jsem. Co to bylo?
@@ -158,39 +187,31 @@ hash	text
 89FD7C64	V pohodě?
 8A6262CB	Co je novýho?
 8AF67E45	Hej! Nerad zvyšuju hlas, ale co to děláš?
-8C474E19	Hej.
 8CBAAE14	Vole, trefil jsi mě do nejhorší nálady.
 8CF3C9AD	Jen nám dej trochu prostoru, jasný?
 8D111B00	Fajn! Chod sem, brácho! Jako by mě to zajímalo!
 8DE12379	Brácho, spadnul jsi tam?
 8F369183	Dobře, brácho, chceš bejt pindou – bej pindou!
 8FDEC7F0	Kurva, náladovej zkurvysyn!
-8FEBC9EA	Žádný šťourání, amigo.
 908CC31A	No tak, kámo, všichni se tu snažíme nějak spolu žít.
 90ED4F2B	Hej, tady je svobodná země, ale ty tu nemůžeš být.
 922925C1	Brácho, kurva! To není moje káry!
 9527CFE8	Hele! Hele, ty.
 97791385	Ahoj... hej, kámo, co se děje?
-97C80084	Můžu ti s něčím pomoct?
 9C0E1E84	Hej, nech ty ženský bejt, kámo.
 9CB25B11	Tohle jsi fakt nečekal, co?
-9D3AE488	Není to dobrý. Fakt ne.
 9DB62183	Můžeš se posunout?
-9F0161FA	Jseš úplný nula!
 A0E51077	Hej! Já to používal!
 A1B04B9E	Kazisrdce.
 A3C4FF5A	Pro mě prostě neexistuješ.
 A566FD0F	Dneska ne, amigo.
-A5AB1591	Jo, to je špatný.
 A712FA64	Zvedni koule, brácho, kurva!
 A71300F5	Brácho, přestaň s tím.
 AA1A1C9D	Sakra, vždycky musím čistit sračky po ostatních.
 AA2F7949	Co? Ne, ne, ne, ne, ne, ne, ne, ne.
-AA4B4EC6	Hele, ty vole, jdi do prdele!
 AAB2F887	Sakra! Potřebujem ti pomoct, ne?
 AB0CA6AE	Povedlo se. Sakra, povedlo se!
 AB4C9C11	Teď ne, ty debile.
-AB6E90EA	Je mi to fuk, brácho.
 AC309BDA	Špatně sis vybral, když mě sleduješ, kámo. Sám nevím, kam jdu.
 ACDBA9D2	Uklidni se, slečno.
 ACEEE4DC	Brácha, no vidíš! To je moje kámošova mašina!
@@ -198,28 +219,20 @@ ACF42CBB	Jak to jde?
 ACF5B362	Bože. Musím si víc hlídat, s kým mluvím.
 B0A36EF5	Jasně, vole.
 B1E3B031	Do toho nejdu. Jsem na vyšší úrovni.
-B4445C68	Hele, přestaň!
-B5220346	Co... co děláš?
-B6EDC335	Nauč se jezdit!
-B7123F18	Hej, kámo, co potřebuješ?
 B8F7448F	Šťastnou cestu!
-B90B62A5	Kurva, ty ale kazíš náladu, kámo!
 B9BD013D	Je to tvoje volba, amigo! Jak to bude?
-BC3E1A83	Kurva, brácho!
+BC3E1A83	Kurva, kámo!
 BC9A9562	Kámo, dost. Tohle vezmu na sebe za tým.
 BD0FAAAE	Dobře, kluku...
 BD27B337	Kamaráde, jasně!
 BEE7A150	Kurva! Mohls ho málem přejít!
 BFB69CDA	Ty mě testuješ, ty hajzle.
-C02EDE04	~sl:0:2.04~Hej, hej, hej, hej, hej, ty to nechceš dělat.~sl:0.04~Jsem tu vážně důležitý člověk.
-C0AAC0F0	Počkej, co jsi teď řekl?
 C0C96EA3	Jo, kámo, nehledáme problémy.
 C0CC04CF	Brácho, kde sakra seženu novej telefon?
 C239FB6A	Hele, kámo, taky jsem byl takovej, chápej. Uvolni se.
 C4C65C13	Nebuď debil, kámo.
 C568F205	Vážně! Ustup!
 C5DB792E	Nech mě žít, brácho!
-C78B4EB1	Tak, kámo, co se tu dělo?
 C7BADCCE	Velká chyba, amigo.
 C9DCEAE0	Jsi trochu divná, co?
 CAC07282	Hej! To není v pohodě!
@@ -227,13 +240,8 @@ CBBABE60	Promiň, přepásl jsem. Co?
 CC89A03C	Co?
 CD4D215A	Na věky věků.
 CDD311DF	Ne, ne! Mám zásady, bratře. Tohle neudělám!
-D3770494	Hej! Brácho, no teda! Kde je ta dobrá atmosféra?
-D4DD9A6D	Máš zatraceně ubohej život!
-D5D66560	Život je moc krátkej na tyhle sračky.
 D6D99D33	Jsi úplnej psychas, vole, mám dost.
 D7034034	Do prdele! Jdi do prdele!
-D7167867	~sl:0:4.2~Fajn, fajn, žádný problém. Žádný problém. Našel jsem je takhle.~sl:0.14~Jo. Jo, tady máš. Žádný problém, jo... Kurva.
-D781E35F	Brácho, co se děje?
 D9FA2561	Dobře. Dobře!
 DA327CDA	No tak. No tak!
 DAAE4EDA	Ty turisti, vole.
@@ -246,7 +254,6 @@ DE062367	No tak, brácho!
 DF9709E2	Můžeš přestat mě sledovat?
 DFFF6C15	Hej, hele!
 E00D2E99	Omlouváme se.
-E010FA2E	~sl:1.42~Je ti líp teď?
 E0BA264C	Hele kámo! To není ta aura!!
 E1008C1F	Hej, nech toho s mým kámošem!
 E1B6FEC3	Co? Co chceš?
@@ -259,18 +266,13 @@ E5918A4E	Hej! Hej! Hej! Hej! Hej! Hej!
 E5971E05	Tak to fakt nemáme oba zapotřebí!
 E6D9FB44	Zase? Vole, strašíš mě. Můžeš přestat?
 E73DB047	Mrkni na toho suchara.
-E862D3EB	Hej, brácho, víme, že posloucháš.
-E913EC94	Promiň, kámo.
 EA60C5EA	Uvolnil ses?
-EBC23C2D	Tobě úplně hráblo, kurva!
 EBD8398B	Áá, dobře...
-ED06435D	Nedělej to. Hele. Prosím tě, brácho.
 F0988116	Brácho, neublížím ti. Jen mě nech bejt. Dobře?
 F25467B5	Víš co? Nechci tvůj negativní přístup.
 F259B294	Ať se ti daří.
 F374D462	Poslouchej, snažím se být milý, ale ať je to cokoli – odpověď je ne.
 F38C4A29	Nenechávej člověka viset. Co se děje?
-F3C71FC3	Jo, dobře! Nic jsem neviděl.
 F4166CB6	Dobře, dobře.
 F50D2BEA	Klid, do prdele!
 F686627B	Hej! Kdo tady plácá chlapa?
@@ -278,11 +280,9 @@ F7044EF0	Neřeš to. Je to moje věc, né tvoje.
 F878D716	Jen relaxuju, bez brzd.
 F91175D3	Brácho, nejsi hodnej na špatnou energii.
 F98B9405	Jak to jde, krásko?
-FAFF85DC	Co?
 FB67119F	Nech těch sraček!
 FB9962D7	Hej, my tu mluvíme, rozumíš?
 FDE3CA18	Už jsem zmizel, jasný?
-FDEB0271	Kámo, nesnáším, co ze mě vytahuješ!
 FE299D8C	No já už se musím odebrat.
 FE320D52	Vždy rád, amigo.
 FF91652C	My se jen snažíme žít, brácho, nech nás bejt.

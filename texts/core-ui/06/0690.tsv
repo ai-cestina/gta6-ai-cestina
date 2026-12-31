@@ -1,18 +1,18 @@
 hash	text
 0342A700	Jdi za ~o~Omarem~s~
-1E4AAF4F	~o~Polož~s~ zařízení
+1E4AAF4F	~o~Umísti~s~ zařízení
 277166D5	Jdi do ~o~kanceláře ostrahy~s~
 46E31DCB	Promluv si s ~o~Omarem~s~
 4B305214	Mluvit
 5957B97E	Jdi za ~o~Omarem~s~
-5CB65DC2	Připni ~o~přívěs~s~ k tahači
+5CB65DC2	Připoj ~o~vozík~s~ k letištnímu tahači
 6C6746FF	Ano
-6CB8DEEF	Běž ke ~o~letadlu~s~
+6CB8DEEF	Jdi k ~o~letadlu~s~
 76597A70	Jeď s Omarem
 77EFEEAF	Jdi do ~o~kanceláře~s~
-97BA6DC3	Vejdi do ~o~záchodu~s~
-A6465DA0	Aby ses pokusil, drž ~INPUT_ATTACK~ a zmáčkni znova, až bude měřič ve zvýrazněný zóně.
-A9D2CEBA	Vstup na ~o~parkoviště~s~
+97BA6DC3	Vejdi na ~o~záchod~s~
+A6465DA0	Stiskni ~INPUT_ATTACK~ a hoď dalším stisknutím, až bude ukazatel ve zvýrazněné části.
+A9D2CEBA	Vejdi na ~o~parkoviště~s~
 B61CFA2B	Jdi na ~o~nakládací rampu~s~
 BB8E7D9B	Vejdi do ~o~kanceláře~s~
 BEC53D47	Počkej na ~o~Omara~s~
@@ -20,8 +20,8 @@ C7CEF85E	Vem si ~o~tašku~s~
 C93C0C1A	Nastražit
 CA45273E	Tvoje krytí je prozrazené.
 CCC6DEA1	Vrať se k ~o~Omarovi~s~
-D5FFA908	Přívěsy byly zničeny.
-DC643E78	Omar umřel.
-DF1CE8D6	Pro házení drž ~INPUT_ATTACK~ a pusť, až bude měřič v označené zóně.
-EA74DEAD	Připni ~o~přívěs~s~ k zavazadlovému tahači
-EFBC1988	Jdi za ~o~mimozemským personálem~s~
+D5FFA908	Vleky zničeny.
+DC643E78	Omar zemřel.
+DF1CE8D6	Podrž ~INPUT_ATTACK~ a hoď puštěním, až bude ukazatel ve zvýrazněné části.
+EA74DEAD	Připoj ~o~vozíky~s~ k letištnímu tahači
+EFBC1988	Jdi za ~o~pozemním personálem~s~

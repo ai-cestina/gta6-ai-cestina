@@ -1,13 +1,23 @@
 hash	text
+7830D66C	Tam dole, dole, jdi!
+AEE8C3D7	Hýbejte se, hýbejte, hýbejte... běžte dolů a střílejte!
+EB107535	Toho nechte naživu!
+FC021720	Stlač je z obou stran!
+92A1AB8D	Jsou někde tady...
+A4724F2E	Najdu tě...
+7F0E9020	Najdu je. Neboj se.
+B16274C7	Hledejte dál.
+2E88EE32	Obejdi to z té přední strany!
+1CCE4ABD	Zabij ho... teď... teď!
 013074B6	Hmm?
 028C2C92	Našel jsem je!
-06B4CF0B	Právě tam!
+06B4CF0B	Přímo tam!
 07D55A37	Vím, co jsem slyšel...
-0AAD040C	Sračkový kus!
+0AAD040C	Hajzle!
 0AD2E40E	Uh... Dobře!
 0CFBEDFF	Zakončíme tuhle sračku?
 0D4F9C72	Klid!
-0DF04EBD	Sračkový kus!
+0DF04EBD	Hajzle!
 0EB13E4E	Do vody!
 1064D5E5	V keřích!
 10EF0DDA	Hej, berou nám věci!
@@ -17,14 +27,13 @@ hash	text
 1495A312	Ach, sračky, sračky, sračky...
 15C84518	Líbí se ti to?
 1678FEFB	Líbí se ti to?
-167D75C0	co sakra?
-16ACC443	Už skončil?
+167D75C0	Co to, sakra?
+16ACC443	Hotovo?
 1801FEC0	Běž... teď.
 18762078	Kurva ďábel...
 1A068E54	Ahá... můžeš se hned otočit a zmizet...
 1B86B0F0	Hú! Do prdele, lidi.
 1CBE0432	Takhle je nedohnáme.
-1CCE4ABD	Zabij ho... teď... teď!
 1D4EE2A6	Jo? Tak to teda?
 203C11C9	No, dobrý.
 212A287D	Chyťte ty zasraný hajzly.
@@ -32,7 +41,6 @@ hash	text
 2825CF3C	Hele... kam jdeš?
 289DF7F6	Dobře!
 29C222C7	Všichni přijďte sem!
-2E88EE32	Obejdi to z té přední strany!
 314F8AA8	Jo! Tak šup!
 31676F6A	Blbý turista...
 32979AFE	Rozhlédni se! Líbí se ti?
@@ -59,27 +67,24 @@ hash	text
 5FE2C856	Jdi za mnou.
 63A78D5D	Kam sakra zmizeli?
 63E21070	Á, kurva. Tohle je dole mrtvola.
-6901B5B9	co sakra?
+6901B5B9	Co to, sakra?
 69FB8208	Jdeme!
-6B102894	Jo, kurva.
+6B102894	A kurva.
 6E08F2E9	Co...
-6E1FD822	Co to do prdele?
-7830D66C	Tam dole, dole, jdi!
+6E1FD822	Co to, sakra?
 788C03AE	To jsi fakt úplně šlápl do hovna!
 7A77849A	Právě jsi... hele, viděl jsi to?
 7AED13EB	Ne, drž hubu...
 7F06464A	Seru na to.
-7F0E9020	Najdu je. Neboj se.
 81A01424	Ty vole... co to kurva zase je?
 846CDB9F	Drž hubu, kurva!
-86058324	Jdi z cesty!
+86058324	Uhni!
 8684B95C	Už mám těch sraček dost.
 8761903A	Tak jdeme!
 8A1D859D	Kdo je to?
 8C0F594F	Nevcházej blíž. Počkej, až vyjdou ven.
 8D51D692	Ztratil jsem je.
 90CF0FAD	Ten hajzl je úplnej blb.
-92A1AB8D	Jsou někde tady...
 936B6CAE	Jo... potřebuju si zapálit...
 9557410C	Ukaž mi úsměv, princezno...
 9613A11F	Jedou pryč!
@@ -89,8 +94,7 @@ hash	text
 98C7D916	Co jsem říkal?
 9BAC4C20	Cože? No tak.
 9FE42D21	Tady!
-A33E9C85	Co to do prdele?
-A4724F2E	Najdu tě...
+A33E9C85	Co to, sakra?
 A54A7911	Co se to, sakra, děje?
 A5EB4F19	Á! Do hajzlu s tím vším!
 A74476FF	Teď jsi mrtvý!
@@ -100,22 +104,20 @@ AB761357	Do prdele!
 ABC99A61	Kurva! Jdi do prdele!
 AC0C4802	Utekli! Do prdele.
 ACB06E7B	Do prdele!
-AEE8C3D7	Hýbejte se, hýbejte, hýbejte... běžte dolů a střílejte!
 B034C580	A co teď?
 B0BCD428	Do prdele!
-B16274C7	Hledejte dál.
 B50A8A71	Hej!
 B55D4114	Sklapni a zabij je!
 B94EF077	Vrať tu sračku zpátky.
 BCA251EE	Za nima!
-BD50A967	Jdi do hajzlu!
+BD50A967	Jdi do prdele!
 BE8058B7	Zruš to.
 C005395C	Buď to udělej, nebo uvolni místo.
-C0772641	Vypadni k čertu!
+C0772641	Jdi do prdele!
 C9B54BA5	Blíž! Blíž!
 CA593696	Kurva...
 CED9D068	Hej!
-D1308020	Co to sakra je...
+D1308020	Co to...?
 D24E99C2	Šílenec.
 D59C6FB8	Ach... A kurva... Kurva... Uf...
 D7D030AA	Máš bejvák!
@@ -127,15 +129,13 @@ E3D55F0B	Na co čekáš?
 E5926801	Hej, jsou ve vodě!
 E9417BA5	Někdo tady je!
 E9487079	Co to, sakra, bylo?
-EB107535	Toho nechte naživu!
 EF0820F3	Au kurva! Au... do prdele!
 F10A2FD3	Au!
 F1591619	Tak pojď, kluku!
 F4616616	Hele! Jsou na stromech!
-F4CAE7E4	Jdi do píči.
+F4CAE7E4	Jdi do prdele.
 F55F0047	Najděte je.
 F560702A	Mám tě!
 FA2EB31E	Koukejte!
 FA7999CC	Jak ses sem sakra dostal?
-FADE4330	Sundej ze mě ruce!
-FC021720	Stlač je z obou stran!
+FADE4330	Pusť mě!

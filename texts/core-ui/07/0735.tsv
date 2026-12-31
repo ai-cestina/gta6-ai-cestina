@@ -1,11 +1,11 @@
 hash	text
 002F5EF0	Slanit
 003C5BE4	Skočit
-0276412E	Slaň dolů skrz ~o~poklop~s~
+0276412E	Slaň ~o~poklopem~s~ dolů
 067EF742	Zadrž armádu
-11E68872	Drž ~INPUT_WEAPON_SPECIAL_THREE~ pro přepnutí nočního vidění.
-18B40226	Leť do ~o~pobřežní strážní základny~s~
-18EA370F	Jdi ke střešnímu ~o~okénku~s~
+11E68872	Podržením ~INPUT_WEAPON_SPECIAL_THREE~ zapni nebo vypni noční vidění.
+18B40226	Leť k ~o~základně pobřežní stráže~s~
+18EA370F	Dostaň se ke střešnímu ~o~poklopu~s~
 2BA6DB29	Zapnout noční vidění
 30684FCE	~o~Otevři~s~ vrata hangáru
 39F839D3	Cíl
@@ -16,15 +16,15 @@ hash	text
 60E0F4F7	Most
 69548EE6	Přesunout
 6E5685F8	Základna byla varována.
-702A15AF	Let k~o~mostu~s~
-806461DC	Převleč se u ~o~skříně~s~
-8F268A9D	Braň vrtulník
+702A15AF	Leť k ~o~mostu~s~
+806461DC	Převlékni se u ~o~skříně~s~
+8F268A9D	Chraň vrtulník
 96A298E7	Prohlídni základnu pobřežní stráže
 9F889DE3	Vojenská základna
-A174D07F	Letět na schůzku s ~o~Kevinem~s~
+A174D07F	Leť na schůzku s ~o~Kevinem~s~
 A67A6709	Skoč ze vrtulníku
 B7CE765C	Jdi do ~o~hangáru~s~
 C0A9B1FF	Přestřihnout
-CB3BA7D2	Otevři ~o~mřížku~s~
+CB3BA7D2	Otevři ~o~mříž~s~
 E26794E7	Setkej se s ~o~Giorgiem~s~
-FE74CFEB	Jdi do ~o~vojenské základny~s~
+FE74CFEB	Jdi na ~o~vojenskou základnu~s~

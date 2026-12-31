@@ -1,11 +1,11 @@
 hash	text
-0E30F3EA	Zmáčkni znovu ~INPUT_SCRIPT_RT~ nebo ~INPUT_SCRIPT_LT~, abys vydechl
-11D00A58	Drž ~INPUT_SCRIPT_LT~ a ~INPUT_SCRIPT_RT~, aby ses zhluboka nadechl
-3A902B5B	Použij ~INPUTGROUP_LOOK~, aby ses zaměřil
+0E30F3EA	Dalším stisknutím ~INPUT_SCRIPT_RT~ nebo ~INPUT_SCRIPT_LT~ vydechni
+11D00A58	Podrž ~INPUT_SCRIPT_LT~ a ~INPUT_SCRIPT_RT~ a zhluboka se nadechni
+3A902B5B	Pomocí ~INPUTGROUP_LOOK~ zklidni mysl
 50BDEECE	Dýchat
-58A6E4AF	Pusť ~INPUT_SCRIPT_LT~ a ~INPUT_SCRIPT_RT~ pro vydechnutí
-5A0662F3	Stiskni ~INPUT_SCRIPT_RT~ nebo ~INPUT_SCRIPT_LT~, abys tu myšlenku pustil
+58A6E4AF	Puštěním ~INPUT_SCRIPT_LT~ a ~INPUT_SCRIPT_RT~ vydechni
+5A0662F3	Stisknutím ~INPUT_SCRIPT_RT~ nebo ~INPUT_SCRIPT_LT~ pusť myšlenku z hlavy
 648413E2	Soustředit se
-9B1FF81C	Použij ~INPUTGROUP_MOVE~ a ~INPUTGROUP_LOOK~ pro soustředění pozornosti
-A96D3AF5	Stiskni ~INPUT_SCRIPT_RT~ nebo ~INPUT_SCRIPT_LT~, aby ses zhluboka nadechl
-C25649D4	Použij ~INPUT_SCRIPT_LT~ a ~INPUT_SCRIPT_RT~, abys pustil myšlenku
+9B1FF81C	Pomocí ~INPUTGROUP_MOVE~ a ~INPUTGROUP_LOOK~ zklidni mysl
+A96D3AF5	Stisknutím ~INPUT_SCRIPT_RT~ nebo ~INPUT_SCRIPT_LT~ se zhluboka nadechni
+C25649D4	Pomocí ~INPUT_SCRIPT_LT~ a ~INPUT_SCRIPT_RT~ pusť myšlenku z hlavy

@@ -1,5 +1,47 @@
 hash	text
+9BEC61DA	Máš problémy?
+21046C10	Na čem kurva jedeš?
+4BB6A5A4	Co je novýho?
+CF89AD4C	Ehm, ahoj.
+6420C6FF	Jdi do prdele!
+5DCCBA57	To samý tobě, zasranej kokote.
+F0EC82A5	Kde, kurva, je Lil' CeeCee?
+B81C910E	Ten mladej furt někam mizí...
+AEF6EB23	To je fuk!
+762AF988	Já ani nevím, proč se snažím...
+637BD42A	Za chvilku si nadělá průšvihy kvůli blbostem.
 001640F2	Jsou někde kolem.
+AEC51EA5	Už se nemůžu dočkat, až je rozstřílím.
+98DEE190	Ne, ne, ne, tímhle už jsme prošli.
+ADA30B24	Zmlkni, už jsi mě fakt naštval, kurva.
+BF50AE7F	Stačí už? Kurva ta kurva...
+E983857B	Hej!
+D4445AF9	Hej! Přestaň.
+69D443D5	Hej!
+7B48E6BE	Jéje! Kurva!
+3517DFD2	Vážně?
+40CB7739	Co je to, sakra, s tebou?
+75192F8C	Ukaž to tý děvce, kámoško!
+F254AA05	Vybrali si toho špatnýho, co?
+68CA8635	Hej! Co, kurva?
+828DB9BB	Voní to hloupostí.
+4FBD2EE4	Jo, hotovo. Jseš blbá jak vrata, fakt nezajímavá, a já mám práci.
+591E41A6	Ne, skončili jsme.
+97F91800	Pusť mě!
+0626F45A	Ruce ze mě, kurva!
+E853D66F	Blbá kurva!
+44DA8F7B	Hajzle!
+152320E6	Tak co teď?
+085D875B	Co, kurva, uděláš?!
+6019B58A	Zkurvenej hajzl!
+8DD69107	Blbá děvka!
+534A4177	Za chvíli tě najdu...
+666BE7BA	Tenhle hajzl...
+36B4884C	Kde jsi, blázne?
+A0D6063F	Vidíš tu tupou děvku?
+CF0BE2AA	Vypadáš jako snadná oběť...
+A519621B	Ne, kurva!
+376906BC	Ne. Fakt ne.
 00649317	Ta děvka fakt žije v jiným světě.
 00A6E908	Hej! Jdi už!
 00BABADA	Svádí mě to.
@@ -12,15 +54,13 @@ hash	text
 05CAFEC0	Známe tě? Ne!
 05E753BF	Jasně!
 06218A94	Seru na to!
-0626F45A	Ruce ze mě, kurva!
 063C8275	Hej, ty blbče! My jsme všude a nejsme blbci!
 0752A31A	Můj pes je zabiják, děvko.
-085D875B	Co, kurva, uděláš?!
 08C7E1E5	Myslím, že tě neslyší, zabijáku.
 08ED349D	Jdi dál.
 08F7A4FA	Buď, vole, čau!
 099E67EA	Držte se blíž!
-0A21F5B1	Kurva.
+0A21F5B1	Děvka.
 0B615476	Přesně tak. Chraň tu hezkou ksichtičku.
 0BABEDE4	Budeš střílet nebo půjdeš ven?
 0C4B51ED	Vážně? Tak jdi! Kurva!
@@ -36,7 +76,6 @@ hash	text
 13DE49D4	Podezřelý jak čert.
 1419F68C	Velkej a děsivej, že? Věř mi, jsi blbec. A teď zdrhej!
 147602CD	Tady kecáš. Kurva.
-152320E6	Tak co teď?
 159C25B7	Vidím je.
 176E98AB	Jsi hluchý?
 17C484AC	Jdi dál, snažím se ti pomoct, kámo.
@@ -52,8 +91,7 @@ hash	text
 1CE11850	Kam kurva zmizela?
 1D163A71	Do prdele... a ještě blbej? Tak běž!
 1E3A5A64	Ty vole, děláš zbytečný problémy.
-1E65B079	Jejda!
-21046C10	Na čem kurva jedeš?
+1E65B079	Ale ne!
 216637C9	Myslíš, že je to nějaká hra?
 2181EC4A	Hej, nech mě taky šluknout.
 220FCE6D	Přesně tak.
@@ -69,7 +107,7 @@ hash	text
 27CDC628	Radši pokračuj dál.
 29D2A5A6	Já se taky umím házet do ksichtu, blbče.
 29E622B2	Přesně. Jdi dál.
-29ED5E60	Co je to, kurva?
+29ED5E60	Co to, kurva?
 2A2C3A34	Radši si poslechněte, co máme na srdci!
 2A7524DB	Kámoško!
 2A9AE804	Co?
@@ -91,13 +129,10 @@ hash	text
 3376FC95	Vem si svoje žerty a jdi dál.
 341F0BFD	Mamacitos vždycky skočí na sračky bílýho týpka.
 34C8E610	Přísahám Bohu...
-3517DFD2	Vážně?
 3615E668	Něco se tady děje!
-36B4884C	Kde jsi, blázne?
 36C26147	Kouříme?
 36D1D469	Měl jsi štěstí, zasraný idiot.
 372898C8	Kam jdete? Tam, kde se schází debilové.
-376906BC	Ne. Fakt ne.
 3776DBD6	Hej, pořád hraješ.
 380B97F4	Místo té starý mrchy, proč nepřijdeš být mým tátou?
 3AA15C9F	Chce to zase!
@@ -108,7 +143,6 @@ hash	text
 3EF70638	Jo, pochodem, děvko.
 3FD5CDF5	Holka, to nepotřebuješ. Nezvládneš to ani za nic.
 409BDCFE	Jsme vážný, radši to nezahajuj, ty vole.
-40CB7739	Co je to, sakra, s tebou?
 415BB8B4	Tak co teď? Do basy!
 41716082	Hej, jsou mrtvý?
 41944D17	Hej! Dej to kurva nahlas!
@@ -118,7 +152,6 @@ hash	text
 4395CA5E	Hej! Kde jste?
 43D35419	Zmizel!
 444B3995	Ne, zmizni!
-44DA8F7B	Sračkový kus!
 44FC3E0B	Zmiz z očí, debile.
 45C51E58	Zpátky! Kurva!
 45F520D8	Vidíme tě, debile.
@@ -129,7 +162,6 @@ hash	text
 470DA2FE	Nemůžu se dočkat, až tu blbou kundu uspořádám.
 498A6A2C	On mi zaplatí brazilský zvětšení zadku, co?
 4AA6A860	Teď zmizni! Blbečku.
-4BB6A5A4	Co je novýho?
 4CF603ED	A je to fuk. Jsi blbá děvka.
 4D5F8700	Netuším.
 4D8C6682	Víš, jak to tady chodí!
@@ -140,17 +172,15 @@ hash	text
 4E540052	Nic jsi neviděl, teď zmizni.
 4EE8F73A	Ne! Říkala jsem ne!
 4F7338AE	Co chceš? Už běž.
-4FBD2EE4	Jo, hotovo. Jseš blbá jak vrata, fakt nezajímavá, a já mám práci.
 501A1DB9	Hej, tady!
 502E7EA1	Přijedou?
 5173A815	Jo. Pokračuj dál.
 5174D19B	Nevypadá to s tebou dobře.
 525CD6CC	Uvidím a hned dostaneš!
 526E3B0F	Hej! Honem za nima!
-52AE6E51	Co ti je do prdele?
+52AE6E51	Co máš, kurva, za problém?
 52AEA0D8	Jo! Ty debile!
 5314B4F7	Kurva, jak tě dokážeš štvat. Vypadni, hajzle.
-534A4177	Za chvíli tě najdu...
 53526A7C	Sral jsi mi záběr!
 53A6D71D	Hej, pojď sem, jdeme to tu rozsekat.
 53FC808B	Platí.
@@ -165,25 +195,20 @@ hash	text
 57867C86	Ten magor zabil štěně?
 57F7B3A5	Dneska ne. Vypadni!
 587EDD45	Ty jsi ale nebojácnej. Šel jsem z toho strachy!
-591E41A6	Ne, skončili jsme.
 5A46549A	Říkala jsem, že jsem zabiják.
 5B04C217	Zablokujte ho! Zablokujte!
 5B900B5A	Skrrt skrrt, vole!
-5B9856ED	Kámo!
+5B9856ED	Děvko!
 5BD53C10	Ne ty, hajzle!
 5D4F7990	Rozprchněte se! Hledejte dál!
-5DCCBA57	To samý tobě, zasranej kokote.
 5F349E37	Ztlum tu sračku!
 5F3D9033	Radši jděte, než začnou sračky.
 5F59F2B3	Našel jsem je!
-6019B58A	Zkurvenej hajzl!
 6033FEF1	Myslíš si, že jsi pták!
 60BBB0DB	Máš kliku, že mám dneska materiál natočit...
 6169864C	Hej, soustřeď se, něco se děje.
 6353998B	Nechte nás být, kurva!
-637BD42A	Za chvilku si nadělá průšvihy kvůli blbostem.
 63FE2B59	Všichni si koledujou o smrt a jsou blbí jak tágo.
-6420C6FF	Jdi do hajzlu!
 6439E0A1	Právě jsem dokončila školu, ty vole, celý život mám před sebou!
 644EFB00	Hej, dost přestávej si hrát!
 648082C6	Pomozte mi zlomit tu kundu!
@@ -191,13 +216,10 @@ hash	text
 64BF0F90	Co to s tebou kurva je, brácho?
 64CD2C79	Dneska mě svrběj prsty někoho zastřelit, tak uhni.
 65B2DF37	Co tu do prdele děláte?
-666BE7BA	Tenhle hajzl...
 66A8F1D5	Ej! Jsi něco bral? Čuráku, zblbnutý na držku, nabij se někam!
-66B57A74	Na shledanou!
+66B57A74	Pápá!
 66F7ECE1	Co je novýho?
 68032930	Chyťte tu kurvu!
-68CA8635	Hej! Co, kurva?
-69D443D5	Hej!
 69ED782F	Jsme vrazi, blbečku.
 6A3E2FEF	No teda, gangster.
 6A44BD75	Ten kripl je dvakrát blbý.
@@ -205,35 +227,31 @@ hash	text
 6C02B211	Blbec se ještě vrací na nakopání.
 6D3BCB9E	Chyť to!
 6E95C475	Mám toho dost. Je to kurva šílený.
-6EA2EBAA	Co to sakra je s tebou?
+6EA2EBAA	Co je s tebou, kurva?
 6EAF8D07	Měj se.
 6F663A8E	Ukradli nám věci!
 6F8E1526	Ježiš, kurva! Zase ty, blbe!
 6FD38592	Tak dost, je konec.
 6FFC9366	Jo. Mám dost. Klid...
 71471FF8	Hej! Už jsi unavenej?
-722EC391	Ano.
+722EC391	Jo.
 72C9468C	Hej, pojď mi pomoct s tímhle sračkovým bordelem.
 73B50056	Co je kurva s tím týpkem?
 73D3A0AB	Ještě jeden!
 74E7BF0F	Hned tě zmasakruju!
-75192F8C	Ukaž to tý děvce, kámoško!
 75855446	Zlikviduj je, kámoško.
-762AF988	Já ani nevím, proč se snažím...
 7660E8EE	Vypadáš jako... ne, radši ne.
 7676AF58	Jdeme!
 772ADFE1	Myslíš, že je to nějaká hra?
 78C56039	Zpátky, hajzle.
 796F96E0	Jen zkus, ty svině.
 7B0C1CD1	Teď, děvko!
-7B48E6BE	Jéje! Kurva!
 7CE15B89	Jdeme!
 7DFA72FE	Kvůli tvýmu smrdutýmu pachu děvky utíkaj, vole!
 7ED2115A	Vyblbnete se a hned dostanete na frak.
 7FE10666	Jsi pomalej jak hovado, vole!
 82142CF7	Kam jdeš? Můžu s tebou?
 82147162	Nebojím se!
-828DB9BB	Voní to hloupostí.
 82BEE09A	Kvůli botám „Erris“ jsem zabila matku. Dej mi tu sračku!
 835F7EAD	Podezřelý jak čert.
 83C6622F	Nedíváš se na mě vážně, ale brzy budeš.
@@ -253,7 +271,6 @@ hash	text
 8BAC9CD1	Holka, nedělej z toho svou vraždu internetový hit.
 8C31240E	Jsem taky ozbrojená, co?
 8D7036A6	Nevědí, že jsme vrazi.
-8DD69107	Blbá děvka!
 8E105498	Hej, mluvím!
 90C7A60A	Utíkáš?
 9387AED9	Platí. A ty jsi zasraný kus hovna, zaschlý a smradlavý!
@@ -267,12 +284,9 @@ hash	text
 977F51B5	Hej, a ta děvka!
 9796568E	Hej! Vidíš, co se tu děje? Tohle není hra. Zmizni.
 97B644A1	Jo. Jen jsem si dělala srandu. Klidně.
-97F91800	Sundej ze mě ruce!
 984F9BF4	Co to kurva je? Hej! Jsi všude!
 98D814B0	Jdeme!
-98DEE190	Ne, ne, ne, tímhle už jsme prošli.
 9AFCE8D3	Co, kurva? Dobře!
-9BEC61DA	Máš problémy?
 9C9C771B	Kam sakra zmizeli?
 9CCD3961	Nedovolte jim dostat se k tý sračce!
 9CE8FE94	Hledáš holku jako já?
@@ -285,35 +299,30 @@ hash	text
 9E43AE8A	Není co říct. Zmizni teď.
 9F1BC382	Jo! Slyšel jsi je!
 A0899991	Vypadáš, že ses ztratil.
-A0D6063F	Vidíš tu tupou děvku?
 A14C0310	Ty to ani nechceš, počítám do tří ve své hlavě.
 A1532E55	Kurva! Co teď?
 A170D19D	Zavři hubu! My si povídáme. Samý holky.
 A1A0AF60	Neslyšel jsi? Teď poslouchej: otoč se a vypadni.
 A1D15674	Mám tě při činu, hajzle.
-A22510CF	No, ale stejně...
+A22510CF	No nic...
 A2428299	Fajn.
 A2535B21	Hej! Nesahej na mě!
 A36016D6	Bohužel, ta kunda je fakt blbá jak vopruz.
 A3BCEA9E	Hej! Někdo tady je!
-A519621B	Ne, kurva!
 A540A372	Blbče!
 A5A521D6	Úplně jsi mi vlezl do ksichtu.
 A6210173	Seru na to.
 A65DD459	Hej, pomoz mi s tímhle zasraným bordelem.
 A733167A	Hej!
 A7CD0CC6	Hej, máme průšvih!
-A865FE2F	Kde, k čertu, zmizel?
+A865FE2F	Kam, kurva, zmizel?
 A977D906	Už jsi to pochopil?
 A9D21B59	Vole, z tebe nic nebude.
-AA285EEF	Blbější!
+AA285EEF	Blbče!
 AAEEFFA4	Má to!
 AAFB6ED3	Já vím, že mě slyšíš.
 AD04C0B3	Svatá pravda, kámoško.
-ADA30B24	Zmlkni, už jsi mě fakt naštval, kurva.
-ADB9F07D	Co je to, kurva?
-AEC51EA5	Už se nemůžu dočkat, až je rozstřílím.
-AEF6EB23	Nezáleží na tom!
+ADB9F07D	Co to, kurva?
 AFB0B93A	Tak se také vypadni, blbče.
 B02BB57C	Jsem mladá a můžu kurva dělat, co chci, chápeš?
 B1A81663	Já mám takovýho taky, vole.
@@ -329,7 +338,6 @@ B648FBAF	Hej! Co to kurva je?
 B6E45A29	Vážně, jdi.
 B6FCCF1B	Do hajzlu! Tady nic není...
 B7ED980B	Jo. Je čas jít.
-B81C910E	Ten mladej furt někam mizí...
 BA9432B2	Chyť ho za krk!
 BAA45456	Blbosti na hlavu.
 BABCECE7	Blbá kurva neví, co dělat.
@@ -347,15 +355,14 @@ BDB0A2A7	Bude vytočená, až uvidí, že jsme oficiálně na Snapmatic předsta
 BDE1801B	Vypadají jako snadný cíle. Dáme na to živák na Maticu?
 BEA4E534	Vyndej se odtud, hajzle!
 BEC0D64E	Hele, blbci chtěj proslavit na netu, že jo?
-BF50AE7F	Stačí už? Kurva ta kurva...
 BF8D9D81	I tak krásná, i když ten hezkej ksichtek bych jí právě rozmlátila. Žert, přímo do huby.
 BFD3E24F	Nafoukaná děvka! A hnusná. A vůbec se neumíš oblíkat.
 C099F91F	Chyťte ji!
 C1F71930	Nevíš, s kým si začínáš, blbče.
 C44AA4EC	Vždycky se objeví nějakej náhodnej hajzl, kámo.
-C4596798	Co to do prdele tady bylo?
+C4596798	Co to, kurva, bylo?
 C4F02649	Postarám se o to, kámo.
-C50AA365	Jdi do hajzlu!
+C50AA365	Jdi do prdele!
 C589125A	Do prdele, zmizeli.
 C5C389D9	Jdi si stěžovat, kurvo!
 C5D9C460	Kámo nemá ani páru
@@ -364,7 +371,7 @@ C6616839	Moje máma tě zabije, už se těším.
 C6641DDC	Přesně tak. Jdi.
 C68A8C0F	Ne. Všechno si zařídím sama.
 C81C9068	Jdi do prdele, kámo!
-C9021B86	Kámo!
+C9021B86	Děvko!
 C975EA15	Odejdi ode mě, vole!
 C9C831F9	Jdi do prdele, ty zasranej!
 CA172829	Máme to zničit?
@@ -374,8 +381,6 @@ CAEB9876	Hej! Měl jsi mi vrátit dluh!
 CB8E3B4F	Ahoj, kámoško!
 CCF1D299	To je všechno, než si rozhýbu saunu.
 CD7A8667	Podívej na ty hlupáky, celej klaunský tým, píp píp!
-CF0BE2AA	Vypadáš jako snadná oběť...
-CF89AD4C	No, čau.
 CFBB2B14	Aha, vážně jsi to nechtěl.
 D004D688	Ty vole, jsi staroch! To už je fakt děs běs pedofilní aura.
 D0DBCF04	Má fakt mokrý kalhoty...
@@ -385,10 +390,9 @@ D17347C5	Tohle nikdo nemusí vidět...
 D292D125	Jsi zpátky? Do prdele, teď už zemřeš.
 D2A6170C	Zpátky, blbe.
 D2F23E49	Hej! Tady je soukromý pozemek, ty blbečku.
-D32360F4	Hm, dobře...
+D32360F4	Ehm, dobře...
 D342508F	Nevidí, že si povídáme?
 D3CFEA2D	Jdu už, kurva.
-D4445AF9	Hej! Přestaň.
 D462DA6D	Hej! Co to kurva?
 D5D5A11D	Přikrývám tě, kurvo!
 D5DAA3E1	Na co čekáš, kurvo?
@@ -400,7 +404,7 @@ DCA48CCC	Všichni pojďte se podívat!
 DCD8D9E0	Díky, kámoško.
 DCF681AA	Teď už mě slyšíš?
 DD6A05BC	Sakra... co...
-DD8C74DB	Hej, kdo?
+DD8C74DB	Ehm, co je?
 DDF0AD35	Hej! Tvůj kámoš vypadá, že umí s holkama.
 DEEA3FA3	Hele! Pojď si zahrát.
 DF41AF40	Co chceš, kurva?
@@ -417,11 +421,9 @@ E4806BCB	Už na tebe čekám, blázne.
 E53D746D	Hej, někdo se dostal dovnitř!
 E71BA89C	Počkej... co, kurva, chceš?
 E7DF26E7	Hej, jeden z nás spadnul!
-E853D66F	Blbá kurva!
 E8C39B1F	Vidíš, že to nemyslím jako vtip.
 E8FCA766	Ztratil ses?
 E966FAC8	Teď se usměj, kurvo. Řekni 'sýr!'
-E983857B	Hej!
 EA50C8E4	Co?
 EAE257B5	Jdi pryč! Slyšíš?!
 EAEBF9FD	Blbec.
@@ -433,8 +435,6 @@ EDC85749	Co to kurva je? Chceš se rvát, starej?
 EDDB9E69	Hoši!
 EE9612E0	Jo?
 F0D73735	Jo, jdi do prdele.
-F0EC82A5	Kde, kurva, je Lil' CeeCee?
-F254AA05	Vybrali si toho špatnýho, co?
 F2E3F6AF	Hele, to je náš! Co to, sakra, děláš?
 F351C4DA	Drž hubu, blbe.
 F4229AA0	Hej! Oni za chvíli odjedou s našimi věcmi!
@@ -454,7 +454,7 @@ F9AA47F0	Hej! Nahrajte to svinstvo!
 FA220ACA	Hej, nechte toho chlapa na pokoji!
 FA38AD06	Tenhle hnus vždycky chutná odporně.
 FA51F4AA	Hej, jsou mazaní!
-FA775A4B	Co ti je do prdele?
+FA775A4B	Co máš, kurva, za problém?
 FAE3B0BB	Táhni, kámo, tohle je naše.
 FBFEE022	Bože, uhni!
 FC6390FD	Jsou to zbabělci.

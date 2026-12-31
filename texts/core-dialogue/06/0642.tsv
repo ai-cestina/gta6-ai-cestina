@@ -1,13 +1,28 @@
 hash	text
+F9FF94CF	Neznámý jazyk: Máš dost nábojů?
+1757CF7F	Neznámý jazyk: Soustřeďte se!
+97264F16	Neznámý jazyk: Jdem!
+A3E9689C	Neznámý jazyk: Trefil tě?
+B1A78418	Neznámý jazyk: Přebíjím! Přebíjím!
+C0672197	Neznámý jazyk: Došly náboje!
+6C7B79C5	Neznámý jazyk: Zakryjte tu stranu!
+7A549577	Neznámý jazyk: Zakryjte mě!
+890E32EA	Neznámý jazyk: Bora žije?
+6AE1EEFA	Neznámý jazyk: Nezpomalujte! Teď nebo nikdy!
+CF4D36DE	Neznámý jazyk: Podívejte jí na záda, hned!
+15634309	Neznámý jazyk: Holka! Rychle! Teď!
+3A42A387	Do prdele! Ne! Ne!
+56A7DC51	Neznámý jazyk: Jdu! Jdu!
+1A2022D9	Neznámý jazyk: Když má někdo granát, hoďte ho do skupiny!
+9920A0E0	Neznámý jazyk: Potřebujem, aby se někdo chopil toho!
+B8715438	Neznámý jazyk: Sejměte toho týpka!
+E69D308F	Neznámý jazyk: Hej! Tam! Teď!
 0B990870	Neznámý jazyk: Kdo je ještě naživu?
 0E802A95	Neznámý jazyk: Zasáhl mě! Zasáhl!
 10B74398	Neznámý jazyk: Honem za nimi!
 11C9C37A	Neznámý jazyk: Chyťte ho!
 1481ABC3	Neznámý jazyk: Chopte toho!
-15634309	Neznámý jazyk: Holka! Rychle! Teď!
-1757CF7F	Neznámý jazyk: Soustřeďte se!
 17EFF7BC	Neznámý jazyk: Jedou! Pojďme!
-1A2022D9	Neznámý jazyk: Když má někdo granát, hoďte ho do skupiny!
 1CDEA104	Neznámý jazyk: Zahni!
 1D9B4587	Jsi můj!
 203F1907	Co teď? Kam teď půjdeš?
@@ -19,44 +34,31 @@ hash	text
 34B31670	Najdeme tě!
 34E2EFAA	Neznámý jazyk: Jděte vpřed!
 382786D9	Neznámý jazyk: Jsme blízko! Dokončeme to!
-3A42A387	Do prdele! Ne! Ne!
 4456EDC8	Neznámý jazyk: Žádný soucit!
 4834976A	Neznámý jazyk: Vidíte cíl?
 4D5F11DC	Neznámý jazyk: Kde mě potřebujete?
 4E07B5BD	Neznámý jazyk: Moje plíce!
-56A7DC51	Neznámý jazyk: Jdu! Jdu!
 586457BC	Neznámý jazyk: Nehýbej se!
 67D62477	Neznámý jazyk: Já... Ne! Nedosáhnu!
-69CDC715	Ágh!
+69CDC715	Ách!
 6A54FC85	Vzdej se! Jsi v našich rukou!
-6AE1EEFA	Neznámý jazyk: Nezpomalujte! Teď nebo nikdy!
-6C7B79C5	Neznámý jazyk: Zakryjte tu stranu!
 722637A0	Neznámý jazyk: Všichni jste do prdele!
 797CC3FE	Neznámý jazyk: Hoňte je! Rychle!
-7A549577	Neznámý jazyk: Zakryjte mě!
 7CBF8B6D	Promluv své poslední modlitby, brácho!
 80AF62A7	Neznámý jazyk: Jak jsme je všechny ztratili?
 8294DB62	Neznámá řeč: Vím, že jsou blízko...
-890E32EA	Neznámý jazyk: Bora žije?
 90E370E6	Postarám se o to!
 927C8753	Neznámý jazyk: Jak je to možné?
 96FB1CDF	Není třeba... Dobře... Není třeba!
-97264F16	Neznámý jazyk: Jdem!
 9748DC52	Neznámý jazyk: Kde jsou?
-9920A0E0	Neznámý jazyk: Potřebujem, aby se někdo chopil toho!
-A3E9689C	Neznámý jazyk: Trefil tě?
 A523EE8D	Nevyznám se: Do prdele! Ten jsem ztratil!
 A65DC627	Neznámý jazyk: Tak pojď, zábava právě začíná!
 AE18F769	Neznámý jazyk: Našel jsem dalšího!
-B1A78418	Neznámý jazyk: Přebíjím! Přebíjím!
 B4315C42	Neznámý jazyk: Kryjte tu stranu!
-B8715438	Neznámý jazyk: Sejměte toho týpka!
 B95626E9	Neznámý jazyk: Tam! Jděte tam!
 C0460A26	Neznámý jazyk: Vidíte toho chlapa?
-C0672197	Neznámý jazyk: Došly náboje!
 C5DECDD8	Neznámý jazyk: Zavřete všechno! Nikdo nesmí vyjít!
 CA7DA8DA	Neznámý jazyk: Chyťte ji!
-CF4D36DE	Neznámý jazyk: Podívejte jí na záda, hned!
 CFFC5C91	Neznámý jazyk: Jdu! Jdu!
 D21FCE26	Neznámý jazyk: Pomozte, prosím! Pomozte, prosím!
 D296118C	Neznámý jazyk: Teď kurva chcípneš!
@@ -64,12 +66,10 @@ D7AF6FFD	Neznámý jazyk: Tam!
 DCA26274	Neznámá řeč: Kurva! Už nemám co ztratit!
 E097D396	Neznámý jazyk: Vypadni do prdele!
 E4805069	Neznámý jazyk: Všichni zpátky!
-E69D308F	Neznámý jazyk: Hej! Tam! Teď!
 E6F6D8B5	Neznámý jazyk: Kurva... Dostal jsem to...
 E808E91F	Neznámý jazyk: Dobře, tak běž do prdele!
 F0D9717A	Tady! Tady! Našel jsem to!
 F860043A	Vzdávej se, ženská!
-F9FF94CF	Neznámý jazyk: Máš dost nábojů?
 FAB75881	Neznámý jazyk: Kolik ještě?
 FC6F1A76	Fuj! No hele!
 FD24A042	No tak, s tebou je nuda!

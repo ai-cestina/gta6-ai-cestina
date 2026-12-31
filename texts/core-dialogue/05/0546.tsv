@@ -1,53 +1,81 @@
 hash	text
-05A15A10	Ztratil jsem z dohledu cíle!
+38853231	Cíl ztracen!
+172DEF83	Ztratil jsem cíl z dohledu!
+DB429F19	Hej, co to jako...
 061EF4ED	Hele, co?
+2ACB2861	Co to, sakra?
+187803BB	Ty jo!
+33B48B68	Hej, ty!
+45FA2FF3	Hej! Stůj!
+8C717F5B	Co to sakra bylo?
+CD440103	Hm, co se stalo...
+A8B81407	Musíš okamžitě odejít!
+B74EB134	Vypadni odsud, slyšíš?
+7D442CBF	Tudy!
+6F981167	Tam!
+655821EF	Hej, ty tam! Neoprávněně jsi vnikl! Vypadni!
+571A8574	Hej! Jo, ty tam! Tohle je střežený území, okamžitě vypadni!
+C29E6849	Jen vojákům, jdi dál...
+90B30473	Tady není nic k vidění, civile. Opusťte oblast...
+73F70053	Žádný rychlý pohyby, chápeš?
+1CA2D1B0	Ukaž ruce!
+B668F4A3	Soustřeď se! Už jsme blízko!
+81BA8B47	Připravte se na práci!
+1CCF3E84	Zahoď to! Zahoď zbraň!
+D3B5AC8A	Zahoď tu zbraň!
+BB433DEA	Zaběhli tam dovnitř!
+A8F19947	Jsou uvnitř!
+30C6F05C	Zahoď to!
+BF140D08	Palte!
+DD92F9FB	Vidím cíl!
+CDB85A46	Vidím to!
+27A13BA4	Obcházím to z boku!
+E0A82D6F	Obejdu je ze strany!
+B1DA52B8	Možná tu něco mám...
+EAB04463	Možná jsem zahlídnul cíl, počkejte...
+C0C8DF58	Nevidím!
+CD8778D5	Nevidím cíl!
+E22B0153	Jen pro vojáky, co mají povolení! Ven!
+37F9ACEF	Hej! Zakázaná zóna! Vypadni odsud!
+5478070B	Dodržuj rozkazy, hned!
+4641EA9F	Tohle je rozkaz!
+253140FA	Vidíš, že mám práci, že jo?
+3AE76C66	Nejsem tu na kecy...
+D7720F76	Utíkají!
+4ED7FE10	Cíl utíká pěšky!
+CC7CAA93	Kurva, tady!
+D98EC4B7	Tady! Cíl je tady!
+05A15A10	Ztratil jsem z dohledu cíle!
 0776DFC8	Poslední šance odejít z území, než tě budu považovat za hrozbu!
 0A155708	Hej! Pošli sem posily!
 0AC5D866	Taky to slyšíš, že jo?
 101EC3B9	Cíle utíkají, cíle utíkají!
 1123C246	Chceš, aby tě zadrželi?
 12D9C13E	Ne, hej, zastav, zpátky!
-172DEF83	Ztratil jsem cíl z dohledu!
-187803BB	Wow!
 18F85B14	Ještě jeden střelec!
-1CA2D1B0	Ukaž ruce!
-1CCF3E84	Zahoď to! Zahoď zbraň!
 1F8E4AAA	Poslední šance... vyhoď zbraň!
 22205004	Dobře?
 23698C5D	Ještě se můžeš vzdát!
 23A3A8A3	Počkej, počkej... S kým si myslíš, že mluvíš?
 23EDC8DC	Vystup z vozu! Vystup z vozu!
 2442CCA4	Hej! Vypadni odsud! Nesnaž se nic dělat!
-253140FA	Vidíš, že mám práci, že jo?
 25C77735	Hej! Vypadni! Hned!
-27A13BA4	Obcházím to z boku!
-2ACB2861	Co to do prdele?
 2B0358FA	Jo, fakt pěkný. Čas jít...
-30C6F05C	Hoď to!
 31D0D410	Nechám tě jít. Ale tyhle sračky tu už nezkoušej, nebo tě zadržím sám.
 33157F94	S tebou končím. Hned zmiz!
 332DC060	Vidím ozbrojenou osobu, která se blíží k základně. Čekejte...
-33B48B68	Hej, ty!
 3503D291	Sesedni z kola!
-37F9ACEF	Hej! Zakázaná zóna! Vypadni odsud!
-38853231	Cíl ztracen!
 3A9A545C	Vidím terče!
-3AE76C66	Nejsem tu na kecy...
 3BDDCA4E	Jo? Co?
 437B7523	Už tě varovat nebudu! Okamžitě opusťte oblast!
 45D7C0FF	To hned schováš.
-45FA2FF3	Hej! Stůj!
 4617899E	Hej, ty! Koukej zmizet odsud!
-4641EA9F	Tohle je rozkaz!
 48741360	Hej, to je zbraň!
 4C49DF34	Potřebuješ něco od nás?
-4ED7FE10	Cíl utíká pěšky!
 4F684593	Dávej pozor, kam jdeš.
 51BB1F6A	Hej...
-5478070B	Dodržuj rozkazy, hned!
 55262E01	Jen zkus něco a okamžitě tě srovnám.
 563AEFC5	Co kurva děláš? Stůj!
-571A8574	Hej! Jo, ty tam! Tohle je střežený území, okamžitě vypadni!
 5DE6344A	Hej ty! Jak jsi, kurva, sem vlezl?
 5E714E93	Oheň na ně!
 5F9B193E	Nemáš tu povolení být. Jdi dál.
@@ -55,79 +83,51 @@ hash	text
 6315A36E	Něco vidím!
 63424E99	No tak, vládni si!
 65017431	Zbraň! Máme zbraň!
-655821EF	Hej, ty tam! Neoprávněně jsi vnikl! Vypadni!
 688FC3C2	Počkej, počkej!
 690452D2	Budeš dělat problémy, nebo co?
 6E0B9469	Jo, jo...
-6F981167	Tam!
 73C26170	Okamžitě přestaň mluvit!
-73F70053	Žádný rychlý pohyby, chápeš?
 74712E17	Budeš mluvit nebo ne?
 77084E70	Proč ses vrátil?
 78B14ACE	Vpřed! Jdeme!
-7D442CBF	Tudy!
 7DBABB40	Hej, tady se takhle nedělá!
-81BA8B47	Připravte se na práci!
 8467A16C	Musíš plnit rozkazy!
 8477DB0F	Nesleduj mě, civile.
 85B35EFD	Dost! Zadržuju tě!
 88464F8D	Cíl je teď v autě!
 886A0F32	Nehýbej se!
 888D297E	Tady to není možný. Přestaň.
-8C717F5B	Co to sakra bylo?
 8D0FEB13	Přestřelím ti gumy!
 8F1CD7D8	Co sakra děláš?
-90B30473	Tady není nic k vidění, civile. Opusťte oblast...
 9BE84A8C	Dobře, ale dávej pozor...
 9CB63F31	Hej! Na zem, hned!
 9E53B0ED	Co to mělo být?
 A0AC9B3C	Hej! Říkal jsem, zastav! Chceš, abych tě zadržel?
 A47D7229	Slyšel jsi, co řekla? Hoď to!
 A47D8769	Co chceš?
-A8B81407	Musíš okamžitě odejít!
-A8F19947	Jsou uvnitř!
 AC888D72	Tohle vozidlo tu nemůže stát, přeparkujte ho!
 ADD63130	Ustupte, ustupte, ustupte!
-B1DA52B8	Možná tu něco mám...
 B41EDE8B	Přestaň! Hned teď!
-B668F4A3	Soustřeď se! Už jsme blízko!
 B72806C9	Mohl bys ustoupit?
-B74EB134	Vypadni odsud, slyšíš?
-B8E0F602	Čistý!
+B8E0F602	Čisto!
 B9995216	Hej, hej! Zastav auto!
-BB433DEA	Zaběhli tam dovnitř!
 BDAB7618	Civilistům to je zakázáno...
 BF087A01	Měj se.
-BF140D08	Palte!
-C0C8DF58	Nevidím!
 C15A677D	Jestli se ještě pohneš, použiju smrtící sílu!
-C29E6849	Jen vojákům, jdi dál...
 C424BBB7	Blížíme se!
-CC7CAA93	Kurva, tady!
-CD440103	Hm, co se stalo...
 CD716E4F	Požár! Musíme hasit!
-CD8778D5	Nevidím cíl!
-CDB85A46	Vidím to!
 CE2F3DCD	Granát!
 CEC20A2A	Nedostanu se k cíli!
 D03E03CB	Mně je to šumák...
-D3B5AC8A	Zahoď tu zbraň!
 D49C23BD	Špatně to dopadne. S podezřelýma teroristama si nehrajem...
 D5B3CDC0	Granát!
-D7720F76	Utíkají!
 D783EF04	Nedovolte jim utéct! Okradli nás!
 D859FE11	Budou dělat problémy?
-D98EC4B7	Tady! Cíl je tady!
-DB429F19	Hej, co to jako...
 DC5D6F3C	Okamžitě zastav! Máme právo použít sílu!
 DC7DB6C5	Když mluvím, poslouchej. Jasný?
 DD527AD3	Na zem, hned!
-DD92F9FB	Vidím cíl!
-E0A82D6F	Obejdu je ze strany!
 E0DA403F	Dej ruce nahoru, než se poraníš!
-E22B0153	Jen pro vojáky, co mají povolení! Ven!
 E4DFF926	Zablokujte území! Hned teď!
-EAB04463	Možná jsem zahlídnul cíl, počkejte...
 EDFA91A4	Hej! Jsi v pohodě?
 F0205391	Hej, to už je dost blízko, jo?
 F66B1D32	Dost. Okamžitě opusťte oblast...

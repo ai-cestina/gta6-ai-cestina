@@ -9,7 +9,7 @@ sorted by hash. The order does not matter for the build.
 double-texts.tsv holds the hashes the game uses for two different texts. key is
 FNV-1a(hash + English text); "default" is used when no key matches.
 """
-import pathlib, re
+import os, pathlib, re, subprocess
 
 root = pathlib.Path(__file__).resolve().parent.parent
 folder = root / "texts"
@@ -68,3 +68,12 @@ def files():
 
 def rel(path):
     return path.relative_to(folder).as_posix()
+
+
+def version_name(given=None):
+    """The version given, else the VERSION variable, else git describe. Without the v of a tag."""
+    version = given or os.environ.get("VERSION")
+    if not version:
+        r = subprocess.run(["git", "describe", "--tags", "--always", "--dirty"], cwd=root, capture_output=True, text=True)
+        version = r.stdout.strip() or "dev"
+    return re.sub(r"^v(?=\d)", "", version)

@@ -1,4 +1,54 @@
 hash	text
+E986EB2C	Uděláš něco, nebo se o to aspoň pokusíš!!
+E9CEEB8C	Tak pojďme!
+BECFADD3	Ty vole, už ses začal třást?
+CF094E46	Co, náhle jsi hluchý? Říkal jsem, přijď sem!
+96AB69CF	Jo, a co teď...
+4AFAD26F	Aha, teď už se ale nesereš, co?
+FDDC48EA	Hele, jdi do prdele, ty hajzle!
+2E862A3D	Blbá kunda!
+381D502D	Co? Vážně jsi mi to řekl?
+95E40BB9	Počkat, co?
+F15D6A59	Co to do prdele? Hledáš mi tady problémy?
+86A094E1	Co? Co jsi řekl, vole?
+FFAB1065	Zakryju ti záda, brácho...
+11F7B4FE	Nakopej jim prdele, kámo...
+518E4A82	Kurva, jdi do prdele!
+37C416EE	Já? Jdi do prdele se svojí krávou!
+752617DE	Co sis myslel, že tady bude? Já jsem tady největší!
+7D4E282E	Ne!
+345C237B	Tak do toho!
+861646EE	Prosím tě... jen to zkus, a já tě smáznu!
+D948CF47	Slyšíš mě? Cože?
+A9B07017	Jo, teď nemlč, kdepak. Co na to řekneš, ty srabe?
+BC2D1ED5	Hej! Chytil jsi špatného, do takových keců se nepouštím!
+B0CD07E1	Vynesu tě, jestli nepřestaneš!
+B28BE1FE	Hej, jsi příliš blízko skutečnýho člověka, couvni...
+90409D68	Hej, co se děje?
+A9473001	Jdi do prdele, vole!
+54B206D8	Umři, zbabělče!
+FD31FB40	To není to, co potřebuješ, kámo, rozseknu tě do modra.
+490692E4	Přísahám, rozmačkám tě, chlape, jen pokračuj...
+E48D73D9	Hej, teď není čas na kecy...
+B77719AD	Hej, spěchám, nemůžu s tebou mluvit...
+9A838528	Hej, hej! Pusť, pusť, kurva pusť mě!
+874C5EBA	Hej, co ti je? Nesahaj na mě!
+5551D3AD	Kdo je tu pán?
+8EE6C6D6	Jo, ty sráči!
+2B29F7D5	Nauč se řídit, blbe!
+1906538E	Co to kurva děláš? Dávej pozor!
+7B66434F	Co? Něco jsi říkal?
+8CD6E630	Co? Mluvíš ke mně?
+24D20B2C	Tak do toho! Dej mu ránu, zbabělče!
+1BF0F95A	Udělaj něco, chci vidět, jak to zkusíš!
+1C467A01	Říkal jsem, jdeme, dneska mám čas!
+A1A3D8E8	Jdeme, tyhlej, dýško!
+B2C97B33	Nic nezmůžeš, co? Co?
+4DA32287	Ne, brácho! Mám fanoušky, mám rodinu. Nedělej to!
+5D58C1F2	Prosím, prosím, ne!
+A4F5D16B	Ještě jsem nevydal svojí první desku! Prosím, nech mě žít!
+F561188D	Dobře, jsem přece moc velká hvězda na tenhle svinstvo.
+BC83A6D3	Hele, víš co, nepotřebuju tě...
 001E9A05	Hej, nech ji bejt!
 00873204	Díky, vážím si toho.
 00D2483A	Hej, nech mě bejt, varuju tě.
@@ -11,7 +61,7 @@ hash	text
 05E3C32C	Myslíš, že jsi vtipnej? Tak řekni...
 07ABB63B	Počkej, kam se to podělo?
 085EBE4E	Tak dost, mám co dělat.
-08661032	Co je to, kurva?
+08661032	Co to, kurva?
 092E64B1	Co to sakra bylo?
 0B3D88D0	Nic...
 0DE6D43E	Zavolám policajty, jestli se nezklidníš!
@@ -21,22 +71,18 @@ hash	text
 10B4ECC3	Myslíš si, že jsi tak chytrý, co?
 11051BF3	Co to kurva je?
 11874016	Hej, brácho, jedeme...
-11F7B4FE	Nakopej jim prdele, kámo...
 1310E5A7	Nechte nás být, kurva!
 13587F5A	Jo, šéfové...
 137FEF35	Domluveno, domluveno!
 13E40D85	S tebou už končím, zasranej trolli...
 14713F26	Hej, do prdele s tím, všichni pryč.
-168F713C	Psisko!
+168F713C	Zmrde!
 1784265D	Ne, do prdele, potřebuješ mě, jdeme!
 17F49D27	Prostě odejdeme, jasný?
 182ECAD7	Hej, brácho, jsi moc blízko, couvni...
-1906538E	Co to kurva děláš? Dávej pozor!
 1BA251E9	Do prdele, tentokrát jsem připravený...
-1BF0F95A	Udělaj něco, chci vidět, jak to zkusíš!
 1C06126B	Hej! Nedostaň se mně a mý partií do rukou!
 1C0BC7E1	Hej... dobře, šéfe...
-1C467A01	Říkal jsem, jdeme, dneska mám čas!
 1D1535A2	Radši se modli, aby tě policajti nezastřelili!
 1D2A9428	Ššš, slyšíš?
 1D690E96	Hotovo, konec. Mluvíš kraviny...
@@ -47,34 +93,28 @@ hash	text
 23A85422	Nechápeš? Mazej!
 23AE5984	Do prdele! Jdeme!
 243F0C67	Hej, dej si pozor!
-24D20B2C	Tak do toho! Dej mu ránu, zbabělče!
 24F2F013	Jak chceš, jedu...
 25B50B11	Už jsi skončil?
 26AB9A84	Jak to jde?
-270D5954	Bázlivej kurva...
+270D5954	Srab...
 27B554EA	Brácho, ztrácíš můj čas, jdu...
 27C57742	Fakt...
 29990081	A co teď, děvko!
 29CD088E	Ochraňují tě andělé, máš štěstí, že mám dobrou náladu...
 2A1AB727	Podívej, co jsi udělal mému autu!
-2B29F7D5	Nauč se řídit, blbe!
 2B851413	Do prdele, odtáhnu se, slyšíš?
 2BCD0B0F	Chceš umřít?
 2D0FCDE1	Vypadni, hned teď!
-2E862A3D	Blbá kunda!
 2F04EB88	Hej, moc blízko, brácho, dej prostor...
 2F85B909	Zřejmě...
 2FC9222B	Hele, mám pro tebe prášky, kdybys potřeboval...
 3135CF33	Hej, ty neslyšíš, nebo co?
 31C76606	Hej, hej, hej, klid, brácho...
 3409A4DC	Hej, víš co? My kvůli tobě strkanici neuděláme...
-345C237B	Tak do toho!
 3589B6B1	Určitě si myslíš, že žertuju, tak se rovnou zvedni!
 36163B1A	Jo, přesně tak...
 3755B326	Hej, couvej, couvej!
-37C416EE	Já? Jdi do prdele se svojí krávou!
 38196BC8	Hej, blbče, tam si zlomíš krk!
-381D502D	Co? Vážně jsi mi to řekl?
 3B0D6B6D	Brácho, jseš úplně mimo.
 3B5A74D5	Ty se bojíš, bojíš!
 3BBAA901	Dobře, jo. Měl jsi štěstí, že mám natáčení klipu.
@@ -91,24 +131,18 @@ hash	text
 46DA06BC	Každopádně...
 48417F0E	Au! Rozbil jsi mi to všechno!
 4894DF80	Hele, potřebuješ terapeuta nebo si s někým promluvit?
-490692E4	Přísahám, rozmačkám tě, chlape, jen pokračuj...
-4914BEA0	Psisko!
+4914BEA0	Zmrde!
 497E04B2	Dobře, zlato, později pokecáme.
-4AFAD26F	Aha, teď už se ale nesereš, co?
 4B348033	Okamžitě nás nech na pokoji!
 4BFFC650	No jo, nejsi sám ozbrojenej!
 4C2EA360	Ty kuse hovna!
 4C941566	Hej, brácho, je všechno v pohodě?
-4DA32287	Ne, brácho! Mám fanoušky, mám rodinu. Nedělej to!
 4ECDE8A4	Jo, opravdový gangsterský věci!
 4ED25DB4	Cože, moc hezký, jo? Přestaň zírat!
 4ED2E8B8	Tak jo, tak jo, tak jo, tak jdi. Jdi a jdi za mnou. Zavedu tě přímo tam, kde to dostaneš...
 50D19ABE	Bez debaty...
-518E4A82	Kurva, jdi do prdele!
 521FB9B1	O tebe se nestrašim...
 5318F1D2	Ó, kurva, vážně?!
-54B206D8	Umři, zbabělče!
-5551D3AD	Kdo je tu pán?
 55BA184E	Haló? Neslyšíš?
 5691E339	Hej, uklidni se, teď jsi fakt přehřátej.
 570C5D41	Poslouchej, teď se snad jenom provokuješ?
@@ -118,7 +152,6 @@ hash	text
 5AB94551	Říkal jsem, jdi pryč!
 5BF8A6F1	Jo jasně, jen si hraješ na frajera...
 5D02DA93	Víš co, fajn. Jdu pryč.
-5D58C1F2	Prosím, prosím, ne!
 5E864C7D	Co do prdele? Vyskakuj!
 5F60B2F6	Co jsem to, kurva, dělal?
 60C8A850	Dobře, mám toho dost...
@@ -149,14 +182,11 @@ hash	text
 7395F847	Kurva, do hajzlu...
 73D7AF3D	Drž svoje blbosti ode mě dál...
 7426C987	Co? Hovno.
-752617DE	Co sis myslel, že tady bude? Já jsem tady největší!
 75583CB1	Hele, mám tohle u sebe, chceš to vyzkoušet?
 76FCD890	Hej, hej, hej! Slávu si ze mě nevezmeš, už jsem pryč...
 77A96ED0	Seru na to všechno, zmizím odtud. Nestojíš za to.
 78917357	Vím, že jsi to slyšel!
 7B3E3993	Jseš na ty nový kecy nebo co? Co ti je?
-7B66434F	Co? Něco jsi říkal?
-7D4E282E	Ne!
 7E84BAB1	Co kurva! Zvedni tu zasranou věc!
 82165E1C	Hej, couvni do prdele!
 8308F74D	Co jsi říkal?
@@ -164,9 +194,6 @@ hash	text
 83C2B8C9	Tady jsou samý kreténi...
 84368CD3	Hej...
 85DF0325	Cože! Radši se modli, ať ten displej není popraskaný!
-861646EE	Prosím tě... jen to zkus, a já tě smáznu!
-86A094E1	Co? Co jsi řekl, vole?
-874C5EBA	Hej, co ti je? Nesahaj na mě!
 875741E1	Já mizím...
 886C411C	Hej...
 8871B215	Bože, ne!
@@ -181,22 +208,16 @@ hash	text
 8BACCDC1	Jo, jdi, utíkej, debile...
 8C1AC2B3	Hele, jedem!
 8CCCB9BF	Hele, počkej sestřičko, já to zvládnu.
-8CD6E630	Co? Mluvíš ke mně?
 8D7846D2	Na co, kurva, čumíš?
-8EE6C6D6	Jo, ty sráči!
 8EF8FFCD	Tak co, kámo, takovej život není pro tebe...
 8FB8DA30	Nehrajeme si tady, nech nás být!
-90409D68	Hej, co se děje?
 90522556	Dobře, brácho, musím jít, čus.
 923C2A9F	Poslouchej, zavolám policajty, jestli nepřestaneš!
 94AB45A4	Nesahej na mě, neznám tě!
-95E40BB9	Počkej, co?
-96AB69CF	Jo, a co teď...
 96B94A71	Jdi svojí cestou, brácho.
 97296203	Nechám tě pro policajty, ať tě srovnají...
 97A459CA	Hej, nech je bejt, nemaj s nikým problém...
 97E7319F	Ááá! Co to do prdele? Zabiju tě!
-9A838528	Hej, hej! Pusť, pusť, kurva pusť mě!
 9BE401C6	Hej, brácho, musím zmizet, pak si promluvíme...
 9BEE67EA	Hele, radši se kurva uklidni...
 9C88DDC5	Ne, ne, ne, ne, jdi do prdele!
@@ -206,26 +227,22 @@ hash	text
 9E6BB16A	Prosím, nech mě žít! Vyhrál jsi, vyhrál jsi. Prosím...
 9EE18BEF	No tak! Já to nechci dělat znova!
 9F543A17	Drž hubu, mrcho!
-A002B4A5	Jdi z cesty!
+A002B4A5	Uhni!
 A020BC98	Tak hele, udělej něco!
 A03095D0	Hej, tohle není ono, dobře, prostě se rozejdeme, nejsem udavač...
 A072C814	Radši zmizni!
-A1A3D8E8	Jdeme, tyhlej, dýško!
 A2495A7E	Nenuť mě volat policajty!
 A2573928	Omlouváme se...
 A3322124	Jasně, bázlivko!
 A3504554	Jdeme, kámo...
 A441B3C7	Hej, jsme ozbrojený, dvakrát si to promysli!
-A4F5D16B	Ještě jsem nevydal svojí první desku! Prosím, nech mě žít!
 A5564EA8	Do prdele s tím!
 A6CAC531	Hej, tady ti není místo, zmiz!
 A7D372C8	Drž se pravýho chlapa, jedem!
 A7D87CD7	Kurva, fakt mě sereš, chápeš?
 A843E716	Co kurva je s tebou?
 A85FCEC2	Hele, hele, hele! Člověče, to si hledáš průser tam, kde žádnej nebyl...
-A9473001	Jdi do prdele, vole!
 A98BE90D	Hele, když máš s nima problém, máš ho i se mnou...
-A9B07017	Jo, teď nemlč, kdepak. Co na to řekneš, ty srabe?
 A9BE6AD7	Víš co, ne, brácho, ne, ne, ne, ne, takhle se nevzdám...
 AAE084B2	Hej, radši ať tě tady už nevidím!
 ABC46D7A	My s tebou si nehrajem...
@@ -233,10 +250,7 @@ AC3DDB43	A co teď, nenuť mě k tomu!
 AD47858C	Hej, slez z něj!
 AD8847D8	Tak vypadni z auta a něco dělej!
 AFB3AE31	Tak udeř! Udeř a uvidíš, co bude...
-B0CD07E1	Vynesu tě, jestli nepřestaneš!
 B15520E7	No kurva, ale...
-B28BE1FE	Hej, jsi příliš blízko skutečnýho člověka, couvni...
-B2C97B33	Nic nezmůžeš, co? Co?
 B43B5EDA	Chceš, abych tě přejel, blbče? Cože? Zmizni!
 B4EF2A91	Hele, lidi, jdeme odsud...
 B53010EA	Jsi vtipnej? Tak dej ruce nahoru!
@@ -244,18 +258,14 @@ B6A1BBD7	Hej, brácho, musíš se stáhnout.
 B6CE12E9	Hej, ty nejsi vůbec vtipnej, drž hubu!
 B6F81040	No tak, prosím, přestaň, prosím!
 B72C5443	Dej taky kousek!
-B77719AD	Hej, spěchám, nemůžu s tebou mluvit...
 B7FB33AA	Ustup, dokud můžeš...
 B83FC136	Myslíš, že žertuju? Sesedni ze mě!
 B8E6F12C	Hej, hluchý? Říkal jsem, zmiz!
 B8E9216C	Hej, brácho, tohle je můj kámoš, drž se dál!
 B96C2150	Říkám ti, že tu kurevsku pustím na svobodu!
 BA2934BF	Radši mlč, nebo tě pošlu k zemi...
-BC2D1ED5	Hej! Chytil jsi špatného, do takových keců se nepouštím!
-BC83A6D3	Hele, víš co, nepotřebuju tě...
 BDAD77EB	Hele, klid, brácho, nech mě to zvládnout.
 BE9940F1	Odstup, ty děvko zasraná!
-BECFADD3	Ty vole, už ses začal třást?
 BF508C49	Hej!
 C0A6EF99	Dobře, dobře, dost, dost, konec, konec.
 C0A72F59	Ššš, nejsem žádnej magor, jdu.
@@ -269,7 +279,6 @@ C76E465C	Máš štěstí, že dneska mám co dělat...
 C7DAF107	Co s tím chceš dělat? Hm? Ani neumíš střílet…
 C950295A	Jaký máš problém?
 CBCA74AD	Hej, brácho, klid, klid, klid!
-CF094E46	Co, náhle jsi hluchý? Říkal jsem, přijď sem!
 D06D8B27	Hej, kdo slyšel, brácho!
 D1570A2F	Do prdele, zase ty... Co je?
 D1809FDE	Do prdele! Jdu pryč.
@@ -279,7 +288,6 @@ D73BA515	Ajaj, dobrá, tak jo!
 D7F8A4B5	Vypadni z toho zasranýho auta!
 D84A6B78	Znám tě, brácho?
 D8CD9429	Jo, čuráku! Tohle jsou pravý gangsterský věci!
-D948CF47	Slyšíš mě? Cože?
 D9E2CA91	Hej, nech je být, to je můj parťák!
 D9EE4ED8	Hej, slečno, chci tě jen rychle zastavit...
 DA113CCD	Jsi zbabělec...
@@ -292,16 +300,13 @@ DF3004EF	Fakt...
 E00D54D8	Jó, kurva, díky bože, díky, díky!
 E07E01E0	Hele, víš, s kým si to začal?
 E085A2CA	Jo, jo, jo, teď se tváříš mlčenlivě? To jsem čekal.
-E1789D00	Tak co?
+E1789D00	Co, vole?
 E35621D4	Hej, brácho, co se děje?
-E4593795	Později...
-E48D73D9	Hej, teď není čas na kecy...
+E4593795	Zatím...
 E4BD71AA	Brácho, do prdele s tím. Udělej, co máš!
 E52F3920	Víš co? To je fuk, kašlu na tebe...
 E5373716	Proč já?! Nech mě bejt!
 E5E50E08	Kurva, za co tohle!?
-E986EB2C	Uděláš něco, nebo se o to aspoň pokusíš!!
-E9CEEB8C	Tak pojďme!
 EA93DD40	To jsem čekal! Jsem totiž ten borec!
 ECE6784C	Hej, nejsi na té vlně, vypadni odsud...
 EDCF6A60	Hej, hej, hej, kdo tu něco chce?
@@ -311,8 +316,6 @@ EF6073E5	Co se snažíš udělat? Přitáhl sis pozornost, kterou jsi chtěl...
 EFBEAEBA	Přestaň mě sledovat, kámo...
 F0B281F0	Jasně, má chyba.
 F14AFCCC	Co? Chceš se prát nebo co? Na co koukáš?
-F15D6A59	Co to do prdele? Hledáš mi tady problémy?
-F561188D	Dobře, jsem přece moc velká hvězda na tenhle svinstvo.
 F5A8D483	Hej, vypadni!
 F6191D88	Je to v pohodě, kámo, jdi dál...
 F668191A	Hej, zmizni, teď tu mluvíme...
@@ -323,9 +326,6 @@ F8553B1F	Víš co? Do prdele, vezmu ten vrtulník!
 F87AC79C	Svět je kurva malej, chceš ještě?
 F952C8EB	Hej, dávej pozor kam jdeš, brácho...
 F9ADF83C	Vidíte toho klauna?
-FB0F4544	Jdi do hajzlu!
-FD31FB40	To není to, co potřebuješ, kámo, rozseknu tě do modra.
+FB0F4544	Jdi do prdele!
 FD8A5E8E	Ty kurvo!
-FDDC48EA	Hele, jdi do prdele, ty hajzle!
-FFAB1065	Zakryju ti záda, brácho...
 FFE6FDE8	Ty ani trochu nevyděsíš, a co?

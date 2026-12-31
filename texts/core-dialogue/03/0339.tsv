@@ -1,4 +1,75 @@
 hash	text
+DC568372	Ať tak, nebo onak, odejdeš, vole.
+19E7FE94	Čas jít, kámo.
+2C2A697D	Mám pro tebe něco v kufru.
+50C9B2BF	Ser z cesty, kurva, kámo.
+633A917C	Kreolsky: Chaos.
+C5B1565C	Tvůj dealer ti přimíchal do dávky hovno.
+5AFCDAC1	Ty nepotřebuješ problémy.
+0CCCBE5A	Řekni, že nechceš problémy.
+528BA3F0	Řekni, co mám vědět.
+4FE19E9C	Kreolsky: Jdeme.
+9814B192	Holka, moc dlouho tu blbneš.
+AE55DE14	Jdeme, holka.
+64C5B42C	Myslíš, že neznám svoje území?
+D09E8BE0	Radši si přej, aby ses dostal ven.
+419E6862	Na čem jsi namol?
+DB7E1C23	Kreolsky: Fakt?
+A0ABE5E2	Znáš toho kámoše?
+32BE0A08	Kreolsky: Kdo je ten týpek?
+23FAE4F4	Rád tě poznávám, kámo...
+DD85580A	Co to kurva myslíš, že tohle je?
+A978EBC6	Nejsi ten týpek, co dělá hvězdy před Zaks?
+F077F9CB	Auto se ti pokazilo, nebo co?
+7DF514BF	Na tvoje prachy ti asi moc nezáleží, cítím to.
+C1B7A9CD	Kreolsky: Zmlkni!
+A2C9EBDE	Hele, kurvo.
+3107885B	Už ti to přeteklo.
+395C8816	Kreolsky: Kde je Jameson?
+6672E242	Kerv nikdy nechce makat.
+5B9B7C47	No, dobrý.
+DF858421	Kreolsky: Zahrávej si a uvidíš.
+58692805	Pojď, projdeme se.
+A2293B88	Co teď?
+0E1D78D9	Kreolsky: Zahrávej si a uvidíš.
+E0BF9E1E	Jseš na nic!
+83947BA6	Od vás nevidím nic dobrýho.
+58DA2632	Dejte dohromady pár drobných a něco rozjeďte.
+998F266F	Kreolsky: Přehánějí to.
+69934678	No tak dobrý.
+CE1A271B	Měníš názor, co?
+1FB9CA5D	Kreolsky: Co? Neumíš mluvit?
+26CC489F	Nenechaj, aby s tebou takhle mluvili.
+D8802C08	Kreolsky: Pošli je do prdele.
+4183B868	Hej, dělám si srandu, ale můžu to s tebou vzít i vážně.
+6A698A37	Svýma kecama jsi už přišla o prachy, chérie. Ještě si nepřidělávej průser.
+586F77DA	Kdo ti to radí, vážně?
+4635D367	Myslel sis, že to bude snadný?
+02EDA6D2	Už hotovo.
+F4BC8A70	Jo.
+80A3CAFF	Moc si nezvykej.
+8FBD6932	Ne, ještě se vrátím, abych tě srovnal.
+62B22508	Zraněný pes vždycky kňučí.
+7184C2AD	No dobře. Jdi pryč.
+F7C42146	Hele, já na tvým místě tady nezůstával.
+ED360C2A	Jo?
+F5151F72	Kreolsky: Asi žertuješ.
+036ABC1D	Ti lidi jsou tady.
+5792CAC4	Budou toho litovat.
+6D55F64A	Mám lepší věci na práci.
+3A4D1039	Kreolsky: Chaos.
+9CBFDF56	Hej, klid.
+AAB37B3D	Kreolsky: Chaos.
+06BE5267	Ne moc.
+B9523790	Kreolsky: Dobře.
+E7D2C2B7	No tak dobrý.
+061BFF49	Kreolsky: Koukněte se na tu sračku.
+416426BE	Ne, co to, kurva?
+2C27FC4E	Kreolsky: Co ti lidi dělaj?
+BE2B44B2	Co je to s tebou, kurva?
+0BB6DFC8	Ne, sundej kurva ruce ode mě.
+5A72E9A9	Jdi do prdele.
+710E16EF	Kreolsky: Švorc jak sviňa.
 00446869	Kreolsky: No dobře. Něco v hlavě máš, co?
 006C94AE	Budeš toho litovat, pape.
 00928496	Vím, že nevydělává, ten pičus ani nemluví.
@@ -7,8 +78,6 @@ hash	text
 01A7A962	Kreolsky: Hele, koukej. Dobře sis vybral.
 0261208F	Neznáme se.
 02AEA197	Zapomeň na mou tvář.
-02EDA6D2	Už hotovo.
-036ABC1D	Ti lidi jsou tady.
 03A7971D	Toto je veřejná zpráva.
 03EFC9FD	Rozumím.
 0484C8FC	Ti Cheri, neber si tenhle průšvih.
@@ -16,8 +85,6 @@ hash	text
 0519CC10	Tady není nic zadarmo.
 056957A5	Kreolsky: Ty nevíš o La Perle? Nehraj si na hloupýho.
 0576CB39	Přišel komik.
-061BFF49	Kreolsky: Koukněte se na tu sračku.
-06BE5267	Ne moc.
 07579F73	Cha cha, drž hubu, kurva.
 08716704	Ztratili jsme tu couru.
 0898F1A8	Hej, vidím tvou prdel.
@@ -28,13 +95,10 @@ hash	text
 0AF76EA7	Cha. Cha.
 0B37EF00	Ukaž jim něco.
 0B577C49	Takže ona tě ovládá, že jo?
-0BB6DFC8	Ne, sundej kurva ruce ode mě.
-0CCCBE5A	Řekni, že nechceš problémy.
 0CEB52B4	Nehraješ dobře svoje karty, maličká.
 0D6425B2	Jdi jinam.
 0DA9BD10	Kreolsky: Nemluv se mnou, blbče!
 0DF83CEC	Ne.
-0E1D78D9	Kreolsky: Zahrávej si a uvidíš.
 0FB8EA83	Kreolsky: Uvidíme se znovu.
 10843BA5	Kreolsky: Zahrávej si a uvidíš.
 1143A983	Co je novýho?
@@ -49,7 +113,6 @@ hash	text
 155BEC4B	Kreolsky: Jdi, jdi!
 17FF2091	Jen si se mnou zahrávej, jestli chceš.
 1830609C	Proč si vůbec povídáme?
-19E7FE94	Čas jít, kámo.
 19ED59AA	Dobře.
 1A08AB55	Ten sestřih jsi dostal zadarmo, co?
 1A0FF4D5	Kreolsky: Hej, tihle lidi už jsou tady.
@@ -60,8 +123,7 @@ hash	text
 1D6A83B2	Á! S tímhle hovnem jsem skončil.
 1E0501A1	Kreolsky: Příliš si to dovoluješ! Teď můžeš jít.
 1E7D0C20	Hej, ona letí ven!
-1EFD753A	Ty víš.
-1FB9CA5D	Kreolsky: Co? Neumíš mluvit?
+1EFD753A	Však víš.
 1FD81289	Tohle je určitě ten hajzl, ten mele stejný sračky...
 1FED8FD7	Střílejí!
 20054E7F	Ne, myslím, že jsem něco viděl.
@@ -69,11 +131,9 @@ hash	text
 22506464	Kreolsky: Kreolskej: Ty lidi to fakt myslí vážně?
 22CA4B60	Jo, tak dobře...
 23E85E77	Kreolsky: Co jí je? Zbláznila se?
-23FAE4F4	Rád tě poznávám, kámo...
 2558F69F	Slečno, chcete si zavolat taxík?
 256A23BC	Tak co budem dělat? Dej vědět.
 262B5B4A	Něco vidíš?
-26CC489F	Nenechaj, aby s tebou takhle mluvili.
 27745DA6	Kvůli tobě bude potřeba najít úplně nový druh trpělivosti.
 2792815A	Kreolsky: Nemluv se mnou.
 283402B4	Teď jedeš špatnou cestou.
@@ -82,8 +142,6 @@ hash	text
 290D0420	Cheri doudou, proč chceš hrát hry?
 2947CBF2	Kreolsky: Hotovo, holka.
 2B08E3BA	Ty psine, odejdi ode mě!
-2C27FC4E	Kreolsky: Co ti lidi dělaj?
-2C2A697D	Mám pro tebe něco v kufru.
 2CAFD72C	Kreolsky: Jak se vede?
 2CDD0DA5	Věděl jsem, že nemáš vážný úmysly.
 2D583BAC	Hej!
@@ -94,20 +152,16 @@ hash	text
 2FF1BC23	Hej, ty jí pomáháš na nohy? Jí bych nevěřil, když takhle vypadá.
 300C4FE2	Kreolsky: Odkud jsou tihle lidi?
 308933DE	Jseš v pořádku?
-3107885B	Už ti to přeteklo.
 318A700E	Myslíš si, že jseš tvrďák?
 31E066B4	Kreolsky: Zdá se mi to?
-32BE0A08	Kreolsky: Kdo je ten týpek?
 339831BC	Kreolsky: Tahle holka je šílená.
 33EB8826	Tady s tebou nebudu lítat tam a zpátky.
 3403E790	Zavolej mi.
 34104408	Ne, věděl jsem, že z tebe nic pořádnýho nebude.
 36009D57	Jdeme to vyřídit?
 3737160E	Myslíš, že tady je to bezpečný, co?
-38AEAEB3	Ty víš.
-395C8816	Kreolsky: Kde je Jameson?
+38AEAEB3	Však víš.
 39F6F580	Hej, zavřete všechno!
-3A4D1039	Kreolsky: Chaos.
 3BD1A822	Kreolsky: Roztlučte je!
 3BFFEE10	Kreolsky: Tahle holka mi nedá pokoj.
 3C9293CF	Kreolsky: Drž hubu, kámo.
@@ -116,13 +170,9 @@ hash	text
 3DACFF77	Hraje si na tvrďáka.
 3E196309	Usměrni svého týpka.
 409DFBEA	To byla chyba, že jo?
-416426BE	Ne, co to, kurva?
-4183B868	Hej, dělám si srandu, ale můžu to s tebou vzít i vážně.
-419E6862	Na čem jsi namol?
 43F5723A	Kreolsky: Ten týpek tady krade!
 447EEE5B	Kreolsky: Co je to?
 45E65F6C	Co myslíš?
-4635D367	Myslel sis, že to bude snadný?
 46B591F1	Kreolsky: Bože! Tady dole jsem našel mrtvolu.
 46DA627C	Co jsem ti o nich říkal?
 47578B06	Vy jste jak přátelský nepřátelé.
@@ -131,41 +181,31 @@ hash	text
 49F47662	Kreolsky: Takhle ještě zhoršuješ už tak špatnou situaci.
 4D4164B6	Vypadni odsud.
 4D6C1F6B	Dávej pozor, kam strkáš ruce.
-4DF4ACE8	Opilej?
+4DF4ACE8	Hrabe ti?
 4E16AA34	Dva kroky zpátky.
 4E29C2C8	Hej, rozhlédni se a najdi je.
 4E902641	Kreolsky: Máš zavřené oči!
 4F1BE2C8	Tak přestaň s těma kecama.
-4FE19E9C	Kreolsky: Jdeme.
 50B5014F	Snaží se ti pomoct, blbečku.
-50C9B2BF	Ser z cesty, kurva, kámo.
 518B79A4	Mohli jsme si to vyříkat.
 51B369FF	Myslíš, že jenom ty máš zbraň?
-528BA3F0	Řekni, co mám vědět.
-52CEBAF1	Krejolština: No to je síla. Vidíš halucinace, co?
+52CEBAF1	Kreolsky: Ty jo. Tobě hrabe, co?
 533378EC	Vím, jak si poradit s takovýma ženskýma. Nechceš to vidět.
 5510FD38	Posral jsi to. Přísahám na boha.
 55E34F64	Jdi si najít životní cíl.
 56039448	Už před tebou neutíkám. Cože?
-5792CAC4	Budou toho litovat.
 57DF2C17	Slyšel jsi mě.
 57F765DF	Stojíš si za tím?
 57FC2B0D	Kreolsky: Sleduj tu káru!
 581A3BB8	Kreolsky: Mají zaděláno!
 58585A71	Promysli to chvilku, ale neprotahuj to moc dlouho.
-58692805	Pojď, projdeme se.
-586F77DA	Kdo ti to radí, vážně?
 5879D39C	Už jsi to pochopil?
 587CF762	Kreolsky: Tahle holka je šílená.
-58DA2632	Dejte dohromady pár drobných a něco rozjeďte.
 5942C770	Kreolsky: Hele, zavři dveře!
 59809ECC	Jak ti utekli?
 5A1CDC60	Promeškej šanci vydělat.
-5A72E9A9	Jdi do hajzlu.
-5AFCDAC1	Ty nepotřebuješ problémy.
-5B9B7C47	No, dobrý.
 5C305780	Jdi dál, dobře?
-5C493273	Opatrně teď.
+5C493273	Teď opatrně.
 5EBACF34	Hej. Tohle pro tebe může dopadnout špatně.
 5EC48EE7	Nejsi hodnej mýho času, kámo.
 5ED17935	Celým svým srdcem se věnuju hudbě. Do vězení nepůjdu.
@@ -175,43 +215,34 @@ hash	text
 617D3E1C	Kreolsky: To je pravda.
 61912BD7	Hele, jsi srandovní, ale ne tolik.
 628B2BD7	Pohybuj se dál.
-62B22508	Zraněný pes vždycky kňučí.
 630CB8C5	Potřebuju tu svoje lidi!
 632CF41E	Necháš svého kámoše, aby tě podváděl, nebo co?
-633A917C	Kreolsky: Chaos.
 63F87D36	Myslím, že jsi tam vlezeš do špatnýho baráku...
 642BB06A	Dobře.
 64742E93	Kreolsky: Jdeme?
-64C5B42C	Myslíš, že neznám svoje území?
 65E3C177	Co jim sakra není?
 65F00B67	No, dobrý.
-6672E242	Kerv nikdy nechce makat.
 66B426C7	Hej, děláš dobře: drž hubu, kurva.
 67C8B3E4	Víš, jak to chodí.
 68903B9D	Koukej.
 68DA490C	Hej, mluvím s tebou.
 690FE23B	Máš něco u sebe?
-69934678	No tak dobrý.
 69AEA643	S takovýma kokotinama nechceme mít nic společnýho.
 6A1E20B3	Chceš pozornost? Tak jo.
-6A698A37	Svýma kecama jsi už přišla o prachy, chérie. Ještě si nepřidělávej průser.
 6AA20141	Kreolsky: Uvidíme se znovu.
-6B332B53	Pozor.
+6B332B53	Opatruj se.
 6BB67064	Chceš taky?
 6BBA2E7A	Co máš na srdci?
 6C3EB80F	Kreolsky: Ten hajzl, co nám dělal průšvih, je tady!
 6C48CA04	Kreolsky: Co se tady děje?
 6CA70AD9	Příště si tě zapamatujem.
-6D55F64A	Mám lepší věci na práci.
 6ECEA60D	Nenuť mě vystoupit z tý zasraný káry.
 6FF02658	Ne, tobě to neprojde.
 7060A063	Zmizel.
 70798930	Kreolsky: Asi žertuješ.
 70A36882	Kreolsky: Ta sračka.
-70C9B522	Zmizni.
-710E16EF	Kreolsky: Švorc jak sviňa.
+70C9B522	Zmiz.
 714F65A6	Dej ten hajzl pryč.
-7184C2AD	No dobře. Jdi pryč.
 71C7F19D	Hej, víš, že jsi v prdeli, že jo?
 71E6F0C8	Zeslab hudbu. Soustřeď se!
 72EF9083	Kreolsky: Znáš toho týpka?
@@ -223,7 +254,7 @@ hash	text
 777D2E87	Přesně tak, mluvím s tebou.
 777F8925	Hej, kam jdeš?
 77AB9EDB	Kreolsky: Dobře, hotovo.
-77EB12C8	Skonči s těmi sračkami.
+77EB12C8	Nech těch sraček.
 77FECBBE	Kreolsky: Mysleli, že je to hra?
 784E2EE9	Nepouštěj se s nima do hádek.
 793A9E14	Ne.
@@ -236,19 +267,16 @@ hash	text
 7CC9B927	Kreolsky: Podívejte se na tyhle lidi.
 7D41711B	Kreolsky: Mluvíš moc.
 7D6D9548	Kreolsky: Jdi!
-7DF514BF	Na tvoje prachy ti asi moc nezáleží, cítím to.
 7E022561	Hej, potřebuješ něco?
 7E97E3B8	Nevoď ty šílený psisko k nám.
 7EA6A56F	Myslíš, že jsme snad lehkej cíl?
 80482CF7	Už jsi skončil se srandou?
 8094F563	Buď ty, nebo já.
-80A3CAFF	Moc si nezvykej.
 80FF05DE	Ne, se mnou si to vyřiď.
 81BB8688	Ještě si pořád povídáme?
 81CF4098	Dobře.
 82AADF87	Co to, kurva, vyvádíte?
 83867729	Dostal jsi za to zaplaceno?
-83947BA6	Od vás nevidím nic dobrýho.
 83A13D66	Kreolsky: Přeháníš.
 83EF13BB	Klid, ti lidi mě sledují.
 842EC9E7	Kreolsky: Honem za těma lidma!
@@ -271,7 +299,6 @@ hash	text
 8BD084CB	Kreolsky: Nemluv se mnou.
 8C88F2E3	Ne, vím, že nejsi to ty.
 8EC6DD6D	Nejsme kamarádi.
-8FBD6932	Ne, ještě se vrátím, abych tě srovnal.
 902E824C	Kreolsky: Slyším tě.
 90AD5058	Kreolsky: Vidím cíl.
 912C23E4	Kreolsky: Asi žertuješ.
@@ -283,14 +310,11 @@ hash	text
 949EC0BB	Kreolsky: Jde to docela dobře.
 955E5187	Přivedli jste dost lidí na všechny nepřátele?
 967DF48D	Kreolsky: Jestli budou dělat blbce, někomu udělám naschvál.
-9814B192	Holka, moc dlouho tu blbneš.
-98E43934	Chováš se jako magor, co?
+98E43934	Jseš v nějakým feťáckým režimu, co?
 98E86569	Kreolsky: Přibližte se! Jdeme!
 991413B0	Ne, co si to, kurva, piš, děvko?
-998F266F	Kreolsky: Přehánějí to.
 9A9D8AAC	Nenech se moc vidět.
 9AE2E1C7	Kreolsky: Žádné problémy.
-9CBFDF56	Hej, klid.
 9CF70E2F	Zaútočím, jakmile tě uvidím.
 9D1750D6	Kreolsky: Jak se vede?
 9E619E91	Kreolsky: Nelez mi do zadku.
@@ -298,14 +322,11 @@ hash	text
 9F2A669D	Kreolsky: Zahrávej si a uvidíš.
 9F3EBF4A	Tenhle průšvih je u konce.
 9FB6E3EC	Kreolsky: Neotravuj mě.
-9FBFA4CD	Lehni!
+9FBFA4CD	K zemi.
 9FC540CD	Kreolsky: Mluvíš moc!
 A02AFF36	Kreolsky: Vidím je.
 A04CB164	Hej, tohle neděláme.
-A0ABE5E2	Znáš toho kámoše?
-A2293B88	Co teď?
 A22C6CD6	Soustřeď se na prachy. Ona tě nikam nedovede.
-A2C9EBDE	Hele, kurvo.
 A3196ADA	Kreolsky: Ne... nic nás nespojuje...
 A385FE81	Kreolsky: Proč bych se měl starat, holubičko?
 A44C7E93	Kreolsky: Hej! Ti lidi už jsou tady!
@@ -315,15 +336,12 @@ A6C971FE	Co, ty zlobíš?
 A6DCF050	Zakecej jí tu zasranou držku.
 A726459F	Hej, tak či tak odsud vypadneš.
 A8414C70	Dobře, pamatuješ, kdo jsi.
-A978EBC6	Nejsi ten týpek, co dělá hvězdy před Zaks?
 A98421C0	Nemáte dost lidí.
-AAB37B3D	Kreolsky: Chaos.
 AAD0A32E	Zmáčkněte je!
 AC939711	Kreolsky: Zmizni.
 AD7A0991	Vylez z auta, kurva.
 ADF208ED	Hele, myslím, že tvoje doba tady skončila.
 AE53D6EC	Jen se koukni na sebe... už řádíš.
-AE55DE14	Jdeme, holka.
 AEA16F86	Kreolsky: Dej mi tohle.
 AF463B63	Proč jsi zrovna mě vybral, abys mě sledoval?
 AFB3BA59	Bázlivec.
@@ -347,7 +365,6 @@ B7F960BA	Hej! Víš, že za to můžeš skončit.
 B84CA48D	Hej, kámo.
 B85766BE	No tak dobrý.
 B87697D0	Nechceš bejt takhle blízko.
-B9523790	Kreolsky: Dobře.
 B9E4AFD6	Kreolsky: Nepřeháněj. Lízáš zadek.
 BA37940F	Hej, co tady ještě děláš?
 BA91962E	Vylez. Teď.
@@ -355,14 +372,11 @@ BAF4021E	Zdrhli.
 BAF491FD	Kreolsky: Zasahujou nám do věcí, co?
 BBABE7D1	Krade se auto!
 BE03E1AE	Hej, mě nehledáš.
-BE2B44B2	Co je to s tebou, kurva?
 BE4EE195	Ne, budeš se muset otočit.
 BF30E180	Jdi z cesty.
 C0C2F1E0	Jdeme na to.
 C14F9D67	Hej, potichu.
-C1B7A9CD	Kreolsky: Zmlkni!
 C43D1B1D	Kreolsky: Neotravuj mě.
-C5B1565C	Tvůj dealer ti přimíchal do dávky hovno.
 C5CBDB8C	Kreolsky: Je pozdě... Víš, kde jseš?
 C62FA450	Čas vypršel!
 C65EF18A	Kreolsky: Chraňte naše věci!
@@ -370,9 +384,7 @@ C6B124E3	Jo, přesně tak.
 C99F442F	Tady mi každej říká, co mám dělat.
 CB26F798	Kreolsky: Kdo jsou ti lidi?
 CCB9B1F7	Nemůžu ti to říct jasněji.
-CE1A271B	Měníš názor, co?
 CF445E5A	Necháš tu kurvu promluvit?
-D09E8BE0	Radši si přej, aby ses dostal ven.
 D0AD7ACA	Kolik trpělivosti si myslíš, že mám?
 D0E6B68C	Vrací se, chlapi.
 D15F81F5	Kreolsky: Hej, mluv se mnou. Chceš problémy?
@@ -387,7 +399,6 @@ D6084C35	Proč ztrácíš čas s tímhle srabem?
 D6E94A3A	Kreolsky: Hej, nezapomněl jsem na tebe. Je to v pohodě?
 D76A8507	Zůstaň a uvidíš něco.
 D83A01D1	Zavři tu rozcapenou hubu.
-D8802C08	Kreolsky: Pošli je do prdele.
 D88D172D	Vidím tě!
 D8F65D99	Někde jsi to špatně pochopil.
 D9DD22F5	Pohni se.
@@ -396,22 +407,17 @@ DA1E00C9	Nevšímáš si, že jsme zaneprázdnění?
 DABFE409	Dobře, kámo.
 DAF64F41	Ty nechceš problémy.
 DB295AEB	Kreolsky: Slyšel jsi?
-DB7E1C23	Kreolsky: Fakt?
 DB7F3630	Hej, nejsi zas tak chytrej.
 DBF25680	Kreolsky: Ne, ty se pleteš do mých věcí, zlato.
-DC568372	Ať tak, nebo onak, odejdeš, vole.
 DCC805D4	Kreolsky: Zkomplikuj to.
 DCC8127D	Asi je to v pohodě...
 DD2C08C7	Paměť trochu hapruje, co?
-DD85580A	Co to kurva myslíš, že tohle je?
 DDC29D00	Hej, můžeš být kdekoliv na světě jako blázen. Jen ne tady.
 DE297F9D	Kreolsky: Malý, neumíš mluvit?
 DE8382F6	Kreolsky: Co to, kurva, řekl?
 DF52A639	Nech ty holky bejt, vole.
-DF858421	Kreolsky: Zahrávej si a uvidíš.
 DFAF975C	Kreolsky: Nesahaj na ni.
 E0975299	Teď mě slyšíš?
-E0BF9E1E	Jseš na nic!
 E0D36FBC	Další bordel, co musím uklidit.
 E0E8F5A9	Ukážeš, co umíš?
 E14139C5	Vím, že jsem něco viděl. Soustřeďte se, banda.
@@ -423,7 +429,6 @@ E4EF50C4	Mám barák v Dominikánské republice, zlato. Chceš tam přebývat?
 E5898EEA	Kreolsky: Hele, támhle!
 E62A0E08	Kreolsky: Hej, někdo vnikl.
 E63291E3	Slečno, ukázal ti kdy padesát tisíc v hotovosti? Říkej.
-E7D2C2B7	No tak dobrý.
 E7E3E6A8	Hej, tohle není pro tebe.
 E8B354F5	Kreolsky: Hej, kde všichni jsou? Do prdele.
 E94A0D95	Kreolsky: Soustřeď se!
@@ -438,27 +443,22 @@ EC9870DE	Kreolsky: Tahle holka utíká s celým balíkem!
 ECCAF35B	Zůstaň tam, kde jsi.
 ECE0C9E6	Kreolsky: Děláš si srandu. On vážně nechtěl žádný průsery.
 ED2FEA86	Utlačili jsme je do kouta.
-ED360C2A	Jo?
 EDC98A2E	Dneska na tebe Bůh mrknul.
 EE9E45D4	Hele, máš tu něco na práci?
 EF233598	Špatnou jsi volbu udělal, zlato.
 EF483358	Vezměte je.
 F03238F3	Hej, našel jsem myš.
-F077F9CB	Auto se ti pokazilo, nebo co?
 F2344FEB	Kreolsky: Haló? Kde jsou všichni?
 F2867CAD	Kreolsky: Kam se poděla?
 F29BAFB6	Jak chceš, aby to dopadlo?
 F32E7494	Tak to prostě je.
 F3C7EE26	Kreolsky: Mladej, ty sem nepatříš.
-F4BC8A70	Jo.
 F4F2DB4F	Hej, otoč se a jdi zpátky.
-F5151F72	Kreolsky: Asi žertuješ.
 F68BC645	Kreolsky: Teď moc neposlouchej. Uvidíš.
 F6973B60	Jdi do toho. Rozhlédni se. Řekni, kde si myslíš, že jsi.
 F6AE33D6	Kreolsky: Hej, tvůj šéf. Nemáme problémy.
 F72F34C1	Mně to vyhovuje.
 F75F174C	Kreolsky: Co je to?
-F7C42146	Hele, já na tvým místě tady nezůstával.
 F7D94568	Pošli nepřátele, máme zvláštní situaci.
 F958A907	Hele... studio je zavřený...
 F9955896	Tohle svinstvo odtáhneš do salonu.

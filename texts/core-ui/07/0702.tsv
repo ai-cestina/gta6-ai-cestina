@@ -1,10 +1,10 @@
 hash	text
 068F1BC8	Stříknout
 08F8C0B2	Další
-0D63416E	Jeď do Gilovy ~o~vily~s~
-0E5FEEBE	Odolávej ~o~Rodneymu~s~ úderům
+0D63416E	Jeď do Gilova ~o~sídla~s~
+0E5FEEBE	Vydrž rány od ~o~Rodneyho~s~
 12161F8F	Vejdi do Gilovy ~o~kanceláře~s~
-12933F51	Opustil jsi vozidlo.
+12933F51	Vozidlo zůstalo stát.
 1A883E53	Omrač ~o~Rodneyho~s~
 1B7AFB52	Nepodařilo se najít sejf včas.
 1FE12B37	Udeř ~o~Rodneyho~s~
@@ -14,49 +14,49 @@ hash	text
 2F72CAB4	Úkol
 376F8714	Podívej se na ~o~Samanthu~s~
 3CE229E1	Posouvat
-3D35CEFA	Ostraha byla upozorněna.
+3D35CEFA	Ostraha byla varována.
 40B2C12C	Natři Sashovi losion
 439C1FEB	Neúčastnit se
 459A2F58	Zvukař
 4EC89F66	Položit
 52BB76F9	Tým
-568F3B7A	Dovez sejf k ~o~Felipemu~s~
+568F3B7A	Dovez sejf ~o~Felipemu~s~
 58ACD75E	Kameraman
-59205DD9	Policajti varovali Giliho ochranku.
-598B9BCC	Sejf byl opuštěn.
-5C8D6296	Nechal jsi Lucii samotnou.
+59205DD9	Policie varovala Gilovu ochranku.
+598B9BCC	Sejf ponechán osudu.
+5C8D6296	Lucia zůstala sama.
 5DC71DFA	Všimnout si
-6E84BE20	Stiskni ~INPUT_DUCK~, abys šel přikrčeně a potichu.
+6E84BE20	Stisknutím ~INPUT_DUCK~ se přikrč a pohybuj se potichu.
 70BFE46E	Předchozí
 730F0C22	Kameraman
 7834EC4F	Prohledej Gilovu kancelář
 84E48A6C	Asistentka
-850B4CA7	Napadl jsi Felipa.
+850B4CA7	Útok na Felipeho.
 8620AAD6	Přidat
 8643EBC4	Vyčisti bazén
 888B470B	Trénovat později
-896553DF	Přivedl jsi policajty k Felipemu.
-898D7933	Vem si ~o~lotion~s~
-90B83AB7	Vezmi ~o~bazénové sítko~s~
-99B5187C	Nasedni do ~o~nákladáku~s~
+896553DF	Policie přijela k Felipemu.
+898D7933	Vem si ~o~krém~s~
+90B83AB7	Vezmi ~o~síťku na bazén~s~
+99B5187C	Nasedni do ~o~náklaďáku~s~
 9F544F5C	Poraz Gilovu ~e~ochranku~s~
 A3A46D5D	Vejdi do ~o~sídla~s~
 A3B772DA	Vozidlo zničeno.
-BDDEFBE8	Pomocí ~INPUT_VEH_ACCELERATE|UrgentPulse~ přidej plyn a vytrhni sejf
-CFE68C45	Opustil jsi vozidlo.
+BDDEFBE8	Přidej plyn ~INPUT_VEH_ACCELERATE|UrgentPulse~ a vytrhni trezor
+CFE68C45	Vozidlo zůstalo stát.
 D11F4AD1	Uteč se sejfem
 D3E0173B	Otevři ~o~okno~s~
 D6B4DA13	Ochrana
-D7F38D61	Jdi na svůj ~o~zaměřenej bod~s~
+D7F38D61	Jdi na svoje ~o~místo~s~
 D870D5EC	Vtírat
 D9E151A6	Zatáhnout
 E053D430	Režisér
-E6D026D8	Nechala jsi Jasona.
+E6D026D8	Jason zůstal sám.
 E76112A8	Jason zemřel.
-EC5CF9AA	Felipeho náklaďák byl zničen.
+EC5CF9AA	Felipeho kamion zničen.
 EF3F8A17	Připevni naviják k ~o~trezoru~s~
 F1B9539E	Lucia zemřela.
 F80770C0	Počkej na pokyny
-FC3F4CDE	Najdi způsob, jak se dostat do ~o~zámku~s~
+FC3F4CDE	Najdi cestu do ~o~sídla~s~
 FDC634D8	Vizážistka
 FFFE2639	Zase si namaž ruce krémem

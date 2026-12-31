@@ -1,4 +1,47 @@
 hash	text
+45E33394	Meteorit
+328E0CEA	Meteorit
+37F297A7	Meteorit
+EF0585CE	Meteorit
+A2E48245	Astroláb
+0D03D686	Pirátská přezka
+1AC57209	Starožitný svícen
+F19F1FBD	Kružítko
+FF7BBB76	Obřadní mísa
+442944D0	Slonovinové sluneční hodiny
+51F0E05F	Ozdobné kapesní hodinky
+28568D2B	Keramický pirát
+364D2918	Fialový drahokam
+B39FC53F	Cínová rukavice
+E546288B	Starověký ingot
+DA6C12D7	Starobylý náramek
+09D9F1B2	Zlatá rukavice
+FCA95751	Kelímek s nefritovým okem
+2E0BBA15	Zlatý pohár
+1F3E1C7A	Grál milenců
+32F543E8	Socha hada
+616F20DB	Zlatá ryba
+53348466	Starodávná ceremoniální maska
+A57B2A1E	Talíř s ptákem
+B34045A8	Zlatá lama
+C21EE365	Zlatá soška
+DFEB1EFD	Svatý náhrdelník
+EEBCBCA0	Zlatý přívěsek
+FC805827	Ceremoniální nůž
+0B3A759B	Starožitná tabatěrka
+19011128	Ceremoniální lžíce
+37EA4EFA	Ceremoniální talíř
+45A7EA75	Korbel s nefritovými uchy
+EAD810EE	Pošramocený dublon
+48EFCD1C	Flekatý dublon
+104BDBD5	Zrezavělý dublon
+1C9DF479	Lesklý dublon
+35F3A724	Ošoupaný dublon
+22A3B2F9	Zvon Santa Sierra
+18299E05	Kapitánská píšťalka
+48287E02	Mosazný dalekohled
+36F6DB9F	Lodní přesýpací hodiny
+4B390423	Stříbrná placatka
 004F662A	Jesenia – Zlatá
 00AC5F01	Kapitán Kreuks - modrá
 010FB75B	Maximus Goldbart - žlutá
@@ -40,14 +83,12 @@ hash	text
 0928B3EA	Funny Bones (růžová)
 097646B9	Great Uncle Sam - modrá
 098AF602	Todd – modrá
-09D9F1B2	Zlatá rukavice
 09E6318B	Sapphire (stříbrná)
 09F68107	Jemila - fialová
 0A5F276F	Diagnóza – světle modrá
 0A7A1865	Flamer & Right Wing – červená
 0B092B1F	Ratface - stříbrná
 0B2D7C72	Dravy Mease (stříbrná)
-0B3A759B	Starožitná tabatěrka
 0B3AC213	Kelly - tmavě červená
 0B83E9A0	Smrt vlaštovky (fialová)
 0BB1A300	Kandi - Standardní
@@ -55,7 +96,6 @@ hash	text
 0C673DB7	Quinton Allen - stříbrná
 0C9FAECB	Dylan Ezequiel Mack Jr. (Bronz)
 0CBF5643	Ulysses Whitlock – bronzový
-0D03D686	Pirátská přezka
 0D580C72	Mateo Caballero - zlatá
 0D58F2A5	Tusi Taufua (stříbrná)
 0D88F318	Nikkander Orlov – žlutá
@@ -72,7 +112,6 @@ hash	text
 0F5BC280	Anthony Herndon - zlatá
 0FDFAD8A	Velký strýček Sam (modrý)
 1027AC6B	Pravé křídlo (zlaté)
-104BDBD5	Zrezavělý dublon
 1066FA22	John Morgan (stříbrný)
 106B355E	Pricilla Pace (stříbrná)
 108C0AF3	Vaccerine - oranžová
@@ -96,7 +135,6 @@ hash	text
 1671EF2D	Swallow (modrá)
 17C495A8	Otcové zakladatelé (zelená)
 181E0D88	Pricilla Pace – zlatá
-18299E05	Kapitánská píšťalka
 18431259	Julia (zlatá)
 1850FE13	Immigrantasma (modrá)
 18514B37	Masivní stříbrná placatka, vyrobená v Anglii.
@@ -104,10 +142,8 @@ hash	text
 187EAED1	Jada Watts - zlatá
 1895628B	Maleek Rivers (stříbrný)
 189EB9AC	Leon Correo (zlatý)
-19011128	Ceremoniální lžíce
 19DAC670	Danny McLean - standard
 1A64267D	Immigrantasma (bílá)
-1AC57209	Starožitný svícen
 1B4F2C04	Lenora (červená)
 1B57E31C	Kyle Lewicki (stříbrný)
 1B5EB8E6	Christian Yee (červený)
@@ -120,7 +156,6 @@ hash	text
 1C11CB04	Terrance Ericks (stříbrná)
 1C1F8026	Chibuike Bello - stříbrný
 1C3C4922	Leon Correo (stříbrný)
-1C9DF479	Lesklý dublon
 1CBB2946	Chrissy Deangelo - standard
 1CF5C466	Damarion Carter - žlutá
 1D5221B4	iFred - modrá
@@ -136,7 +171,6 @@ hash	text
 1EEE30B6	Pravé křídlo (modré)
 1F3379B9	Julian Cruz - zlatý
 1F35CF76	Jemila - růžová
-1F3E1C7A	Grál milenců
 1F7607C5	Fornicator (modrý)
 2082C5F9	Anthony Ross (růžová)
 20D6C757	Smrt vlaštovek (modrá)
@@ -144,7 +178,6 @@ hash	text
 21171D14	Damarion Carter (fialová)
 2129973A	MonaLi$a - bronzová
 226A0304	Asher Rodriguez – standard
-22A3B2F9	Zvon Santa Sierra
 22F6CA5E	Kalisha (Stříbrná)
 2315BE52	Miguel Ayala - standardní
 235EB70D	Vanessa (zlatá)
@@ -162,7 +195,6 @@ hash	text
 270E582B	Right Wing proti Left Wing (modrý)
 27BEDD61	B'ryan Barnett (stříbrný)
 283423CB	Robbie Stine – zlatý
-28568D2B	Keramický pirát
 288E5D4F	Kyle Lewicki (oranžový)
 2898D0C2	Jemila (červená)
 28C2A298	Officer Pig (zelená)
@@ -189,7 +221,6 @@ hash	text
 2DB491A4	Zrada stříbrného věku (modrá)
 2DE54FCA	Sapphire (bronzová)
 2E072008	Lev Volkov (zlatý)
-2E0BBA15	Zlatý pohár
 2E53E9F8	Samuel Buono (modrý)
 2E558E5A	Lev Volkov - stříbrný
 2E5BE598	Angel - bronzový
@@ -216,28 +247,21 @@ hash	text
 31C339DD	Oskar Wolff (růžová)
 31F55326	Georgie Macklerath - zlatá
 3285F11F	MR.I - světle modrá
-328E0CEA	Meteorit
-32F543E8	Socha hada
 32F7896B	Alexander Avain – tmavě modrá
 34046D4F	Chrissie (fialová)
 3489A57E	Snowbunny (červená)
 34933F66	Taylor Blanc - standard
 34AB35E4	Pravé křídlo - červená
 354CDB2F	MonaLi$a (zlatá)
-35F3A724	Ošoupaný dublon
 35F51F6B	Snowbunny – jasně červená
-364D2918	Fialový drahokam
 36823FA2	Starý pohár z ryzího zlata.
 36C0C54D	Christel (růžová)
 36EA95DC	White Devil – fialová
-36F6DB9F	Lodní přesýpací hodiny
 36F796DA	Drake (zlatý)
 370E28E6	Maleek River – zlatý
 37121BA7	Ichiro Yamada (stříbrný)
 3724B23D	Ian Harris - zlatý
 37C76B15	Odznak (růžový)
-37EA4EFA	Ceremoniální talíř
-37F297A7	Meteorit
 3871B82A	Capsule - světle modrá
 38777C4E	Pravé křídlo - zlatá
 38845506	Amber - standardní
@@ -279,13 +303,10 @@ hash	text
 43CB74A8	Kelly (červená)
 43E61161	Tusi Taufua (růžová)
 441BB4DC	Ichiro Yamada - zlatý
-442944D0	Slonovinové sluneční hodiny
 44529FD7	Malena (fialová)
 449B3A63	Náramek z čistého zlata.
 45414248	Prezidentka Quinn (červená)
-45A7EA75	Korbel s nefritovými uchy
 45C22C5F	Randolph Topolski – bronzový
-45E33394	Meteorit
 46186C24	Chico Bonez - standard
 466DDB36	Odznak (stříbrný)
 46B3CC44	Judas Sterling - standard
@@ -295,10 +316,8 @@ hash	text
 47356C6C	Charlie Spears - standardní
 473EE7CE	ExeKKKutioner (červený)
 4776EB3A	Vyprázdněnej zlatý šperk.
-48287E02	Mosazný dalekohled
 48B77985	Rion Yapa - stříbrná
 48BC00A4	Brianna Blue (fialová)
-48EFCD1C	Flekatý dublon
 48FD6808	Laki Maivia – zlatá
 4911352F	Masivní zlatý nůž s rukojetí ve tvaru vojáka.
 49742273	Starosta Tom – jasně zelená
@@ -309,7 +328,6 @@ hash	text
 4A9A3058	Praváci proti levákům – červená
 4B19D735	Sapphire – bronzová
 4B19D80C	Renata Vasquez (růžová)
-4B390423	Stříbrná placatka
 4B97B896	Wokester (bordó)
 4BF746C0	Captain Kreuks - purpurový
 4C0C97F9	Jonah Clemmons - tmavě červená
@@ -344,14 +362,12 @@ hash	text
 515304C0	Anthony Ross - zelený
 51B91ACD	Remy Herbert (modrý)
 51DFCBA4	Manniken Stills – standardní
-51F0E05F	Ozdobné kapesní hodinky
 5215A936	ExeKKKutioner - fialový
 52203263	Otis Adams - stříbrný
 52614C2E	Harold Toye (růžový)
 5294F00F	Kapsle - růžová
 52E2CB65	Stará zlatá nádoba na tabák.
 53239629	Jakob Markic (stříbrný)
-53348466	Starodávná ceremoniální maska
 533D7D4A	B'ryan Barnett - stříbro
 537C3602	Ratface - bordó
 5387EED1	Braelynn (fialová)
@@ -408,7 +424,6 @@ hash	text
 60E9B0CA	Maximus Goldbart (žlutý)
 6114195B	Kapsle - oranžová
 614F4F86	Nerafinovaný, hrubě vysekaný kus ryzího zlata.
-616F20DB	Zlatá ryba
 61B0E851	Náklaďák Right Winga – červená
 61D13E6D	Kalvyn – standardní
 62B0F497	Figurka lamy z ryzího zlata.
@@ -655,7 +670,6 @@ A231350D	Jackson Belton – standard
 A29C60AB	Anne Florence - stříbrná
 A2C29BEA	Kadisha - fialová
 A2CDABC8	Jesus De Fuente – standardní
-A2E48245	Astroláb
 A33EEFAE	Nikkander Orlov (stříbrná)
 A35D2D24	Julia - Stříbrná
 A36A822B	They (červená)
@@ -664,7 +678,6 @@ A42A186C	Kelly - Fialová
 A440E22A	Duke King (modrý)
 A4DA7179	Anne Florence (tyrkysová)
 A5789394	Otis Adams - tyrkysová
-A57B2A1E	Talíř s ptákem
 A5B5B191	iFred (fialová)
 A5C1F16D	Nikkander Orlov (žlutá)
 A5E14F54	Lloyd Robinson - standardní
@@ -717,10 +730,8 @@ B239231E	iFred - fialová
 B262B93D	Immigrantasma - modrá
 B275F440	Foxy Ho - Fialová
 B29DF0E0	Drake - stříbrná
-B34045A8	Zlatá lama
 B38C0001	Robbie Stine (bronzový)
 B396AD42	Julian Cruz (zlatý)
-B39FC53F	Cínová rukavice
 B3B5D461	Brianna Blue (červená)
 B3EFC003	They - bílá
 B4033CFA	Dr. Placebo (modrá)
@@ -776,7 +787,6 @@ C1892BD4	Noah Marcus - stříbrná
 C1DB695D	Tyson Brooks - standardní
 C1FCD9AF	Oskar Wolff (stříbrný)
 C200A887	Měsíční meteorit
-C21EE365	Zlatá soška
 C2986D32	Georgia - Růžová
 C2A34E9C	Nicky McVee (zlatý)
 C2F6108A	Lavinia (Růžová)
@@ -868,7 +878,6 @@ D93774AD	Otis Adams (modrozelený)
 D938D3A2	Angel Cienfuegos - světle modrá
 D95A2DCF	Wokester (modrý)
 DA23B97A	Maximus Goldbart - stříbrná
-DA6C12D7	Starobylý náramek
 DAB99F75	Christian Delgado - standardní
 DAEB1EC6	Randolph Topolski (stříbrný)
 DB1F45A4	Serena (Zlatá)
@@ -893,7 +902,6 @@ DF70B7E1	Robbie Stine (stříbrná)
 DFC4D227	Crystal
 DFCBA897	Pravé křídlo (červené)
 DFD43BC7	Mayor Tom – jasně červená
-DFEB1EFD	Svatý náhrdelník
 E02DF49B	Disastrous Duo - fialová
 E0E929CF	Nicky McVee - zlatá
 E0FCCF9F	Carlos Larios (stříbrný)
@@ -913,7 +921,6 @@ E4432570	Foxy Ho (fialová)
 E4913175	Dartanyon Pearson – standardní
 E4CB0A63	Kalisha – bronzová
 E505ADE5	Disastrous Duo (fialová)
-E546288B	Starověký ingot
 E599B358	Louise - stříbrná
 E5B0AC0A	Side Effect (růžový)
 E5D65D0F	Ratface - bronzová
@@ -943,7 +950,6 @@ E9CB7BCB	Dylan Ezequiel Mack Jr. - zlatý
 E9DB31F9	Cherry O' Glade – standardní
 EA3C7CE9	Wenyen Deng - klasika
 EA8B823B	Jada Watts (stříbrná)
-EAD810EE	Pošramocený dublon
 EB004D72	Antoine Bello – standardní
 EB207ED9	Sapphire (zlatá)
 EB7BC886	Samuel Buono - tmavě červená
@@ -961,15 +967,12 @@ EE14135D	Laki Maivia (stříbrná)
 EE4CE22A	Otcové zakladatelé – jasně zelená
 EE759716	Lev Volkov (bronzový)
 EEA77696	Delord Nathan Alford - standardní
-EEBCBCA0	Zlatý přívěsek
-EF0585CE	Meteorit
 EF0E09BB	Ride or Die (zelená)
 EFDA12DB	Ulysses Whitlock (stříbrný)
 EFDD24B9	Ellie Burke – stříbrná
 EFEBA354	Elias Delgado (stříbrný)
 F13E8E7C	Maleek River (zlatý)
 F1863692	Franklin Turner - zlatý
-F19F1FBD	Kružítko
 F1B19B6B	Ratface (zlatý)
 F1B4E1C2	President Blunt (bílý)
 F1C0ECBC	Christian Freeman (modrá)
@@ -1006,8 +1009,6 @@ FB9AD7FD	Noah Marcus - bronzový
 FBF663C9	Dominic Brizzolato (zlatý)
 FC5BB8DB	Remy Herbert (stříbrná)
 FC687176	Aimie - růžová
-FC805827	Ceremoniální nůž
-FCA95751	Kelímek s nefritovým okem
 FCBD2A98	Rukavice z ryzího zlata zdobená nefritovým prstenem.
 FCC9BDD4	Beck R. Heffer (stříbrný)
 FCEACA6E	Zlatý dublon
@@ -1021,4 +1022,3 @@ FF1B0088	Louise - bronzová
 FF40CE3E	Aimie (fialová)
 FF4754A5	Randolph Topolski – zlatá
 FF5532C0	Otis Adams (stříbrný)
-FF7BBB76	Obřadní mísa

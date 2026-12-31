@@ -1,15 +1,15 @@
 hash	text
-11E5B100	Drž ~INPUT_PARACHUTE_SMOKE~ pro vypuštění kouřové stopy.
-24077DE5	Netrefil jsi přistávací zónu.
-590881F4	Drž ~INPUT_PARACHUTE_BRAKE_LEFT~ nebo ~INPUT_PARACHUTE_BRAKE_RIGHT~ pro prudký zatáčení. Drž oba a půjdeš rychleji dolů.
+11E5B100	Podržením ~INPUT_PARACHUTE_SMOKE~ vypustíš kouřovou stopu.
+24077DE5	Přistání mimo cíl.
+590881F4	Podržením ~INPUT_PARACHUTE_BRAKE_LEFT~ nebo ~INPUT_PARACHUTE_BRAKE_RIGHT~ zatočíš prudčeji. Podržením obou klesáš rychleji.
 59585A98	Údržbář
 76089AE9	Skoč z ~o~rampy~s~
-8C4FFE58	Vem si ~o~padák~s~
-9D7CAC5D	Jdi za ~o~inženýrem AudaCity~s~.
-AB232F69	Jdi na ~o~střechu~s~
+8C4FFE58	Vezmi si ~o~padák~s~
+9D7CAC5D	Jdi za ~o~inženýrem AudaCity~s~
+AB232F69	Dostaň se na ~o~střechu~s~
 AED85D8E	Týpek od technologií
-B2DBBCB9	Inženýr AudaCity zemřel.
-D8916E79	Vzdal jsi kaskadérský kousek.
+B2DBBCB9	Technik AudaCity zemřel.
+D8916E79	Kaskadérský kousek přerušen.
 E5A82A19	Řekni heslo
 EC59B93E	Influencer
-ED01C367	Proveď ~o~seskok padákem~s~.
+ED01C367	Proveď ~o~BASE jump~s~

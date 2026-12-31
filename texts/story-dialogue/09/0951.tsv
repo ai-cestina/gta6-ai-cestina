@@ -1,6 +1,9 @@
 hash	text
+3E7AC11E	Tlačte na ně dál!
+50B2658D	Kryju ti záda!
+3573F445	Cíl se snaží utéct!
 04983059	Palte!
-04B7A5FE	Sakra, kurva!
+04B7A5FE	Kurva, kurva!
 0A5ED091	Hey! Slez dolů odtamtud!
 0A7FD47E	Nepohni se! Nepohni se!
 0DB2D3F9	Přestaň! Hned přestaň!
@@ -14,7 +17,7 @@ hash	text
 1925AFD4	Hej, uděláš mi problémy, civile?
 19A9B829	Jsem ve službě...
 205FBF84	Stůj hned, nenuť mě to opakovat, občane!
-22171A09	Arg!
+22171A09	Ách!
 22CBC139	Negativní!
 22CFE295	Jen pro americký vojáky, rozumíš?
 23393ECC	Už jsme skoro tam! Musíme odstranit hrozbu!
@@ -26,17 +29,14 @@ hash	text
 2F635B89	Musíme zajistit bezpečnost zóny! Najděte cíl hned!
 30983D02	To je vše! Sám tě zastavím!
 321BEB34	Zakryjte mě! Rychle!
-3573F445	Cíl se snaží utéct!
 3D134759	Střílejí na nás! Couvejte!
 3D3DAF1A	Dostaneš se do všech černých seznamů vlády. Hodně štěstí při nastupování do letadla...
-3E7AC11E	Tlačte na ně dál!
 40CAA6A4	Možná jsem právě zahlídnul cíl. Jdu to zkontrolovat...
 40E58FC3	Hej! Potřebuju teď posily!
 43278BDB	Cíl právě nastoupil do auta!
 463DE77C	Stůj, slyšíš?
 497A26AF	Ticho! Zavři hubu, to je rozkaz!
 4FE2B78F	Mám čisto!
-50B2658D	Kryju ti záda!
 50D21927	Hele! Kurva! Co to děláš?
 50D9BA61	Hej, opatrně.
 5671B98F	Nemůžeš tady bloudit. Jdi dál...
@@ -45,7 +45,7 @@ hash	text
 5B5EE25C	Ukaž ruce!
 5B90E66B	Co to, sakra, děláš?
 5DB75EB2	Sakra, jeden z nás spadnul!
-5DB831E5	Jednohubka...
+5DB831E5	To je fuk...
 61F787C4	Ztratil jsem cíl z dohledu!
 62C0853C	Na mě střílí, nemůžu se přesunout!
 63AD719C	Cíl opustil své vozidlo!
@@ -63,17 +63,17 @@ hash	text
 81BA3100	Kdo je vidí? Ať je radši někdo vidí!
 847B5C80	Hej!
 84898C27	Hej! Tam nemůžete být, nemáte povolení!
-8497466B	Arg!
+8497466B	Ách!
 84DF7ECB	Jasně, blbost!
 85DBABAD	Jste obklíčeni! Vzdávejte se teď hned!
 86A28EAD	Borec je střelenej!
-88576580	No teda, no teda!
+88576580	Hej, hej!
 8A14EF7E	Co to, sakra...
 8FE94041	Dobře.
 90DBE868	Poslední varování, civile, opusť zónu!
 90FDCD9D	Cíl zaznamenán!
 941292AB	Hej! Přestaň!
-9422F962	Sakra v prdeli!
+9422F962	Do prdele!
 99C9235F	Obcházím z boku!
 9DA056C3	Nesnaž se tady dělat chytrýho!
 A53652F6	Hlavu dolů! Dolů!
@@ -82,7 +82,7 @@ A60C64F9	Střílím do pneumatik!
 A7A2A552	Hm, s vojáky si to lepší nepleť.
 A7C6B69D	Už sem se chystal s nima na blízko prát...
 A82D349B	No tak! Musíme to tu hned uzavřít!
-A8EFF53C	co sakra?
+A8EFF53C	Co to, sakra?
 A93ADE5D	Cíl ozbrojený!
 AA08AC97	Potvrzuju!
 AABEB824	Špatní lidi jste si vybrali!
@@ -100,7 +100,7 @@ C32B10A8	Hej, zůstaň stát, kde jsi.
 C3EB7B50	Tohle nebude, jasný? Teď vypadni...
 C4DE2DF5	Na pozici a připravený!
 CA62C42F	Co to bylo?
-CB33280B	Hoď teď zbraň!
+CB33280B	Zahoď tu zbraň! Hned!
 CDFD7273	Rozumím!
 D1F6E4CA	Kde do prdele je medik?
 D26B9AA9	Hej, odstup ode mě, slyšíš?

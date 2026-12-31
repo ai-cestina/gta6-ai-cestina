@@ -1,4 +1,6 @@
 hash	text
+CB39759C	Mluvím s tebou.
+084EEFC6	Hej. Rozumíte mi?
 003DD225	Podezřelý opustil auto!
 00642865	Hej... hej!
 00810C9C	Centrálo, potvrzeno! Blížíme se!
@@ -10,7 +12,6 @@ hash	text
 06DB5D12	Něco jsem slyšel!
 0702F7FE	Hej! Tady nemáš povoleno.
 0840C4DB	Jdeme, rozejděte se!
-084EEFC6	Hej. Rozumíte mi?
 08D426F3	Z cesty!
 091BBD12	Lehni si!
 0B5DB809	Ven z vozidla!
@@ -38,7 +39,7 @@ hash	text
 40114E34	Dobře, tentokrát tě pustím... Jen ať neděláte průsery...
 43FEEE3A	Aha...
 45C254BA	Hotovo... jdete se mnou!
-4768221C	Chápu!
+4768221C	Potvrzuju!
 476B43CD	Centrálo, možná máme podezřelýho...
 4A2EE653	Pohněte se! Poslední varování!
 4B3C1BA9	Centrálo, nemůžeme je najít! Střelce nevidíme!
@@ -47,7 +48,7 @@ hash	text
 4F3C8A49	Ach... kurva...
 4F4517CC	Použijte taser!
 4FB0F95E	Nehýbej se!
-5173C094	Wow!
+5173C094	Ty jo!
 51AF5E69	Ty vole, lidi jsou fakt...
 52A0769A	Centrálo, jedu.
 53675F97	Zbraň! Zbraň!
@@ -59,7 +60,7 @@ hash	text
 61AF88DE	Stačí!
 627CB927	Hej, ty! Policie!
 6482BA2B	Pomalu, pomalu.
-64E02C41	Pomalu.
+64E02C41	Klídek.
 6A0011DA	Na podezřelý!
 6AE9FBB3	Odstraňte tohle vozidlo! Tady se nesmí stát!
 6D769470	Potřebuju krytí!
@@ -72,7 +73,7 @@ hash	text
 7489BFD5	Centrálo, jsem na místě!
 76501FEC	Ztratil jsem ho z dohledu!
 767B4594	Podezřelý přesedl do jinýho auta!
-787004FD	Obklíčila mě ohněm!
+787004FD	Přišpendlili mě k zemi!
 7A8CC8A2	Zpátky, zpátky!
 7B4C243D	Uvidíme se.
 7F6F8CF6	Poslední varování... vyhoď tu zbraň!
@@ -84,7 +85,7 @@ hash	text
 89ACF1A8	Hej... hej! Zóna s omezeným přístupem!
 89B4BB4E	Ztratil jsem je z očí!
 89E732B0	Kdo je vidí?
-8B50B792	Čistý!
+8B50B792	Čisto!
 91555164	Podezřelý se pohybuje!
 91792A27	Dej ještě jednou!
 93D963CA	Ustupte z cesty.
@@ -116,7 +117,6 @@ C7A5D47A	Nevidíme. Opakuju, nevidíme.
 C901340F	Ach!
 CA59C45D	Zaběhli tam dovnitř!
 CAEA7C11	Musíte odsud zmizet!
-CB39759C	Mluvím s tebou.
 CD8EB2F7	Negativní, centrálo.
 CE8F2ADC	Drž ruce, kde je vidím.
 CF2E8D2E	Ruce! Ruce!
@@ -129,7 +129,7 @@ D493D072	Promiň, nevím.
 D6D57863	Hej, hej, ouvej, ouvej!
 D76B4F4D	Vidím to!
 DEB2BA63	Co to bylo...
-DEE05F11	Ty vole, do prdele!
+DEE05F11	A sakra!
 E07DD177	Do prdele!
 E4B94AE9	Promiň, do tohoto prostoru vstup zakázán.
 E706A930	Stačilo... musíte jít pryč!

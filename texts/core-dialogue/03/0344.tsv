@@ -1,4 +1,63 @@
 hash	text
+FE613C59	Čau.
+0F85DEA2	Dobře, tak zatím.
+763D405C	Hej, nemáš náhodou moc náladu flákat?
+C312DA06	Hej, co?
+D56C7EB9	Hele, počkej, počkej, počkej, co?
+987EAACF	Tsk, jdi dál, vole.
+A3D4C17B	Promiň, vole.
+5203B740	Snad mi tu nezměkneš?
+2055D3E5	Člověče, čekám!
+486318DA	Hej, hej, hej, hej, stůj, ty vole!
+B6D5F5BE	Hej, ne!
+32966A3C	Ach jo, zas mi pereš mozek! Kurva, jako kdyby mě to zajímalo, fuj!
+214847A0	To je fuk, vole.
+8DE5B0A7	Hej, počkej, zopakuj.
+79480768	Hej, co to sakra právě řekl?
+06F85C0A	Zvedáš činky, kámo? Nezdá se to.
+F8B83F8A	Jsem jako panter, divokej, kámo.
+89BFF619	Čekám, kámo. Hned jsem tu!
+3C9D5BD5	Dokončeme to! Dej mi ránu!
+BF4C539D	Vidíš? Můj tým se dívá...
+8CA6B3A6	Ne, kámo, s náhodnýma lidma nemluvím.
+B2D48009	Hele, nezlob se, ale ne.
+9A2EE2B4	Hej, co?
+A9AF81B1	Ty jo!
+D8DF8BB0	Totální chaos.
+2D8334FE	Mám dost toho hajzla.
+35A41168	Pojďme to tu rozjet!
+CD19C045	Dobře, kámo, jedeme!
+BA754133	Klid!
+ECD425F4	No tak... jsme kámoši, že jo?
+12CEB8CE	Jo, přečti si to, ty čuráku!
+05111D53	Zlikvidujte je! Do toho!
+9726E509	Pusť! Pusť!
+2414FEE3	Ááá! Kurva slez!
+211B36A5	Hele, co myslíte, ten zmrd se incelem narodil, nebo se jím stal?
+0B3B0AE5	To je ta mrcha.
+84F5DDD5	Hej?
+CE23702F	Ehm, ahoj?
+0C0EF487	Nepleť se do toho! Nejsi můj terapeut!
+FD3756D8	Tohle není o tobě! Jdi!
+D3437F2D	Lízej tu píču, vole!
+C193DBCE	Je mi tě líto!
+2CF30241	Jdeme, kurva! No tak!
+43422EDF	Ukaž něco, kámo!
+ED8DB661	Pohněte si, ty vole!
+DBD312EC	Jedem, blázne!
+FD3599B5	Sežer si prdel!
+0EC73CD8	Jdi do prdele, kámo!
+BE0BD670	Zkus to, vole! Když se odvážíš!
+A32F20B7	Myslíš, že mě porazíš?
+4511A879	Ech, už odprejskni.
+57544CFE	Óó! Ty jsi pozér! Dobrý vědět!
+C79BFB5F	Pfff... Můžu to dostat písemně?
+7E3FE8A4	Jasně, že mě to sere, kámo.
+6C50C4C6	Hodně štěstí.
+40FF0076	Bojíš se? To je tvůj problém!
+1C3136DB	Je nejvyšší čas, holčičko!
+D9036BF0	Jdi do prdele!
+AD561496	Sežer si to, hajzle!
 0013AD21	Ach! Kurva, vole.
 004A53C6	Nebo tak běž do prdele?
 0128089B	Nech mě žít svůj život. Kurva!
@@ -8,17 +67,10 @@ hash	text
 020542DC	Sto procent.
 02064BBB	Srovnej si život, kámo!
 040BC1E4	Nic? To rád slyším.
-05111D53	Zlikvidujte je! Do toho!
-06F85C0A	Zvedáš činky, kámo? Nezdá se to.
 0808FA73	Kámo, co je?
-0B3B0AE5	To je ta mrcha.
-0C0EF487	Nepleť se do toho! Nejsi můj terapeut!
 0D22DB91	Cis hetero kluci jsou ubožáci.
 0D3634D4	Ech, k čertu s mou shovívavostí! Máš štěstí!
 0EACE258	Zmizni! Nechej mě a Lilith na pokoji!
-0EC73CD8	Jdi do prdele, kámo!
-0F85DEA2	Dobře, tak zatím.
-12CEB8CE	Jo, přečti si to, ty čuráku!
 145CE4C4	Sedni si na prdel!
 1500BE86	Srabe!
 1646AFB2	Tvoje tělo, tvoje volba, kámo.
@@ -27,7 +79,6 @@ hash	text
 186F0B34	Ach jo, teď nestíhám na zápas v kopání míče!
 1895BE42	Hej, neslyšela jsem tvé bezpečné slovo!
 1BBCC735	Někdo tu chce mě nahradit?
-1C3136DB	Je nejvyšší čas, holčičko!
 1C3DADB5	Brácho, co chceš?
 1CCDCDE7	Vyplivni čuráka z pusy, kámo.
 1D183F50	Jo, jasně, kámo.
@@ -37,24 +88,18 @@ hash	text
 1F00194E	Co to bylo?
 1FB3E852	Udělám to! Přísahám Bohu!
 1FF0FCB1	No no, Lillith tě vysere!
-2055D3E5	Člověče, čekám!
-211B36A5	Hele, co myslíte, ten zmrd se incelem narodil, nebo se jím stal?
 2144B827	Dneska ne, čuráku.
-214847A0	To je fuk, vole.
 22017B6D	Hej! Co je dobrýho?
 22C1A458	Hej, hledáš, jak to tady vyžehlit?
 22F57E0B	Kurva! Respektuj moje hranice, vole.
 23AAEB94	No tak, dej ránu! My občas hrajeme fér.
-2414FEE3	Ááá! Kurva slez!
 253CE281	Pf, slabota.
 25714853	Hele, neblbni s tím kokotem!
 2582538E	Holka, co? S takovou pěknou prdelí bys měla bejt v klubu.
 2700B8D4	Jseš na tripu, kámo?
 28BDA58F	Jo, Lilith je skvělá.
-2CF30241	Jdeme, kurva! No tak!
 2D210866	Tak jdi, hajzle!
-2D616531	Ty víš.
-2D8334FE	Mám dost toho hajzla.
+2D616531	Však víš.
 2F791821	Říkala jsem, lehni!
 2F825ACD	Hej!
 3092BE43	Opravdu to nestojí za to, zlato.
@@ -62,13 +107,11 @@ hash	text
 3133FE72	Jdi do prdele s těma kecama! Hej, kámo!
 3147F5BE	Hele, klid, ty tygru.
 3255FB4B	Tak pojď! Vše rozlouskneme!
-32966A3C	Ach jo, zas mi pereš mozek! Kurva, jako kdyby mě to zajímalo, fuj!
 33DF47E7	Jo, měj se!
 349FA39D	Chápeme tě, jasný? Stačí!
 34E6BA8A	Pozére!
 3549CE96	Co jsi říkal?
 3560013A	Jo, Lilith je fakt děvka.
-35A41168	Pojďme to tu rozjet!
 37912D8A	Teď vypadáš jako úplný blbec!
 379A332E	Hele, jestli se budeš motat kolem ženských, nejdřív si to se mnou vyřiď.
 38232B36	Kámo, kámo, nech mě líznout tu fakt chlapskou kozu.
@@ -82,29 +125,24 @@ hash	text
 3C4BFBA6	Jasně.
 3C536135	Kdo vůbec jsi?
 3C854625	Jasně, kurva, biju se jen s opravdovými chlapy.
-3C9D5BD5	Dokončeme to! Dej mi ránu!
 3DF987F7	Promiň, kámo, jdu pryč.
 3EADC751	Hej, přestaň mi šťourat v hlavě!
 3F7ED563	Sleduj mě dál. Jestli se odvážíš.
 4090DB1B	Jak to jde?
-40FF0076	Bojíš se? To je tvůj problém!
 4123BCA3	Kurva, jdi! Jdi!
-41EA1812	Emm...
+41EA1812	Ehm...
 42185D88	Jo, ne, sorry, najdu si nový kámoše.
 42A0151D	Jdeme, hned!
 42F1C1A4	Nepodceňuj mě, kámo...
-43422EDF	Ukaž něco, kámo!
 4471B5F2	Hej, takovou energii nepotřebuju.
 4476A694	Jen se nepřepálej s těmi steroidy, jo kámo?
 4498FFCD	Vrať se, až budeš chtít dostat po zadku!
 44C847B0	Do prdele, kámo!
 44F77A4C	Dobře ses snažil, ale svojí mužností jsem úplně jistá.
-4511A879	Ech, už odprejskni.
 460600E6	Hej!
 46CE011A	Hej, dost těch zasraných milostných pohledů, jinak, kámo...
 46F15F9E	Hajzle.
 4808A01F	Dobře, dobře, dobře... zatím.
-486318DA	Hej, hej, hej, hej, stůj, ty vole!
 4A6312D9	Solidarita je síla.
 4B9D379F	Ustup z cesty, vole.
 4CE5C6AC	Hele, vážně lezeš na malýho psa, kreténe?
@@ -113,17 +151,15 @@ hash	text
 50990F76	Aaa! Slyšela jsem ten praskot! Slyšel jsi, jak se mi nos rozbil?
 51006BA3	Hej, něco potřebuješ?
 518AFCBE	Hej, to není fér! Jsi na hovno!
-5203B740	Snad mi tu nezměkneš?
 525F8961	Útoč, Lilith! Do krku!
 54045120	Hraj fér, tak na to.
 552F6619	A co kdybych ti po jednom vytrhal všechny chlupy z rozkroku, co? A co pak?
 56F8028D	Stůj! Vyskoč z auta a postav se přede mě!
-57544CFE	Óó! Ty jsi pozér! Dobrý vědět!
 580F8FCB	Wow! Lehněte si!
 58A0169B	Jdu pryč, smiř se s tím, jasný, vole?
 5AB6CCA6	Ne, kámo! To neudělám!
 5B6BD172	Já s tebou už nemůžu, kurva.
-5C23E50E	Jó.
+5C23E50E	Páni.
 5C76222E	Jo, vystroj se! Říše padá, vole.
 5E0D9ADC	Hej, potvrď moji mužnost! Nech mě posrat tu svini.
 5E1FCB52	Nevšímej si jí, zlato, je to bisexuální hysterka.
@@ -134,7 +170,7 @@ hash	text
 6187148F	Ukliď se, Lilith! Buď hodná holka!
 62C04852	Kurva, kurva! Všechno v pohodě?
 632E169F	Aha.
-63B1D40C	Ahoj...
+63B1D40C	Čau...
 64485F73	Za tohle zaplatíš! Nějak...
 65F5F0D2	Hele, klídek, nezměkni mi tu.
 6612CBCC	Co, vole? Nezvládáš drsnou ženskou?
@@ -146,7 +182,6 @@ hash	text
 6B056DEA	Hej, nedotýkej se ho!
 6B0DAEE4	Vidíš, zlato? Přesně tak mi to taroty předpověděly.
 6B1882D1	Ech... Jsi úplně k hovnu.
-6C50C4C6	Hodně štěstí.
 6DEFBFBD	Ne! Co ti do prdele je?
 6E66EE00	Nemůžu kecat, kámo, buduju svaly.
 6F42DC13	Jasně, kámo.
@@ -160,14 +195,12 @@ hash	text
 73930849	Příště ti vyrazím zuby! Účet za zuby bude na měsíční výplatu!
 73AFE5E7	Pfff, říká to děvka, co má ruce jako mokrý špagety.
 73C3D546	Kámo, sjížděj mě, kurva!
-763D405C	Hej, nemáš náhodou moc náladu flákat?
 771880C6	Pff, hodně řečí, ale žádný guláš! Falešňáku!
-7785FDF5	Tohle snášíš?
-7810A3B2	Zbabělá kurva!
+7785FDF5	To si necháš líbit?
+7810A3B2	Srabe posranej!
 7817CC74	Vidíš? My tady nemůžeme nikdy vychovávat děti.
 784CF415	Vážně? Zvedneš to?
 784D7C1B	Zpátky! Stahuj se!
-79480768	Hej, co to sakra právě řekl?
 7949A83C	Jasně! Už chápu, jak to je!
 7995810F	Už tě máme plný zuby! Zmizni!
 7A70207B	Dej mi facku! Prosím!
@@ -175,57 +208,47 @@ hash	text
 7B5CA9A9	Uhni, šampióne.
 7DF35ECF	Hej, nemůžu mlátit ženskou. Není to hezký.
 7E1E1CA7	Ten se schováváš? Bojíš se? Vypadni!
-7E3FE8A4	Jasně, že mě to sere, kámo.
 7E51DA59	Víš co? Kvůli tobě se fakt nebudu potit. Prostě jen ubohý.
 7F9B9438	Promiň, jsem blbka...
-7FFD9767	Hej... co?
+7FFD9767	Ehm... co?
 80AA4E3E	Hej, já klid, ty klid, všechno v pohodě...
 82B7E315	Hotovo. Všechno skončilo! Jdi!
 8364DD8C	Hej, počkej, co jako, hajzle?
 83AF7B99	Kurva! Zasraná psychóza, seru na to! Jezdit do prdele!
 84E94B1D	Nepotřebuje to.
-84F5DDD5	Hej?
 86667DC0	Uf! Jdeme!
 8680C8ED	Ach, buď moje holka se rtěnkou!
 87A4ACD5	Hej, ty... Hledáš průšvih?
 87FFDF48	Moc... se... soustředím...
 88465A5D	Až po tricepsy, ty vole!
 89523241	Holko! Co ti, kurva, je?
-89BFF619	Čekám, kámo. Hned jsem tu!
 8A4A8E66	Máš se mnou problém, kámo? Ne?
 8AE77926	Jdeme!
 8B992D61	A-a dobře, kurva!
 8C9C1290	Jdi za mnou, kámo, uvidíš, jak to skončí.
-8CA6B3A6	Ne, kámo, s náhodnýma lidma nemluvím.
 8CC2D88D	Hej, pusťte nás.
 8D762A0E	Jo, haló, tady 911? Můžete poslat někoho?
 8D84D9D9	Mluvíš jako zasraný amatér, kámo! Zmlkni a dělej něco!
-8DE5B0A7	Hej, počkej, zopakuj.
 90965347	Jo, ne, do prdele s tím.
 90C0EA49	Mám ruce celý od šťávy z kundy, kámo, na mě nemáš.
 90E9BD04	Je mi to u prdele, holka, víš, že mě chceš.
 92DF7E52	Nemám čas na tvoje psychický problémy!
 930D0F63	Hej, ne mé auto!
 95A258D7	Fakt je všechno v pohodě, ale díky!
-9726E509	Pusť! Pusť!
 97640503	Myslíš, že mě porazíš? Co?
-987EAACF	Tsk, jdi dál, vole.
 997F4C0E	Ustup, kočko. Táta se o tebe postará.
 9A035EC7	Chceš s námi nějaký drama? Cože?
-9A2EE2B4	Hej, co?
 9A3B38BC	Hej, můj kluk je beta, a měl by sis vážit jeho identity.
 9AD763C4	Vážně, přestaň!
 9B1C2F81	Hele, můj pes Šíp je fakt naštvanej.
 9B64DF12	Jenom ne telefon, vole. Doufám, že jsem nepřišel o všechny kontakty!
 9C2D710B	Dobře, máš mou pozornost. Co chceš dál, hajzle?
 9DB7B5C2	Je mi to úplně u prdele, vzpamatuj se!
-9DB9303C	Do prdele!
+9DB9303C	Seru na to!
 9E4C8EEC	Zkurvenej úchyle! Nech nás bejt!
 A0789F41	Líbí se mi tvůj chlapský nadšení, kámo.
 A315ABE4	Mezi námi nic takového není! Stáhni se!
-A32F20B7	Myslíš, že mě porazíš?
 A38414AA	Hej, vyřiď si to se mnou!
-A3D4C17B	Promiň, vole.
 A3E2F879	Ty vole, moje holka je pod mojí ochranou, tak zmizni, kurva.
 A44E2E27	Jdi do prdele!
 A595EBB5	Hej, vypadni, vole.
@@ -234,17 +257,14 @@ A6BDBCA4	Parádní mašina na lov paní, vole.
 A7A23513	Ježíši! Nikdy neurážej chlupaté miminko lesbičky!
 A89ABDA1	Jo, šukejte naše čuráky!
 A8B2C66E	Máš úplně pošahanej styl citový vazby.
-A9AF81B1	Wow!
 AC3DBDCF	N-neprovokuj mě!
 AD362003	Viditelnost je sakra důležitá.
-AD561496	Sežer tu hajzle!
 AE328DC7	To je blbost.
 AF871150	Dobře...
 AFB1F112	Někdy se zase sejdeme!
 B10BB612	Do prdele! Máš štěstí, že musím vyprázdnit menstruační kalíšek.
 B24C5EC8	Prosím, ne!
 B24D8C19	Jé, krásko, co ti zase, kurva, je?
-B2D48009	Hele, nezlob se, ale ne.
 B3B9B610	Vrať se zpátky do svého sklepa na masturbaci!
 B3BE178A	Založila jsem lesbický střelecký klub, ta zbraň mě nevyděsí.
 B40D5E20	Nepřibližuj se k nám!
@@ -252,41 +272,32 @@ B4FAB721	Zmiz, cvoku!
 B606CECB	Sakra! To začalo! Končíš!
 B655EDBB	Hej, hej, přestaň! Jsi v prdeli!
 B68CA3FF	Hej! Nesahej!
-B6D5F5BE	Hej, ne!
 B797469D	Co ode nás chceš?
 B8965331	Zhluboka se nadechni, jasný? Rozumíš?
-BA754133	Klid!
 BBBBA612	I chlapi můžou bejt princezny, co je třeba zachránit. Teď se se mnou popasuj.
 BCA687EB	Tvoje doba skončila, kámo. Skončila!
-BE0BD670	Zkus to, vole! Když se odvážíš!
 BE2BF995	Mmm, jo, krásko, tvoje oblečení aspoň říká „zvědavá na oba“.
 BEEE4ADE	Bez debaty.
-BF4C539D	Vidíš? Můj tým se dívá...
 C073FF06	Tak konečně! Pusť se do práce!
 C0D82CE6	Oo, chápu. Myslíš, že jsi vtipnej!
-C193DBCE	Je mi tě líto!
 C1C8EAE6	Hej, jdem.
 C2A8C502	Jo, ne, prostě se musím sejít se svojí ženskou.
 C2F91CBA	Hej, všechno v pohodě, všechno v pohodě...
-C312DA06	Hej, co?
 C3911800	Ne, kámo, tohle si líbit nenecháme.
 C3D3E62B	Ach, ty jsi nejhorší!
 C3D4A4AC	Jó, jen mi neříkej, že jsi tajně poslouchal.
-C5C7D15A	Děkuji.
+C5C7D15A	Díky.
 C6DFD1CB	Jsme v klidu, nejvíc v klidu na světě, tak nás nech bejt...
-C79BFB5F	Pfff... Můžu to dostat písemně?
 C8E998FA	Vše v pohodě, jdeme, žádnej stres.
 C91FD5F1	Hej...
 C95E0DE0	Jo, poslouchám, kapitáne.
-CBB5F877	Jo, do prdele!
+CBB5F877	To si piš.
 CBCFF240	Jéje, paní, můj muž je zaneprázdněný, jasný?
 CC8ED2D0	To je sebeobrana, na sto procent.
 CCDBE1F5	Zase čau, asi...
 CCE76E2F	Hej, vypadni! Vypadni!
-CD19C045	Dobře, kámo, jedeme!
 CDB1DBC5	Au, neřeš, šampióne.
 CDCF3A60	Seru na ten bordel, mizím
-CE23702F	No, čau?
 CE3B2408	Jo, moje holky zůstanou mokrý a nadšený.
 CED73CBD	Nesahej na mě!
 CF3D73D9	Hej, kámo, můj pes tě má rád.
@@ -298,21 +309,16 @@ D1C74CEC	Opatrně, opatrně, jedna noha před druhou.
 D1E9C78F	Hele, povíme si. Fakt.
 D2589B95	Hej, co to kurva? Vole, ne!
 D268747F	Musíš zmizet!
-D2E34924	Všechno v pořádku?
+D2E34924	Dobrý?
 D3120C5B	Cože, furt voyer, že? Přestaň s těma nasranýma úchylárnama, dokud s náma nemáme problém.
-D3437F2D	Lízej tu píču, vole!
 D3922FA6	Dobře, hrál jsem, teď jsem na řadě já.
 D3C10C3F	Počkej, jasný, vole, co?
-D56C7EB9	Hele, počkej, počkej, počkej, co?
 D5DDA04C	Chyba v poli!
 D70D63DD	Říkala jsem ti!
 D81C9D3E	Netuším.
 D8720B54	Hej, cože? Merkur je retrográdní?
-D8DF8BB0	Totální chaos.
-D9036BF0	Jdi do prdele!
 D9C03DFD	Hele, jdeme.
 DBAAFDDE	Jo, kdo je tvůj tatínek?
-DBD312EC	Jedem, blázne!
 DEA4B1C6	Nemožný, skurvenej hajzle.
 DED93F70	Vypadni, vole, do prdele!
 DFCAA1F2	Vážně, kámo?
@@ -333,19 +339,16 @@ E95A35CD	Holka, já to zvládnu, zvedám činky.
 EA381701	Do prdele, nesnášíš mě, protože z toho máš strach.
 EBA6D652	Hele, co jsi udělal tomu malýmu čuňátku?
 EC7D7EFB	Hej, ustup. Můj pes je demisexuál.
-ECD425F4	No tak... jsme kámoši, že jo?
 ECDD8023	Ne, vidíš? Vidíš, co se stane?
-ED8DB661	Pohněte si, ty vole!
 EDE70659	Ech, zbraň? Kup si vibrátor.
 EE464920	Jdeme, holka, půjdeme chytat holky do parku pro psy.
-EF2D8B43	Odejdi ode mě, do prdele!
+EF2D8B43	Pusť mě, kurva!
 F0A819D5	Čau. Myslím, že se do tebe moje fenka zakoukala... jo, miluje lesby... štěká na správnej strom?
 F0CF01DA	Dost. Ty taky jdi do prdele.
 F18D6C8E	Hej, hej, hej, kdo sakra jsi?
 F7838CB1	Vadíš mi tady s mojí queer tvorbou.
 F7C38029	Ššš, musíš se soustředit.
 F7DF63B1	Tak co vlastně chceš?
-F8B83F8A	Jsem jako panter, divokej, kámo.
 F91E0FC2	Hej, nech paní bejt!
 FAD8F781	Hej, nenamáčej to dvakrát!
 FAE79F05	Hej, strašpytli, zkus se navézt na někoho, kdo ti bude vracet.
@@ -353,8 +356,5 @@ FB4A4807	Hele, vůbec posloucháš?
 FB7024BA	Kurva, přestaň, vole!
 FBC5FC8F	Kámo, to je moje holka!
 FCBB2778	Odpálíme to zpátky, chápeš?
-FD3599B5	Sežer si prdel!
-FD3756D8	Tohle není o tobě! Jdi!
 FD7C7059	Ty máš problém, kámo. Zmizni!
-FE613C59	Klid.
 FFC7B5A2	Aaa! I ty jdi do prdele!

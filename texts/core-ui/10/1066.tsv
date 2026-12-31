@@ -1,17 +1,17 @@
 hash	text
-0755B0B7	Stiskni ~INPUT_TAG_TARGET~, abys označil nepřátele a sledoval je
+0755B0B7	Stisknutím ~INPUT_TAG_TARGET~ označ nepřátele a sleduj, kde jsou.
 0AD31ADE	Kopnout
 23E2A375	Střílet
 242CADA5	Rukojmí
 272F6C59	Stavař
-2852F540	Vysvoboď se
-29BC0110	Konvojní SUV bylo zničeno.
+2852F540	Vyprostit se
+29BC0110	SUV z konvoje zničeno.
 2B236C62	Škrtit
 39E02FC8	Rádio
-3CDF27DC	Stiskni ~INPUT_SPECIAL_ABILITY~, abys použil soustředění a odhalil nepřátele v okolí.
+3CDF27DC	Stisknutím ~INPUT_SPECIAL_ABILITY~ zapni soustředění a odhal nepřátele poblíž.
 407EB84F	Rozvázat
 4D6AC288	Jdi za ~o~Petrou~s~
-4DD08D1E	Slez dolů na ~o~helikoptérovou přistávací plošinu~s~
+4DD08D1E	Přistaň na ~o~heliportu~s~
 5648BD0A	Otevřít
 58A2161C	Vyplazit se z větrací šachty
 61F312AA	Vzít
@@ -19,8 +19,8 @@ hash	text
 67CA6D2A	Udeřit
 693C236F	Podpatek
 6953EC83	Zachraň ~o~Valentinu~s~
-6C74FF1A	Elonzo je mrtvej.
-6DD02880	Zneškodni Elonzova ~e~ochranku~s~
+6C74FF1A	Elonzo zemřel.
+6DD02880	Zneškodni Elonzova ~e~strážného~s~
 77EE4333	Odzbrojit
 780A9C51	Zachraň ~o~Navarrovy~s~
 808B5E78	Asistentka
@@ -31,18 +31,18 @@ A2305B06	Jdi na ~o~střechu~s~
 A2C4CA14	Skočit
 A5435FCC	Zachraň Césara
 A7DEE58F	Elonzo utekl s Andrésem.
-AB61C62B	Následuj ~o~konvoj~s~ ke kanceláří Megamundo
+AB61C62B	Jeď za ~o~konvojem~s~ ke kancelářím Megamundo
 AE8158BB	Jdi na ~o~schodiště~s~
 AF00C83F	Zlikviduj střelce
 B40A973E	Střelec
-BF5AE2A0	Vylez do ventilace
-C01485F4	Zase se potkat s Jasonem ~o~nahoře~s~
+BF5AE2A0	Vylézt k ventilaci
+C01485F4	Sejdi se s Jasonem ~o~nahoře~s~
 C05F63D5	Zkontroluj ~o~Andrése~s~
 C7129153	Valentina zemřela.
 E1F46215	Přitáhnout se
 E7FE1584	Vyhodili tě.
 F03C779F	Naskoč do ~o~vrtulníku~s~
-FB411D9D	Zajeď k ~o~Megamundo kancelářím~s~
+FB411D9D	Jeď ke ~o~kancelářím Megamundo~s~
 FC23383C	Blokovat
-FDD24E53	Vezmi Andrés ~o~objednávku~s~
-FE26F9DC	Vrtulník byl zničen.
+FDD24E53	Vyzvedni Andrésovu ~o~objednávku~s~
+FE26F9DC	Vrtulník zničen.

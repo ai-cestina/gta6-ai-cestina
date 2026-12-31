@@ -1,4 +1,54 @@
 hash	text
+FB5405A8	Hej.
+0DAB2A56	Hej, hej.
+4FC321E2	Jdi pryč!
+45110C7E	Nechápej mě špatně, chci bejt sám sebou!
+15270E88	Promiň, směna začíná za deset minut.
+4320EA7B	Promiň. Jdu pozdě.
+76991012	Hej, je tu všechno v pořádku?
+B45D8B9A	Co je to s tebou, že působíš jak úchyl?
+61C1CD0E	No, tohle není vůbec můj problém...
+6C50E22C	Sakra... vypadá to na soukromou konverzaci...
+4B4138CB	Hej. Nesahej.
+61006449	Španělsky: Kurva! Slez ze mě!
+55CF89CC	Koukni kolem, jasný?
+99E311F6	Hej, počkej.
+7DE1DAF5	Ee... co se to děje?
+8C1BF769	Jo, em... ne? To není moc hezký, co?
+56FAC9FD	Vykuř mi ho a chcípni!
+4DD9B7BB	Jdi do prdele, jdi do prdele!
+D4AF87FD	Hej, co je to za zasranou nemocnou hru?
+E2612360	Co to máš v hlavě? Fakt vážně?
+3A865965	Fakt mě donutíš to udělat?
+113F06D7	Bože, prosím, prostě se ztrať!
+97B0CA1D	Zasraná děvka! Co to děláš?
+9BFED285	Hej, hej, hej, opatrně s mýma vlasy!
+C0E425F7	To je teda fakt inkognito...
+156BCF05	Promiň. Tady je soukromé.
+8AE4599D	Jo! Řekni to znovu!
+3F3FC255	Ehm... co jsi to právě řekl?
+4321815B	Bože. Zbláznil ses? Co to kurva?
+747263FC	Aaa! Bože, bože, co kurva se děje?
+61194CBE	Šílenče!
+38347AF1	Jsi nalitej?
+90D0CDDE	La la la la la, kurvo, neslyším tě.
+DA026044	Dobře. Hotovo. Od teďka. Hotovo.
+28648345	Uklidni si svoje sračky.
+813EB4E4	Tak dobře...
+D12B84A3	Hej, co?
+FEE46014	Hele, počkej, co?
+F29E2B2B	Ty mi, kurva, nesaháš ani po kotníky!
+3D58C09F	Najdi si život!
+69B7B209	Ježíši... kurva!
+5BFD1694	A ne! Myslím, že jsem právě snědla piercing v jazyku...
+4B856DD1	Bože, nemůžu bejt zavražděnej.
+395AC97C	Zabij někoho fakt špatnýho, ne mě!
+C2583717	Kéž bych na tebe měla energii, co?
+8CB7CBD7	Jasně, kámo.
+85149588	Dobře. Dobře. Možná to prostě nebudem dělat. Jde to?
+DF4349C8	Takže souhlasíme? Mám pravdu. A je to zařízený.
+E694E9F9	Fakt nepotřebuju takovou energii, jasný?
+9EA6DA16	Jen si dělám svoje věci, vážně!
 00479F60	Cože... nemůžu... co vůbec chceš?
 0152C263	Jasně, že víš, ty vole, brácho.
 016E89A8	Ano, tady 911? Chtěl bych nahlásit zločin z nenávisti... Moje hlídaná skupina jsou pijáci Nuit Étoilée.
@@ -9,7 +59,7 @@ hash	text
 05492499	Co to je?
 056EFD0D	Hej, hej, hej... jsi v pohodě, vole?
 0579AF17	Ne, ne, ty jsi špinavá zasraná zbabělá kurva!
-06B89E5D	VPŘED!
+06B89E5D	Běž!
 06D54B56	Dobře, právě jsi spáchal zločin z nenávisti.
 07A41654	Teď jsi na černé listině všech tajných barů ve Stockyardu!
 07B1826F	Bože!
@@ -19,9 +69,7 @@ hash	text
 0B2F579C	Dobře, kámo. Co ode mě chceš?
 0B66DB31	Aaa! Co to k čertu je? Jdi do prdele!
 0D59A949	Hej, maličká...
-0DAB2A56	Hej, hej.
 10746124	Španělsky: Už nemám sílu, najděme si něco k snědku.
-113F06D7	Bože, prosím, prostě se ztrať!
 119FE5A3	Uklidni se, kámo.
 11D162FB	Ahoj, tohle je moje osobní hranice, díky.
 11F6E417	Jak chceš, miláčku.
@@ -31,8 +79,6 @@ hash	text
 1429E4C2	Vážně, kámo? Mám tady vzadu pět krabic Sinsimita!
 146ECF13	Jdi do prdele. Španělsky: Fakt odcházím.
 1504AF9F	Proč? Brácho, zbláznil ses.
-15270E88	Promiň, směna začíná za deset minut.
-156BCF05	Promiň. Tady je soukromé.
 15D335CA	Já... já... dám ti facku.
 15F08895	Už mi nesaj koule!
 1620F745	Hej, čau!
@@ -55,7 +101,6 @@ hash	text
 26D341D0	Á, do prdele!
 27EA6F23	Nech mě žít svůj život! Do prdele!
 281A81C6	Některý lidi prostě nesmí jít na veřejnost.
-28648345	Uklidni si svoje sračky.
 28F24812	Děkuji.
 28FF4C16	Účet, prosím! Už mám dost.
 2994799F	Prosim tě, ne! Už klečím.
@@ -74,68 +119,46 @@ hash	text
 354D76BE	Z celý tý situace vyjdu jako vítěz.
 35554FFB	Nic osobního.
 3615249E	Přestaň s tím macho kecama o zbrani, jasný?
-38347AF1	Jsi nalitej?
 3835BCDB	Miláčku, musíš počkat, až přijde řada.
-395AC97C	Zabij někoho fakt špatnýho, ne mě!
-3A865965	Fakt mě donutíš to udělat?
 3CAFE875	Pro takovýho nemehla jako ty je místo v base, mě je to jedno.
-3D58C09F	Najdi si život!
-3F3FC255	Ehm... co jsi to právě řekl?
 3F57BBFC	Tak pověz mi něco, co nevím.
 409DDFD5	Bože, zas ne.
-4320EA7B	Promiň. Jdu pozdě.
-4321815B	Bože. Zbláznil ses? Co to kurva?
-45110C7E	Nechápej mě špatně, chci bejt sám sebou!
 455CBBA1	Počkej... co to tady? Chceš mi fakt prodat kousek prázdninovýho domu nebo co to je za sračky?
 46CCE2B0	Na nikdy shledanou...
 485630F3	Ándale, děvko! Někdo z nás musí makat!
 4882E9CC	Musíme jít. Pojďme na to.
 4A35FFA0	Ooo, holčičko... už mám dost!
-4B4138CB	Hej. Nesahej.
-4B856DD1	Bože, nemůžu bejt zavražděnej.
 4DBEA224	Pozor na vlasy!
-4DD9B7BB	Jdi do prdele, jdi do prdele!
 4EB57975	Všechno v pořádku?
 4EBA47D2	Co to bylo?
-4FC321E2	Jdi pryč!
 500AA2C6	Španělsky: Do prdele... zapomeň na to.
 50AAA35A	Hej, čau!
 5210CAE5	Zase do práce, zlato.
 549438F8	Bůh nemá rád ošklivý chování...
 54AB155A	Promiň, nemám povinnost ti věnovat svůj čas.
 553B7FC6	Ještě chceš? Poslední objednávka, děvko.
-55CF89CC	Koukni kolem, jasný?
-56FAC9FD	Vykuř mi ho a chcípni!
 578A605B	Víš, že za to zaplatíš, co?
 5893B936	Tak už konečně ukonči ten steroidní vztek.
 5919AF41	Skoč z mostu, kreténe...
-5BFD1694	A ne! Myslím, že jsem právě snědla piercing v jazyku...
 5C1D2BE8	Jo, radši uteč!
 5C99D145	Skvělý! Jdu. Měj dobrou, krátkou smrť!
 5D8CC360	Jen se uklidni.
 5DD86430	Co teď, princezno?
 60FB932E	Ty jsi mi právě... dala facku?
 60FE90D7	Všichni chlapi by měli začít v nejpřísnějším vězení a dokázat, že se umí dostat ven...
-61006449	Španělsky: Kurva! Slez ze mě!
-61194CBE	Šílenče!
-61C1CD0E	No, tohle není vůbec můj problém...
 62B07920	Hej! Co ti udělal můj telefon?
 62D03DE4	Uf! To je bifobie! Nebo rasismus!
 62E068C4	Nenecháme se stáhnout do tvýho hovna...
 677E78BC	Příště, ty kurvo.
 68288B8E	No tak, dobře... jo.
 69761E33	Tak co jsem právě řekla? Drž se ode mě dál!
-69B7B209	Ježíši... kurva!
 6AD0EC63	Čau! ¡Adiós! Kurva, konečně pokoj!
 6AE1C4F9	Kurva, kurva, kurva, jdi do prdele!
-6C50E22C	Sakra... vypadá to na soukromou konverzaci...
 6CEDD917	Nesnáším to, fakt nesnáším! Přestaň!
 739DE46C	Máš s něčím pomoct?
-743C810D	Čurák do pekla!
-747263FC	Aaa! Bože, bože, co kurva se děje?
+743C810D	Shnij v pekle!
 75A8FF95	Postarám se o tebe.
 76005336	Ať jsi chtěl ukázat cokoli, už jsi to dokázal...
-76991012	Hej, je tu všechno v pořádku?
 7754960A	Hele! To nedovolím!
 781C2A1C	Ty jsi zpátky? Hotová noční můra.
 793EEA60	Španělsky: Ta kráva... hnus, vole.
@@ -148,46 +171,35 @@ hash	text
 7D6E1CB1	Rezignujem, zlato.
 7D99D7E6	Ne, prosím!
 7DAB3512	Vykuř mi péro!
-7DE1DAF5	Ee... co se to děje?
 7F088CA3	Promiň? Jako barman si špatně pamatuju obličeje!
 7F443CF7	Hej! Za co to?
 7F583C99	Vážně mě teď ignoruješ?
 7F89E91E	Bože... právě mi upravili nehty!
-813EB4E4	Tak dobře...
 82A677AE	Tak, je čas se pohnout...
 82E4F9EB	Bylo to drsný. Jsi v pohodě?
 83BF66A9	Hej, co se tu děje a proč o tom nic nevím?
 83DC7929	Nechcem v tom mít prsty, bez ohledu na to, co to je, jasný?
 84D7CC76	Do prdele, mizíme!
-85149588	Dobře. Dobře. Možná to prostě nebudem dělat. Jde to?
 85EC3C01	No tak! Proč já? Co jsem komu udělala?
 86300956	Neznáme se!
 87519325	Au! Proč sakra?
 89B9505F	Hm, nepamatuju si, že bych tě sem volal.
 8A749D3D	Hele, dostala jsem horší věci i od lepších, chápeš?
-8AE4599D	Jo! Řekni to znovu!
-8C1BF769	Jo, em... ne? To není moc hezký, co?
-8CB7CBD7	Jasně, kámo.
-90D0CDDE	La la la la la, kurvo, neslyším tě.
 9164CE27	Dobře. Kurva. Vysvětli. Fakt.
 93573C24	Hej! Nemůžeš s tím něco udělat, prosím?
 95BF4B3E	Prostě ho nechte bejt.
 9630BE92	No páni!... To je šílenství!
-97B0CA1D	Zasraná děvka! Co to děláš?
 9800F164	Myslíš, že jsem nějaká zkurvená děvka? Hm?
 985B6F80	Vypadáš, jako bys tam ve škole vůbec nebyl.
 98A29694	Do prdele... Najím se a odejdu bez placení.
 996EEB9A	Jasně!
 99B9B53A	Kámo! Nenuť mě k tomu, ty kurvo!
-99E311F6	Hej, počkej.
 9AE26800	Španělsky: Jdi pryč! Vypadni!
 9AEA5392	ADHD energie...
 9B93E0E5	Dobře... Věrný zákazník... Čau.
-9BFED285	Hej, hej, hej, opatrně s mýma vlasy!
 9C76D6AD	Ach!
 9D060DA8	Dobře. Respektuj moje hranice, ty zmrde.
 9D41B732	Hej, odkud tě znám?
-9EA6DA16	Jen si dělám svoje věci, vážně!
 9F38BB89	Joo, hodně tvrdý.
 A0070184	Dobře, alkoholovej syndrom plodu poznám hned. Zmizím.
 A089B19A	Můžeš na to zírat s ještě otevřenější pusou?
@@ -208,7 +220,6 @@ AFDE9E27	Hej, pomalu... kurva.
 B138B482	Dobře, kurvo, jsi moc praštěná. Dokonce i na mě.
 B1F9323F	Přestaň ji srát.
 B34C292B	Za zády!
-B45D8B9A	Co je to s tebou, že působíš jak úchyl?
 B488118E	Vidím svýma očima zasranýho zmrdského stalkera.
 B51C2C82	Ááá...
 B8138C3C	Dobře, pamatuješ, říkala jsem, že lidi s dobrým vkusem jsou chráněná skupina? Za chvíli bude nenávistný zločin.
@@ -218,14 +229,12 @@ BABD0AF6	Hej, šéfe z regálu! S čím ti můžu pomoct?
 BADF3FD8	Znovu? Ty jsi ten největší hajzl, vole!
 BDD8D3CB	Je čas otočit a jít pryč...
 BE3F8E0E	Hej! Vypadni!
-BF8BD2E4	Sejdeme se v dočasný „Cazafortunas“ prodejně.
+BF8BD2E4	Uvidíme se v pop-upu Cazafortunas.
 C053380F	Bude toho víc, abys mě naštval.
-C0E425F7	To je teda fakt inkognito...
 C1073188	Přestaň... prosím. Tentokrát si třeba prostě budu hrát na mrtvou?
 C11E1D7C	Čas jsou peníze, brouku.
 C16F1B3F	Ani to nestojí za řeč. Opravdu.
 C1C708DC	Bože můj, kámo! Jsi v pořádku? Rozbili tě!
-C2583717	Kéž bych na tebe měla energii, co?
 C6541CE8	Máme, ee, schůzku s apple martini, jo?
 C6DB3A74	Hej, jak se vede?
 C704EC70	Jo, šéfe!
@@ -233,11 +242,9 @@ C70A636F	Zmiz už konečně.
 C9225599	Nic? Mně, do prdele, to vyhovuje.
 CCFF7E4E	Všichni moji bývalí jsou policajti a všechny je na tebe pošlu.
 CF7FBBDE	No… uvidíme se v baru.
-D12B84A3	Hej, co?
 D1F320B4	Fakt! Vypadni z cesty!
 D209F50D	Hele, haló? Vidím, že mě sleduješ.
 D2194F30	Četl jsi o policajtech z Vice City? Hodně štěstí.
-D4AF87FD	Hej, co je to za zasranou nemocnou hru?
 D63281AB	Ne! Co si o mě myslíš?
 D6493FE3	Hej! To je moje zasraný auto!
 D702DC71	A proč se takhle chováš?
@@ -245,21 +252,17 @@ D766ABB0	Zruš všechno svoje svinstvo, jo? Než ti s tím pomůžu!
 D874CF79	Už toho nech!
 D8BB2F40	Promiň, já, em... mám rodinnou večeři...
 D9E02475	Čistá závist, nesneseš, že se ve Vice City daří jedné holce.
-DA026044	Dobře. Hotovo. Od teďka. Hotovo.
 DA7E23C7	Zchlaď si prs a nech mě bejt!
 DA913AE8	Neuvěřitelný! To jsou fakt hajzlové.
 DB87B45C	Opravdu odsud teď zmizíme.
 DB9C867F	Víš co, sere mě to. Prostě zmiz z tady.
 DBBEBCE0	Oho, jsi fakt kus zasranýho hajzla.
 DCBE8825	Jasně! Bijte se! Ale mě do toho netahejte!
-DF4349C8	Takže souhlasíme? Mám pravdu. A je to zařízený.
 DF735791	Do prdele! To se tady fakt děje?
 DFC5A3F4	Ach, můj bože...
 DFE7D523	Nedělej to! Jasný? Prostě... nedělej to!
 E03AD724	Z cesty!
-E2612360	Co to máš v hlavě? Fakt vážně?
 E6253A2B	Zfetovanej? Kdo kurva jsi?
-E694E9F9	Fakt nepotřebuju takovou energii, jasný?
 E8D2C878	Španělsky: Znovu? Ale proč?
 E8E0C2EE	Už dost!
 E92959E3	Není tu nikde víc místa, kam bys mohl dupnout?
@@ -273,7 +276,6 @@ F06464AA	Počkej, slyšíš?
 F0B057F8	Můžeme, prosím, promluvit jako dospělí, tváří v tvář?
 F12F96FD	Co ti tady připadá roztomilý?
 F23991F5	Mám dost! Mám dost!
-F29E2B2B	Ty mi, kurva, nesaháš ani po kotníky!
 F2BC2620	Pouliční moudrost. Mizím.
 F2D6BA30	Dělej, jako bys mě neviděl, jo?
 F4B347CB	Hej! Sesedni z auta.
@@ -285,7 +287,5 @@ F9FD525D	Prosím, nepřibližuj se!
 FA0D7A33	S tebou se nekamarádím!
 FA565ADB	Pro nás jsi prostě mrtvej.
 FACF1299	Haló? Vím, že mě slyšíš!
-FB5405A8	Hej.
 FB72AC7F	Hej, hej, hej, kurva, pohni s tím tlustým zadkem konečně!
 FD93158B	Hej! Chceš si to rozdat i se mnou?
-FEE46014	Hele, počkej, co?

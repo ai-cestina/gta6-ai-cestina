@@ -1,17 +1,20 @@
 hash	text
+AB1E0916	~COLOR_THEME_ACCENT_PRIMARY~2× násobitel
+DBCBEA71	~COLOR_THEME_ACCENT_PRIMARY~3× násobitel
+F0D91477	~COLOR_THEME_ACCENT_PRIMARY~4× násobitel
+1F0BF0DC	~COLOR_THEME_ACCENT_PRIMARY~5× násobitel
 030EB926	Čas
 034011F9	Zbývají cíle
 0356C385	Cíl
 063DDD00	MINUTÉ CÍLE (+~1~ s)
 076D365D	~e~Sekundy~s~
-08AF06AF	Jdi do ~o~další zóny~s~
+08AF06AF	Pokračuj do ~o~další oblasti~s~
 092F16A9	Zlatá medaile
 0C9F43D7	Rodgers Ranch a střelnice
 10911386	Nejlepší čas
 11920C5C	Střílej na ~e~cíle~s~
-1CCFF02C	Vrať se k ~o~pistole~s~.
-1CD903EF	Jdi a střílej na ~e~cíle~s~
-1F0BF0DC	~COLOR_THEME_ACCENT_PRIMARY~5× násobitel
+1CCFF02C	Vrať se k ~o~pistoli~s~
+1CD903EF	Pohybuj se a střílej na ~e~terče~s~
 24D3C29A	Vem si ~o~půjčenou zbraň~s~
 26B7B385	Časový bonus
 27133D77	Okamžité sražení
@@ -23,36 +26,34 @@ hash	text
 3A4EE2B7	Střílej na terče
 425169AE	Milisekundy
 44051F82	Čas vypršel
-46D9F10B	Jdi k ~o~SMG~s~.
+46D9F10B	Jdi k ~o~SMG~s~
 4972A092	Zásah do středu od boku
 4DB3EBB2	Bez medaile
-50F00EE8	Vrať se k ~o~pušce~s~
+50F00EE8	Vrať se k ~o~brokovnici~s~
 53A8E4F6	Extra zásah
 5693212F	~1~
 60449DB7	STŘÍBRNÁ MEDAILE
-662B392F	Startovní pozice
+662B392F	Startovní čára
 665C4030	Vem si ~o~zbraň~s~
 6BDE77A0	Dostaň se do ~o~cíle~s~
 6F826D2E	Vem ~o~brokovnici~s~
-78BF01B4	Jdi ke ~o~pušce~s~
-819181B2	Jdi k ~o~zbrani~s~
+78BF01B4	Jdi k ~o~pušce~s~
+819181B2	Jdi ke ~o~zbrani~s~
 8C2E5DBE	Vrať se ke ~o~zbrani~s~.
 8EA2F3E1	Pokuty
-8FB92423	Projeď ~o~startovní pozici~s~
+8FB92423	Přejeď ~o~startovní pozici~s~
 931BF16A	Neúspěch
 94E20892	Vezmi si ~o~pušku~s~
 9AEABFE4	Vrať se na trať
 9C0E9272	Hotovo
 9C4992E6	Sekundy
-A1469FFC	Střílej na ~e~terč~s~
-AB1E0916	~COLOR_THEME_ACCENT_PRIMARY~2× násobitel
+A1469FFC	Střílej na ~e~cíl~s~
 AFF764A7	Jdi k ~o~brokovnici~s~
-B600F94C	Najdi a odstřel všechny ~e~cíle~s~ na střelnici
+B600F94C	Najdi a střel všechny ~e~terče~s~ na střelnici
 BAE78AAF	Jdi k ~o~~1~~s~
 C00177C4	Kompletní kombo
 CC55CB7F	Nejlepší skóre
 D4FA4F93	Seber ~o~~1~~s~
-DBCBEA71	~COLOR_THEME_ACCENT_PRIMARY~3× násobitel
 DBCD5435	Zásah
 E0010894	Vrať se ke ~o~SMG~s~
 E1EE254B	BRONZOVÁ MEDAILE
@@ -60,7 +61,6 @@ E2001675	Vrať se k ~o~pušce~s~
 E2728E1B	Vezmi si ~o~pistoli~s~
 EA1169E2	Předchozí čas
 F0CFB018	Zastřel co nejrychleji všechny cíle
-F0D91477	~COLOR_THEME_ACCENT_PRIMARY~4× násobitel
 F1A75568	Jdi k ~o~pistoli~s~
 F6041953	Vrať se k ~o~~1~~s~
 F61F5648	Zneškodněno

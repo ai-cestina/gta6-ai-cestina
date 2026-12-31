@@ -1,4 +1,54 @@
 hash	text
+EFB35AE3	Žer hovna, zmrde!
+95E4A747	Kurva couvni.
+07437530	Není to smutné, že tvoje piča je větší než moje?
+95DD1265	Pff. Kdybych chtěl špinit se kuřecím hovnem, šel bych zpátky na farmu.
+4277D103	Poslední šance. Využij ji.
+8C54E4BC	Počítám do dvou. Jedna... jedna a půl...
+5E5B88CA	Hned zmizni, nebo jseš mrtvej.
+85127E95	To je obrovská chyba. Zabít nevinnou bílou slečnu... budeš v telce.
+58522515	Prosím! Mám pokoj v motelu plný suvenýrových panáků, všechny můžou být tvoje!
+8CC21E02	Jdi do prdele!
+B69C71B6	Ztroskuješ!
+BE84A0C0	Velká chyba!
+B174069F	Ale ne!
+BC9F274F	Hej! To nedělej.
+92F353F8	Hele, poslouchej. Nemáme žádný problém, jo?
+25E39EDA	Co to, kurva, děláš?
+6BBBAA95	Dotýkáš se mě. Dotýkáš se mě!
+2E602C9D	Hej, koukej! Já taky!
+67811EE2	Ty vole. Tak jo?
+62CD14D7	Poslouchej, nemám tolik dovolené.
+2A3D23B8	Ne, díky.
+A24E9ADF	Dej si pozor. Mám kurevsky velký kocovinu a fakt někoho nakopu, některou kurvu.
+D0D1F7E5	Neznič mi moje zasraný prázdniny! Ještě jeden pohyb...
+7C31DAD2	Hm, rozhodně jsi neřekl to, co jsem slyšela.
+AB94B997	Prosím?!
+601A9778	Jdi do prdele. S takovou ženskou si neporadíš.
+CDD7F2FD	Jdi do prdele.
+8DE48296	No, to se teď netýká tebe, tak lez do prdele.
+9F9F260B	Hej, ty hajzle, buď slušnej. Mluvíme.
+0B8D7849	Ó, prosím! Jasně! Myslíš, že jsem blbá? Umím napsat „tuberkulóza“. Je mi to úplně jedno!
+809C6261	Do prdele, ty kokote!
+92AA0684	Jaký k čertu rozdíl!
+C3C0BA79	Co je ti, ty čuráku? Příliš zaneprázdněnej cucáním, než aby ses pral?
+FB74A9E0	Vážně to uděláš? Budeš mlátit ženskou? Wow, jaký čurák.
+46C7227D	Promiň, spěchám.
+C8CDA684	Není čas, díky.
+F9F75323	Tady není bezpečný prostor, slabochu. Vypadni!
+EC1DB770	To děláš si prdel? Jdi do prdele!
+7E60B95F	Zasuň si to do prdele!
+63C28423	Ve vaku jako odpad!
+B8DD0097	No... vypadni, tak asi jo.
+92953408	Kdybys mě nemohl vystát, mohl jsi to aspoň říct...
+A93EC966	Haló? Haló?
+5FE436B2	Vypadni z tý zasraný silnice!
+E0A0569C	Nepřehrávej moji trpělivost, jasný? Myslíš, že ti nemůžu nakopat prdel?
+7ACB8AF0	Dobře, jaký konkrétní problém tady chceš?
+B8DD8514	Myslíš, že ti nenakopu prdel?
+E75361FF	Měla jsem pálčivější věci než ty! Zkus to!
+666AB5FE	Co? Kdo tě vychoval?
+552E1385	Hej! Kdo tě vrazil do prdele?
 0001BBB6	A ty kdo jsi?
 007E90BE	Aha. Tak to.
 01A80603	Internet mě varoval před takovejma jako ty!
@@ -7,12 +57,10 @@ hash	text
 03B1B436	Netráp mě, vole!
 0553C962	Zmizte odsud, jestli víte, co je pro vás nejlepší.
 06AD3651	Hej!
-07437530	Není to smutné, že tvoje piča je větší než moje?
 08442499	To je výzva?? Jdi pryč, nebo tě odtáhnu!
 0934981C	Jsem královna skrytého nošení zbraní.
 0AD82B7C	Jo. Jasně. Jo. Co chceš.
 0B3BDD11	Hej! Přestaň ji mlátit!
-0B8D7849	Ó, prosím! Jasně! Myslíš, že jsem blbá? Umím napsat „tuberkulóza“. Je mi to úplně jedno!
 0D8C3E8B	Jdi do prdele!
 0DE1F9EC	Víš co? Nedovolím ti zničit jedinou dovolenou letos.
 0E2416D5	Ukousla sis větší sousto, než tvá krásná pusinka zvládne rozkousat.
@@ -27,7 +75,7 @@ hash	text
 18CC3F32	Hej, slečno!
 1A2CAAA6	Jó! Hej!
 1A8F015D	Ukážu ti to!
-1B274C5A	Otoč se. Neseď. Neseď.
+1B274C5A	Otoč se. Běž. Běž.
 1B32B69C	Budeš brečet?
 1C55A05D	To je takovej leonidský zvyk?
 1E471150	Musím jít.
@@ -38,14 +86,11 @@ hash	text
 25509F7B	Myslíš, že jsi tak vtipnej, jo?
 259B50B4	Víš, že s tím něco udělám.
 25BC2731	Nemůžu. Dost, jdu pryč. Potřebuju dovolenou od týhle zasraný dovolený.
-25E39EDA	Co to, kurva, děláš?
 2705FB06	Takovej roztomilej čuňas? Co s tím uděláš?
-2A3D23B8	Ne, díky.
 2AE76F0F	Potřebuju prostor.
 2C133057	Přestaň nás sledovat. Nekoupíme si tvé mixy na CD, nic nepřispějeme tobě ani na co tam chceš.
 2D31936C	Jóó! No hele, chlape...
 2DA01754	A necháš mě tady? Jdi do prdele! Seru na to.
-2E602C9D	Hej, koukej! Já taky!
 303829C6	Máš to? Nemám nic. Neztrácej čas. Prostě... odtáhnu se odsud... pryč...
 308A6919	Jistě...
 319E7C89	Tady máš jižanskou pohostinnost!
@@ -61,7 +106,6 @@ hash	text
 3EA7CB91	Nemůžeš to nechat bejt, když je všechno v pohodě? Do prdele!
 4023115A	Bum!
 41029CDB	Jé, jak milé.
-4277D103	Poslední šance. Využij ji.
 4304056E	Všichni připravení?
 431C4511	Hele... víš co? Prostě půjdu.
 4405F7B0	K čertu s tím. Nás to nezajímá.
@@ -69,7 +113,6 @@ hash	text
 442E270D	Hele! Máš problém, tak to se mnou vyřiď.
 44CF9F69	Co jsem říkala?
 46902BF8	No tak. Rád bych viděl, jak to zkusíš.
-46C7227D	Promiň, spěchám.
 4726F56F	Jo, dobrý!
 479CE65B	Hej, hej, hej! Nedělej blbosti.
 47BCC980	My vypadnem... Nikomu o tom neřeknem. Přísahám. Přísahám na své srdce. Jasný?
@@ -91,33 +134,23 @@ hash	text
 51F5EDEA	Nemusíš... Znám bar, kde si můžeš přinést pivo z domu...
 54645466	Pane Ježíši.
 54BE978A	Vím, že jsem zatraceně dobrá, ale jestli takhle budeš furt koukat, tak ti jednu narvu!
-552E1385	Hej! Kdo tě vrazil do prdele?
 55366CD6	Myslela jsem, že Leonida je na sněhový vločky moc horká.
 55632CA4	Mám rád úchylný holky, ale no tak...
-58522515	Prosím! Mám pokoj v motelu plný suvenýrových panáků, všechny můžou být tvoje!
 58B3702B	Dobře, slečno.
 5C04FF92	Nikdo mě nedotkne!
-5E5B88CA	Hned zmizni, nebo jseš mrtvej.
-5FE436B2	Vypadni z tý zasraný silnice!
 6005616A	Jsem tvrdší, než vypadám, kurva!
 6016B045	Slyšel jsi o osobním prostoru?
-601A9778	Jdi do prdele. S takovou ženskou si neporadíš.
 60247CE5	Hledáš problémy?
 61C69472	Další holka ze čtvrti.
 6265225B	No, jak se ti líbí, ty hajzle?
-62CD14D7	Poslouchej, nemám tolik dovolené.
-63C28423	Ve vaku jako odpad!
-665EFC45	Zmizni!
-666AB5FE	Co? Kdo tě vychoval?
+665EFC45	Zmiz!
 66E85DBE	Chceš mě prodat, nebo co? Znám varovný signály! Jsem pořád na netu!
 66FAE4A3	Oho! Kde je tu akce?
 67211A4C	Hele! Tady!
-67811EE2	Ty vole. Tak jo?
 67B7DBE8	Kus hovna. Kus hovna. Hej! No tak!
 68C5C09B	No tak zas? My oba chceme jen dobrej čas, ne?
 69B72C60	Myslíš, že tě nevyserem? Teda, že tě nevyřídíme?
 6B649C5E	Nic jsme neviděli, co? Celý tejden jsme koukali přímo do slunce. Kurva, oči bolí.
-6BBBAA95	Dotýkáš se mě. Dotýkáš se mě!
 6BC6FBD5	Ahoj!
 6C1303C6	Hej, nech toho.
 6CF162B3	Táhni! Nepotřebuju pomoc.
@@ -136,16 +169,12 @@ hash	text
 7707E1AD	Moje auto! Podívej, co jsi napáchal, hajzle!
 78A4BB4E	Užij si vězení, debile.
 78E08829	Jdi. Fuč. Pomalu.
-79E4FC7B	Kámo!
+79E4FC7B	Děvko!
 7AAAC0AD	Ještě jednou a uvidíš, co se stane s tvojí chabou ručičkou!
-7ACB8AF0	Dobře, jaký konkrétní problém tady chceš?
 7B849EFC	Kriste. To teda bylo něco.
-7C31DAD2	Hm, rozhodně jsi neřekl to, co jsem slyšela.
-7E60B95F	Zasuň si to do prdele!
 80938F4D	Jasně. Štěká, ale nekouše, velká hloupá děvka.
-809C6261	Do prdele, ty kokote!
 810596FD	Mmm, fajn...
-81775F71	Příliš lehký.
+81775F71	To bylo moc snadný.
 818F561D	Ou. Jsi v prdeli, co?
 819AEC74	Dobře, dobře... Opravdu ublížíš slečně?
 81B8680D	Dobrej výběr!
@@ -153,19 +182,15 @@ hash	text
 830CA33F	Nelam si tu svoji hezkou hlavičku. Nech to na pořádný ženský.
 83348E6E	Tyhle sračky ne. Seru na to!
 839AE58C	Zkurvený sněhový vločky.
-85127E95	To je obrovská chyba. Zabít nevinnou bílou slečnu... budeš v telce.
 86059F6B	Co je to? Uch, jediný den, kdy nemám dalekohled...
 87225016	Vrátil ses znovu?
 87734D28	Srazím ti lahev ze plotu, srazím i ten úšklebek z tvý pitomý držky.
 8940B436	Nemám s tím nic společnýho, jasný? Jsem jen obyčejná ženská.
 8B0CFAB9	Máš na výběr. Rozhodni se správně.
 8C0B09E8	Hej! Tohle není tvoje místo.
-8C54E4BC	Počítám do dvou. Jedna... jedna a půl...
-8CC21E02	Jdi do prdele!
 8D57734A	Nehýbej se. Trénovala jsem.
 8DB1817E	Co chceš?
 8DD7BC13	Ahoj!
-8DE48296	No, to se teď netýká tebe, tak lez do prdele.
 8E7932A5	Hej!
 8EA680C7	Jsme proti tobě, blbe! Ani nezkoušej!
 8EBD61EF	Prcek se leknul? Prcek mlčí? To jsem si myslela.
@@ -173,14 +198,9 @@ hash	text
 90D43012	Přestaň, přestaň! Přestaň, přestaň, přestaň!
 911C0BB5	Co to do prdele, mluvím!
 91990E72	Rádo se stalo, kámo.
-92953408	Kdybys mě nemohl vystát, mohl jsi to aspoň říct...
-92AA0684	Jaký k čertu rozdíl!
 92AC6879	Nemůžu uvěřit, že jsi zase zpátky.
 92D67FC9	Ty, čuráku! Tohle je pronajatý auto!
-92F353F8	Hele, poslouchej. Nemáme žádný problém, jo?
 939C914B	Wow! Nechci vám kazit zábavu.
-95DD1265	Pff. Kdybych chtěl špinit se kuřecím hovnem, šel bych zpátky na farmu.
-95E4A747	Kurva couvni.
 961EFBEF	Vyjadřuju se jasně?
 96A9DEFF	Hej, hej! Jseš magor.
 9735246D	Tady... máš!
@@ -192,41 +212,31 @@ hash	text
 9D0F34CB	Jsi jeden z těch internetových pedofilů nebo co? Přestaň s tím svinstvem.
 9E3EED32	Co se kurva tady stalo?
 9F2988CC	Co?
-9F9F260B	Hej, ty hajzle, buď slušnej. Mluvíme.
 9FA12D1D	Zmizni! Přestaň s těma sračkama!
 A034EBF8	Jdi do prdele, já jdu.
 A1B4E558	Myslela jsem, že Leonidovci uměj se kurva prát. Už mám dost...
-A24E9ADF	Dej si pozor. Mám kurevsky velký kocovinu a fakt někoho nakopu, některou kurvu.
 A4E1B10A	Ooo, jsi borec, že jo?
 A5AABE0A	Hej. Buď kurva drž hubu, nebo se z toho vykašli.
 A7217526	Neplet se do toho, ty blbče!
-A93EC966	Haló? Haló?
-AA5E1672	Stůj stranou.
+AA5E1672	Couvni.
 AA86755B	Aha.
 AA8A98B9	No to je milý...
 AAE45D74	Poslouchej, slečno, skoncuj už s těma sračkama.
-AB94B997	Prosím?!
 ABBE2BE3	Mmm. To je pěkný den.
 AF2314BA	Hele! To je tvůj kámoš? Radši něco udělej, než udělám já.
 AF5ADD01	Vezmi svoje sračky, jdeme!
-B174069F	A ne!
 B1A3FCE0	Ty vole, ty nevíš, do čeho ses pustil.
 B22B6ADD	Ách, musím to tu dělat všechno já?
 B33EAE5F	Řekni to znovu.
 B37EBAD5	Nemůžeš to takhle dělat, ty sráči! Jsem Američanka.
 B563154B	911? Pomozte mi. Mám strach... jsem bílá.
-B5A52767	Hej, fakt?
+B5A52767	Ehm, jo?
 B5EC5EEF	Koukej! A já myslel, že už jsme lakomý.
-B69C71B6	Ztroskuješ!
 B790FF2B	Ne ne. Se mnou máš problém ty.
 B85166DB	Zase? Na tohle nemám čas!
-B8DD0097	No... vypadni, tak asi jo.
 B8DD2705	Tady se neblbne! Ustup!
-B8DD8514	Myslíš, že ti nenakopu prdel?
 BAA1C275	Nedělej to!
 BC6CA20D	Hej, vím, že nevypadám drsně, ale měj se na pozoru.
-BC9F274F	Hej! To nedělej.
-BE84A0C0	Velká chyba!
 BEA233CE	Takhle? To je suvenýr. Nenuť mě ho použít.
 BFCF9888	To je do prdele, ty kokote.
 C091CCDA	Co si myslíš, že zvládneš líp?
@@ -234,26 +244,22 @@ C0E100E4	Kurva! Co to je za místo, do prdele?
 C164DA92	Slyšel jsi to?
 C20A4913	Neztrácím volno kvůli tobě. Mám větší rybníky, do kterých se můžu vysrat...
 C2A441FF	Ustup, nebo zjistíš, co tě čeká.
-C3C0BA79	Co je ti, ty čuráku? Příliš zaneprázdněnej cucáním, než aby ses pral?
 C3F21D64	Víš co? Nedám ti to potěšení. Jdu.
 C553E71C	Hajzle.
 C55CC344	Zdrhni.
 C562908D	Hej! Zmizni!
 C787E7A4	Chceš policajty? Já ti dám policajty!
 C7A0B337	Dej mu do prdele!
-C8CDA684	Není čas, díky.
 C9A0A245	Hej? Z cesty, ty magore!
 CA074031	Takhle mluvíš s paní? Vyčistím ti tu zkurvenou hubu.
 CA0A40E0	Pff. Melu štěstí, že mám dobrej den.
 CAAD4BD7	Á, ty můj chudáčku. Musíš odejít.
 CC2E0605	Chudák.
 CDC26802	Měj se.
-CDD7F2FD	Jdi do hajzlu.
 CE70AFE4	Jo, vím.
 CE7C534D	Lůzr.
 CFB5DE99	Ooo, velký chlap, já se tak bojím. Nakopnu ti to!
 D06EAE0E	Hej! Ještě to splácím, ty kurvo!
-D0D1F7E5	Neznič mi moje zasraný prázdniny! Ještě jeden pohyb...
 D44D84B5	Dobře... no... já... musím jít.
 D7F3EE19	Mám na tváři hovno? Co?
 D894BB49	Ustup!
@@ -263,11 +269,10 @@ DC33A10E	Tentokrát jsi měl štěstí, ty hajzle. Příště tě přejedu.
 DCBEA39F	Moc divoká párty?
 DFBF49E6	Tohle je dovolená!
 E007A9FC	Opatrně.
-E0A0569C	Nepřehrávej moji trpělivost, jasný? Myslíš, že ti nemůžu nakopat prdel?
 E1604E45	Jo. Věděla jsem, že jsi malá děvka.
 E20301EA	Máš mozek v háji, nebo jen nohy?
 E20B01BE	Hele? Hele? Pokračuj v té sračce a budeš litovat!
-E2427B2F	co sakra?
+E2427B2F	Co to, sakra?
 E29A18A1	Hmm...
 E3152B27	No tak! Lehni si!
 E32913D3	Máš štěstí, že si nemůžu dovolit advokáta.
@@ -279,17 +284,14 @@ E524635F	Něco hledáš?
 E60367FD	Hezkej výhled odtamtud nahoře?
 E66991C4	Přestaň, do prdele!
 E66B56ED	Chceš si zahrát? Bojíš se tohohle všeho?
-E75361FF	Měla jsem pálčivější věci než ty! Zkus to!
 E7839E12	No prostě zmiz!
 E80C34FB	Hej, hej! My si tady všichni užíváme. Zavři držku a běž pro pivo.
 E8EA293C	Jdi do prdele, nehraju tyhle hry.
-E9F7A6B9	Vypadni k čertu!
-EC1DB770	To děláš si prdel? Jdi do prdele!
+E9F7A6B9	Jdi do prdele!
 ECD786E5	Ubohost! To je vše, co máš?
 ECF9B856	Ztratil jsi řeč? Zůstaň tak. Čuráku.
 ED0ECE4D	Jo.
 ED877B0D	Oo, velkej chlap. Co, do prdele, děláš?
-EFB35AE3	Žer hovna, zmrde!
 F02C48E4	Stůj! To je moje kára, potřebuju domů!
 F0F068FD	Jsem na dovolený! Co myslíš?
 F36704D6	Jeď zpátky, kámo! Ještě nejsi připravenej s náma bojovat!
@@ -300,8 +302,6 @@ F70E75D7	Myslel jsi, že blafuju? Jsi v prdeli, ty hajzle.
 F72D8DA0	Právě jsem... fuj. Nejradši bych si hlavu zaryla do písku a křičela.
 F7CD6217	Líbí se ti to?
 F833C4D2	Co?
-F9F75323	Tady není bezpečný prostor, slabochu. Vypadni!
 FAF0B936	Chceš to zopakovat? Tak si to zopakuj!
-FB74A9E0	Vážně to uděláš? Budeš mlátit ženskou? Wow, jaký čurák.
 FBE40DC3	Otoč se, jestli nechceš, abych ti rozházel tvoje sračky.
 FDFE0958	Říkala jsem to!

@@ -1,0 +1,28 @@
+#pragma code_page(65001)
+// What Windows shows in the properties of the DLL. build.bat makes version.h first.
+#include "../build/version.h"
+1 VERSIONINFO
+FILEVERSION VERSION_NUMBERS
+PRODUCTVERSION VERSION_NUMBERS
+FILEOS 0x40004L
+FILETYPE 0x2L
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040504B0"
+    BEGIN
+      VALUE "FileDescription", "AI Čeština – české texty pro GTA 6"
+      VALUE "FileVersion", VERSION_TEXT
+      VALUE "ProductName", "AI Čeština"
+      VALUE "ProductVersion", VERSION_TEXT
+      VALUE "CompanyName", "AI Čeština"
+      VALUE "InternalName", "cs_hook"
+      VALUE "OriginalFilename", "cs_hook.dll"
+      VALUE "Comments", "https://github.com/ai-cestina/gta6-ai-cestina"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x0405, 0x04B0
+  END
+END

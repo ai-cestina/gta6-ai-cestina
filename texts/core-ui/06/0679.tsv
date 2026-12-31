@@ -1,7 +1,16 @@
 hash	text
+F6579982	1.
+282A7D27	2.
+D1EAD0A9	3.
+03C4B45C	4.
+BD2AA729	5.
+AF008AD5	6.
+A8B7FE40	7.
+8A86C1DE	8.
+A46D75B7	9.
+4E1A661F	10.
 01EBE4E5	Poškození z dlouhých zbraní~n~~1~% > ~2~%
 01FC59B9	~b~NA MAXIMUM~b~
-03C4B45C	4.
 047DF859	~b~NÁHODNÉ~b~
 048A19B7	~b~PŘÍLIŠNÁ SÍLA~b~
 059F7FCA	~b~KOLEKCIONÁŘ~b~
@@ -37,12 +46,11 @@ hash	text
 233919D0	BONUS ZA EVAKUACI:
 24021C77	~COLOR_RED_BRIGHT~VYBER~s~ VÝHODU
 246C1D5F	~b~BROKOVÁ PALBA~b~
-24F89ACA	Získáš +3 nová losování.
+24F89ACA	Získej 3 losování navíc.
 254F9AD2	Vyměň zbraň za ~b~brokovnici~b~.
 25580C83	Natrvalo zvýší ~b~rychlost pohybu~b~~n~~1~% > ~2~%
 267FA1D3	~b~ŽOLÍK~b~
 2802A73A	~b~SÉRIOVÝ ZABIJÁK~b~
-282A7D27	2.
 2A0F8FFE	Brokovnice
 2A390BD0	Ochrana před ~b~výbuchy~b~ a odolnost vůči ~b~ohni~b~.
 2B63D864	Poškození ubírá nejdřív ~b~výdrž~b~ a teprve pak ~b~životy~b~.
@@ -75,9 +83,8 @@ hash	text
 4A6A5EB6	~b~KRVAVÉ PENÍZE~b~
 4BA80705	Zabíjej zombíky, získávej XP a vylepšuj svou postavu.
 4C05C0A6	~INPUT_MINIGAME_ARCADE_SURVIVOR_SPRINT~~n~Zapnout nebo vypnout sprint~n~(Spotřebovává výdrž)
-4CB06821	Na začátku každého pokusu si vyber ze tří ~b~výhod výbavy~b~.
+4CB06821	Na začátku každé hry si vyber ze tří ~b~výhod výbavy~b~.
 4D023904	Jednou se oživíš s omezenými ~b~životy~b~~n~~1~% > ~2~%
-4E1A661F	10.
 4EBE85EA	ODEMČENO PRO VŠECHNY DALŠÍ DNY.
 4EDA206A	~b~AUTOMATICKÁ BROKOVNICE~b~
 5039C6BB	~b~DUALITA~b~
@@ -134,7 +141,6 @@ hash	text
 880C2E96	~b~HBITÝ PRST~b~
 884CB33B	ČASOVÝ BONUS:
 88E7E61F	Získáš náhodnou výhodu.
-8A86C1DE	8.
 8BE919D5	Žebříčky
 8C08DF70	Pistole
 8C0F718A	~b~RUČNÍ DĚLO~b~
@@ -156,14 +162,13 @@ hash	text
 9AFE0669	Dvojnásobné ~b~udělené poškození~b~~n~, ale taky dvojnásobné ~b~obdržené poškození~b~.
 9BF9D91B	~b~DEN NA NOHY~b~
 9C1DA398	~b~ADRENALINOVÝ NÁVAL~b~
-9ED65316	Mířit/Střílet~n~~INPUTGROUP_LOOK~
+9ED65316	Míření/střelba~n~~INPUTGROUP_LOOK~
 A00384AD	Zvyšuje šanci na ~b~vzácné výhody~b~ při losování~n~~1~% > ~2~%
-A041172E	Běž~n~~INPUT_MINIGAME_ARCADE_SURVIVOR_SPRINT~
+A041172E	Sprint~n~~INPUT_MINIGAME_ARCADE_SURVIVOR_SPRINT~
 A0D56AE1	~b~RYCHLEJŠÍ EVAKUACE~b~
-A0E1CEA6	~INPUTGROUP_LOOK~~n~Střílet
+A0E1CEA6	~INPUTGROUP_LOOK~~n~Střelba
 A123F1B1	Když zasáhneš protivníka, získáš ~b~výdrž~b~~n~~1~% > ~2~%
 A1EA0247	Použít lékárničku~n~~INPUT_MINIGAME_ARCADE_SURVIVOR_MEDKIT~
-A46D75B7	9.
 A4762993	~b~MLÝNEK NA MASO~b~
 A6C1BA40	~b~NIČITEL BUNKRŮ~b~
 A71E4DB5	Úplně obnoví ~b~životy~b~ a odstraní ~b~stavové efekty~b~.
@@ -172,25 +177,22 @@ A7A42BA5	~b~SKLENĚNÉ DĚLO~b~
 A802C4E1	Získáš náhodnou ~b~výhodu~b~.
 A83A6637	Do konce pokusu si vybírej dvě ~b~výhody~b~ místo jedné.
 A8674DFF	Vyměň zbraň~n~za ~b~automatickou brokovnici~b~.
-A8B7FE40	7.
 A9FC9D81	DEN ~1~
 AA5C3797	~b~ÚPLNĚ OČKOVANÝ~b~
 ADB9A1BB	Přidej ~1~ ke svým~n~aktuálním XP.
 AE05D6A1	Ovládání
 AE1F1C61	EVAKUOVÁNO
-AF008AD5	6.
 AFDF01CC	~b~DVOJNÁSOBEK, NEBO NIC~b~
 B0213E7F	Úplně obnoví ~b~životy~b~ a odstraní ~b~stavové efekty~b~.
 B02B9E99	~b~DODATEČNÝ CHAOS~b~
 B0889206	~b~HROŠÍ KŮŽE~b~
-B98BDE18	Použij ~b~lékárničku~b~, když ti zbývá málo ~b~životů~b~.
+B98BDE18	Když máš málo ~b~zdraví~b~, použij ~b~lékárničku~b~.
 BA5BA6F6	Trvale zvýšená šance na ~b~vytáhnutí vzácných výhod~b~.
 BA9140B6	DALŠÍ DEN
 BB1B8A7B	~b~REZERVA PROTI ÚNAVĚ~b~
 BB9E8AB2	~1~ ~COLOR_RED_BRIGHT~SE ODEMYKÁ~s~
 BBC5CA6E	~b~ODHAZOVACÍ NÁBOJE~b~
 BC1C3FF6	~b~VÝVOJÁŘSKÝ DEBUG~b~
-BD2AA729	5.
 BE12A6C6	~b~SPOLEČENSKÝ ODSTUP~b~
 BE168050	Natrvalo zvýší ~b~maximální výdrž~b~~n~~1~% > ~2~%
 BE74C2CF	~b~REGENERACE~b~
@@ -203,14 +205,13 @@ C43A5BB3	Získáš ~b~těžký kulomet~b~~n~na ~1~ s.
 C4C174EC	~b~SPECIALISTA NA DLOUHÉ ZBRANĚ~b~
 C55BB211	~b~AZBESTOVÁ VESTA~b~
 C5C98C24	Vždy v úvodní nabídce ~b~výhod~b~.~n~Výrazně zvyšuje obtížnost.
-C6FD38C9	Na začátku každého pokusu si vyber ~b~výhodu~b~.
+C6FD38C9	Na začátku každé hry si vyber ~b~výhodu~b~.
 C8E4A1A1	Zblízka způsobíš o ~1~% větší poškození, ale na dálku o ~2~% menší.
 CC751BD9	~b~EXTRA ŽIVOTY~b~
 CDB4B94F	~b~ŽELEZNÉ PLÍCE~b~
 CF9C4BE3	~b~TĚŽKÝ KULOMET~b~
 D027534F	Kulomet
 D17ECDA6	~b~STARÝ DOBRÝ~b~
-D1EAD0A9	3.
 D30E9399	Životy jsou plné
 D49337B0	Nezranitelnost na ~1~ s.
 D53C1CE7	NOVÉ ~COLOR_RED_BRIGHT~VÝHODY~s~ UVNITŘ
@@ -238,15 +239,14 @@ EE1B1B2B	~b~EXTRA XP~b~
 EE832107	~INPUT_MINIGAME_ARCADE_PAUSE~~n~Pozastavit automat
 EF4CDDE0	~b~RAKETOMET~b~
 EF6C6F63	~b~VÝBAVA~b~
-F03E15D7	~INPUTGROUP_MOVE~~n~Jít
+F03E15D7	~INPUTGROUP_MOVE~~n~Pohyb
 F0D5A0D2	~b~Maximální výdrž~b~~n~~1~% > ~2~%
 F0FCCA28	Přežij až do ~b~evakuace~b~.
 F2346F77	~b~ŽIVOTY NAVÍC~b~
 F46C49C0	Plné XP
 F4A8E952	Těžce zraní všechny nepřátele na obrazovce.
-F4BD749F	~INPUT_MINIGAME_ARCADE_SURVIVOR_MEDKIT~~n~Použij lékárničku
+F4BD749F	~INPUT_MINIGAME_ARCADE_SURVIVOR_MEDKIT~~n~Použít lékárničku
 F64BD9D5	~b~DODATEČNÝ ČAS~b~
-F6579982	1.
 F678E29B	~b~ČAS FARMAŘIT~b~
 F6970062	~b~OBRATNOST~b~
 F9655C8F	~b~DRUHÝ DECH~b~

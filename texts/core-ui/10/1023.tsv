@@ -1,32 +1,39 @@
 hash	text
+1ACF43FC	Balíček Sahara
+EE12EA80	Balíček Sahara
 001E8E9B	Balíček Sahara
+0DA87050	Vila
+8CDCEEB3	Ovocná farma Paterson
+2E313161	Dvojdomek v Southside
+61A66781	Jsi už tam? Za chvilku jdou pokuty...
+A84A74D4	Můj čas skoro vypršel, proč se flákáš tak dlouho???
+9704157B	Rozumím!
+052E71CE	Páni, to je teda fotka, lol. Díky.
+F95D5A2C	Skvělý, díky!
+8CAA3480	Jeď na kterékoli ~o~místo doručení~s~
+9275C017	Jeď na jedno z ~o~míst doručení~s~
 0448E8E0	Vlož balík do ~o~kufru~s~
 049BD19F	ANO! Díky moc, ani si nepředstavuješ, jak moc jsi mi pomohl!
-052E71CE	Páni, to je teda fotka, lol. Díky.
 08431E18	Říkal jsem, zahoď to
-09B530B3	~o~Balík ze sídla~s~
-0DA87050	Vila
+09B530B3	~o~Balík pro vilu~s~
 1A4F84E0	Seš v prdeli
-1ACF43FC	Balíček Sahara
 1D4315D9	Vezmi ~o~balík~s~
 1E089208	Pusť to
 211A2B0D	Nehoda?
 234AEAA7	Zanechat recenzi
-23A421B2	Doruč zásilku do dvojdomku u těch ~o~dveří~s~
+23A421B2	Doruč balík pro dvojdomek ke ~o~dveřím~s~
 28889A3C	Co mám dělat?
-2CF3EBC9	Opusť ~o~dvorský území~s~
-2E313161	Dvojdomek v Southside
+2CF3EBC9	Opusť ~o~pozemek sídla~s~
 3472C720	Nejez mě...
 3F791F0F	Neměls utíkat
 44241F2D	Dobře, první stanoviště – vila v Peacock Bay u komplexu Hunter Powell. Velká budova, netrefíš vedle.
 48A4035F	Rozbil jsi to?
-4952AE83	Přesuň ~o~balíčky~s~ do nového vozu, nebo se vrať do původního auta
+4952AE83	Přelož ~o~balíky~s~ do nového vozidla nebo se vrať k původnímu
 4ADF9265	Kde jsi zmizel? Nechal jsi zásilky...
 4E8EA6D2	Zkus to
 525BE410	Součást služby
 54EEC78E	Peewees...
-5D144733	Vyndej ~o~balíček z panství~s~ z vozu
-61A66781	Jsi už tam? Za chvilku jdou pokuty...
+5D144733	Vezmi z vozidla ~o~balík pro vilu~s~
 63441745	Řidič Sahary
 6762CDFB	Ještě jednou díky za pomoc, pošli fotku, až doručíš každej balík.
 68E6060C	Vyzvedni ~o~balíky~s~
@@ -37,40 +44,33 @@ hash	text
 862A0D4D	Tak pojď
 89916D83	Balík ze sídla
 8A4E455D	Pravidla Sahary
-8CAA3480	Jdi do kterýkoliv ~o~dodávacího místa~s~
-8CDCEEB3	Ovocná farma Paterson
-91B2C789	Najdi nový auto s kufrem
-9275C017	Jdi do kterýkoliv ~o~dodávacího místa~s~
+91B2C789	Najdi nové vozidlo s kufrem
 9414B6A5	Moje chyba
 9532A7FC	Přelož ~o~balíky~s~ do nového vozidla
-9704157B	Rozumím!
 9D69CDFA	Vezmi si ~o~zásilku (~1~/~2~)~s~
 9EC5652C	Uniforma...?
-9ECF1816	Doruč balík do vily až ke ~o~dveřím~s~ 
+9ECF1816	Doruč balík pro vilu ke ~o~dveřím~s~
 A3568FE2	Místo doručení
 A439FD3C	A třetí je dvojdomek v Southside, naproti Joel's Plaza.
 A7671DDC	Nesranduju...
-A84A74D4	Můj čas skoro vypršel, proč se flákáš tak dlouho???
-B2057114	Vyjmout ~o~vesnickou zásilku~s~ z vozidla
+B2057114	Vezmi z vozidla ~o~balík pro farmu~s~
 B34127E3	Uklidni se...
 B8B4B290	Myslím to vážně...
 BA073E06	Nabídnout pomoc
 BE1493A6	Položit
 BE19D7D1	Kurva, pusť to
-C0D80EB9	Vem si ~o~balík pro duplex~s~ z auta
-C2F5DB1A	~o~Balík z dvojdomku~s~
+C0D80EB9	Vezmi z vozidla ~o~balík pro dvojdomek~s~
+C2F5DB1A	~o~Balík pro dvojdomek~s~
 C7030CD0	Dveřní zvonek s kamerou
-C8C389BB	~o~Balík z farmy~s~
+C8C389BB	~o~Balík pro farmu~s~
 D22714C7	Doruč balík ke ~o~dveřím~s~
 D289FC3C	Zloděj balíků
 D2A6EAE9	Balík z farmy
 D764DE34	Balíček Sahara
-DBB92D04	~o~Balík ze Sahary~s~
+DBB92D04	~o~Balík od Sahary~s~
 DF9A8B36	Vyfoť ~o~balíček~s~
 E030882D	Jdi na ~o~místo doručení~s~
 E12C9CEC	Chacey...?
-E74D2911	Doruč ten balík ke ~o~dveřím~s~
-EE12EA80	Balíček Sahara
+E74D2911	Doruč balík pro farmu ke ~o~dveřím~s~
 EE449502	Balík z dvojdomku
-F45706A6	Jeď na ~o~místo dodávky~s~
-F95D5A2C	Skvělý, díky!
+F45706A6	Jeď na ~o~místo doručení~s~

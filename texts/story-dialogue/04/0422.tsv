@@ -2,18 +2,23 @@ hash	text
 DE0F40CA	Liposomální vitamín C... mám.
 2BA271CE	Jsi tady. Dobře.
 D0920E84	Dobře. Pojďme hledat pana Mangrovea.
-EEBF1F38	Jsi připravený?
-47B38A42	Podmínky jsou skoro ideální.~n~~m~Fakt?
-AAB15040	Jo. Dobrá práce s těma figurínama.~n~~m~Dík.
+EEBF1F38	Můžeme?
+F8B8332A	Podmínky skoro ideální.~n~~m~Jsem připravená.
+0B12D7DF	Jo. Dobrá práce s těma figurínama.~n~~m~Díky.
 145CEA73	To jsem nečekal.
 269E8EF6	Ukázalo se, že to byl klíč k celý týhle věci.
-492A8D34	Myslíš, že ho najdeš?~n~~m~Jo, jasně.
-3F384029	Podle tvých souřadnic jsem přesně určil jeho lokaci.
-90409B5F	Letíme helikoptérou?~n~~m~Jo.
-7C7E3AA4	Chytáme živýho.
+35F22D9D	Myslíš, že ho najdeš?~n~~m~Ó jo.
+3F384029	Podle tvejch souřadnic jsem ho hezky trianguloval.
+5186E4C6	Letíme helikoptérou?~n~~m~Jo.
+7C7E3AA4	Musíme ho chytit živýho.
 75A7E62A	Dobře, ty uspávačky jsem udělal co nejsilnější,
-BE7DF7D9	ale budeš ho muset párkrát trefit.~n~~m~Rozumím.
+641F4319	ale budeš ho muset párkrát trefit.~n~~m~Dobře.
 577929CD	Tak jo. Tak jo!~n~~m~Jo.
+47B38A42	Podmínky jsou skoro ideální.~n~~m~Fakt?
+AAB15040	Jo. Dobrá práce s těma figurínama.~n~~m~Dík.
+492A8D34	Myslíš, že ho najdeš?~n~~m~Jo, jasně.
+90409B5F	Letíme helikoptérou?~n~~m~Jo.
+BE7DF7D9	ale budeš ho muset párkrát trefit.~n~~m~Rozumím.
 68B4803D	~sl:0:1.33~Víme, že je někde tady.~sl:0.28~Z vrtulníku ho dobře uvidíme a vyženeme z úkrytu.
 9F6AEDA9	Sleduj světlo. Jak ho uvidím, zkusím ho udržet.
 8D474962	~sl:0:4.09~Použij tolik uspávaček, kolik bude potřeba. Sám jsem je vyrobil.~sl:0.27:4.19~Propofol, fentanyl, midazolam a krystaly s negativním nábojem.~sl:0.32~Rozbourají jeho dimenzionální rezonanci.
@@ -51,8 +56,26 @@ D81E6AF9	Přistaneme a ty jdi dovnitř.
 E0A3DA4F	Dobře. Vyskoč a dožeň toho zkurvysyna.
 84442189	~sl:0:3.05~Zase vzlétneme, a pokud uteče, budeme ho držet pod reflektorem.~sl:0.21~Dávej si bacha. Skunkopavián zahnanej do kouta je nejnebezpečnější.
 82021D05	Až ho naložíme do helikoptéry, prachy jsou jak v bance!
-5208CF92	Kirk, hele...
+B3469214	~tone~ [kašle] ~tone~
+C3093199	Co to, kurva?
+5FE66B4D	Co to...
+35A516CB	Počkej, počkej, počkej...
+FA422006	Ale ne, ne, co to, kurva...
+5208CF92	Kirk...
+A6E7F953	Dobře, co se to tu kurva děje?
+7C9EA4C1	Najdi... Kirka...
+495C3E39	To si snad děláš prdel.
+64D52F4E	~tone~ [kašle] ~tone~
+B3844CAB	Co to, kurva?
+6BFF3DB2	Co to...
+B849D646	Počkej, počkej, počkej...
+8A8A7AC8	Ale ne, ne, co to, kurva...
+5CDC9F6D	Kirku...
+9F0923C5	Dobře, co se to tu kurva děje?
+EF4F4450	Najdi... Kirka...
+C1A5E8FE	To si snad děláš prdel.
 8C95AB03	~sl:0:6.25~Probuď se... probuď se...~sl:1~Vím, že mě slyšíš... Já... já...
+BD73FD8B	~sl:0:7.6~Poslouchej... teď tě vzala bažina...~sl:0.22~Jako mě taky... Vzala mě...
 A7B6D211	~sl:0:5.69~Nevzdoruj... Musíš se najíst...~sl:0.36~Žer... žer... žer!
 CF19AA90	~sl:0:6.15~Roky... Spousta let... Tady, v klidu...~sl:0.17~Byli jsme tu dávno před tebou... Nechte nás bejt!
 57BE21FC	Žer mouchy, žer mouchy!
@@ -93,6 +116,8 @@ B2E1CEB0	Dobře, jdu se podívat, co máme.
 94A7923C	Jo, a nezapomeň,
 15459696	neříkej nic našemu novýmu kámošovi, jasný?~n~~m~Hmm.
 5AFFA209	Chci to, co je na tom účtu, dělit na dva díly, ne na tři.
+88F7FDF9	Kirku! Hele, Kirku!~n~~m~Podrazák...
+3E89E922	Kirku! Hele, Kirku!~n~~m~Podrazák...
 2C18C440	Podvodník...~n~~m~Zatracená moucho!
 106C9262	~sl:0.84~Co to kurva bylo...
 96FF9F8A	~sl:0.66:1~Bingo!
@@ -118,228 +143,203 @@ CCBF6B74	~sl:0:2.51~A všichni ostatní skunkopaviáni teď budou krotký,~sl:0.
 ADB7DEED	Panebože, střílej, střílej!
 D191262B	Kurva!
 EEEC1695	Ach!
-5CD1725E	Arg!
-00182BF9	Takže vy dva idioti ho teď budete vědecky zkoumat?
-01A9377B	Hej! Jasone! Už ho máš? Je tam pan Mangrove?
-043F1A02	Do hajzlu!
-06A487C1	Tam! Vidím skunkopaviána! Střílet!
-0794D363	~sl:0:4.01~Jo, je to skunkopavián, ale ne jen tak „nějakej“ skunkopavián.~sl:0.22~Tohle je TEN skunkopavián.
-0B12D7DF	Jo. Dobrá práce s těma figurínama.~n~~m~Díky.
-0C09E26F	Sakra, tady je...
-0DD884F2	~sl:0:2.98~Ale to je jedno! Mám svoji cenu.~sl:0.48:2.76~Tenhle objev navždy změní svět.~sl:0.54~A taky můj bankovní účet navždy změní.
-0DF853B8	~sl:0:1.04~No tak, vzchop se.~sl:0.62~Musíš mi... pomoct ho přenést.
-12DC204B	~sl:0:1.6~Řekni, kdo je ten Harry Sherrick,~sl:0.07~jinak tě nechám posraným skunkopaviánům.
-1482F62E	Do prdele!
-1486981C	Co to kurva je?
-15E60F8A	Znovu jsem ho trefil.
-1808DD74	Je to... Kirk?
-189703BE	Je zase mezi stromy. Připrav se, vyplašíme ho.
-191C5DDD	Do prdele! Noah? Ty jsi kurevský maniak!
-19A37780	~sl:0:3.01~Člověk, kterého zkreslení prostoru~sl:0.11~a mocné prokletí proměnilo ve skunkopaviána. A my ho chytili. Jo, chytili.
-1A53CEB4	~sl:0:2.36~Řekneš mi, kdo je ten Harry Sherrick.~sl:0.09~Nebo nechám našeho kamaráda, ať si tě podá.
-1C739AD0	~sl:0:3.72~Když věříš na pana Mangrovea, na jaký další šílenosti ještě věříš?~sl:0.13~Jen to chci vědět, než vzlétneš.
-1FB5F733	Co se ti, sakra, stalo? Spory?
-1FCAD119	Střílej na něj!
-22C3107A	Ee... patříš do tý smečky lovců skunkopaviánů?
-2394AAE7	Další zásah.
-23C37794	~sl:0:3.04~Ne. Zastav...~sl:0.37:8.15~Zpátky... Vrať se... Neodcházej. Musíš to vidět.~sl:0.76~Musíš jíst...
-24E71FE9	Sakra! Ne, choď do prdele s tím, jdi taky do prdele!
-252AB4E2	~sl:0:1.65~Co chceš, větší podíl?~sl:0.07~Zaplatím, neboj se.
-25690F29	Ježiš, jak děsně páchneš, kámo...
-25F071E9	~sl:3.45~Co ti, sakra, tak trvalo?
-27DE2DFD	~sl:0:2.45~Jo, jo! Odvezem ho na, eh...~sl:0.14:2.89~n-na jedno místo. Jo, na jedno místo.~sl:0.17~Prohlídnem ho pořádně. Víš, mikroskopy a takový sračky? Jo.
-2D678014	Vypadá to, že tě nezabil! A máš štěstí, co? Čas to zkontrolovat.
-2E6E457E	~sl:0:7.11~Jez. Všichni jedí. Jako aligátor jí, tak i ty musíš jíst.~sl:0.34~Sherrik... Jsem bažina. Teď my jsme bažina... Jez...
-3034E60A	Tak jaká je odměna za mrtvého pana Mangrovea?
-30682DFC	Ty vole, mizím!
-30F3E381	Myslím, že jsem něco viděl támhle dole.
-319AFCF3	~sl:0:1.84~Helikoptéru zabírá mrtvej skunkopavián,~sl:0.03:2.4~tak si domů přes bažinu pěkně šlapej po svejch.~sl:0.66~Díky za nic!
-35408342	Hej! Nech těch sraček.
-355C227F	Kurva... on je ještě při vědomí.
-35A516CB	Počkej, počkej, počkej...
-35F22D9D	Myslíš, že ho najdeš?~n~~m~Ó jo.
+5CD1725E	Ách!
 36503ADE	~sl:0:1.76~Můžeš si párkrát cvičně vystřelit,~sl:0.05:2.6~ale ty šipky si nech pro pana Mangrovea.~sl:0.14~Na složení jich bude potřeba pár.
-3783470C	Co dostanu, když ti přivezu pana Mangrovea... mrtvého?
-3933DC70	~sl:0:1~Co?~sl:0.94~Jak do prdele o tom víš?
-3A1C08F6	Trefil jsem.
-3A8E016D	Co to, kurva, děláš? Pojď dolů, blázne!
-3AA42183	Atmosférický tlak – 30,50 palců rtuti. Vítr fouká rychlostí 1,03 uzlu...
-3C437886	Musíš! Sněz mouchu.
-3C6A04D4	Na kraji lesa! Co to je?
-3E89E922	Kirku! Hele, Kirku!~n~~m~Podrazák...
-3F79E980	Co ti, do hajzlu, tak trvalo?
-3FA9F7EA	~sl:0:8.76~Žer mouchy... Jo, bažina krmí. Bažina žere.~sl:0.13~My jsme bažina. Bažina ví...
-3FD9F8F5	Vymyslel jsi, co s ním?
-410DF761	A teď je mrtvej. Víš, kolik jsem kvůli tobě prodělal?
-410F65DC	Máme ho.
-4186148F	Na co do prdele čekáš? Střílej do něj!
-44A5D74E	Vem tělo, Noahu. Ještě za něco stojí.
-46D0052B	Smrdíš, kámo...
-48D535C4	~sl:0:1.87~Co je s tebou? To jsme my!~sl:0.36~Jdi chytit pana Mangrovea, ty vole!
-495C3E39	To si snad děláš prdel.
-4972FA5B	~sl:0:2.09~Sakra! Ztratil jsem ho z dohledu.~sl:0.25~Noahu, leť níž! Musíme ho dostat z těch stromů!
-49BA1EED	Pořád ho můžete, no, prozkoumat a tak, že jo?
-49F90022	~sl:0:4.98~Neuteče. Označil jsem jeho teritorium, sleduju pohyb.~sl:0.12~A utlumil jsem pole jeho kleteb.
-4A018CE3	Odtud na něj netrefím.
-4D6EAF9B	Má v sobě další.
-4FCCDA73	Gausmetr... mám...
-5134B8A1	~sl:0:1.84~Lže...~sl:0.93~Kirk lže...
-5186E4C6	Letíme helikoptérou?~n~~m~Jo.
-51B9108E	~sl:0:2.64~Jo, provedeme testy, jestli není mrtvej.~sl:0.33~Jo, asi je mrtvej. Paráda.
-52809D59	~sl:0:6.14~Mouchy. Jez... Žer... Mouchy...~sl:0.51~Musíme jíst mouchy...
-531F33F0	Běží k těm budovám! Vezmi nás dolů, Noahu.
-54B3ABE9	~sl:0:4.01~Co to, kurva, je? My jsme ho měli! A teď je mrtvej!~sl:0.21~Dost, už fakt dost!
-55A36C22	Ani mi nepoděkuješ?
-5661ED48	~sl:0:1.18~Nech těch kravin!~sl:0.16~Už takhle je to posraný, nedělej to ještě horší!
-58C8141F	Jo, jasně, proč ne? Umíš lítat s vrtulníkem, tak můžeš dělat i vědu.
-5AF80C3B	Je to... Kirk?
-5B9FA36F	Přišel čas, Lucio. Teď ho chytíme.
-5CDC9F6D	Kirk, hele...
-5F6A8CDB	Asi jo! Tak jdeme!
-5FAB6F19	Hej, klid.
-5FE66B4D	Co to...
-6026B247	Infračervenej teploměr, mám. UV svítilna, mám. Kamera, mám...
-64032720	~sl:0:4.71~A kdo sbíral vzorky chemických par z jeho stromových manželek?~sl:0.37~Kdo se plazil po bažině a stavěl EMF senzory, aby ho vystopoval?
-641F4319	ale budeš ho muset párkrát trefit.~n~~m~Dobře.
-64D52F4E	~tone~ [kašle] ~tone~
-665FA40A	~sl:2.16:1.52~Sherrick.~sl:0.09~Sherrick... to je jméno.
-68ACD461	Přebíjím.
-69568188	Cože, chystáme noční razii na pana Mangrovea?
-6BFF3DB2	Co to...
-6C81BF43	~sl:0:5.13~Mouchy... mrtvoly...~sl:0.06~Mrtví kanci... Najdi mouchy!
-6CD79840	~sl:0:3.75~Co... Co ti, do prdele, tak trvalo?~sl:0.36~Chceš snad větší podíl?
-6E8D8968	~sl:0:0.91~Kirku?~sl:0.05~Do prdele, chytili ho! Skunkopaviáni to tu ovládli!
-6E9D8B31	S kódem ke všem účtům Harryho Sherricka.
-70992F38	~sl:0:2.32~To je hnus. Ale on už nežije.~sl:0.23~Něco mu při zvednutí vykape?
-7180FC4A	Hej! Vyhnali jsme ho na ostrov! Jdi tam a chytni ho!
-71F044CF	No... Technicky jsi ho chytil, ne?
-72771C9F	Potřebovali jsme to, co on věděl, debile! Ty zasranej lovče skunkopaviánů...
-7428A1FA	Do prdele...
-75CB952A	Hej... klídek, kámo...
-76EA70DC	Beru ještě pár šipek!
-772506D8	~sl:0:3.9~Poslouchej mě... Poslouchej!~sl:0.1:3.5~Kirk... věřit...~sl:0.18~Nevěř mu... Kirk... Kirk...
-7BA0E371	Zní to dobře...
-7C06A603	~sl:0:3.71~A co kdyby takhle... Jestli je to on, jestli ho najdem,~sl:0.13:3.21~a jestli konečně zmlkneš, dám ti část.~sl:0.4~Nic víc nedostaneš.
-7C9EA4C1	Najdi... Kirka...
-80620232	Ne, kurva, to není on...
-82026F46	~sl:0:1.67~Hej, užij si to při jídle, nebo...~sl:0.48~ať už děláš cokoliv s lidma.
-8338E0F4	Nedrž se zpátky! Střílej!
-844D9E77	Pořád můžete... nevím. Zkoumat ho nebo tak.
-88799150	Takže vy hajzlové ho teď budete vědecky zkoumat?
-88F7FDF9	Kirku! Hele, Kirku!~n~~m~Podrazák...
-89187B74	~sl:0:1.93~Asi ti musím poslat prachy, co?~sl:0.6:3.51~No, tu svou část dohody splním, ale abys věděl...~sl:0.21~opravdovej lovec skunkopaviánů pochyby nemá.
-8A738983	O jakým tetování jsi to říkal, Kirku?
-8A8A7AC8	Ne ne, co je to za zasranost...
-8C271C31	No tak, kluku! Prostě si lehni a počkej, až tě chytíme!
-8E17BE00	~sl:1.57:5.67~Ššš... poslouchej to bzučení.~sl:0.08:3.62~Hledej mršinu.~sl:0.13~Najdi mouchy.
-8EAB573B	Mezi námi je to v pohodě, dobře?
-91B45300	Do prdele!
-93DA91C4	~sl:0:2.01~Dobře, do prdele, to je on! To je Sherrick!~sl:0.62~Střílej do něj, dám ti podíl!
-9417145D	Jeho území končí tam, kam sahá jeho vztek a smrad.
-94D38788	Znám ho líp než kdokoli jiný. Líp než on sám sebe.
-95B41889	Dobře. Ale „jestli“ mě vyšachujete, budete se mnou mít problém...
-979E43F9	Mám ho.
-98045F07	~sl:0:1.6~Hej, hej, hej, kam jdeš?~sl:0.35~Zahnali jsme ho na ostrově! Jdi ho vytáhnout!
-9A41AD94	Do prdele, mě teda nedostaneš!
-9A8FE16C	Já mizím, končím!
-9D5768A4	~sl:0:3.06~Co? Počkej, jak sakra...~sl:0.37:3.34~Kurva...~sl:2.03:2.56~Dobře, poslouchej.~sl:0.41~Někde pod těma vlasama je tetování QR kódu.
-9DBEDACE	Kirku, kdo je ten Harry Sherrick?
-9E529BBE	~sl:0:3.37~Žiješ s jeho kletbou ty? To těžko.~sl:0.51~Zasloužil jsem si to i víc.
-9E941BE9	Ach!
-9F0923C5	Dobře, co se to tu kurva děje?
-9F0FDA42	Fajn. Ale „jestli“ se mě pokusíte vyšachovat? Budete toho litovat...
-A04F536B	Hej! Lucio! Už ho máš? Je tam pan Mangrove?
-A055AABA	Střílej do něj. Střílej do něj, do prdele!
-A085FAB8	~sl:0:1.64~Takže jsem v podstatě všechno udělal.~sl:0.7~Znamená to, že připadnou tobě všechny zásluhy?
-A146D7D2	Prostě nás sakra odsud odvez!
-A46B010F	Dej mu ještě jednu.
-A504596B	Přestaň, kurva, troubit! Rušíš to vybavení!
-A67A3923	~sl:0:4.08~Těmi figurínami odkryl karty. Snažil se nás zastrašit,~sl:0.14~ale ukázal jenom to, že není všude, i když chce, abychom si to mysleli.
-A6E7F953	Dobře, co se to tu kurva děje?
-A8EBE694	Ještě jeden zásah.
-AABCAF49	Hej, Kirku. Kdo je ten Harry Sherrick?
-ABC05E11	Ne, seru na tohle!
-ABD8508F	Jo, najděme lepší úhel.
-AE5393F6	Cože? Ani nepoděkuješ?
-AF05734F	Střílejí na nás! Na tohle mě nikdo necvičil!
-AFA995C6	Dobře, jdeme pro pana Mangrovea.
-AFE43A56	To je naše šance!
-B029CD14	Aaa! Jdi do prdele, leží na tobě kurva kletba!
-B041BF44	~sl:0:1.58~Střílej na něj, do prdele!~sl:0.7~Na co, do prdele, čekáš?! Aaa!
-B0B1506E	~sl:0:3.44~Děkuju za zničení desetiletýho výzkumu?~sl:0.49~Ne, nemyslím si.
-B0C9C9CA	Hej, nedělej to!
-B174CF18	~sl:0:3.65~Jo. Je to mezidimenzionální smrad, ale jakmile jsem přenastavil~sl:0.02~pachový senzory dronů podle toho svinčíku, co nadělal ze svých stromových manželek,
-B3469214	~tone~ [kašle] ~tone~
-B3844CAB	Co to kurva je?
-B43ED440	Kurva, tamhle je...
-B5A7ADFE	Kurva! Nedovolím ti ho vzít! Pracoval jsem na tom sakra tvrdě!
-B61A7833	Hej, přestaň blbnout! Ještě trefíš náš úlovek!
-B67CE701	Vidíš ho dole? Nakopni mu pár šipek!
-B67DF14A	To je dost na hovno, že všechny zásluhy sebereš ty, když jsem všechno udělala já.
-B849D646	Počkej, počkej, počkej...
-B898378C	~sl:1.63~A ještě! Jez víc...
-B913497C	~sl:0:2.62~Harry Sherrick.~sl:0.1:3.76~Pomozte! Bože... kde jsem?~sl:2.82~Bažina... Já jsem bažina...
-B9CF6B20	~sl:0:1.99~Jo, ale co s ním teď?~sl:0.05~Kirk řek, že ho potřebujem živýho. Potřebujem ho živýho!
-BA51F886	Zpomaluje! Funguje to!
-BD73FD8B	~sl:0:7.6~Poslouchej... teď tě vzala bažina...~sl:0.22~Jako mě taky... Vzala mě...
-BDA483E9	Hej... klídek...
-BE361263	Stůj! Nechovej se jak hajzl!
-BE58E039	Další šipka je v něm.
-BEEDB78E	O jakým tetování jsi to říkal, Kirku?
-C1A5E8FE	To si snad děláš prdel.
-C2409D50	Přestaň blbnout!
-C2F09C17	Kirk...
-C2F4F218	Ale fakt to smrdí...
-C3093199	Co to kurva je?
-C4E1A8EF	Musím přebít.
-C4EA37BE	Mezi náma je to v pohodě, že?
-C615EA0C	~sl:0:3.2~Co dokáže a co si zaslouží.~sl:0.16~Dnes v noci dostane, co mu patří.
-C8B47E94	Vidím, že někde dole se něco hýbe.
-CAD828B7	~sl:0:2.43~Jestli něco uvidíš, střílej!~sl:0.36~Musíme ho jen znovu dostat na otevřený prostor!
-CB115385	Hej. Máš ho, že jo?
-CBF5FC43	No tak, vystřel na něj.
-CCC485B3	Zdá se, že máš pana Mangrovea úplně prokouknutýho.
-CCE403D2	~sl:0.28:2.73~Poslouchej, to je jen bláznivá teorie.~sl:0~Sherrick pravděpodobně už dávno není mezi živýma.
-CD22A49F	~sl:0:2~~tone~ [chroptí] ~tone~
-CD81BD0C	Vypadá to, že jsi nakonec vyhrál ty, kámo.
-CE2BEC77	~sl:0:1.28~To na tebe čekáme?~sl:0.16~Běž za Kirkem, ať to rozjedem.
-CF99D812	Tak ty jsi taky lovec skunkopaviánů?
-D096888D	EVP zapnuto, přijímač duchů zapnutý, infračervené světlo zapnuto...
-D0ABA02C	Střílej do něj, no tak!
-D132389A	~sl:0:3.56~Musíš najít Kirka...
-D375A254	~sl:0:2.21~Dostaneš hovno.~sl:0.45:4.47~S mrtvým panem Mangrovem se nedá nic dělat, jen čichat, jak smrdí.~sl:0.61~Možná ho vycpu a nechám turisty, ať se s ním fotěj.
-D7851252	~sl:0:6.87~Příliš dlouho... Kolik času... Nejedl jsem... Hladový...~sl:0.2~Musíš jíst... Žer mouchy. Žer mouchy!
-D7E9286A	~sl:0:4.63~Sežer mouchy. Najdi Kirka...~sl:0.69:3.4~Je pozdě... Sherrik...~sl:0.17~Ne! Jsem bažina. Ty jsi bažina!
-D81EC363	~sl:0~Doufám, že ti bude chutnat! Jestli jíš lidi nebo co.
-DA7587CD	~sl:0:2.36~Jo, jak se ti to líbí, Mangrove?~sl:1.32~Trefíme ho ještě jednou!
-DAD928E4	Zdá se, že jsi přece jen vyhrál...
-DBE0BBD5	~sl:0:2.6~Věříš ještě na nějaký bláznivý sračky kromě pana Mangrovea?~sl:0.78~Jen ať to vím, než s tebou někam poletím.
-DC6DC015	~sl:1.28:8.28~Žer mouchy. Jsme močál. Kirk ti to neřekl.~sl:0.17~Žer mouchy. Kirk ti to neřekl.
-DD0BF1CB	~sl:0:1.7~Tady je...~sl:0.41:2.89~Sakra, je mrtvej?~sl:0.75~Kurva, potřebovali jsme ho živýho! Čím jsi ho to kurva trefil?
-DE89A93D	~sl:0:4.72~a nakalibroval jsem síť izotropních EMF senzorů podle jeho území,~sl:0.1~věděl jsem, kam půjde, dřív než on sám.
 E16041F2	~sl:1.21:4.54~Bažina... Jsem bažina...~sl:0.14:3.5~Teď jsi bažina...~sl:0.12~Jsme bažina...
-E1D68238	~sl:1.18~Zaplatím ti, tak se jen ne stresuj.
-E2A97705	~sl:0:6.97~Maso... hnije. Mouchy...~sl:0.08~Hledej mrtvoly. Žer mouchy.
+772506D8	~sl:0:3.9~Poslouchej mě... Poslouchej!~sl:0.1:3.5~Kirk... věřit...~sl:0.18~Nevěř mu... Kirk... Kirk...
+52809D59	~sl:0:6.14~Mouchy. Jez... Žer... Mouchy...~sl:0.51~Musíme jíst mouchy...
+665FA40A	~sl:2.16:1.52~Sherrick.~sl:0.09~Sherrick... to je jméno.
+B913497C	~sl:0:2.62~Harry Sherrick.~sl:0.1:3.76~Pomozte! Bože... kde jsem?~sl:2.82~Bažina... Já jsem bažina...
+A04F536B	Hej! Lucio! Už ho máš? Je tam pan Mangrove?
+01A9377B	Hej! Jasone! Už ho máš? Je tam pan Mangrove?
+98045F07	~sl:0:1.6~Hej, hej, hej, kam jdeš?~sl:0.35~Zahnali jsme ho na ostrově! Jdi ho vytáhnout!
+7180FC4A	Hej! Vyhnali jsme ho na ostrov! Jdi tam a chytni ho!
+5FAB6F19	Hej, klid.
+35408342	Hej! Nech těch sraček.
+C2409D50	Přestaň blbnout!
+B0C9C9CA	Hej, nedělej to!
+BE361263	Stůj! Nechovej se jak hajzl!
+A504596B	Přestaň, kurva, troubit! Rušíš to vybavení!
+1482F62E	Do prdele!
+30682DFC	Ty vole, mizím!
+3A8E016D	Co to, kurva, děláš? Pojď dolů, blázne!
+1C739AD0	~sl:0:3.72~Když věříš na pana Mangrovea, na jaký další šílenosti ještě věříš?~sl:0.13~Jen to chci vědět, než vzlétneš.
+89187B74	~sl:0:1.93~Asi ti musím poslat prachy, co?~sl:0.6:3.51~No, tu svou část dohody splním, ale abys věděl...~sl:0.21~opravdovej lovec skunkopaviánů pochyby nemá.
+0DD884F2	~sl:0:2.98~Ale to je jedno! Mám svoji cenu.~sl:0.48:2.76~Tenhle objev navždy změní svět.~sl:0.54~A taky můj bankovní účet navždy změní.
+FC0046F6	Kurva, Kirku! Ten je mrtvej, do prdele! Mizím!
+46D0052B	Smrdíš, kámo...
+3C437886	Musíš! Sněz mouchu.
+9DBEDACE	Kirku, kdo je ten Harry Sherrick?
+8338E0F4	Nedrž se zpátky! Střílej!
+AFE43A56	To je naše šance!
+CB115385	Hej. Máš ho, že jo?
+B9CF6B20	~sl:0:1.99~Jo, ale co s ním teď?~sl:0.05~Kirk řek, že ho potřebujem živýho. Potřebujem ho živýho!
+ABC05E11	Ne, seru na tohle!
+2E6E457E	~sl:0:7.11~Jez. Všichni jedí. Jako aligátor jí, tak i ty musíš jíst.~sl:0.34~Sherrik... Jsem bažina. Teď my jsme bažina... Jez...
+D0ABA02C	Střílej do něj, no tak!
+44A5D74E	Vem tělo, Noahu. Ještě za něco stojí.
+70992F38	~sl:0:2.32~To je hnus. Ale on už nežije.~sl:0.23~Něco mu při zvednutí vykape?
+5F6A8CDB	Asi jo! Tak jdeme!
+7428A1FA	A kurva...
+B898378C	~sl:1.63~A ještě! Jez víc...
+06A487C1	Tam! Vidím skunkopaviána! Střílet!
+54B3ABE9	~sl:0:4.01~Co to, kurva, je? My jsme ho měli! A teď je mrtvej!~sl:0.21~Dost, už fakt dost!
+AF05734F	Střílejí na nás! Na tohle mě nikdo necvičil!
+A146D7D2	Prostě nás sakra odsud odvez!
+6C81BF43	~sl:0:5.13~Mouchy... mrtvoly...~sl:0.06~Mrtví kanci... Najdi mouchy!
+DBE0BBD5	~sl:0:2.6~Věříš ještě na nějaký bláznivý sračky kromě pana Mangrovea?~sl:0.78~Jen ať to vím, než s tebou někam poletím.
+88799150	Takže vy hajzlové ho teď budete vědecky zkoumat?
+55A36C22	Ani mi nepoděkuješ?
+49BA1EED	Pořád ho můžete, no, prozkoumat a tak, že jo?
+80620232	Ne, kurva, to není on...
+BA51F886	Zpomaluje! Funguje to!
+8C271C31	No tak, kluku! Prostě si lehni a počkej, až tě chytíme!
+48D535C4	~sl:0:1.87~Co je s tebou? To jsme my!~sl:0.36~Jdi chytit pana Mangrovea, ty vole!
+71F044CF	No... Technicky jsi ho chytil, ne?
+531F33F0	Běží k těm budovám! Vezmi nás dolů, Noahu.
+FF8E8CAC	Až se dostanem dolů, jdi za ním. Ale buď připravenej.
+1486981C	Co to, kurva?
+4972FA5B	~sl:0:2.09~Sakra! Ztratil jsem ho z dohledu.~sl:0.25~Noahu, leť níž! Musíme ho dostat z těch stromů!
+4A018CE3	Odtud na něj netrefím.
+ABD8508F	Jo, najděme lepší úhel.
+95B41889	Dobře. Ale „jestli“ mě vyšachujete, budete se mnou mít problém...
+B0B1506E	~sl:0:3.44~Děkuju za zničení desetiletýho výzkumu?~sl:0.49~Ne, nemyslím si.
+30F3E381	Myslím, že jsem něco viděl támhle dole.
+B61A7833	Hej, přestaň blbnout! Ještě trefíš náš úlovek!
+24E71FE9	Sakra! Ne, choď do prdele s tím, jdi taky do prdele!
+00182BF9	Takže vy dva idioti ho teď budete vědecky zkoumat?
+CAD828B7	~sl:0:2.43~Jestli něco uvidíš, střílej!~sl:0.36~Musíme ho jen znovu dostat na otevřený prostor!
+58C8141F	Jo, jasně, proč ne? Umíš lítat s vrtulníkem, tak můžeš dělat i vědu.
+3C6A04D4	Na kraji lesa! Co to je?
+D81EC363	~sl:0~Doufám, že ti bude chutnat! Jestli jíš lidi nebo co.
+51B9108E	~sl:0:2.64~Jo, provedeme testy, jestli není mrtvej.~sl:0.33~Jo, asi je mrtvej. Paráda.
+F97A8419	~sl:0:1.25~Tak se kouknem...~sl:0.05:3.91~Gravitace je jen kvůli magnetům ve vnitřku duté Země,~sl:0~ale neboj se, princip letu je stejnej.
+91B45300	Do prdele!
 E39CFBFA	Neblbni a vylez z helikoptéry!
-E3A8C445	~sl:0:3.21~Jo. Přestal jsem vozit turisty, abych se tomu mohl věnovat naplno.~sl:0.29~Zatím to nevydělalo, ale... třeba dneska!
-E4BD5546	Cože? Zaútočíme na pana Mangrovea ze vzduchu?
-EA7E8CC5	~sl:0.66:1~Bingo!
-EB2F1A98	Už je chytíme. Jo, už je chytíme.
-EBBFAA61	Dobře! Pošli do něj šipku.
+F8EBE71A	~sl:0:4.1~Tolik práce. Dlouhý roky jsem sbíral vzorky chemických par,~sl:0.21~stavěl EMF senzory, žil jsem pod jeho kletbou.
+410DF761	A teď je mrtvej. Víš, kolik jsem kvůli tobě prodělal?
 EE83A9B0	Tak co je teď v plánu?
+9F0FDA42	Fajn. Ale „jestli“ se mě pokusíte vyšachovat? Budete toho litovat...
+69568188	Cože, chystáme noční razii na pana Mangrovea?
+AABCAF49	Hej, Kirku. Kdo je ten Harry Sherrick?
+844D9E77	Pořád můžete... nevím. Zkoumat ho nebo tak.
+DC6DC015	~sl:1.28:8.28~Žer mouchy. Jsme močál. Kirk ti to neřekl.~sl:0.17~Žer mouchy. Kirk ti to neřekl.
+FB40FDBB	~sl:0:3.46~Zjisti to, co ví bažina...~sl:0.52:2.27~Sherrick... ne! Ne Sherrick!~sl:0.1:7.04~Bažina sežrala Sherricka... teď jsme bažina.~sl:0.14~Žer mouchy!
+EBBFAA61	Dobře! Pošli do něj šipku.
+DA7587CD	~sl:0:2.36~Jo, jak se ti to líbí, Mangrove?~sl:1.32~Trefíme ho ještě jednou!
+23C37794	~sl:0:3.04~Ne. Zastav...~sl:0.37:8.15~Zpátky... Vrať se... Neodcházej. Musíš to vidět.~sl:0.76~Musíš jíst...
+8A738983	O jakým tetování jsi to říkal, Kirku?
+C2F09C17	Kirk...
+D132389A	~sl:0:3.56~Musíš najít Kirka...
+5134B8A1	~sl:0:1.84~Lže...~sl:0.93~Kirk lže...
+D375A254	~sl:0:2.21~Dostaneš hovno.~sl:0.45:4.47~S mrtvým panem Mangrovem se nedá nic dělat, jen čichat, jak smrdí.~sl:0.61~Možná ho vycpu a nechám turisty, ať se s ním fotěj.
+B67DF14A	To je dost na hovno, že všechny zásluhy sebereš ty, když jsem všechno udělala já.
+3FA9F7EA	~sl:0:8.76~Žer mouchy... Jo, bažina krmí. Bažina žere.~sl:0.13~My jsme bažina. Bažina ví...
+D7E9286A	~sl:0:4.63~Sežer mouchy. Najdi Kirka...~sl:0.69:3.4~Je pozdě... Sherrik...~sl:0.17~Ne! Jsem bažina. Ty jsi bažina!
+3FD9F8F5	Vymyslel jsi, co s ním?
+1A53CEB4	~sl:0:2.36~Řekneš mi, kdo je ten Harry Sherrick.~sl:0.09~Nebo nechám našeho kamaráda, ať si tě podá.
+E4BD5546	Cože? Zaútočíme na pana Mangrovea ze vzduchu?
+DD0BF1CB	~sl:0:1.7~Tady je...~sl:0.41:2.89~Sakra, je mrtvej?~sl:0.75~Kurva, potřebovali jsme ho živýho! Čím jsi ho to kurva trefil?
+72771C9F	Potřebovali jsme to, co on věděl, debile! Ty zasranej lovče skunkopaviánů...
+189703BE	Je zase mezi stromy. Připrav se, vyplašíme ho.
+AFA995C6	Dobře, jdeme pro pana Mangrovea.
+319AFCF3	~sl:0:1.84~Helikoptéru zabírá mrtvej skunkopavián,~sl:0.03:2.4~tak si domů přes bažinu pěkně šlapej po svejch.~sl:0.66~Díky za nic!
+E2A97705	~sl:0:6.97~Maso... hnije. Mouchy...~sl:0.08~Hledej mrtvoly. Žer mouchy.
+E3A8C445	~sl:0:3.21~Jo. Přestal jsem vozit turisty, abych se tomu mohl věnovat naplno.~sl:0.29~Zatím to nevydělalo, ale... třeba dneska!
+3783470C	Co dostanu, když ti přivezu pana Mangrovea... mrtvého?
+B43ED440	Kurva, tamhle je...
+8EAB573B	Mezi námi je to v pohodě, dobře?
+B029CD14	Aaa! Jdi do prdele, leží na tobě kurva kletba!
+AE5393F6	Cože? Ani nepoděkuješ?
+3034E60A	Tak jaká je odměna za mrtvého pana Mangrovea?
+9D5768A4	~sl:0:3.06~Co? Počkej, jak sakra...~sl:0.37:3.34~Kurva...~sl:2.03:2.56~Dobře, poslouchej.~sl:0.41~Někde pod tou srstí je tetování QR kódu.
+6E9D8B31	S kódem ke všem účtům Harryho Sherricka.
+7C06A603	~sl:0:3.71~A co kdyby takhle... Jestli je to on, jestli ho najdem,~sl:0.13:3.21~a jestli konečně zmlkneš, dám ti část.~sl:0.4~Nic víc nedostaneš.
+8E17BE00	~sl:1.57:5.67~Ššš... poslouchej to bzučení.~sl:0.08:3.62~Hledej mršinu.~sl:0.13~Najdi mouchy.
+A085FAB8	~sl:0:1.64~Takže jsem v podstatě všechno udělal.~sl:0.7~Znamená to, že připadnou tobě všechny zásluhy?
+B5A7ADFE	Kurva! Nedovolím ti ho vzít! Pracoval jsem na tom sakra tvrdě!
+64032720	~sl:0:4.71~A kdo sbíral vzorky chemických par z jeho stromových manželek?~sl:0.37~Kdo se plazil po bažině a stavěl EMF senzory, aby ho vystopoval?
+9E529BBE	~sl:0:3.37~Žiješ s jeho kletbou ty? To těžko.~sl:0.51~Zasloužil jsem si to i víc.
+CF99D812	Tak ty jsi taky lovec skunkopaviánů?
+12DC204B	~sl:0:1.6~Řekni, kdo je ten Harry Sherrick,~sl:0.07~jinak tě nechám posraným skunkopaviánům.
+2D678014	Vypadá to, že tě nezabil! A máš štěstí, co? Čas to zkontrolovat.
+DAD928E4	Zdá se, že jsi přece jen vyhrál...
+0C09E26F	Sakra, tady je...
+C4EA37BE	Mezi náma je to v pohodě, že?
+D7851252	~sl:0:6.87~Příliš dlouho... Kolik času... Nejedl jsem... Hladový...~sl:0.2~Musíš jíst... Žer mouchy. Žer mouchy!
+5661ED48	~sl:0:1.18~Nech těch kravin!~sl:0.16~Už takhle je to posraný, nedělej to ještě horší!
+191C5DDD	Do prdele! Noah? Ty jsi kurevský maniak!
+1808DD74	Je to... Kirk?
+9A41AD94	Do prdele, mě teda nedostaneš!
+22C3107A	Ee... patříš do tý smečky lovců skunkopaviánů?
+C8B47E94	Vidím, že někde dole se něco hýbe.
+BEEDB78E	O jakým tetování jsi to říkal, Kirku?
+82026F46	~sl:0:1.67~Hej, užij si to při jídle, nebo...~sl:0.48~ať už děláš cokoliv s lidma.
+25690F29	Ježiš, jak děsně páchneš, kámo...
+B67CE701	Vidíš ho dole? Nakopni mu pár šipek!
+EB2F1A98	Už ho dostanem. Jo, už ho dostanem.
+FA76B927	C-co když je to jen obyčejnej skunkopavián?
+0794D363	~sl:0:4.01~Jo, je to skunkopavián, ale ne jen tak „nějakej“ skunkopavián.~sl:0.22~Tohle je TEN skunkopavián.
+19A37780	~sl:0:3.01~Člověk, kterého zkreslení prostoru~sl:0.11~a mocné prokletí proměnilo ve skunkopaviána. A my ho chytili. Jo, chytili.
+CD81BD0C	Vypadá to, že jsi nakonec vyhrál ty, kámo.
+27DE2DFD	~sl:0:2.45~Jo, jo! Odvezem ho na, eh...~sl:0.14:2.89~n-na jedno místo. Jo, na jedno místo.~sl:0.17~Prohlídnem ho pořádně. Víš, mikroskopy a takový sračky? Jo.
+5B9FA36F	Přišel čas, Lucio. Teď ho chytíme.
+49F90022	~sl:0:4.98~Neuteče. Označil jsem jeho teritorium, sleduju pohyb.~sl:0.12~A utlumil jsem pole jeho kleteb.
+7BA0E371	Zní to dobře...
+A67A3923	~sl:0:4.08~Těmi figurínami odkryl karty. Snažil se nás zastrašit,~sl:0.14~ale ukázal jenom to, že není všude, i když chce, abychom si to mysleli.
+9417145D	Jeho území končí tam, kam sahá jeho vztek a smrad.
+C2F4F218	Ale fakt to smrdí...
+B174CF18	~sl:0:3.65~Jo. Je to mezidimenzionální smrad, ale jakmile jsem přenastavil~sl:0.02~pachový senzory dronů podle toho svinčíku, co nadělal ze svých stromových manželek,
+DE89A93D	~sl:0:4.72~a nakalibroval jsem síť izotropních EMF senzorů podle jeho území,~sl:0.1~věděl jsem, kam půjde, dřív než on sám.
+CCC485B3	Zdá se, že máš pana Mangrovea úplně prokouknutýho.
+94D38788	Znám ho líp než kdokoli jiný. Líp než on sám sebe.
+C615EA0C	~sl:0:3.2~Co dokáže a co si zaslouží.~sl:0.16~Dnes v noci dostane, co mu patří.
+6E8D8968	~sl:0:0.91~Kirku?~sl:0.05~Do prdele, chytili ho! Skunkopaviáni to tu ovládli!
+9A8FE16C	Já mizím, končím!
+5AF80C3B	Je to... Kirk?
+FE9A9C60	Nabiju.
+C4E1A8EF	Musím přebít.
+3933DC70	~sl:0:1~Co?~sl:0.94~Jak do prdele o tom víš?
+CCE403D2	~sl:0.28:2.73~Poslouchej, to je jen bláznivá teorie.~sl:0~Sherrick pravděpodobně už dávno není mezi živýma.
+FEA5E755	~sl:0.84:2.43~Počkej, ty... nemyslíš, že je to on, ne?~sl:0.02~To je šílený!
 EE9F4748	~sl:0:1.68~No kurva... on je vzhůru.~sl:1.62~Střílej do něj.
-EF4F4450	Najdi... Kirka...
+A055AABA	Střílej do něj. Střílej do něj, do prdele!
+93DA91C4	~sl:0:2.01~Dobře, do prdele, to je on! To je Sherrick!~sl:0.62~Střílej do něj, dám ti podíl!
+25F071E9	~sl:3.45~Co ti, sakra, tak trvalo?
+FB0A1C1D	~sl:0:1.65~Co chceš, větší podíl?~sl:0.42~Zaplatím ti, neřeš to.
+FC40B049	~sl:2.05:3.87~Do prdele... Co to sakra bylo?
+EA7E8CC5	~sl:0.66:1~Bingo!
+1FB5F733	Co se ti, sakra, stalo? Spory?
+0DF853B8	~sl:0:1.04~No tak, vzchop se.~sl:0.62~Musíš mi... pomoct ho přenést.
+355C227F	Kurva... on je ještě při vědomí.
+A46B010F	Dej mu ještě jednu.
+3F79E980	Co ti, do hajzlu, tak trvalo?
+252AB4E2	~sl:0:1.65~Co chceš, větší podíl?~sl:0.07~Zaplatím, neboj se.
+6CD79840	~sl:0:3.75~Co... Co ti, do prdele, tak trvalo?~sl:0.36~Chceš snad větší podíl?
+E1D68238	~sl:1.18~Zaplatím ti, tak se jen ne stresuj.
+410F65DC	Máme ho.
+15E60F8A	Znovu jsem ho trefil.
+2394AAE7	Další zásah.
+BE58E039	Další šipka je v něm.
+979E43F9	Mám ho.
+A8EBE694	Ještě jeden zásah.
+3A1C08F6	Zásah.
+4D6EAF9B	Má v sobě další.
+B041BF44	~sl:0:1.58~Střílej na něj, do prdele!~sl:0.7~Na co, do prdele, čekáš?! Aaa!
+9E941BE9	Ach!
+68ACD461	Přebíjím.
+76EA70DC	Beru ještě pár šipek!
+043F1A02	Do hajzlu!
+1FCAD119	Střílej na něj!
+3AA42183	Atmosférický tlak – 30,50 palců rtuti. Vítr fouká rychlostí 1,03 uzlu...
+4186148F	Na co do prdele čekáš? Střílej do něj!
+4FCCDA73	Gausmetr... mám...
+6026B247	Infračervenej teploměr, mám. UV svítilna, mám. Kamera, mám...
+75CB952A	Hej... klídek, kámo...
+BDA483E9	Hej... klídek...
+CBF5FC43	No tak, vystřel na něj.
+CD22A49F	~sl:0:2~~tone~ [chroptí] ~tone~
+CE2BEC77	~sl:0:1.28~To na tebe čekáme?~sl:0.16~Běž za Kirkem, ať to rozjedem.
+D096888D	EVP zapnuto, přijímač duchů zapnutý, infračervené světlo zapnuto...
 F08D32EC	~sl:2.61~Dobře. Opatrnost nikdy neuškodí.
 F819066F	EMF – 16 729 voltů na metr... Ách...
-F8B8332A	Podmínky skoro ideální.~n~~m~Jsem připravená.
-F8EBE71A	~sl:0:4.1~Tolik práce. Dlouhý roky jsem sbíral vzorky chemických par,~sl:0.21~stavěl EMF senzory, žil jsem pod jeho kletbou.
-F97A8419	~sl:0:1.25~Tak se kouknem...~sl:0.05:3.91~Gravitace je jen kvůli magnetům ve vnitřku duté Země,~sl:0~ale neboj se, princip letu je stejnej.
-FA422006	Ne ne, co je to za zasranost...
-FA76B927	C-co když je to jen obyčejnej skunkopavián?
-FB0A1C1D	~sl:0:1.65~Co chceš, větší podíl?~sl:0.42~Zaplatím ti, neřeš to.
-FB40FDBB	~sl:0:3.46~Zjisti to, co ví bažina...~sl:0.52:2.27~Sherrick... ne! Ne Sherrick!~sl:0.1:7.04~Bažina sežrala Sherricka... teď jsme bažina.~sl:0.14~Žer mouchy!
-FC0046F6	Kurva, Kirku! Ten je mrtvej, do prdele! Mizím!
-FC40B049	~sl:2.05:3.87~Do prdele... Co to sakra bylo?
-FE9A9C60	Nabiju.
-FEA5E755	~sl:0.84:2.43~Počkej, ty... nemyslíš, že je to on, ne?~sl:0.02~To je šílený!
-FF8E8CAC	Až se dostanem dolů, jdi za ním. Ale buď připravenej.

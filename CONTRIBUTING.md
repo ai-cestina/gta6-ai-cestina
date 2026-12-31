@@ -34,7 +34,7 @@ Kontrola proběhne sama. Když něco nesedí, uvidíš to přímo u řádku. Opr
 
 Číslo souboru je číslo tabulky ve hře, velké tabulky jsou rozdělené na části.
 
-Kde známe pořadí, jdou řádky za sebou tak, jak zazní ve hře. Platí to pro většinu televizních pořadů a reklam a zatím pro začátek příběhu. Větu tak vidíš i s tím, co jí předchází. Ostatní řádky jsou seřazené podle kódu, takže sousední věty spolu nesouvisí. V souborech, kde známe pořadí jen zčásti (třeba `0840` a `0843`), jsou seřazené věty nahoře a zbytek pod nimi.
+Řádky jednoho rozhovoru jdou za sebou tak, jak zazní ve hře, a rozhovor není nikdy rozdělený do dvou souborů. Větu tak vidíš i s tím, co jí předchází. Pořadí samotných rozhovorů ale známe jen zčásti: nahoře jsou ty zaznamenané při hraní, pod nimi zbytek. Dvě sousední věty proto můžou patřit ke dvěma různým rozhovorům. U lidí na ulici (`core-dialogue`) jsou řádky za sebou většinou jen různé varianty jednoho výkřiku. Texty, které k žádnému rozhovoru nepatří, jsou na konci souboru a seřazené podle kódu.
 
 ## Styl
 

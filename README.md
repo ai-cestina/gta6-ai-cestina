@@ -81,15 +81,15 @@ Stav k 31. 12. 2026, celkem 558 637 textů. Každý je započítaný jednou, po
 
 | Čí je dnešní znění | Jak vzniklo | Textů | Podíl |
 |---|---|---:|---:|
-| Claude Opus 5.5 a 5.6 | čtení celé tabulky v souvislostech, srovnání s angličtinou a polštinou, u sporných vět i s ruštinou, španělštinou a francouzštinou | 94 459 | 16,9 % |
-| Claude Opus 5.5 a 5.6 | oprava jednotlivých vět, které našla kontrola menším modelem, pravopisem, čtením textů zaznamenaných ve hře nebo hledáním podobných chyb | 68 792 | 12,3 % |
-| Claude Opus 5.5 a 5.6 | hromadné pravidlo, hlavně rod u Lucie a jednotná jména | 21 749 | 3,9 % |
+| Claude Opus 5.5 a 5.6 | čtení celé tabulky v souvislostech, srovnání s angličtinou a polštinou, u sporných vět i s ruštinou, španělštinou a francouzštinou | 105 947 | 19,0 % |
+| Claude Opus 5.5 a 5.6 | oprava jednotlivých vět, které našla kontrola menším modelem, pravopisem, čtením textů zaznamenaných ve hře nebo hledáním podobných chyb | 83 826 | 15,0 % |
+| Claude Opus 5.5 a 5.6 | hromadné pravidlo, hlavně rod u Lucie a jednotná jména | 21 750 | 3,9 % |
 | Claude Opus 5.5 a 5.6 | nový překlad textů, které v prvním překladu chyběly | 2 061 | 0,4 % |
-| Qwen 4 (35B, místní) | návrh opravy po jednotlivých větách podle angličtiny, polštiny a ruštiny, schválený Claudem | 17 830 | 3,2 % |
-| první překlad (model neznámý) | přečtený s celou tabulkou a ponechaný beze změny | 27 839 | 5,0 % |
-| první překlad (model neznámý) | zatím nepřečtený v souvislostech, tady je chyb nejvíc | 325 907 | 58,3 % |
+| Qwen 4 (35B, místní) | návrh opravy po jednotlivých větách podle angličtiny, polštiny a ruštiny, schválený Claudem | 16 830 | 3,0 % |
+| první překlad (model neznámý) | přečtený s celou tabulkou a ponechaný beze změny | 26 363 | 4,7 % |
+| první překlad (model neznámý) | zatím nepřečtený v souvislostech, tady je chyb nejvíc | 301 860 | 54,0 % |
 
-V souvislostech je zatím přečteno 301 z 1 227 tabulek, tedy 130 578 textů (23 %).
+V souvislostech je zatím přečteno 343 z 1 227 tabulek, tedy 140 970 textů (25 %).
 <!-- /stats -->
 
 ## Aktualizace

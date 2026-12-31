@@ -1,4 +1,72 @@
 hash	text
+72C60F49	Ďáblův spratku...
+E1166BEC	Máš víc problémů než já...
+D5F055A0	Žijeme v kurevsky smutných časech...
+23C350A9	Ahoj!
+34F0F304	Nebe už není tak modré jako dřív, co?
+BF20E245	Co? Co jsi řekl? Co jsi řekl?
+6B9D3B77	Cože? Za takový kecy tě pošlu do pekla! Přímo do zasranýho pekla!
+BADED05E	Jak jsem se sem dolů dostala?
+6E51B745	Bolí mě to!
+FF295082	Nedělej to! Neposlouchej ďáblovy příkazy!
+311B3465	Přeci bys nezabil starou ženskou bez důvodu...
+5AC3DD6F	Leonidská špíno!
+4780B6E9	Plebejče!
+8B7A94B2	Jdi ode mě, démone!
+C0ABFF14	Nedotýkej se mě! Jsem dáma!
+2298048C	Hajzle!
+3E0B3B72	Jdi dočerta!
+478F4D0B	Jdi do prdele, ty ďáblův výplode.
+C7C3CD72	Ne. Ne. Ne. Kurva vypadni.
+44141AD5	Hotovo!
+2DB16E10	To sis právě způsobil sám!
+05623232	Měj se.
+FAD91D20	Nevolej mi. Najdu si tě sám.
+E030F674	Kde ses naučil řídit?
+6EEE93F1	Někdo by ti měl vzít řidičák!
+2E9256C4	Hmm... a stejně špatně vidím...
+D38120A3	No... čemu čert, tomu čert...
+5C3E5352	Jasně, jdi do prdele!
+51F83EC6	Jste jen smetí. Nic víc.
+42A7608B	Žádné zasrané manýry!
+22581FED	Jdi do hajzlu! Ani ne nadávám, ale... kurva!
+B4D544DD	Jdi do prdele!
+B410BE10	Dítě, neříkáš nic, co už bych neslyšela.
+C5CAE184	Jestli se tak cítíš, máš na to právo.
+24289743	Za co to?
+4A5963A4	Hej, co je teď?
+47A55E3C	Počkej... moment!
+679AE5DB	Ani náhodou. Ty jsi jeden z nich.
+3E7B139C	Ne. Ne. Ne. Ne. Ne! Ne!
+98DDA5B1	Ne, ne. Čerta neposlouchám.
+869B012C	Nikdy. Démoni mě hledají a možná jsi jeden z nich.
+B28B590C	Jak vypadám, jako nějakej ukecanej Jenkie? V žádném případě! Vypadni.
+F823DD97	Hej, hej, hej, zastav se!
+4C9D8685	Hej, hej, hej!
+2848BA6D	Zvedni to! Ukaž trochu slušnosti.
+D2748EC2	Tady není Liberty City! Buď trochu ohleduplnej!
+1D623C17	Hej, hej!
+07CC10EB	Co?
+848D8C6B	Ne, ne, ne, ne. Seru na tebe, zmiz po chuj!
+7C3EFBCE	Ďáblův spratku, ďáblův spratku!
+8E847787	Poslední šance.
+B5B545E8	Co teď uděláš?
+097DD1FB	Ech, kvůli těm závislákům všichni vypadáme hrozně.
+E7B78E6F	To ti ďábel popletl hlavu. Drž se dál od nás, svatejch lidí.
+2C9A9834	Divnej hajzl. Vypadáš, jako by tě babička May přejela.
+CBC697CC	Ahoj...
+DD47BACE	Co?
+992CAFDD	Jsi vyhnanej, ďáblův spratku!
+61DB413B	Nechte nás bejt, proboha!
+AD86554F	Leonidská špíno!
+5E5B36FA	Ďáblův výplod! Ďáblův výplod!
+1720D56B	Už mám dost těch šmejdů, co si myslí, že mohou se lidmi dělat co chtějí! Tak dobře, začínáme!
+08DAB8DF	Vadí mi, že mě ti nevychovaní blbci shazujou kvůli tomu, že nemám domov. No, nemám, ale nakopu jim prdel!
+F4F9AAA8	Vítej, odpočiň si, pokud teda nejsi démon.
+6EDA1E67	Čau! Přišel ses připojit?
+AEB082F5	Jo, jo, teď už lituješ.
+E3F7ED83	Omluvu neberu. Chci, aby ses naučil zasranou lekci.
+9ACFDB3C	Pff. Přemýšlej, za co ses proměnil.
 0183252C	Mizím. Jsem pryč. Jako duch! Puf!
 025F1EBE	Bože, prosím, zachraň mě!
 02F488B2	Co to je...? Radši mi neříkej, že mě zas sleduješ!
@@ -6,13 +74,9 @@ hash	text
 040D6BA2	Prostě mě nech být, jo? Vypadni!
 0430316C	A co teď?
 055EDF6A	Snažíš se vystrašit starou paní. To je hezký…
-05623232	Měj se.
 06B4B190	Ne, s těmi nejsi, démon!
 07C0B9E0	Jo, jo.
-07CC10EB	Co?
 07FD933C	Jsi blázen, co?
-08DAB8DF	Vadí mi, že mě ti nevychovaní blbci shazujou kvůli tomu, že nemám domov. No, nemám, ale nakopu jim prdel!
-097DD1FB	Ech, kvůli těm závislákům všichni vypadáme hrozně.
 0BDBEF3D	Uvidíme se v zasraným pekle!
 0C2B65A5	Vyrůstal jsi bez tátovy facky, která by vyhnala démony. Proto jsi takovej, jakej jsi.
 0C388AF8	Víš, v mým věku se všechno pořád mění. Jedno ráno vstaneš a oni zase změnili barvu nebe!
@@ -31,47 +95,35 @@ hash	text
 1482E2FA	A ty jseš kdo? Nové členy brát nemáme.
 14DB0AF2	No tak! Konečně něco udělej!
 15C63902	Dobře...
-1720D56B	Už mám dost těch šmejdů, co si myslí, že mohou se lidmi dělat co chtějí! Tak dobře, začínáme!
-1770F4DF	Nevím, co říct.
+1770F4DF	To ti neřeknu.
 184CB644	Vím, že slyšíš!
 18D7CCFB	Nestihneš si to uvědomit a už budeš na mém místě. A co pak řekneš?
 193BC873	Tvoje holka je odporná. Promiň, ale někdo to říct musel.
 1992578E	Připoutej svého čokla, než ho budu muset zabít!
 1AAB36AC	Cíl do očí démona!
 1ABAC5CA	Nechte je bejt!
-1D623C17	Hej, hej!
 1D6361D5	Radši to hned zvedni.
 1D77DF7B	Teď někomu jinému vrať službu, jo?
 1DB6A04B	Udělej nám cestu.
 222B2187	A co jsem ti, kurva, udělala?
-22581FED	Jdi do hajzlu! Ani ne nadávám, ale... kurva!
-2298048C	Debile!
-23C350A9	Ahoj!
 240E0620	Nech starou pořádně vyspat, jestli nechceš průšvih!
-24289743	Za co to?
 24B02D17	Teď couvni, jestli chceš bejt v pohodě!
 26558006	Tvoje ženská nikdy nechodila do kurzu slušnýho chování, to ti řeknu!
 26CE6DCF	Poškozování majetku je fakt svině! Jseš démon!
-2848BA6D	Zvedni to! Ukaž trochu slušnosti.
 28A05671	Respektuj starý, když nechceš průser.
 297C70E0	Tak jo, hajzle!
 29E7F74D	Bože můj, pomoz. Pořád jsem tady. Pořád tady jsem...
 2A61FC8F	Pošlu tě do pekla!
 2C78DEF1	Máte ještě co říct?
-2C9A9834	Divnej hajzl. Vypadáš, jako by tě babička May přejela.
 2D9698F1	Ustupte z cesty. Jde dáma!
 2DAB3B1A	Říkala jsem, že s tím nezahrávám!
-2DB16E10	To sis právě způsobil sám!
 2E8787CA	Jdeme. Jasný? Už jdeme!
-2E9256C4	Hmm... a stejně špatně vidím...
-311B3465	Přeci bys nezabil starou ženskou bez důvodu...
 31A9E1CD	Schovej svý krásky, do prdele!
 323BD62B	Ne. Ne. Ne. Do žádnýho zasranýho prdu mě nestrháš.
 340CA711	Minulý týden jsme už bojovali s ďáblem. To nestačilo?
 34E0DB6C	A co ty... Zmizni odsud!
 34E78D55	Nech. Mě. Být.
 34EE817A	Za mých časů by tě za takový tanec na veřejnosti označili za děvku!
-34F0F304	Nebe už není tak modré jako dřív, co?
 35F68D99	Dřív byly zbraně důstojné. Teď si mladí na nich užívaj. Viděla jsem to na vlastní oči.
 371923B5	Tak jo, čas umřít!
 3805465C	Odcházím. Nechci, aby mě policajti našli takhle!
@@ -82,36 +134,26 @@ hash	text
 3C1766F2	Jdeme. Tahle svině se nikdy nenaučí chovat jako člověk.
 3C3F12ED	A teď zmizni odsud a nech nás na pokoji!
 3D40317E	Nechte nás na pokoji. Nebudeme věčně pokorní!
-3E0B3B72	Jdi dočerta!
 3E36C678	Nechte nás na pokoji!
-3E7B139C	Ne. Ne. Ne. Ne. Ne! Ne!
 3EDBD34E	Stáhni ty svoje selský ruce!
 3EEDAC80	Už toho mám dost. Dost. Dost!
 3FAC8A1E	Jdu pryč, jasný? Jasný? Už se ke mně nebudeš chovat jak k hovnu!
 4078F748	Ne, na zlato mýho táty nesáhneš.
 415A9E0B	Víš co? Jen ztrácíš čas a energii, mně toho už moc nezbylo.
-42A7608B	Žádné zasrané manýry!
 43C71D0E	Radši se začni hýbat!
-44141AD5	Hotovo!
 443DAC3F	Potřebuješ něco? Protože se chováš, jako bys pomoc potřeboval.
 4574C97A	Spolkl jsi jazyk?
 45B4F81E	Vypadni, americká svině!
 46FC8C8A	Jeď za mnou, ukopu ti držku a všem ukážu, že jsi démon.
 47378325	Tak co teď? Jestli si života nevážíš, zkus štěstí u tý starý!
 47679856	Jo, přesně tak. A teď jdi pryč.
-4780B6E9	Plebejče!
-478F4D0B	Jdi do prdele, ty ďáblův výplode.
-47A55E3C	Počkej... moment!
 47CA7C01	Vystupuj, říkám!
 48F2B7A8	Hej! Nesahej na ni!
 49AEB4EC	Hotovo!
-4A5963A4	Hej, co je teď?
 4BE193F4	Dělají si co chtějí, tohle není žádnej jankovskej stát!
-4C9D8685	Hej, hej, hej!
 4E8F9E10	Tolik zbraní a žádná hlava. Hned je to vidět.
 4FEE8316	Drž se od nás dál. Nemáme co ztratit!
 50FC2AB5	Chceš mě zabít? Na chodníku?
-51F83EC6	Jste jen smetí. Nic víc.
 53572F40	Někdo by ti měl vrazit takovou ránu, že ti přestanou fungovat mozek!
 53BB2A6F	Hele, hele, co? Co tu děláme?
 54113261	Nemusíš křičet, slyším všechno!
@@ -121,20 +163,16 @@ hash	text
 595A9187	Co po mně sakra chceš? Nemám ti co dát!
 59E21A7D	Počkej... a kdo sakra jsi?
 5AA7774D	To musím přijít k tobě a srovnat tě?
-5AC3DD6F	Leonidská špíno!
 5C0AF8C4	Radši mě nech teď bejt. V mém věku už není co ztratit, chápeš?
-5C3E5352	Jasně, jdi do prdele!
 5C6688BD	Jdi dál. Nech nás, slušný lidi, v klidu! Jsme Boží děti!
 5C6AE711	Tak čau.
 5CAD2333	Takže máme problém? Jestli jo, jsem připravená.
 5CCEE34A	Jdu pryč, tvý úmysly jsou děsivý.
 5CF91EBC	Haló?
 5D3B68A2	Kdybys chtěl, zastav se kdykoliv!
-5E5B36FA	Ďáblův výplod! Ďáblův výplod!
 5F76688B	Hej! Přijde nám, že jsi horší než bahnitý plot!
 60D7D425	Oba si zasloužíte horší!
 613AB618	Vidíš je? Co jsem říkala o jankech?
-61DB413B	Nechte nás bejt, proboha!
 62DFDD23	Jo, žádný démoni tu nechodí!
 630B47F3	Příště, až potkáš pravou dámu, chovej se slušněji.
 6347CA2D	No opatrně.
@@ -145,24 +183,18 @@ hash	text
 655D2C42	Jdu pryč. Dostala jsi, co jsi chtěla.
 65EDB72C	Do prdele! Už někdy zmlkni? Nikdo nechce poslouchat tvý ďábelský štěkání. Zavři tu zatracenou papulu.
 674EA0FE	Díky...
-679AE5DB	Ani náhodou. Ty jsi jeden z nich.
 693F7311	Čau, zlato, chceš si trochu zaimprovizovat?
 6982195B	Haló? Jsou to policajti? Už jsem něco viděla. Povím ti to!
 69FD3F4C	Hej, děláš chybu, jsem jen stará babka.
 6A3284AC	Máš v sobě ďábla, holčičko. Až po loket.
 6A4A4B9F	Co? Pracuješ pro vládu nebo co?
-6B9D3B77	Cože? Za takový kecy tě pošlu do pekla! Přímo do zasranýho pekla!
 6C52556A	Ať víš, že mluvíš s opravdickou aristokratkou z Leonidy! Tak ukaž trochu respektu!
 6DFAA738	Leonida už nemá ty staré jižanské zvyky...
-6E51B745	Bolí mě to!
-6EDA1E67	Čau! Přišel ses připojit?
-6EEE93F1	Někdo by ti měl vzít řidičák!
 6F8A743B	Aha! Jdi dál!
 70289C2D	Už končíme. Končíme. Hotovo. Hotovo!
 70B51FEF	Vypadni. Nech nás bejt. Ďábelský spratek. Ďábelský spratek.
 7100BD3B	K-kolik je hodin?
 71E19878	Dobře, mám teď práci. Před spaním si ještě dám něco v tom svým pojízdným baráku.
-72C60F49	Ďáblův spratku...
 74A5C59D	Jdeme. Mohli by tady být.
 76AB317F	Co? Chtěl jsi něco od nás? Tak teď máš!
 76C1D4FF	Teď budeš mít se mnou problém! Já nemám co ztratit!
@@ -171,7 +203,6 @@ hash	text
 793054D5	Zbláznil ses!
 7936BA1F	Uhni, než tě odsunu já!
 7C33428F	My se nekecáme!
-7C3EFBCE	Ďáblův spratku, ďáblův spratku!
 7C86B437	Nechte je! Jsou se mnou!
 7CEA6849	Tak, už mám dost. Ale ještě se dobereš! Přísahám na Boha i čerta, bílý jižani zas povstanou!
 7D354288	Dobrá snaha, jankovskej šmejde!
@@ -183,10 +214,8 @@ hash	text
 81583E58	Když se nepodíváš, nikdy nezjistíš, co tam najdeš...
 83961C1C	C-co mi uděláš? Ďáblův spratku!
 83DF45DE	Říkej mi, jak chceš, znám všechny vaše démoní triky. Jseš jak soudce nebo daňovej inspektor.
-848D8C6B	Ne, ne, ne, ne. Seru na tebe, zmiz po chuj!
 8673F056	Ne. Nebudu to dělat. To chce ďábel!
 86923117	Děkuju pěkně.
-869B012C	Nikdy. Démoni mě hledají a možná jsi jeden z nich.
 869F8C3B	Právě to je s lidma dnes jebnutý: doma je nevychovávaj.
 86B14F7E	Umlč tu smrtonosnou past!
 86BD57F6	Šš. Šš. Šš... Posloucháš nás?
@@ -201,10 +230,8 @@ hash	text
 8A6CAF75	Nemáš ani kousek slušnosti!
 8AA8C0CF	Zabiju tě. Ďáblův spratku! Ďáblův spratku!
 8B3904B4	Ne, ne, ne, tady tohle neuděláš!
-8B7A94B2	Jdi ode mě, démone!
 8CBA15AE	No, už mám dost. Já vím, že jsi démon. Ani ti nemusím stahovat kůži, abych to poznal.
 8E374B8C	Zdrž ruce od mýho majetku, ty špinavý, zlodějský, jankovský čertí packy!
-8E847787	Poslední šance.
 8F06430C	Co to sakra? Uhni z cesty!
 8F52E8DF	Tak jdeme. Tady něco nehraje...
 905ED59F	Tvůj přítel je úplnej cvok.
@@ -215,13 +242,10 @@ hash	text
 97088453	Čau, miláčku!
 986CA0F7	Odcházím s hlavou vztyčenou! Jsem aristova venkovanka, do prdele!
 9885EEB5	Stačilo! Celej život se stavím démonům, teď s tím nepřestanu.
-98DDA5B1	Ne, ne. Čerta neposlouchám.
 98EFF742	Žádná elegance...
 98FECE6B	Koukej pořádně. Vyloupnu ti ty ďáblovy oči z hlavy.
-992CAFDD	Jsi vyhnanej, ďáblův spratku!
 99B8B681	Vážně? Takhle mluvíš se ženskou? Vím, že jsi ďábel...
 99DAA356	Zmiz mi z očí, než ti stáhnu ksicht.
-9ACFDB3C	Pff. Přemýšlej, za co ses proměnil.
 9AEE6D80	Tak co teď říkáš?
 9CB41875	Musím zmizet, než mě najdou.
 9F78D886	Seskoč z něj!
@@ -239,11 +263,9 @@ AC44F803	Hej! Hej! Pojďte pomoct tý děvce!
 ACAF6157	Nic neříkáš? Asi ses poučil.
 ACDDFE78	Už jsi přehnala, slečno. Ani nakopnutí do prdele nepomůže. Do konce života budeš jezdit na čertově čuráku.
 AD7E3078	Zabiju tě! Ve svým věku už nemám co ztratit!
-AD86554F	Leonidská špíno!
 AE1ABC02	Mluvím s tebou!
 AE8D4757	Tvůj problém je, že neumíš na sebe vhodně narvat oblečení!
 AE9897CB	Zbláznila ses? Jsem stará ženská!
-AEB082F5	Jo, jo, teď už lituješ.
 AEF9DBD8	Hej, nesnáším, když se kolem mě někdo poflakuje. Jdi dělat něco se svým životem.
 B04475DA	Neslyšíš? Možná dej facku, pak uslyšíš.
 B0D707B0	Svatý Bože!
@@ -253,13 +275,9 @@ B1FBD0C7	Dnešní ženský fakt nemají vůbec žádnou úroveň. Smutný.
 B229006F	To už není domácí mazlíček. Změnily se časy, co?
 B25531B4	Mačkám kohoutek, není to poprvé! Dnes už taky!
 B267264A	Tak co ti není jasný?
-B28B590C	Jak vypadám, jako nějakej ukecanej Jenkie? V žádném případě! Vypadni.
 B3123AED	Nic proti mý starý prdeli nemáš!
 B3729459	Co to kurva? Proč, no proč?
-B410BE10	Dítě, neříkáš nic, co už bych neslyšela.
 B4155059	A co teď?
-B4D544DD	Jdi do prdele!
-B5B545E8	Co teď uděláš?
 B5F4232A	Tak povídej, chlape. Co ti nesedí na lidech, co jsou lepší než ty?
 B60259F7	Jo. Máš pravdu.
 B797C8D4	Vypadni. Nebo tě k tomu donutím.
@@ -268,7 +286,6 @@ B7D71F88	Vypadám, že na to mám náladu? Ne!
 B8514C64	Jsem na skejt moc stará! Fakt zkurveně stará!
 BA02C6D7	Přestaň. To je ošklivý...
 BAD80D21	Jsi jeden z nich?
-BADED05E	Jak jsem se sem dolů dostala?
 BB370A6D	Jsem na lepší úrovni než ty!
 BC0DDA1D	Co jsi jim provedl? Vsadím se, že nějakou totální blbost.
 BC1BF062	Od doby, co jsem tu, neutekla jsem ze žádný potyčky!
@@ -276,10 +293,8 @@ BC662884	Za takovou starou paní, jako jsem já, bys lézt neměl, to ti povím!
 BC70D340	Pohněte se, najděte si práci, začněte žít.
 BCF2E041	Dobře, dobře, udělám to, ty ďáblův spratku!
 BDC375F0	Ne. Teď už necouvej! Ty jsi to chtěl. Tak si to vem!
-BDC6ABAC	Seskoč ze mě!
+BDC6ABAC	Pusť mě!
 BE699A94	Jdeme, pojď! Lidi se dneska zachránit nedaj.
-BF20E245	Co? Co jsi řekl? Co jsi řekl?
-C0ABFF14	Nedotýkej se mě! Jsem dáma!
 C0D82471	Nedotýkej se mě, jsem aristo venkovanka!
 C26E6978	A kam teď staré babče hlavu složíme, ty čertovo hovado?
 C2D742C3	Ty zasraný hovado!
@@ -287,25 +302,19 @@ C37AE6EA	Co to tu sakra teď jde?
 C45C77FE	Už nikdy nebudeš stejný, co?
 C48E6269	Na co koukáš? Chceš mě svést? Demone.
 C541EB24	Nezasloužíš si ani tu chviličku, co mi na tomhle světě zbývá!
-C5CAE184	Jestli se tak cítíš, máš na to právo.
 C648AC9A	Do prdele! Zbláznil ses úplně!
 C7431B89	Ano.
 C76CADF9	Lidi jsou svině, celej stát už je pěkně zkurvenej...
-C7C3CD72	Ne. Ne. Ne. Kurva vypadni.
 C8FDE385	Pohni se! Rychle!
 CB86AC93	Do prdele s tím hovnem!
 CB8DED5E	Chceš pozornost? Tady máš! Kolik uneseš!
-CBC697CC	Ahoj...
 CCDB64AA	Zavolám úřadům a postarám se, že tě pošlou do čertova!
-D0DD3B3D	Dáte si od toho pohov!
+D0DD3B3D	Ustup!
 D0E49418	Pravdivý slova!
-D2748EC2	Tady není Liberty City! Buď trochu ohleduplnej!
 D332392D	Připomínáš mi sebe a svého prvního chlapa v mládí. Teď jsme rozvedení. Ten hajzl mi vzal všechny prachy.
-D38120A3	No... čemu čert, tomu čert...
 D3B7E125	Jsou ti uši blbý, nebo co?
 D478F414	Co teď chceš?
 D54A9AF4	Kdo jsi? Vypadni!
-D5F055A0	Žijeme v kurevsky smutných časech...
 D639A83F	Je fakt, že potřebuješ babiččin azyl, co?
 D63DBAC2	To je jedna z těch robotických cigaret? V nich je chemie, co z lidí dělá teplouše. Víš jak to je, no.
 D7488005	Ďábel tě pěkně dostal! Vrtíš se, jak to má ďábel rád! Mě to nevzrušuje! Vůbec!
@@ -315,20 +324,15 @@ D9E654DA	Říkala jsem, seskoč ode mě!
 DAE639A7	Ať tě tady už nikdy nevidím!
 DBE75C7A	Vrať se a dodělej, co jsi začal.
 DC12F661	Myslíš, že můžeš přijít a hrát si s náma jak se ti zamane? Hele, my jsme slušný lidi. A ty? Čertova hračka.
-DD47BACE	Co?
 DE1CAE21	Achjo. Už zase zpátky?
 DEA8DAF4	Ty už zas?
-E030F674	Kde ses naučil řídit?
 E0CDD4A2	Pros o milost, yankee!
-E1166BEC	Máš víc problémů než já...
 E1998C6C	Hů! Tys v sobě máš ďábla, co?
 E221735F	Pokračuj v tý blbosti, není problém toho démona sundat...
 E238C94A	Čauky! Radost, že máš mozek! Teď ho má míň lidí.
 E2CED6BF	Začínáš mě štvát. Nech mě bejt, dokud neudělám to, co nechci.
 E313D8FD	Jo, nepouštějte je jen tak lehce!
-E3F7ED83	Omluvu neberu. Chci, aby ses naučil zasranou lekci.
 E681942E	Příjemné potkat někoho, kdo má respekt k rafinované dámě.
-E7B78E6F	Čert ti popletl mozek. Drž se dál od nás, svatých lidí.
 E886D4F8	Modli se, abys mě už nikdy nepotkal ani v životě, ani v pekle!
 E88B5C6A	Co je s tebou?
 E8BD76C9	Asi si zadek ani pořádně neumývá...
@@ -349,16 +353,13 @@ F1F48ABE	Bez partnera, bez dětí a se psem. Normálka.
 F2684219	Aha... jdu pryč.
 F26F7E2B	Stůj z cesty, do prdele!
 F3095AC5	Ano.
-F4F9AAA8	Vítej, odpočiň si, pokud teda nejsi démon.
 F57F31C9	Co... No to není tak vážný, bože!
 F596081C	Tebe určitě vychovali Yankeeové.
 F5B1D261	Co to do prdele? Tak se chováš k ženě?
 F691011A	Joo, nemůžu tomu uvěřit. Zase ty!
-F823DD97	Hej, hej, hej, zastav se!
 F868120D	Nechte nás na pokoji!
 F903200D	Buď ráda, že ti ta stará babka dovolila ještě jeden den žít!
 FA0B4451	Odcházím. Nenechám tě sežrat moje poslední chvíle na týhle zemi!
-FAD91D20	Nevolej mi. Najdu si tě sám.
 FB0AC48D	Myslíš, že mě můžeš zkoušet, démone? Mýlíš se!
 FB259A6C	Ještě mě nenašli!
 FC313775	Vypadáš jak americká svině, z tvýho oblečení mi skoro zastaví srdce.
@@ -367,5 +368,4 @@ FDE2475C	Jestli to tak říkáš...
 FE1C2F65	Zkurvená jankovská svině!
 FECB3316	Jo! Takových jako ty se vůbec nebojím!
 FF0E2FA0	Dneska vyrábějí tolik hezkejch počítačem ovládaných aut, a ty přijedeš v tomhle taky hnusným šrotu!
-FF295082	Nedělej to! Neposlouchej ďáblovy příkazy!
 FF9EBCDC	Do prdele, jak krásný bílý zuby.

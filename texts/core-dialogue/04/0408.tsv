@@ -1,4 +1,78 @@
 hash	text
+46BDC1F7	Počkej, počkej.
+12DD5A33	Hele, co si to dovoluješ.
+8FA8EEBC	Přestaň! Víš, kdo je můj táta?
+9AF50558	Odejdi ode mě! Au! Přestaň!
+521E0ECC	Brácho... Brácho! To není v pohodě, brácho!
+27E33A53	Ne! Ne, prosím, ne... Neubližuj mi!
+C8A0549A	Hele! Co to s tebou je?
+F9883669	Kdo se ptal na tvůj názor? Vypadni odsud!
+08693265	Líbí se mi tvoje energie, kámo.
+FDCE1D2F	Hej, habibi, máš nápadnou čelist.
+413431EF	Počkej.
+56FA5D7B	Páni.
+223E69A6	Co je, brácho?
+F4CC8EC3	Promiň... Jo, ty... Co je novýho?
+6C6390E5	Ježiš... em... jo... sorry, kámo.
+7E1E345A	Jo, sorry, kámo, jsem na dovolené...
+6ACBF252	Jdi do prdele! Jseš fakt ostuda!
+22CFE25B	Jdi si vykouřit! Pořádně tlustý! Kuř, brácho!
+8DEA8D73	Zapomeň.
+9820A1DF	Dost, kámo.
+2B3A1F9F	Do prdele ta zasraná koza, odkud jsi vylezla!
+C2E6CEEE	Žer hovna, kámo!
+C02FDFE4	Brácho, já jsem na dovolený. Je mi všechno jedno.
+CDEA7B59	Jsem klidnej, vole. Klidnej!
+EB7C941C	Auu! Proč?
+D2DBE2DB	A! To se mi fakt nelíbilo!
+BCBA35ED	Hele, vole.
+8AFF5278	Pff... Ten je fakt blbec.
+5EDE87E9	Em... co to je?
+A51B9462	Ehm... čau?
+590BD2D1	Fakt? Opravdu?
+6AD1765C	Vážně? Proč, ty hajzle?
+25C717C2	Teď ne, brácho.
+6E04A83C	Jo, neznám tě.
+1AC5FA7D	Aha.
+458B5007	Jasně, kámo.
+CEFE3F8F	Já em, čekám na hovor ze zahraničí, tak...
+800BA1AB	Promiň, em, táta na mě čeká...
+EDB30410	Nedělej to... Nedělej to... Prosim tě, uklidni se!
+5BEE6085	Hele, nedělej... Klid, kámo! Najdi v sobě sílu se uklidnit!
+8A9E08B0	Hej, hej, hej... dost!
+B967664A	Přestaň, přestaň! Musíš přestat!
+8187A304	Čau.
+934E4691	Čau, kámo!
+8C11B0C6	Ehm... ahoj?
+D5E0C463	Aha.
+1E5FED02	Zapomeň na to, vole, vypadni do prdele.
+A334F6AA	Pff... Stačilo! Čau.
+5A7D4290	Ach ano, ta klasická americká vyspělost.
+6C3AE60B	Zapomeň na to, vole.
+78FCA897	Jdi do prdele i s mámou!
+661202C2	Nejsi moje liga!
+11F7C8BE	Mhm.
+C3A4AC19	Díky.
+A0D3E823	Počkat, co?
+9889D78F	No dovol.
+91F93AD8	Vypadáš moc hezky, krásko!
+A2A3DC2D	Mmm, čau krásko... Je mi jedno, co říkají ostatní, mám rád nezávislé ženský.
+41ED4AE8	Nechápu... Proč si prostě neodpočinout?
+33B7AE7D	Urazil jsem tě? Kvůli tomu?
+2DB83674	To je fuk, brácho.
+67FDAAFE	Dobře, zapomeň na to.
+6050C1F5	Radši jez!
+951A2B87	Co se tu děje? Jeď!
+C747EC15	Dobře, tak zatím.
+B572486A	Em, fajn... Čau, ty vole.
+EB09A444	Počkej... fakt, kámo?
+F93840A1	Počkej... co to je?
+AE6280BF	Vypadáš jako chudák, kámo.
+C0032400	Kurva, vole, vypadáš celý mastnej.
+6563AB34	Hej! Málokdo smí na mě sáhnout!
+5E091C7B	Vážně? Ruce pryč!
+6B79256A	Opravdu máme nějakou degustaci vína, takže... jo.
+954078F8	Máme teda tu, ehm, projížďku s „Seashark“, že jo chlapi? Musíme jít.
 0285AAD0	Kámo! Uhni!
 03A626DD	Nudím se, kámo. Jdeme.
 04A32594	Dobře, vezmu zpět kompliment.
@@ -6,7 +80,6 @@ hash	text
 07FE510B	Jasně, ty kámo. Jasně.
 08041F06	Hele, co tak přeháníš?
 0819CE1D	Brácho, pro nás jsi nikdo.
-08693265	Líbí se mi tvoje energie, kámo.
 08B6D152	Bojoval bych s tebou, rozmlátil ti hubu! Ale taťka by s tím nesouhlasil, takže... drž se.
 08E57F5D	Ty, kámo! Co je novýho?
 0927F158	To je fuk, brácho.
@@ -22,9 +95,7 @@ hash	text
 1010DC44	Em... Znám tě?
 102CC6C7	Poslouchej, kámo, jsem renesanční člověk: dělám, co chci, kdy chci, beru si tolik kokainu, kolik chci, a fotím se, kolik chci.
 11D9DF31	Vypadni!
-11F7C8BE	Mhm.
 128B734D	Ne... Netlač na mě, vole! Prosím, nedělej to!
-12DD5A33	Hele, co si to dovoluješ.
 1411A834	Ty vole! To je moje auto, vole!
 150BF2B1	Jo, jo, jo, jo, jo.
 15106E9F	Uf, konečně! Jo, postarejte se o tohohle... toho barbara!
@@ -33,26 +104,18 @@ hash	text
 16072D07	Chceš táhnout, ty mrdko?
 170C73BD	Počkej... Kdo jsi?
 17E302A5	Píčo! Nahlásím to úřadům!
-1AC5FA7D	Aha.
 1D2EC9F0	Vrátím se k věcem.
-1E5FED02	Zapomeň na to, vole, vypadni do prdele.
 1EBE055E	Jo... jo, kámo! Takhle já žiju!
 1F0AECB1	Hm... Tak.
 1F17CE41	Jo, krásko, ber si ten kompliment.
-223E69A6	Co je, brácho?
-22CFE25B	Jdi si vykouřit! Pořádně tlustý! Kuř, brácho!
 22F00697	V žádným případě. Máš za to ostudu.
 2461F5B4	Jdeme! Ignorujte ty hlučné chudáky.
-25C717C2	Teď ne, brácho.
 2796ECBB	Hej, dolů!
-27E33A53	Ne! Ne, prosím, ne... Neubližuj mi!
 27E35674	Ty vole! Hele, musíš přestat, vole!
 2AAEE100	Obrovská úcta.
 2ADF310F	Cože? Všechno v pohodě, kámo!
-2B3A1F9F	Do prdele ta zasraná koza, odkud jsi vylezla!
 2B62A3EE	Hej! Čau!
 2C9AD626	Au! Au! Kurva, to bolí!
-2DB83674	To je fuk, brácho.
 2F247325	Foty z dovči, kámo.
 2F4795B7	Ano, tady pohotovost? Potřebuju pomoc od policisty. Luxusní verzi! Ne, trojnásobnej luxus! To je tady nejdražší? Haló?
 2F55608E	Hej, proč vypadají tak smutně a uboze?
@@ -61,7 +124,6 @@ hash	text
 3215226F	Chvilku... Kdo ti dovolil tady být?
 337FA55F	Jo, ehm... teď ne.
 338EE77E	Poslouchej, já odcházím. Tak to bude.
-33B7AE7D	Urazil jsem tě? Kvůli tomu?
 34EC5EA6	Wow, to se mi fakt nelíbilo.
 36D6DF56	Ty jsi mě málem rozdupal!
 36E2D667	Nedám rady dělnické třídy.
@@ -73,14 +135,10 @@ hash	text
 3BA58333	Přestaň mě sledovat! Jinak zasáhne moje ochranka.
 3D7AC9B7	Ty víš, brácho.
 411AD268	On je fakt chudák.
-413431EF	Počkej.
 415FA057	Lízni zpátky do slumů!
-41ED4AE8	Nechápu... Proč si prostě neodpočinout?
 42B2E6BC	Ty vole... Neschovávej se přede mnou, vole.
 447B52E8	Moje chyba, kámo, promiň.
-458B5007	Jasně, kámo.
 4645F6BD	Ty vole! Přejedu tě!
-46BDC1F7	Počkej, počkej.
 49F4064F	Vážně, kámo? Chytáš se stébla.
 4BD97DCA	Jo, vole! Jsem hned tady.
 4C2BFDFE	Hej, stojí to za pokus, kámo.
@@ -88,26 +146,18 @@ hash	text
 4E9C2AE4	Holka, víš, kdo je můj tatík? Propásla jsi šanci zbohatnout.
 4F493423	Nechceme tě vidět! Vypadni!
 4FC79945	Ustup, jasný? Klidně.
-521E0ECC	Brácho... Brácho! To není v pohodě, brácho!
-56FA5D7B	Jó.
-590BD2D1	Fakt? Opravdu?
 5998DCF6	Prosím tě! Buď rozumnej!
 59B7AA6E	Už mě ty hajzlíci serou až na kost.
 59F28288	Všechno v pořádku?
 5A25EA5A	Hej, vypadáš hrozně. Bez urážky, kámo, ale jsi fakt hnusnej typ.
-5A7D4290	Ach ano, ta klasická americká vyspělost.
 5BDBDC1B	Takže... Jsi zpátky.
-5BEE6085	Hele, nedělej... Klid, kámo! Najdi v sobě sílu se uklidnit!
 5BF10B0B	Ty vole... Víš, kdo je můj táta, vole?
 5CFA4396	Jasně, krásko... oba dva jsme sexy.
 5D43DF90	Jak ubohý.
 5DBFD511	Dobře, kámo! Alhamdulillah!
-5E091C7B	Vážně? Ruce pryč!
-5EDE87E9	Em... co to je?
 5F38795E	Přicházíš o šanci, krásko!
 604C7469	Neznáme se, neznáme tě.
 604F4EBA	Hej! Krásko! Asi jsi už zadaná, ale řekni, tvůj muž má tým v pólu?
-6050C1F5	Radši jez!
 6146274C	Vážně! Fakt, ty vole!
 61678A78	Je všechno v pohodě, brácho?
 61A7BE62	Už dost! Stahujem se!
@@ -116,25 +166,16 @@ hash	text
 6359DFB5	Cože, kámo?
 63D98B5F	Ty vole... Žárlíš, ty vole?
 63EAD1CB	Vzduch je i tak dost vlhkej, nemusíš mi na mě ještě kape.
-6563AB34	Hej! Málokdo smí na mě sáhnout!
 65B5409F	Aha! Provokuješ mě! Jak provinční.
-661202C2	Nejsi moje liga!
 66D7E840	Ty nevíš, kdy přestat!
 66E8BD2A	Je čas pokračovat v dovolený. A ty si užij vězení.
 67E2C14C	Mm, čau, siláku! Kolik dáš na benchi? 275? Víc?
-67FDAAFE	Dobře, zapomeň na to.
 68F36398	Nevypadá to, že bych ti měl dovolit se mnou mluvit.
 69949274	Tady... vezmi ten telefon. Mám jich asi deset.
 6A5F87D2	To je nad moje síly.
 6A8121CC	Mluvím na tebe!
-6ACBF252	Jdi do prdele! Jseš fakt ostuda!
 6AD0DC4F	Ne... ne, ne, ne, nemůžu. Mám důstojnost. Odmítám.
-6AD1765C	Vážně? Proč, ty hajzle?
-6B79256A	Opravdu máme nějakou degustaci vína, takže... jo.
-6C3AE60B	Zapomeň na to, vole.
-6C6390E5	Ježiš... em... jo... sorry, kámo.
 6D37F62A	Plav dál, kámo.
-6E04A83C	Jo, neznám tě.
 6E7BFBD5	Brácho...
 6F00BE2F	Vážně? Jdi do prdele, ty vole! Prosím!
 6F13C9D8	My jdem pryč! Jdem! Prostě jdem!
@@ -148,7 +189,6 @@ hash	text
 76A458A7	Přestaň! Dost, prosím!
 77C4A0CF	Právě jsi dokončil maraton? Co ti je?
 788CEA3B	Počkej, kdo jsi?
-78FCA897	Tvou mámu, do prdele!
 7A59AD7E	Ne, kámo. Radši si postav hrad z písku. Mimochodem, mám opravdovej hrad.
 7B135334	Hele, kámo, teď mám dovču. Respektuj můj klid, kámo.
 7B159B77	Člověče! Měl by ses omluvit!
@@ -157,39 +197,24 @@ hash	text
 7D020636	Krásko, proč? Jsem džentlmen!
 7D9B121F	Co se právě stalo?
 7DDD47FF	Vidím tě tam vzadu.
-7E1E345A	Jo, sorry, kámo, jsem na dovolené...
 7E42A246	Je mi tě líto, kámo.
-800BA1AB	Promiň, em, táta na mě čeká...
-8187A304	Klid.
 83293587	Parádní technika.
 840694EE	Jasně... víš, kdo je můj táta a kolik stojí. Fajne pokus, vole, ale co chceš, to ti nekoupím.
 89FB2A55	Klid, vole, jen jsem si dělal srandu. Myslel jsem, že Američani jsou v pohodě... Zklidni se.
-8A9E08B0	Hej, hej, hej... dost!
 8ADCBF95	Prosím... můj táta je hodně vlivnej... Respektuje úplatky... Má život stojí miliony...
-8AFF5278	Pff... Ten je fakt blbec.
 8B0BAC85	Zavolám policajtům! Fakt jim to oznámím!
 8B0D1985	Vážně, holka? Právě jsem se choval jako pravý gentleman.
-8C11B0C6	No... čau?
 8C158DBA	Počkej... Co se stalo?
 8CA8C4DB	Ne! Po čertech! Nemůžu se dotknout toho, co leží na zemi! Kvůli všem těm nemocem!
-8DEA8D73	Zapomeň.
 8FA57899	Nestřílej! Nestřílej!
-8FA8EEBC	Přestaň! Víš, kdo je můj táta?
 90A54DE2	Á! Á! Fakt to bolelo!
-91F93AD8	Vypadáš moc hezky, krásko!
-934E4691	Čau, kámo!
 94569C72	Víš co, vole? Jsem gentleman. Na ulici se nepřou.
-951A2B87	Co se tu děje? Jeď!
-954078F8	Máme teda tu, ehm, projížďku s „Seashark“, že jo chlapi? Musíme jít.
 97697DF4	Ty vole, tvůj stín mi padá na hlavu.
 979C6EDF	Ty vole! To auto mi dal táta! Vyrobeno na zakázku!
 97A2B874	Ty vole... zas? Jsi normálně zkurvenej, vole.
 97AD30B7	Ty vole, kámo... nebuď takovej nejistej.
-9820A1DF	Dost, kámo.
-9889D78F	Promiň, cože?!
-98DE4E7F	Psisko!
+98DE4E7F	Zmrde!
 995D73F5	Uf, zmizni! Teď hned! Jdi!
-9AF50558	Odejdi ode mě! Au! Přestaň!
 9B64B6C3	Kdo tě sem pustil?
 9C599EF7	Hele, kámo, musíš přestat, kámo!
 9D6C2FA6	Bez debaty.
@@ -197,15 +222,11 @@ hash	text
 9F96D602	A co kdybych si koupil tvůj oblíbený profi tým a zničil ho? Už jsem to dělal!
 9FB944A2	Moc díky! Nezanechám dýško, ale zasloužíš si to!
 A07108D0	Úžasný auto. Rozumím tomu... Jsem sběratel.
-A0D3E823	Počkej, co?
-A2A3DC2D	Mmm, čau krásko... Je mi jedno, co říkají ostatní, mám rád nezávislé ženský.
 A2A9457D	Ty vole, ne, vole... Udělal jsi tvojí káře hroznou paseku. Za to by tě měli pořádně seřezat.
 A311B64B	Promiň, kámo, opatrnosti nikdy nezbývá.
-A334F6AA	Pff... Stačilo! Čau.
 A493E49B	Sleduješ svůj akciový portfolio?
 A4B181F1	Tečka, kámo!
 A4E126CB	Ty vole, koukni jinam.
-A51B9462	He... hej?
 A57511EF	Kdo nemá rád pláž?
 A7EE1531	No páni... takhle se oblíkají prostitutky ve VC? Tak agresivní. Miluju to.
 A808324C	Sere, víš, kdy přestat, sere?
@@ -216,45 +237,33 @@ AB1E4C48	Máš štěstí, že věřím v druhou šanci v lásce.
 AB987FC4	Au! Ani tě neznám!
 AC251835	Ne!
 AE19A1BA	Kurva, kámo... dobrej zbraň.
-AE6280BF	Vypadáš jako chudák, kámo.
 AE7EBB89	Koupil by sis mého trenéra? Věř mi, že ne.
 AF559996	Dobře, že jste si našli něco z vaší třídy. Jen opravím: z nižší.
 AFC3C396	Tak se známe?
-B1C6120F	Počkej, co?
+B1C6120F	Počkat, co?
 B23A034B	Měním názor... Jsi hnusnej jako hovno, kámo.
 B2B1CD60	Hej! Co to bylo? Nesahej na mě!
 B4157896	Tady policejní stanice? Jo, dobrý den, někdo mě obtěžuje. A jsem bohatý. Prosím zapište si to.
 B492BED8	Brácho!
-B572486A	Em, fajn... Čau, ty vole.
-B967664A	Přestaň, přestaň! Musíš přestat!
 B9E69EF5	Zavolám policajty! Přísahám!
 BA025059	Hele, promiň.
-BCBA35ED	Hele, vole.
 BCDB2BF1	Dobře, kámo, jsi na mým seznamu úkolů. První, zavolat tahač. Druhý, přikázat mojí ochrance, ať ti vylítne zadek.
 BD127247	Ty vole, jsi bestie... bez urážky, vole.
 BD31607B	Není zač.
 BD774287	Co to bylo?
-C0032400	Kurva, vole, vypadáš celý mastnej.
-C02FDFE4	Brácho, já jsem na dovolený. Je mi všechno jedno.
 C19B073C	Ne, ne, tohle nepřipustím, ty vole! Jsem skoro princ. Aspoň pro tebe! Nemusím tohle snášet...
 C26A16DB	Přejedu tě, vole!
 C28A7B54	Ty jsi nula, ty kreténe!
-C2969FC7	Arg!
-C2E6CEEE	Žer hovna, kámo!
-C3A4AC19	Děkuji.
+C2969FC7	Ách!
 C3D8CEE9	Vážně, kámo? Jsi nudnej! Připadám si s tebou nuda!
 C4BFE0DB	Stačí... Stačí, jo? Uklidni se, vole.
 C4E650F2	Jako by mě to zajímalo, kámo. Podívej na mou kolekci Pegassi.
-C747EC15	Dobře, tak zatím.
 C7E3CD15	Em. Ne. Ať je to cokoli, odmítám.
 C85A13F9	Áá! Vycházíme! Jedem!
 C85DF626	Sbohem! Je konec! Pro mě jsi nic!
 C88CCC15	Jo, kámo. Mashallah.
-C8A0549A	Hele! Co to s tebou je?
 CAD8DD58	Tak dost! Jen jsem si dělal srandu, krásko. Myslel jsem, že Američané mají smysl pro humor.
-CDEA7B59	Jsem klidnej, vole. Klidnej!
 CE56D216	Kámo, couvni.
-CEFE3F8F	Já em, čekám na hovor ze zahraničí, tak...
 CF0B6A54	Vážně? Vím, že mě slyšíš.
 CFFDEFB5	Poučil jsem se. Přísahám. Prosím... prosím, neustřel mi ptáka.
 D04DF417	Dobře, dobře, mizím.
@@ -262,9 +271,7 @@ D06CCEDD	Máš oči? Vidíš teď moje auto? Vidíš?
 D07F9366	Hej! Pomozte bráchovi!
 D09759E2	Uf, čistá pravda.
 D1F0F389	Tam, odkud jsem, by tě za takový plavky zatkli. Ne kvůli neslušnosti... jsou prostě hnusný.
-D2DBE2DB	A! To se mi fakt nelíbilo!
 D2FCBDB1	Pro mě jsi mrtvej, kámo. Mrtvej.
-D5E0C463	Aha.
 D6291012	Ugh, prostě... okamžitě přestaň!
 D7C7805E	Hele, můj řidič právě přijel... jo, hned za rohem... Už musím.
 D8F3B4C2	Co? Ne! Nemůžeš se mnou tak mluvit! Budou z toho následky!
@@ -279,24 +286,17 @@ E433BDF0	Jen... vypadni z cesty! S tebou jsme skončili!
 E84A090E	Hm... Už jsme blízko. Myslím, že stačí jít dál tímhle směrem... Jo, em, nespustíš z očí, inshallah.
 E91A3C14	Kurva! Přijmi pořádnej kompliment!
 EAFF4C56	Hned přestaň! Co ti je?
-EB09A444	Počkej... fakt, kámo?
 EB636EA9	Jo, kámo! Pro nás jsi nikdo!
-EB7C941C	Auu! Proč?
 EC1F8A21	Jseš blázen, vole… Co to jako?
 ED2E25E3	Vypadni!
 ED7D245B	Kámo! Uhneš?
-EDB30410	Nedělej to... Nedělej to... Prosim tě, uklidni se!
 EE30A90D	Em, jo, vole.
 EF26181A	Pomoc! Pomoc! Vodní zabiják!
 F17C223A	Hej! No tak, kámo! Tohle se mi vůbec nelíbí!
 F231C825	Moc si to vážím, vole!
 F38DCDB9	Já tady mizím, vole!
-F4CC8EC3	Promiň... Jo, ty... Co je novýho?
 F502094D	Jak jsem řekl, vole!
 F7684019	Hej, jak se vede?
-F93840A1	Počkej... co to je?
-F9883669	Kdo se ptal na tvůj názor? Vypadni odsud!
 F9FF216F	Promiňte, jste paparazi? Sorry, mám dovču.
 FBC1A18D	Jdi do prdele! A do prdele i s tou kundou, ze který ses vyplazil!
 FCACCCD0	Bez debaty.
-FDCE1D2F	Hej, habibi, máš nápadnou čelist.

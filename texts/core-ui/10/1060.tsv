@@ -1,4 +1,6 @@
 hash	text
+AD212CDD	Všechno v pořádku?
+B9F74689	Bylo by tu místo pro jednoho navíc?
 00C47DE7	Jdi za ~o~Lucií~s~
 0201D0C2	Chytit za ruku
 08D88F35	Policie byla varována.
@@ -8,38 +10,38 @@ hash	text
 1A5799F5	V autě musí být aspoň dvě sedadla.
 1A76CCD3	Děláš si srandu?
 1BD9DC9A	Dát si koks
-1DE52808	~b~Použij soustředění ~INPUT_SPECIAL_ABILITY~~b~, abys našel Princes.
+1DE52808	~b~Soustředěním ~INPUT_SPECIAL_ABILITY~~b~ najdeš Princeznu.
 23E20E8E	Už je konec?
 24D296F3	Umýt si ruce
-270A2CD3	Hraj kulečník s ~o~Mattia~s~.
-2B4F0009	Až budeš moct, potkej se s ~o~Lucií~s~.
+270A2CD3	Zahraj si kulečník s ~o~Mattiou~s~
+2B4F0009	Až to půjde, sejdi se s ~o~Lucií~s~
 2F35CDC1	Vypořádej se s ~e~D-Manem~s~
-31BC7D68	Opustil jsi auto.
+31BC7D68	Auto zůstalo stát.
 3F6AB100	Udeřit
 41F928F8	Policajty se zbav, než vezmeš Lucii.
 429DC365	Jak byznys?
 462FB6C6	Zamítnout
-49F60B49	Jdi s ~o~Lucii~s~ k baru
+49F60B49	Jdi s ~o~Lucií~s~ k baru
 4C60DBF4	Vrať se za ~o~Lucií~s~
 4D101E81	Potřebuješ pomoc?
-4F0CDF42	Nechal jsi Lucii samotnou.
+4F0CDF42	Lucia zůstala sama.
 51984C2B	Varovat
 519898F0	Dodávky, náklaďáky a služební auta nejsou vhodný pro odvoz Lucie.
-5827432E	Lucia je zatčená.
+5827432E	Lucia zatčena.
 5A0BCEEF	Ve vězení vyhlášena izolace.
 5C9395E5	Bar je zavřenej.
-62C4E29B	Vezmi si ~o~tágo na kulečník~s~
+62C4E29B	Vem si ~o~tágo~s~
 639C09D1	Pomoct
 642BC735	Co je novýho?
 69736D1C	Zatanči si s ~o~Lucií~s~
-6DA8E4BC	Mluv s ~o~vězeňským dozorem~s~
+6DA8E4BC	Promluv si s ~o~vězeňským dozorcem~s~
 6E074193	Skupina
 6F37EF3C	Vadný jukebox
 70B72FFA	Neber kokain
 760174D5	V pohodě?
 77CC2E9D	Poslat pryč
 7BD21733	Vrať se do ~o~Rusty Anchor~s~
-7E2566F0	Vlez do ~o~Rusty Anchor~s~
+7E2566F0	Vejdi do ~o~Rusty Anchor~s~
 7FD589F9	Nepomáhej
 80165B84	Odbýt
 8405E962	Jak se máš?
@@ -50,30 +52,28 @@ hash	text
 8E274CDA	Princezna?
 8FA94961	Rozveselit
 8FB79C43	Bar
-9122D0BE	Lucia porušila podmínky podmíněnýho propuštění.
+9122D0BE	Lucia porušila podmínku.
 9127C08C	Jeď do ~o~baru~s~
 94E0E128	Zkontroluj ~o~Lucii~s~
 9D31AF5C	Tančit
 9E4D7D12	Najdi Mattiu
 9EA1304B	Recepce
 9F44D99B	Nabídnout pití
-A4A77508	Jdi do ~o~recepce~s~
+A4A77508	Jdi na ~o~recepci~s~
 A66C0DD4	Přijmout ($100)
 AA1F259C	Zachránit
-AD212CDD	Všechno v pořádku?
 ADA6B2B3	Auto zničeno.
 B090E63F	Ukrást Lucii?
 B53168A4	Netancovat
-B53B68C9	Nastup do správného vozu
-B7C2DF39	Buď se svýma ~o~kamarádama~s~
+B53B68C9	Nasedni do vhodného vozidla
+B7C2DF39	Zůstaň s ~o~kamarády~s~
 B9361C9F	~BLIP_PICKER_MULTI~ Objednat
 B982D1C9	Vsadit na Briana ($50)
-B9F74689	Bylo by tu místo pro jednoho navíc?
 BA8CA704	Kulečník?
 BB0BBC86	Princezna
 BBB425EE	Lucia zemřela.
 C3445F59	Starý štamgast
-C3F67A06	Drž ~INPUT_MELEE_BLOCK~, abys blokoval.
+C3F67A06	Podržením ~INPUT_MELEE_BLOCK~ blokuj.
 C4614136	Chceš tančit?
 C89012AF	Dát si panáka
 CCA5495E	Barman
@@ -83,7 +83,7 @@ CDDECFC7	Čím letíš?
 CEFA64A8	Strážný
 CF2250F8	Čím lítáš?
 D4F4ADF6	Vozidlo
-D6AB2A04	V pravý chvíli drž ~INPUT_MELEE_BLOCK~, abys odrazil.
+D6AB2A04	Ve správnou chvíli stisknutím ~INPUT_MELEE_BLOCK~ kontruj.
 D9141518	Turista
 DA872455	Vypořádej se se zbývajícími ~e~letci~s~
 DF659CAD	Přerušit

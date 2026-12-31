@@ -1,13 +1,13 @@
 hash	text
-05CE030F	Drž ~INPUT_VEH_PLANE_ATTACK~, abys postříkal Kyleovo pole.
+69774A64	Podržením ~INPUT_VEH_PLANE_THROTTLE_UP~ zrychli.
+183EA7F0	Podržením ~INPUT_VEH_PLANE_YAW_LEFT~ nebo ~INPUT_VEH_PLANE_YAW_RIGHT~ ovládej směrové kormidlo.
+05CE030F	Podržením ~INPUT_VEH_PLANE_ATTACK~ postříkej Kyleova pole.
 07B76EBC	Práškovací letadlo
-183EA7F0	Drž ~INPUT_VEH_PLANE_YAW_LEFT~ nebo ~INPUT_VEH_PLANE_YAW_RIGHT~ pro ovládání směrového kormidla.
-1C3B0596	Prdni na ~o~Kylea~s~
+1C3B0596	Postříkej ~o~Kylea~s~ z letadla
 2F60DA4C	Vyskoč z postřikovače
 33CF4159	Poletím
-34009E2A	Nasedni do ~o~stříkacího letadla~s~
+34009E2A	Nastup do ~o~práškovacího letadla~s~
 3AF05AA6	Promluv si s ~o~Kylem~s~
-69774A64	Drž ~INPUT_VEH_PLANE_THROTTLE_UP~, abys zrychlil.
-C79145B8	Přistání zemědělským letadlem na ~o~přistávací dráze~s~
-DC30673A	Kyle byl napadenej.
-E73B23D2	Postřikové letadlo bylo zničeno.
+C79145B8	Přistaň s práškovacím letadlem na ~o~ranveji~s~
+DC30673A	Kyle byl napaden.
+E73B23D2	Práškovací letadlo zničeno.

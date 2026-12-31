@@ -2,14 +2,14 @@ hash	text
 0F379F16	Vhozeno: ~1~ ~BLIP_AMBIENT_BASKETBALL_HOOPS~
 1A32B0E6	Zatím jsi vyčerpal veškerý ~b~koncentrace~b~ z basketu.
 1E062C65	Koš
-24DE4222	Když budeš střílet, zaměř se ~INPUT_AIM~ a drž ~INPUT_ATTACK~, dokud se kruhy nepřekryjí, pak pusť.
+24DE4222	Zamiř pomocí ~INPUT_AIM~, drž ~INPUT_ATTACK~, dokud se kroužky nepřekryjou, a pusť.
 256C66D9	Odemkl jsi nové oblečení od ~b~Eris~b~ – najdeš je v obchodě nebo ve svém šatníku ~BLIP_AMBIENT_WARDROBE~
 32E2BB2F	~b~Lummox Hoops~b~ ~1~ / ~2~
 5B08D27B	Hotovo
 5FF54428	~b~Mariana Hoops~b~ ~1~ / ~2~
 6C32D28A	~b~Leonard Hoops~b~ ~1~ / ~2~
 81D138BE	~b~Vice-Dale Hoops~b~ ~1~ / ~2~
-A232EDA5	Když míříš, drž ~INPUT_AIM~, pak stiskni ~INPUT_ATTACK~, vyber sílu a až se kroužky překryjí, zmáčkni znovu a vystřel.
+A232EDA5	Stisknutím ~INPUT_AIM~ zamiř, pak stisknutím ~INPUT_ATTACK~ zvol sílu, a až se kroužky překryjou, dalším stisknutím vystřel.
 BE9F1217	Odemkl jsi nová basketbalová tetovací designy. Můžeš si je nechat udělat v jakémkoliv tetovacím salonu ~BLIP_STYLE_STORE_TATTOO~
 E2DB1244	~b~Kelly Hoops~b~ ~1~ / ~2~
-F24654C8	Pro zamíření drž ~INPUT_AIM~, pak zmáčkni ~INPUT_ATTACK~ a vyber sílu, a když se kolečka sejdou, zmáčkni znovu a vystřel.
+F24654C8	Podržením ~INPUT_AIM~ zamiř, pak stisknutím ~INPUT_ATTACK~ zvol sílu, a až se kroužky překryjou, dalším stisknutím vystřel.

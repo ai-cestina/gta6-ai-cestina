@@ -1,4 +1,49 @@
 hash	text
+B2D47337	Přišel jsi o rozum?
+A91E5FCB	Cože? Jsi nemocnej, nebo co?
+E4609C41	Och. Och! Vypadni do prdele!
+2A3F27FD	Španělsky: Jdi do hajzlu!
+461E5DAB	Co?
+3268363F	Promiň? Nedovolím, aby si mě někdo vysral.
+CB87A4F2	Mhm. Už na to nečekej.
+B8A67F30	Jasně.
+280378DF	Neptejte se mě. Přestaň hned, nebo…
+0F3DC754	Slyšíš mě? Udělám to!
+0FDF0694	Jdi pryč! Zastav!
+2323AD1D	Pusť mě! Kdo jsi?!
+87340812	Prosím! Mám prachy! Co chceš? Jen přestaň.
+774836C9	Ne, proboha ne. Ne. Ne!
+6418906A	Španělsky: Ne, prosim! Nedělej to.
+49053364	Nesahej na mě.
+B4E40B28	Ne! Právě jsem to koupila.
+877489DF	Na charitu nedávám.
+98A62C42	Ať je to cokoli, díky, nechci.
+BEAD093B	Promiň, co to bylo?
+8C0AA3F7	Počkej, co jsi mi to právě řekl?
+64C51073	Nikomu to neřeknu... není to moje věc.
+C294CC21	Jasně, jo. Jdu už.
+EBEE537F	Měl by sis dávat pozor, Gonorrea.
+9BB03304	Jdi do prdele!
+79EBCA59	Prostě se vytrať... Jsem nikdo!
+3FA85633	Prosím! Nech mě bejt!
+962C19A4	Prostě vypadni!
+9BF0252C	Ne já. Ne já!
+91EDAE2D	Španělsky: Pozor!
+DC3442B9	Lidi, tady jsou! Co ti je?
+E82B24EB	Co? Proč?
+D5F08076	Ááá!! Útočí na mě!
+815D20BA	Dobře. Díky, že jsi mi zabil čas.
+979F4D3E	Na co se tu kurva vůbec nadřazuju s hovnem jako jsi ty?
+5C0E5847	Za to zaplatíš. Přinutím tě zaplatit!
+70A68183	Posunul jsi mě moc daleko!
+B3F24851	Co to je?
+CB8E7789	Nepůjčuju prachy, tak co chceš?
+7337572F	Španělsky: Někdo poslouchá. Co chceš?
+AC00C8C5	Ahoj, ano. Tohle se tě netýká.
+7D51910A	Jak si to vůbec můžeš dovolit? Jak?!
+F3CD7DFC	Hej. Nemůžeš se mnou takhle mluvit.
+919FE987	Španělsky: Ne. Prosím, ne. Bože, proč zrovna dneska?
+403946CB	Ne! Ne, prosím! Mám manžela. Mám přítele!
 01096AD6	Jasně...
 01D1E39B	Argh! Cože? Proč?
 02EC2B35	Dobře. Na tohle nemám čas.
@@ -14,8 +59,6 @@ hash	text
 0E237178	Ne, s tebou nemluvíme.
 0E2DE6E3	Policie? Teď tu potřebuju člověka. Pošli ty nejlepší.
 0E46C3AB	Ty si pro mě přijdeš? Takhle oblečenej? Nerozesmívej mě!
-0F3DC754	Slyšíš mě? Udělám to!
-0FDF0694	Jdi pryč! Zastav!
 1108430B	Jsi nikdo. Nikdo!
 1213D321	Nestojí mi to za čas. Musím jít.
 153D62AF	Ach, chlapi.
@@ -36,20 +79,16 @@ hash	text
 20E5CE0A	Ježiši! Co děláš? Stůj!
 216746CA	Říkal jsi, že tu nikdy nic zajímavého neděje.
 21F0414A	Sleduj někoho jinýho.
-2323AD1D	Pusť mě! Kdo jsi?!
 2342838C	Dej jim do držky, ať se proberou!
 26EC8A3E	Ach. To je k pláči...
-280378DF	Neptejte se mě. Přestaň hned, nebo…
 296DB25F	Vylez! Hned teď!
 29C1A1D9	Nechci ti ubližovat.
-2A3F27FD	Španělsky: Jdi do hajzlu!
 2B8DDD71	Někteří lidi spěchaj, víš!
 2BB42F1E	Vypadni! Nech nás bejt!
 2C25D68C	Stůj. Stůj.
 2E08AD57	Španělsky: Kreténe
 30ACCB63	Ty ne. Ne zas...
 31F02702	Španělsky: Au! Jdi do prdele!
-3268363F	Promiň? Nedovolím, aby si mě někdo vysral.
 35E6A459	Nestojí za to. Jdeme.
 369FDD42	Stačí!
 37B9B380	Proč? Proč to děláš... Ne!
@@ -58,17 +97,13 @@ hash	text
 3C7273A6	Co se ti děje?
 3CCDBCE9	Jdi rušit někoho, kdo má čas.
 3D615779	Mmhm. Přesně to jsem čekala od někoho jako ty.
-3FA85633	Prosím! Nech mě bejt!
-403946CB	Ne! Ne, prosím! Mám manžela. Mám přítele!
 403D52CA	Stahuj se. Nech nás bejt.
 40B23EA9	Můj ksicht!
 41A01FAF	Pff. Ti lidi.
 4321F1A2	Mluvila jsem. Co?
 43608535	Co za sračka.
-461E5DAB	Co?
 484E2559	Mluvím s tebou! Nikdo mě nebude ignorovat.
 48605A0D	Konec?
-49053364	Nesahej na mě.
 49A70242	To nemůže bejt, že jsem to viděla jen já.
 4A2361CC	Ty tam fakt tak stojíš? Čau?
 4AE00947	Španělsky: Proč to potřebuješ? Ses zbláznil?
@@ -81,7 +116,7 @@ hash	text
 50A6ECE7	Hm. Jo.
 50B8EE68	Co to bylo?
 5105F13A	Hm... Fajn.
-510C122E	Jistě...
+510C122E	Jasně...
 51358879	Ne, ne, ne, nedělej to.
 52305FCB	Opatrně.
 52574E60	Co chceš? Ať tě prosíme? Ničeho se nedočkáš.
@@ -100,84 +135,65 @@ hash	text
 5B75A976	Španělsky: Hele, děvko. Ani nezkoušej.
 5BB4B3F8	Stůj, stoj! To nejde!
 5BBA224C	Přestaň!
-5C0E5847	Za to zaplatíš. Přinutím tě zaplatit!
 5E04A124	Španělsky: Nikdy... Já ne... Bože můj.
 5FF11723	Nepřibližuj se. Nechci mít nic společnýho s tím, co se tu děje.
 608689EB	Jsme lepší než tohle. Kde je auto?
 6286EBCF	Budeš odpovídat našim právníkům!
 62A2CA7D	Ne! Nedělej to zas!
-6418906A	Španělsky: Ne, prosim! Nedělej to.
-648DD7AD	Promiň.
-64C51073	Nikomu to neřeknu... není to moje věc.
+648DD7AD	S dovolením.
 66B88070	Haló? Uhni mi z cesty.
 6A07B6B7	Dovol? Co je?
 6A0FD6E8	Právě mi dovezli tohle auto!
 6AC681A2	Cože? Myslela jsem, že už je po tobě.
-6B1830B2	Fuj!
-6C35E409	Promiň, cože?!
+6B1830B2	Uf!
+6C35E409	No dovol.
 6D168DDD	Je tu nějakej pikantní příběh?
 6D7A324E	Jsi blázen. S tebou skončím!
 6E7A02A1	Cože? Ty to chceš zvednout!
 6FE92AAA	Ne! Tobě ne. Nikdy.
-70A68183	Posunul jsi mě moc daleko!
 70B800D7	Ahoj.
 71A2E4E8	Ty mě chceš zabít? Co to sakra meleš?
 71CE9A35	Jo, čau... promiň, jsi náhodou jeden z mých manželových kámošů?
-7337572F	Španělsky: Někdo poslouchá. Co chceš?
 74000648	Nejsem ten člověk, kterýho chceš! Nech mě bejt!
 740BA506	Dávej se!
 740BF3B4	Policie tu bude za vteřinu. Udělají všechno, co řeknu...
 7473E7F4	To určitě.
-7592C47D	Hele... čau?
+7592C47D	Ehm, haló?
 75CC1C45	Víš, kdo jsem? Víš, kdo je můj muž?
 767865EB	No, musím jít.
-774836C9	Ne, proboha ne. Ne. Ne!
 779F641D	Nesmysl! Vypadni do hajzlu!
 78E2005F	Řekl jsi něco?
-79EBCA59	Prostě se vytrať... Jsem nikdo!
-7D51910A	Jak si to vůbec můžeš dovolit? Jak?!
 7DE6DBEB	Slyšíš mě?
-7E53A39D	Hej... co?
+7E53A39D	Ehm... co?
 7E9EF802	Španělsky: Jdi pryč. Vypadni!
 7F09F00E	Poslouchej. Nechovej se jako idiot! Rozmysli si to!
 8137BD85	Ne. Víš, kdo jsem? Odcházím a ty mě pustíš, jestli víš, co je pro tebe dobrý.
 8155B496	Vyřiď to. Ach, jediný den, kdy nejedu s ochrankou...
-815D20BA	Dobře. Díky, že jsi mi zabil čas.
-838058E8	To je ono!
+838058E8	Tady!
 83B6B1E1	Věděla jsem, že mě nepřemůžeš.
-841E9D64	Stůj stranou.
+841E9D64	Couvni.
 84C869FF	Co jsem to právě řekla?
 858CF74F	Vím.
 8627ED4C	Jsi slepej, nebo jen debil?
 86DAE55A	Stůj! Stůj! Au!
 86FB0634	Jdi mi z cesty!
 873126AD	Hele, potřebuje pauzu.
-87340812	Prosím! Mám prachy! Co chceš? Jen přestaň.
-877489DF	Na charitu nedávám.
 88497398	Řekni to policii!!
 889DD806	Nechce se mi... ale udělám to!
 8AA28333	Bože, co se stalo?
 8AC4F650	Dobře. Hotovo. Hotovo!
-8C0AA3F7	Počkej, co jsi mi to právě řekl?
 8C834EF4	Tam nesmíš být!
-919FE987	Španělsky: Ne. Prosím, ne. Bože, proč zrovna dneska?
-91EDAE2D	Španělsky: Pozor!
 94A60EC0	Hej! Ty jsi psychopat!
-94D1813D	Podívej se na sebe!
+94D1813D	Koukej na sebe!
 94F9FE9E	Fajn! Nestojíš mi ani za slovo.
 9598C909	To určitě.
 9602C4A2	Můj telefon! Za to zaplatíš!
-962C19A4	Prostě vypadni!
 96C6BFC5	Hej! Nenuť mě.
 97946267	Španělsky: Vypadni.
-979F4D3E	Na co se tu kurva vůbec nadřazuju s hovnem jako jsi ty?
 981A0687	Co děláš? Proč tu ještě stojíš?
-98A62C42	Ať je to cokoli, díky, nechci.
 99C326DE	Nemáme... potřebujem ten šmejd. Jdeme.
 9AF36B14	Stačí těch sraček. Mám vás už plný zuby.
 9B4757B6	Hej! Víš, kolik můj chlap zaplatil za tohle auto?
-9BB03304	Jdi do prdele!
-9BF0252C	Ne já. Ne já!
 9C0B551E	Čau, čau!
 9CBD8B8D	Pusť mě! Jdi!
 9F590FC4	Musíš odsud hned teď zmizet!
@@ -185,33 +201,25 @@ A0DB29FD	Ještě to uslyšíš od mých advokátů!
 A11FB183	Co je s tebou?
 A2E892CD	Stačí!
 A3F1DA61	Řekni, že jsi v pohodě.
-A91E5FCB	Cože? Jsi nemocnej, nebo co?
-AC00C8C5	Ahoj, ano. Tohle se tě netýká.
 AD728BB3	Nemluvíš? Tak mi neplýtvej čas.
 AE86DB71	Udělám to!
 B2ACBF97	Mluvíš se mnou?
 B2C97AF0	Drahý!
-B2D47337	Přišel jsi o rozum?
 B2FEFE1D	O co se snažíš? Neztrácej můj čas.
-B3F24851	Co to je?
 B48BE396	Nechte nás na pokoji!
 B4A1C44C	Řekni, že už máš dost.
-B4E40B28	Ne! Právě jsem to koupila.
 B5187971	Jsi hnusnej. Takhle žiješ?
 B6CBDE6B	Nechte nás bejt! Nejsme ti, co chceš!
 B8212C0D	Ty... Nejsme se už někde neviděli?
 B8276913	Ještě s tebou nemám vyřízeno. Ven s tebou.
 B899D167	Co se děje? Potřebuju vědět!
-B8A67F30	Dobře.
 BA308D65	Kdo tě vychoval? Ty zvěře...
 BAE55DBC	Mohla jsem umřít! Umřít!
 BB0C7BCE	Španělsky: Nerozumím ani slovo? Nevadí, hajzle. Vypadni do prdele.
 BBF779BC	Bože! Jak hrozně vypadáš.
 BDA823F1	To nejsem já. Já to neudělám.
 BE1A158F	Doufám, že tě někdo zastřelí...
-BEAD093B	Promiň, co to bylo?
 BF0C4B3F	Prase! Zmrd!
-C294CC21	Jasně, jo. Jdu už.
 C2DFE41F	Zastav... Nemůžu... Nemůžu utíkat v těchhle botách.
 C35C0EB1	Jdu.
 C394EE39	Vypadni ode mě!!
@@ -220,8 +228,6 @@ C696EFF1	Španělsky: Nemluvíš anglicky? Jdi! Musíš jít!
 C7429148	Jdi pryč.
 C8E5C95D	Dobře...
 CB5CDF6F	Nech ji bejt!
-CB87A4F2	Mhm. Už na to nečekej.
-CB8E7789	Nepůjčuju prachy, tak co chceš?
 CBCA53E5	Španělsky: Blbe.
 CC33B3D7	Ach, tohle fakt netřeba. To je snad absurdní!
 CE62C895	Na co koukáš?
@@ -235,7 +241,6 @@ D1CE7882	Dám ti takovou facku!!
 D410F15D	Španělsky: Prostě jdi. Jdem!
 D4113A3F	Co to děláš?!
 D4535BD6	Koukej na tohle. Co myslíš – ošklivej, nebo jen chudák?
-D5F08076	Ááá!! Útočí na mě!
 D630ED76	Co chceš? Nechte nás bejt!
 D736508F	Ahoj!
 D7CBA3E7	Španělsky: Jdi do prdele!
@@ -245,7 +250,6 @@ D9556954	Španělsky: Jdi do piče. Jdu.
 D99166E2	Už jsme skoro u toho!
 DA90F87D	Cože? Čau!
 DB5B06AB	Příliš. Jdu. Musím jít.
-DC3442B9	Lidi, tady jsou! Co ti je?
 DC6786E7	Španělsky: Blbá kurva! Co to děláš?
 DC967582	Přišel jsi o rozum?
 DCD1577A	Španělsky: Á! Prostě mrkej!
@@ -259,22 +263,18 @@ E155FB2E	Nedívej se tak. Ty nejsi můj typ.
 E174C0D4	Dost. S tebou jsme skončili.
 E373A590	Jsem z Kolumbie, kurvo. Nezkoušej mě.
 E39CF3DC	Na co sakra vůbec opouštím penthouse?
-E4609C41	Och. Och! Vypadni do prdele!
 E468259B	Potřebuju utéct z tohohle slumu.
 E60CFC40	Ha, jo...
 E7110BE0	Zhnojíš se ve vězení.
 E7A6D7E6	Ne. Ne, ne, ne, ne, ne. Jsem na to moc bohatá.
 E7D4ED0A	Španělsky: Hajzle!
-E82B24EB	Co? Proč?
 E959EEA6	Je to v pohodě. Jsem silnější, než vypadám.
 EA99C66D	Stůj stranou.
-EBEE537F	Měl by sis dávat pozor, Gonorrea.
 EC89E15E	Musíme hnout. Auto už je na cestě.
 EECCB05C	Španělsky: Bože, prosím... Takhle ne!!
 EF4CBCB0	Jaký máš drzost! To je moje!
 EFC581F8	To byla velká chyba! Velká chyba. Počkej, až to řeknu manželovi.
 F113A46B	Ne. Hele, víš co? Jsem nad tímhle. Jsem nad tebou.
-F3CD7DFC	Hej. Nemůžeš se mnou takhle mluvit.
 F4810499	Mezi náma je konec. Pro mě jsi neexistující.
 F75E3231	Hrozně vtipný...
 F8C39556	Ách! Jak jsi hnusnej. Fakt na sebe můžeš bejt pyšnej.

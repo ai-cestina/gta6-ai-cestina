@@ -1,5 +1,5 @@
 hash	text
-046ACE26	Caloovo vozidlo bylo zničeno.
+046ACE26	Calovo vozidlo zničeno.
 060B1ED8	Stiskni ~INPUT_CELLPHONE_UP~, otevři kontakty a zavolej Brianovi.
 06D7858C	Opusť sklad
 0B90F968	Jeď opatrně, ať nevzbudíš podezření. Policajti tě můžou poznat podle obličeje a oblečení.
@@ -7,42 +7,42 @@ hash	text
 203D1176	Opusť oblast
 268F21F3	Minimapa teď ukazuje oblasti se zásahy policie. Uteč z centra, abys začal ztrácet policii.
 26DC67BB	~o~Oprav~s~ Phoenix
-2A272E2C	Stiskni ~INPUT_GAME_MENU_ACCEPT~, aby sis nasadil kšiltovku.
+2A272E2C	Stisknutím ~INPUT_GAME_MENU_ACCEPT~ si nasaď kšiltovku
 2AA22C55	Koupit oblečení
 2F6BFBDA	Big Shots
-354EF3AF	Odvez se s Calem na ~o~odtahové parkoviště~s~
+354EF3AF	Jeď s Calem na ~o~odtahové parkoviště~s~
 4207A177	Policie už nedokáže rozeznat Jasonův vůz, takže tě v honičce hůř najdou.
 42E1F2D4	Jeď do ~o~Hamletu~s~ s Calem
 45A65DE5	Po útěku od policie pátrání v tý oblasti chvíli pokračuje. Policajti tam pořád může rozpoznat tvoje oblečení ~BLIP_STYLE_HEAT_OUTFIT~, tvář ~BLIP_STYLE_HEAT_APPEARANCE~ a auto ~BLIP_STYLE_HEAT_VEHICLE~
 470A8114	Hotovost
 4C34E7FF	Bránu můžeš rychle otevřít, když prostřílíš ovládací tlačítka.
 57988823	Po aktualizaci telefonu už vidíš a slyšíš hlášení policie.
-57F4E975	Kdykoli stiskni ~INPUT_REVEAL_HUD~ pro zobrazení aktuálního úkolu.
-590100CE	Stiskni ~INPUT_GAME_MENU_ACCEPT~, aby sis nasadil sluneční brýle
-5EA18283	Odvez Phoenix do Brianovy ~o~garáže~s~
+57F4E975	Aktuální cíl si kdykoliv zobrazíš stisknutím ~INPUT_REVEAL_HUD~.
+590100CE	Stisknutím ~INPUT_GAME_MENU_ACCEPT~ si nasaď sluneční brýle
+5EA18283	Dovez Phoenix do Brianovy ~o~garáže~s~
 616E1D73	Calův truck
-65098485	Cal byl zavražděn.
+65098485	Cal byl zabit.
 787B7D2E	Úkol
-853A8EEB	Ukradni Phoenix z ~o~odstavného parkoviště~s~
+853A8EEB	Ukradni Phoenix z ~o~odtahového parkoviště~s~
 8728F63B	Odejdi, až budeš chtít
-8A48F718	Použij ~INPUTGROUP_GAME_MENU_RSTICK_ALL~, aby ses přepnul na brýle
+8A48F718	Pomocí ~INPUTGROUP_GAME_MENU_RSTICK_ALL~ přejdi na brýle
 8B7F6413	Nežádoucí pozornost
 92F83AE7	Phoenix zničen.
-94003169	Použij ~INPUTGROUP_GAME_MENU_RSTICK_ALL~, abys přepnul klobouky
+94003169	Pomocí ~INPUTGROUP_GAME_MENU_RSTICK_ALL~ přejdi na pokrývky hlavy
 986060E5	Když tě chytí policajt, ukáže se kontrolka, že jeho podezření na tebe roste.
 A454C188	Nasedej do ~o~Phoenixu~s~
-A7821F6A	Kup si oblečení ve ~o~zbrojním obchodě~s~
+A7821F6A	Kup si oblečení v ~o~obchodě se zbraněmi~s~
 B365F181	Kup si ~o~oblečení~s~
 C04F5AD0	Ukradni ~o~Phoenix~s~
-C808F27E	Vem si ~o~hotovost~s~
-CDE607C9	Odvez Phoenix do ~o~Pay 'n' Spray~s~.
-D3B388FF	Stiskni ~INPUT_SELECT_NEXT_WHEEL~, abys přešel ke svým věcem
-D8D58D5D	Znovu se sejdi s ~o~Cal~s~
-DFBBAE20	Najdi Phoenix ~o~na odtahovce~s~
+C808F27E	Seber ~o~hotovost~s~
+CDE607C9	Odvez Phoenix do ~o~Pay 'n' Spray~s~
+D3B388FF	Stisknutím ~INPUT_SELECT_NEXT_WHEEL~ přejdi ke svým věcem
+D8D58D5D	Znovu se sejdi s ~o~Calem~s~
+DFBBAE20	Najdi na ~o~odtahovém parkovišti~s~ Phoenix
 E0DE6909	Nasedni do Calova ~o~pickupu~s~
 E15390EC	~o~Přelakuj~s~ Phoenix
-E5C20FF9	Vrať se na ~o~záchytné parkoviště~s~
+E5C20FF9	Vrať se na ~o~odtahové parkoviště~s~
 E99C7F5C	Počkej, až ~o~Cal~s~ nastoupí do svého pickupu
 EADE61D3	~o~Kup si~s~ oblečení
 EBA088DD	Setřes policii
-EC42081D	Vrať se ke ~o~Calovi~s~
+EC42081D	Vrať se k ~o~Calovi~s~

@@ -13,7 +13,10 @@ if defined GAME_SITES set F=%F% /I"%GAME_SITES%"
 rem UPDATE_URL: folder with the published cs_ui.version and cs_ui.bin, unless cs_hook.ini says otherwise.
 rem Empty: the module does not use the network.
 if defined UPDATE_URL set F=%F% /DCS_HOOK_UPDATE_URL=\"%UPDATE_URL%\"
-cl %F% /LD src\cs_hook.cpp /Febuild\cs_hook.dll /link /DYNAMICBASE /NXCOMPAT /DELAYLOAD:winhttp.dll /DELAYLOAD:bcrypt.dll /DELAYLOAD:shell32.dll /DELAYLOAD:ole32.dll || exit /b 1
+rem The version shown in the properties of the DLL.
+python tools\version_h.py || exit /b 1
+rc /nologo /i src /fo build\cs_hook.res src\cs_hook.rc || exit /b 1
+cl %F% /LD src\cs_hook.cpp build\cs_hook.res /Febuild\cs_hook.dll /link /DYNAMICBASE /NXCOMPAT /DELAYLOAD:winhttp.dll /DELAYLOAD:bcrypt.dll /DELAYLOAD:shell32.dll /DELAYLOAD:ole32.dll || exit /b 1
 rem The installer holds the two files made above.
 rc /nologo /i src /fo build\setup.res src\setup.rc || exit /b 1
 cl %F% src\setup.cpp build\setup.res /Febuild\setup.exe /link /SUBSYSTEM:WINDOWS /DYNAMICBASE /NXCOMPAT /MANIFEST:NO /DEPENDENTLOADFLAG:0x800 || exit /b 1

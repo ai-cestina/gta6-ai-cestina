@@ -1,8 +1,8 @@
 hash	text
 0AB6DAF8	Nedotýkej se žádných povrchů, aby se nezapnula alarm.
 140BC606	~1b~ Cvičný trezor
-3F147617	Jemně drž ~INPUT_SCRIPT_RT~ a drž se ve vyznačeném rozsahu vrtání.
-4414B0B3	Drž ~INPUT_SCRIPT_LT~ a ~INPUT_SCRIPT_RT~ jemně a nepřekračuj danou úroveň vrtání.
+3F147617	Lehce drž ~INPUT_SCRIPT_RT~ a udržuj vrták ve vyznačeném rozsahu.
+4414B0B3	Lehce drž ~INPUT_SCRIPT_LT~ a ~INPUT_SCRIPT_RT~ a udržuj vrták ve vyznačeném rozsahu.
 511542D9	~1b~ Trénink
 78ACF236	Zkus to znovu
 9CE84B6F	Hotovost
@@ -10,4 +10,4 @@ BE31F57C	Zajistit
 C9133CB4	Ukončit
 D312738F	Držet
 E7C37A35	Cvičný trezor
-EC5E9C30	Stiskni ~INPUT_ATTACK~, abys zachytil spoušť pojistky.
+EC5E9C30	Stisknutím ~INPUT_ATTACK~ zahákni spoušť pojistky.

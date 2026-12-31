@@ -1,8 +1,12 @@
 hash	text
+96B43633	Chudák
+A53DD346	Ježiš!
+A19DEA08	Pád!
+68F2F8B3	Tohle muselo bolet!
 02EA66E9	Únik!
-037717B3	Drž ~INPUT_FRONTEND_CANCEL~ stisknuté, aby ses vzdal výzvy.
-050F99B9	Projdi ~o~kontrolním bodem~s~, abys to mohl zkusit znova
-066DDF78	Projedeš ~o~kontrolním bodem~s~, abys začal výzvu
+037717B3	Podržením ~INPUT_FRONTEND_CANCEL~ výzvu vzdáš.
+050F99B9	Projeď ~o~kontrolním bodem~s~ a zkus to znovu
+066DDF78	Projeď ~o~kontrolním bodem~s~ a začni výzvu
 0C312291	Malá rampa!
 0C5B356B	DISKVALIFIKACE
 11DCEE01	Běh po bažinách - výzva
@@ -13,7 +17,7 @@ hash	text
 19D9D69D	Kotoul!!!
 1EDC5D8E	Překročit skóre výzvy
 20B46A09	Počkej na konec odpočtu
-23047387	Nasedni na kolo nebo motorku, abys mohl začít výzvu
+23047387	Na tuhle výzvu si vezmi motorku
 29085EAF	Zastav před startovní čárou, abys mohl zkusit časovku na drag dráze
 2B47DD67	Vítej v bažině!
 2D20CC1D	Přejdi startovní čáru a spusť časovku na oválný trati
@@ -25,13 +29,13 @@ hash	text
 373B9E94	ČAS VYPRŠEL
 37E6A5CF	MTB sjezd
 392BEECB	Přes propast
-39C7D065	Projdi ~o~kontrolním bodem~s~, abys to mohl zkusit znova
+39C7D065	Projeď ~o~kontrolním bodem~s~ a zkus to znovu
 3B0E744F	Počkej na soupeře
 4061F854	Přehnaný zásah!
 40BC8320	ZLATÁ MEDAILE
 42218E42	Okruh: časovka
 45D316D7	Restartovat
-462084C6	Zase nasedni na svůj ~o~motorku~s~
+462084C6	Nasedni zpátky na svou ~o~motorku~s~
 470DF892	Po hraně!
 4852A693	Celý areál plnej!
 4937DD5E	Vnitřní kruh
@@ -39,7 +43,7 @@ hash	text
 4ACC9051	Překroč startovní čáru, abys vyzkoušel šotolinovou trať
 50134C49	MIMO OBLAST
 53262575	Bažinovej trojskok!
-597AED5D	Dojdi do cíle, než vyprší čas na průchod kontrolními body
+597AED5D	Dostaň se do cíle, než vyprší čas na kontrolní body
 5995FCDC	Vzdušný čas - výzva
 5A2ACFC3	Zlepšit čas na trati
 5A787AD3	Hořící dřevo!
@@ -48,22 +52,21 @@ hash	text
 5C63CCC4	Když vyjdeš z bažiny, budeš diskvalifikován.
 5D9CA55E	Vysoko!
 66738B2F	Dostaň se k patě kopce
-68F2F8B3	Tohle muselo bolet!
-690D8728	Projedeš ~o~kontrolním bodem~s~, abys začal výzvu
+690D8728	Projeď ~o~kontrolním bodem~s~ a začni výzvu
 69E65F64	Široká zatáčka
 7282F005	Bunkr na dno!
 74F66853	Přemet!!!
-78684EAC	Najdi motorku, abys mohl vyzkoušet tenhle challenge.
+78684EAC	Na tuhle výzvu si najdi motorku.
 797E6487	Začít výzvu
 7A920D55	Počkej na konec odpočtu
 7B9CE801	Kontrolní stanoviště dávají víc času.
-7BD37A3D	Rozhlédni se a sežeň BMX, ať zkusíš výzvu.
+7BD37A3D	Porozhlédni se po BMX, na kterém výzvu zkusíš.
 7D60B75B	Stoupání: časovka
 7F2A963A	Vrať se do bažiny
 803DD7AE	Vzhůru vzduchem
 80A4CF0B	Lávka!
 82631D1C	Jeď na prkně!
-8563A273	Drž ~ACTION_INTERACT~, aby ses přihlásil do výzvy.
+8563A273	Podržením ~ACTION_INTERACT~ výzvu přijmi.
 87826E9E	Prachová bouře!
 8862CE81	Pád!
 89428396	Opouští se: Bažina.
@@ -73,23 +76,20 @@ hash	text
 95155D73	Přehnané
 951BBC9A	Opakovat pokus
 9682E2D2	Kaskadérská jízda – motokros
-96B43633	Chudák
 98ABD2C8	Zkus to znovu nebo opusť trať
 9B8885E0	Startovní čára
 9C3996F4	Zajeď si pěšky na start a zkus Swamp Run výzvu.
 9C576543	Test trati
-A19DEA08	Pád!
 A3341C52	Počkej na konec odpočtu
-A53DD346	Ježiš!
 A5BDD229	Dragstrip: časovka
 A7EB2951	Výzva
 A83EE408	Drift!
 A9E43E86	Cyklistická zkouška
-AAFC98E1	Nasedni na kolo a přijmi výzvu
+AAFC98E1	Na tuhle výzvu si vezmi kolo
 ABD8A62A	Otočka!!!
 ACD30683	Motokros
 B3EAAB01	STŘÍBRNÁ MEDAILE
-B4FE9E7A	Najdi správný vůz, abys vyzkoušel výzvu.
+B4FE9E7A	Na tuhle výzvu si najdi vhodné vozidlo.
 B510EB0B	Podomácku vyrobená rampa
 B723CE38	Počkej na konec odpočtu
 BC0B10B3	Bunkrování
@@ -99,10 +99,10 @@ C64A80C0	Čerstvej vzduch!
 C6B36618	Lešení!
 C6E2C78F	Dostaň se na ~o~vrchol kopce~s~
 C819C836	Ze střechy!
-C89CDAAA	Sežeň pořádnej dopravní prostředek a vyzkoušej výzvu
+C89CDAAA	Sežeň si na tuhle výzvu vhodné vozidlo
 C8B64F63	Časovka na oválu
 CBA067DF	Přerušit pokus
-D0E649BE	Nasedni na BMX a vyzkoušej tu výzvu
+D0E649BE	Na tuhle výzvu si vezmi BMX
 D260BEDE	Vyskoč z auta, abys mohl zkusit tu výzvu.
 D58CBB55	Užíváš si bažinu?
 D69C8D06	Časovka na závodní dráze

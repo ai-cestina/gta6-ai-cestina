@@ -1,14 +1,14 @@
 hash	text
 1E7D492F	Doskákáno
-2A153A87	Drž ~INPUT_JUMP~, abys nabral sílu na skok. Pusť ho, když chceš vyskočit.
-2ECA599E	Najdi mouchy k snědku
+2A153A87	Podržením ~INPUT_JUMP~ naber sílu na skok. Puštěním vyskočíš.
+2ECA599E	Najdi mouchy k jídlu
 4E3F39A6	Vrať se k ~o~Kirkovi~s~
 6323099F	~BLIP_STYLE_OBJECTIVE~ Vzít
 68D4218E	~BLIP_STYLE_OBJECTIVE~ Sníst mouchu
-72E311EC	Najdi další mouchy k snědku
-7A2651D2	Vezmi ~o~pana Mangrovea~s~
+72E311EC	Najdi další mouchy k jídlu
+7A2651D2	Vyzvedni ~o~Mr. Mangrova~s~
 88013B29	Oblast
 C2CD0DD1	Najdi ~o~Kirka~s~
-D5DB50DF	Prohledej ~o~území~s~ a hledej pana Mangrovea
+D5DB50DF	Hledej v ~o~oblasti~s~ Mr. Mangrova
 D8CFFF0C	Skok
 FAC4D5FA	Tetování?

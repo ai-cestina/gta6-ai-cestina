@@ -1,41 +1,41 @@
 hash	text
+4B02BE98	Podržením ~INPUT_PHONE|UrgentPulse~ otevři aplikaci WAiNK ~BLIP_APP_AI_ASSISTANT~
+9299CDD1	Podrž ~INPUT_INTERACT_LOCKON_STUDY_BINOCULARS|UrgentPulse~ nad ~o~vozidlem~s~ a naskenuj ho
+A0040B88	Podrž ~INPUT_INTERACT_LOCKON|UrgentPulse~ a promluv si s ~o~Mosesem~s~
+B04AAC15	Stisknutím ~INPUT_INTERACT_LOCKON_NEG|UrgentPulse~ si zaregistruj nové osobní vozidlo
 0F650D65	Vrať se k ~o~Mosesovi~s~
 11D94EC4	Nemůžeš navštěvovat Mosese s autem ukradeným tady v okolí.
-16EC0679	Nechávej vozidlo ~o~vzadu~s~
+16EC0679	Nech vozidlo ~o~vzadu~s~
 2CF39A25	Ponechat současné
-3532EEAA	Drž ~INPUT_INTERACT_LOCKON_STUDY_BINOCULARS|UrgentPulse~ nad ~o~posledním vozidlem~s~, abys ho naskenoval
+3532EEAA	Podrž ~INPUT_INTERACT_LOCKON_STUDY_BINOCULARS|UrgentPulse~ nad posledním ~o~vozidlem~s~ a naskenuj ho
 35ADF230	Moses ~1b~ koupí hledaná auta bez sledovače. Za poplatek ti taky zaregistruje nový osobní vůz.
 3CC013FE	Nemůžeš navštívit Mosese, dokud bojuješ.
 44353077	Přestříkej svoje nové osobní vozidlo
 449E902D	Najít další
 474763DE	Jdi za ~o~Mosesem~s~
-4B02BE98	Drž ~INPUT_PHONE|UrgentPulse~ a otevři aplikaci „WAiNK“ ~BLIP_APP_AI_ASSISTANT~
 55151371	Nasedej do ~o~~1~~s~
-60ADF042	Ukradni vhodný dopravní prostředek
+60ADF042	Ukradni vhodné vozidlo
 67A5CC29	Odpoj přívěs a zajeď do Mosesova servisu.
-6B867F0E	Moses je mrtvej.
+6B867F0E	Moses zemřel.
 6F3C973A	Moses nechce pozornost kvůli ukradeným autům blízko svého servisu. Hledej auto dále.
-7272F007	Zničil jsi Mosesův majetek.
+7272F007	Mosesův majetek zničen.
 8E4AA9A2	Moses nebere auta se ~b~sledovači ~BLIP_STYLE_VEHICLE_STAT_TRK_INT~~BLIP_STYLE_VEHICLE_STAT_TRK_ADV~~b~.
-9299CDD1	Drž ~INPUT_INTERACT_LOCKON_STUDY_BINOCULARS|UrgentPulse~ nad ~o~vozidlem~s~, abys ji naskenoval
 9CAD1204	Použitím ~b~planžety~b~ se vyhneš spuštění alarmu auta ~BLIP_STYLE_VEHICLE_STAT_ALM_ON~
-A0040B88	Podrž ~INPUT_INTERACT_LOCKON|UrgentPulse~, abys mohl komunikovat s ~o~Moses~s~
 ACD5E463	Moses tady pro tohle vozítko nic dělat nebude.
-AEC431CD	Nechala jsi Mosese.
-B04AAC15	Stiskni ~INPUT_INTERACT_LOCKON_NEG|UrgentPulse~, abys zaregistroval svoje nový osobní vozidlo
-B50ED89E	Opustil jsi vozidlo.
+AEC431CD	Moses zůstal sám.
+B50ED89E	Vozidlo zůstalo stát.
 B668D9AE	Vozidlo zničeno.
-B716A947	Vrať se s vhodným vozidlem, aby sis ho mohl zaregistrovat.
+B716A947	Vrať se s vhodným vozidlem a zaregistruj si ho na sebe.
 BE5FD037	Vloupej se do ~o~~1~~s~
 CD378F47	Nemůžeš navštívit Mosese, dokud tě pronásledujou policajti.
 CEAE44C9	Zaregistruj si svoje nový osobní auto
-D12A4BFE	Jdi ~1~ do Mosesova ~o~auto servisu~s~
-D5E4046E	Podrž ~INPUT_INTERACT_LOCKON_STUDY_BINOCULARS|UrgentPulse~ na dalším ~o~autě~s~, abys ho oskenoval
-D6EDE496	Doprav auto k ~o~Mosesovi~s~
+D12A4BFE	Zajeď ~1~ do Mosesovy ~o~autodílny~s~
+D5E4046E	Podrž ~INPUT_INTERACT_LOCKON_STUDY_BINOCULARS|UrgentPulse~ nad dalším ~o~vozidlem~s~ a naskenuj ho
+D6EDE496	Odvez vozidlo k ~o~Mosesovi~s~
 DC047E43	Moses tě zapsal jako majitele tohoto vozidla ~1b~
-DE21BA1B	Vem si ~o~tenkej džus~s~
-DE985246	Opusť Mosesův autoservis
+DE21BA1B	Vem si ~o~planžetu~s~
+DE985246	Odejdi z Mosesovy autodílny
 E789FE1D	Vyndej mrtvolu z kufru, budeš moct vejít do Mosesovy autodílny.
-EB648FEA	Použij novou aplikaci ~b~Scooter Bros~b~ ~BLIP_APP_VEHICLE_MANAGEMENT~ v telefonu k správě svých vozidel.
+EB648FEA	Vozidla můžeš spravovat v nové aplikaci ~b~Scooter Bros~b~ ~BLIP_APP_VEHICLE_MANAGEMENT~ v telefonu.
 F41BC8CC	Mosesovi by se tohle auto ~1b~ líbilo. Doruč ho v perfektním stavu, abys dostal nejlepší cenu.
 FB23B202	~b~Zamčený~b~ vozidla ~BLIP_STYLE_VEH_STAT_KEY_OFF~ musíš nastartovat spojením drátů. Ta, co mají ~b~alarm~BLIP_STYLE_VEHICLE_STAT_ALM_ON~~b~, přitáhnou pozornost.

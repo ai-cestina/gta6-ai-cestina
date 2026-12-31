@@ -1,4 +1,38 @@
 hash	text
+E32EF492	Jo, uvidíš, jak tě najdu.
+F0770F26	Nejsi tak chytrej, kámo. Hele.
+FEC1ABBB	Tohle je zasraný svinstvo.
+A9F27B59	Kde sakra? Ronnie už šel domu?
+8FA146B7	Jestli si zase honí, přísahám... pokaždé, kurva.
+7D853F55	Kdo, kurva, jsi?
+714A26FF	Kde ses kurva vzal?
+15F884B8	Prostě se skloníš a necháš se vyfajčit?
+331FBF06	Zkus něco dělat, kurva.
+3FE7A301	Jak chceš. Jen vypadni, než tě k tomu budu muset donutit.
+1DC25EB7	Ne. Seš pryč, nebo ti udělám novou díru.
+D3CD7043	Jsou k hovnu.
+C40050A9	Co to kurva chtěj?
+33ED019B	Najdu tě...
+89BFAD47	Dej si bacha, děvko. Jdeme na tebe.
+97344830	Ten čurák si myslí, že je strašně roztomilej...
+047E1197	Kámo, kámo! Kámo! Co to kurva, kámo?
+7ADFFE5D	Ježiš. Hej, hej!
+DAE2D512	Dobře.
+C99D3287	Jak chceš.
+8E080764	Chceš z toho mít průser?
+0618F7D4	Chcete něco říct?
+49C37658	Dobře, jdeme na to!
+3878D3C3	Seru na to!
+5EA49A62	Hej, ne. Zmlkni a jdi do prdele.
+8C65F5E4	Hele, ty jsi kurva blbec. Jdi do prdele.
+67EEF055	A kdo tohle je?
+7E561D23	Co teď?
+8A649550	Hej, ne!
+C6E20E4A	Co to, kurva, bylo?
+51C0D91F	Návštěvníkům vstup zakázán. Tohle není žádný zasraný turistický statek...
+5A55EA49	Soukromý statek, kámo. Žádný traktorový závody nebo srandy, rozumíš?
+79EE4B3B	Radši se teď vracej zpátky.
+F5B242BD	Kde myslíš, že je?
 000D4E78	Co jsem říkal? Co jsem sakra říkal?
 009591A5	Přestaň si s náma zahrávat.
 009FBA6B	Hej, máme problém.
@@ -6,14 +40,12 @@ hash	text
 027F29A7	Co to kurva chceš? Co to kurva chceš?
 02C61DD2	Vystup z auta. Z auta, cvok. Z auta!
 02F36F8A	Co to do prdele teď řešíš?
-03ED2859	Em...
-047E1197	Kámo, kámo! Kámo! Co to kurva, kámo?
+03ED2859	Ehm...
 04C1175D	Víš, kde sakra jsi?
 04D6C07B	Hele! Koukej sem!
 052BD5E9	Jak chceš, ty kámo. Do píče s tím.
 06018BE5	Říkal jsem ti, ať jdeš do prdele!
 060C138A	Chci všechno, co máš za bordel.
-0618F7D4	Chcete něco říct?
 06881A4F	Radši si zahrávej s někým jiným.
 076486B8	Otoč se, kurva.
 07D8E527	Hej! Ta kurva zlodějka!
@@ -26,18 +58,17 @@ hash	text
 0D4BE26B	Tak co na to říkáš?
 0DC9461E	Vypadni odsud!
 0E35D64D	Co jsem kurva řekl?
-0EA78E10	Hej... co?
+0EA78E10	Ehm... co?
 0EBCECD6	Uklidni se, kurva.
 1047926F	Sakra, jsi vtipná piča, co? Jdi do prdele se svými vtipy.
 110C1DF2	Kde proboha všichni jsou?
-11BC9085	Legrační.
+11BC9085	Vtipný.
 12621C3A	Ach sakra, ani omylem!
 12705D84	Už ses naučila lekci, holka?
 13112861	Cože? Myslel jsem, že jsi přátelský.
 13E126D5	Teď můžeš jít do prdele.
 14E3712A	Vypadáš trochu ztraceně, kurva...
 15F55D08	Hm. Co...?
-15F884B8	Prostě se skloníš a necháš se vyfajčit?
 18BCEA13	Co si sakra myslíš, že děláš?
 1938086A	Do píči, je mi to jedno. Asi nic.
 194D294E	Hej... Hej. Nemusíš to dělat takhle.
@@ -46,7 +77,6 @@ hash	text
 1B326CF0	Teď rychleji. Jasně.
 1BCF243F	Drž hubu a jdi.
 1D6F0BED	Je mně to jedno... seru na to...
-1DC25EB7	Ne. Seš pryč, nebo ti udělám novou díru.
 1E24DA0B	Jen nenaraz do vlastní hnáty!
 1F065172	Příliš lehké!
 1F0B926B	Táhni sem svoje zadky.
@@ -76,10 +106,8 @@ hash	text
 2FF33C63	Kde kurva jsou?
 30EB68BC	Chceš mě přemluvit? Jdi do prdele.
 32D74422	Nemáš kam zmizet.
-331FBF06	Zkus něco dělat, kurva.
 33233909	Sbal to.
-33493028	Slyšel jsi?
-33ED019B	Najdu tě...
+33493028	Slyšíš to?
 351069D4	Hej! Někdo vlezl dovnitř!
 351B01A7	Kde je?
 35988477	Jsem na tenhle sraček moc dobrej, kámo. Kurva, fakt moc dobrej.
@@ -90,7 +118,6 @@ hash	text
 383AE1AB	Ne, do prdele. Na tohle potřebuju ještě pár sajrajtů.
 38635957	Příště mě prostě zlikviduj.
 3866C0F0	Jo, čus!
-3878D3C3	Do prdele!
 3A828E3D	Jo, jak chceš.
 3B737093	Jsi nulovej.
 3C5B1D54	Podruhé už nebudu žádat, vole.
@@ -99,7 +126,6 @@ hash	text
 3F0DB037	Pff... Ty jseš tupá svině, co?
 3F5C0A79	Co tam děláš?
 3FC828CB	Myslíte, že jste milí, že jo?
-3FE7A301	Jak chceš. Jen vypadni, než tě k tomu budu muset donutit.
 407DD18A	Čas se krátí!
 420EF52F	Dělej, zmrde!
 43213123	Tak co... přišli jste tu umřít?
@@ -111,7 +137,6 @@ hash	text
 46E8FD83	Holka, prostě jdi. A... při odchodu zavrť bokama.
 473F5369	Jo, srabe. Já si nehraju.
 4844492C	To je kurva pravda.
-49C37658	Dobře, jdeme na to!
 4B27C748	Jaký jsi, kurva, debil? Vypadni do prdele.
 4B623E77	Hej, hajzle, vidím tě!
 4BFE232B	Já si myslím, že bys měl víc odpočívat, když máš ženskou.
@@ -124,40 +149,35 @@ hash	text
 4E6E4FF5	Tohle dělám, kurva, celej den!
 4FC0BFCD	Nezahrávej si se mnou, ty zasranej hajzle.
 50E82432	Co to, kurva, bylo?
-51C0D91F	Návštěvníkům vstup zakázán. Tohle není žádný zasraný turistický statek...
 51D73C3E	Mohl sis to rozmyslet dřív, kurvo!
 5428DCE7	Blbý štětky...
 56DE8808	Matei? Ty, Matei?
 586675D6	Kurva, vole, nechci vidět ten šmejd. Zmizni odsud.
 597B1025	Hej! Tady!
-59A48F56	Jdi do prdele, hajzle!
+59A48F56	Jdi do prdele, děvko!
 59FCE455	Měl jsem utíkat!
-5A55EA49	Soukromý statek, kámo. Žádný traktorový závody nebo srandy, rozumíš?
 5BCC1C47	Jsi nula, kámo. Totální nula.
 5C0C2A6F	Jdeme.
-5EA49A62	Hej, ne. Zmlkni a jdi do prdele.
 5EC8D034	Co tu zase kroutíš za sračky?
 60129510	Hej! Ne! Nehýbej se!
 607E9D31	Neslyší nic!
 610E7F31	Vylez ven!
 61FFCEF7	Zavři svoji pičovinu.
 622DDCC1	On to vzal, kurva!
-6241D07B	Stůj stranou.
+6241D07B	Couvni.
 633B8109	Chyťte je! Chyťte je!
 65CB4E7F	Utíkej, než bude někdo muset škrábat tvýho ptáka z chodníku.
 66C50625	Hej! Někdo tady je.
-67EEF055	A kdo tohle je?
 684D2BF4	Hele! To je nějaká mrcha!
 68F006E6	Je mi u prdele i na ten malej potkaní čurák...
 6934F14C	Hej! Mluvíš anglicky, ty zasraný debile?
 6B71977C	Ne, nám je to v pohodě.
 6D8162E5	Jo, jo! Chytil jsi mě, kurva!
 6D9E5B36	Chyťte tu kurvu!
-6DABD52B	Co to do prdele tady bylo?
+6DABD52B	Co to, kurva, bylo?
 6E79C07A	A teď vypadni, zmrde!
 6F2A787A	Co, teď ses posral?
 70604F78	Ty? Jsi v háji.
-714A26FF	Kde ses kurva vzal?
 723705EC	Kurva! Ztratili jsme je!
 725D3E4F	Vypadni odsud, ty hajzle.
 7274421D	Hej! Pomoz najít tu kurvu.
@@ -167,16 +187,12 @@ hash	text
 761009C4	Všichni jste v prdeli!
 77465639	Vpřed!
 77BB5D6E	Jo. Dobře.
-79EE4B3B	Radši se teď vracej zpátky.
 7A2578CE	Zavři tu svou kokotskou hubu, debile. Jdi dál.
 7ADAC74D	Tlustá kunda!
-7ADFFE5D	Ježiš. Hej, hej!
 7C335FCC	Ty je chceš ošukat všechny, nebo co?
 7CBB1CBA	Jo, pohni se. Jdi dál!
 7CD9483D	Hej! Hej! Jdi do prdele! Hej!
-7D853F55	Kdo kurva jsi?
 7DE291C1	Myslím, že ta kurva trochu brečí.
-7E561D23	Co teď?
 7EBFEC6B	Jdi do prdele.
 7F6F62A2	Do prdele. Vypadni. Hned.
 7FA6CE06	Ne.
@@ -192,24 +208,19 @@ hash	text
 88CFC6D9	Teď se chováš jak pořádnej srab.
 88D6D9A4	Seru na tebe!
 8928F808	Kámo, jsi ztracenej nebo jen blbej?
-89BFAD47	Dej si bacha, děvko. Jdeme na tebe.
 8A553F83	Radši opatrně!
-8A649550	Hej, ne!
 8AC1A4CF	Hej! Mluvím s tebou.
 8AC70CC9	Mm-hm.
 8B4AEC24	Co? Jdi do prdele!
 8B78E042	Udělám to!
-8C65F5E4	Hele, ty jsi kurva blbec. Jdi do prdele.
 8CD3202C	Nevím.
 8D2B355C	Buď hodná holka a drž hubu do prdele.
-8E080764	Chceš z toho mít průser?
 8F6E6030	Co to kurva? Říkám, dost!
-8FA146B7	Jestli si zase honí, přísahám... pokaždé, kurva.
 8FA3A588	Hmm, dobře, ty čuráku.
 907468D8	Co uděláš, sviňáku?
 90763050	Ty fakt nejsi moc chytrej, co?
 91195C7D	To je kurva pravda.
-91F12D5C	No nic.
+91F12D5C	To je fuk.
 933875D1	Ty jsi zasraný debil!
 9351845D	Do prdele, nemá to smysl.
 9367002A	Času moc není...
@@ -218,7 +229,6 @@ hash	text
 964DE817	Eh... Jo, co? Co?
 96C66BEC	Kurvák malej.
 971457B5	Jdi do prdele.
-97344830	Ten čurák si myslí, že je strašně roztomilej...
 97CE7DED	Teď jdi, šmejde!
 987D77DF	Sedni si, na tohle nemáš.
 9889273E	Ta zasraná děvka!
@@ -247,7 +257,6 @@ A407879F	Jo, jdi do prdele!
 A7EE5A20	Tady není tvoje místo, kurvo. Nikdo ti tu nepomůže.
 A8118381	Co? Co? Co?
 A9BC09B9	Odkud se ten sráč vzal?
-A9F27B59	Kde sakra? Ronnie už šel domu?
 A9FEF721	Vidím, vidím. Uklidni se, kurva.
 AC01BEDB	Tady nemáte co dělat!
 AC0FBC57	Přestaň koketovat. Urychli tohle.
@@ -291,10 +300,8 @@ C033AE92	Co to kurva plánujou?
 C1D2EECB	Chyťte je!
 C1EB4D07	Už se to nikdy nebude opakovat, hajzle. Zkus si to, jen zkus!
 C3864F9D	Hele! Vypadni odsud do prdele!
-C40050A9	Co to kurva chtěj?
 C5593F9E	Když máš kundu, všechno ti projde...
 C5633E6A	Hlasitějc. Ta děvka je asi hluchá.
-C6E20E4A	Co to do prdele tady bylo?
 C7110D78	Zdá se, že sakra s tebou chci mluvit.
 C7D3473B	Kurva... potřebuju pivko.
 C80E03F0	Nech těch sraček!
@@ -302,7 +309,6 @@ C85A1A48	Ne, na to kašlu.
 C87231EE	Hej, viděl jsi to svinstvo?
 C9217B99	Kurva! Utekli.
 C95C645C	Tohle svinstvo neexistovalo, jo?
-C99D3287	Jak chceš.
 CD18DB05	Aha. Zvedni to.
 CD5EC198	Hej, nějakej sráč venku.
 CDE2170A	Jó, frajer!
@@ -319,18 +325,16 @@ D33504DC	Prohrál jsi, zmrde!
 D33AA94D	Potřebuju lidi, hned teď!
 D3602CB1	Vy vůbec nemáte mozek, co?
 D3B1B5AE	Tak to uděláme?
-D3CD7043	Jsou k hovnu.
 D3DEA6C0	Co to, kurva, děláš?
 D58D5C4F	Hej! Poděkuj!
 D58E1C5C	Jdeme na to! Trhej to! Trhej!
-D5B5CC78	Co to do prdele tady bylo?
+D5B5CC78	Co to, kurva, bylo?
 D681B638	Na co kurva čekáš? Oni z tebe dělají čuráka.
 D7DC95C6	Vypadneš? Nebo chceš přijít o pár zubů?
 D80F90BB	Pusť mě, kurva!
 D9114682	Nemá nějakej čurák, kterej by si mohl cucat?
 D922FEA7	Zavři tu svou zatracenou držku.
 DA074A59	Sejměte ho!
-DAE2D512	Dobře.
 DB1E5F62	Ne, tohle dělat nebudu. Ne...
 DB26C2FE	A zas to svinstvo. Jseš fakt divnej zmrd, co?
 DC1346FA	Víš, co cítím? Piču.
@@ -338,11 +342,10 @@ DC4EA458	Hej! Tahle kurva je tu!
 DD1F267B	Už chápeš?
 DE4012F1	Haló? Haló? Tak mi dejte vědět, jestli se plány mění!
 DE9CD1CE	Hej.
-DF398C5B	Do prdele...
+DF398C5B	Zmrd...
 DFA6DB90	Dál! Chyťte je!
 E01DE296	Sakra, málem jsi dopadl jako další tupá mrtvá prasečina!
 E0625137	Jo, radši tě mám, když držíš hubu.
-E32EF492	Jo, uvidíš, jak tě najdu.
 E40E453C	Hej, jeden přichází, má zbraň.
 E4B50154	Dobře, jedem.
 E535CB6A	Hej! Mluvím s tebou!
@@ -352,12 +355,10 @@ E8E1E17F	Nedovolte jim dostat se k našim sračkám!
 E9FBF213	Slyšíš, co říkám? Jeď dál, kurva, kluku.
 EC0C0F12	Stále si myslíš, že jsi lepší než já?
 EF621109	No?
-F0770F26	Nejsi tak chytrej, kámo. Hele.
 F26EF651	Ne, ne, já nedělám takový rozmazlený sračky.
-F307218C	Eh... hm?
+F307218C	Ehm... co?
 F33CD001	Sežer mi hovno!
 F56CE254	Cože, chceš mi vrazit? Fakt?
-F5B242BD	Kde myslíš, že je?
 F76ECDBA	Kam ses poděl?
 F84780D5	Utíká s tím!
 FA47FE21	Pro mě jste všichni dohromady jeden velkej mrzák.
@@ -368,6 +369,5 @@ FBA73885	To je ale blbej zmrd, co?
 FE060309	Hej, ty sráči! E... hned budeme mít průšvih!
 FE2189C2	Kravina! Zasraná kravina!
 FE9C71B0	Co tu, kurva, děláš?
-FEC1ABBB	Tohle je zasraný svinstvo.
 FF1543B3	Jo, debile, já mám taky jednu.
 FFB5D5AF	Chceš to nebo co?

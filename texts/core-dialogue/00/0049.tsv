@@ -1,10 +1,56 @@
 hash	text
+3AD809E3	Fuj, můžu mít aspoň minutu klid? Sakra...
+B1DAF7E3	Mm-mm. Nemusíš.
+CAED36FC	Dávej pozor, kam jdeš.
+B8C292A7	Opatrně.
+270C3F1A	Hej... slez ze mě!
+EF8FD05E	Nedávej na mě ruce!
+C54E2AD3	Ne-ne! Tohle nemusíš snášet!
+B3A3077D	Klidně k nim přijď!
+96BC26A0	Jdeme!
+848A823D	Myslíš, že se tě bojím?
+F42703BB	Ne, běž do prdele.
+04FCA566	A ty běž do prdele.
+CDD40E3B	Tak? Co teď řekneš?
+4B1388BC	Vyděsil ses, co?
+3B454D6A	No... promiň?
+8502E0E4	Počkej... co to, do háje, je?
+6299DF50	Nespadni!
+70587ACD	Ustup!
+8FFAB9D9	Myslíš, že na to nemám koule?
+992E98B7	Holka, vím, že mi nechceš dát důvod...
+6406AE68	Co se s tebou děje, holko?
+04003A55	Blbče!
+601EF295	Měl by ses stydět!
+4BD4A06E	Pff, dobrý.
+6B84DFCE	Mmm. Jo...
+51FD05D3	Myslíš, že se tě bojím? Myslíš, že se bojím takovýho lacinýho malýho frajírka?
+444EEA77	Přijdeš sem a zkoušíš na mě takový věci? Nee. Musíš se snažit víc.
+77457C36	Nechceš to udělat!
+657FD8AB	Přece tě vychovali líp!
+5658069E	Nesnesu děti jako jsi ty!
+64FAA3E3	Nemám čas na tyhle hovadiny...
+F5E0A593	Hej, už jeď!
+037340B8	Uhni!
+CD5965B3	Napiš mamce, protože ti hned nakopu zadek!
+BE87480F	Za chvíli mi rupne v bedně, přísahám na Boha!
+B2053770	Vidíš, že jdu.
+9E53900D	S dovolením.
+EA87F1CD	Jsi nula!
+831FA2FE	Běž domů! Malý hajzle!
+5C61F6DD	Co, kurva, jsi to právě řekl?
+4D93D941	Počkej, počkej, počkej – zopakuj.
+5F7BF25D	Dotkni se mě! Uvidíme, co uděláš!
+30E4152E	Jsem tady! Co uděláš?
+2DD75735	Jo... a co teď?
+AD04D58E	Mám tě!
+F706D334	Chceš, abych ti nafackovala trochu rozumu?
+94B70E96	Chvíli ti jednu vrazím, přísahám na boha!
+66FA6C36	Moc práce.
+AD26788D	Ne, nechci.
 026CC247	Nech těch sraček!
-037340B8	Jdi z cesty!
-04003A55	Blázne!
 044124E6	A co teď?
 04B49CED	Ne, já to zvládnu!
-04FCA566	A ty běž do prdele.
 05A3F910	Tak se ke mně nechovej!
 064564EA	Ani se s tebou nebudu prát, hajzle!
 065C617A	Kluk, co ti je?
@@ -42,20 +88,17 @@ hash	text
 24A841E7	Mm-hm, tak co teď, hm?
 2544DC99	Přísahám na Boha, jsi úchyl.
 266EAF91	Vylez z toho zasranýho auta, ať ti můžu nakopat prdel!
-270C3F1A	Hej... slez ze mě!
 2733A768	Co? Na co čumíš?
 27BCA917	Tak čau.
 28104673	Říkám ti!
 285A49F3	Co se děje, holka?
-2866F580	Hej... dobře...
+2866F580	Ehm... dobře...
 29BDBFE4	Nenuť mě se ptát podruhé!
 29F9E3E6	Jdeme všichni, vyrážíme.
 2A082204	Mm. Pán bude muset dát pozor...
 2ABBF943	Mm-hm.
 2C7F05E9	Holka, právě sis nalakovala nehty, nech mě se o ně postarat.
-2DD75735	Jo... a co teď?
 2F81CED8	No... můžeš se odsunout?
-30E4152E	Jsem tady! Co uděláš?
 31A3FACF	Jo. A teď drž hubu, dokud neodjedu.
 345CF68D	Dones svou matku, ať jí můžu nakopat prdel za to, že tě porodila!
 3510B925	Říkala jsem, slez ze mě!
@@ -69,8 +112,6 @@ hash	text
 39E0F01E	No... s tím nesouhlasím, ale nic jsem neviděla...
 39EC12F6	Musím si vyzvednout svůj Angstipan. Jdu!
 3A55CD23	Prostě jdi! Nech mě bejt!
-3AD809E3	Fuj, můžu mít aspoň minutu klid? Sakra...
-3B454D6A	No... promiň?
 3B656C51	Hej! Co to sakra? Můj mobil!
 3BD59DC4	Podívej, jak naučím týhle holce slušnosti!
 3C0122D7	Na co, kurva, čumíš?
@@ -83,7 +124,6 @@ hash	text
 4304DEA6	Zase?! Co to po čertu děláš?
 43E7F19F	Nestůj tu jen tak!
 443C649D	Dej si pozor na toho feťáka...
-444EEA77	Přijdeš sem a zkoušíš na mě takový věci? Nee. Musíš se snažit víc.
 44AD728A	Nevím, co se tu dělo...
 4579403A	To fakt bolelo!
 46DDFE9A	Argh! Policajti tě roztrhaj!
@@ -94,21 +134,16 @@ hash	text
 49A45974	Lehni si!
 49EB90DD	Nechte nás, do prdele, na pokoji.
 4B05C9B7	Hele, udělám všechno, abys mě už nesledoval!
-4B1388BC	Vyděsil ses, co?
-4BD4A06E	Pff, dobrý.
-4D93D941	Počkej, počkej, počkej – zopakuj.
 4DA92BAD	No... nejsme tvoji kámoši. Sleduj někoho jinýho.
 4EEFCBAD	No tak! Pokračuj v tom pitvoření!
 4FD32B10	Hej, holka!
 513C9CD5	Na... promiň.
-51FD05D3	Myslíš, že se tě bojím? Myslíš, že se bojím takovýho lacinýho malýho frajírka?
 521523AD	Ne-ne! Co ti ten kluk udělal?
 52E27B5D	Víckrát sem nelez!
 538813C6	Jo, potřebuju, abyste sem někoho poslali.
 53CCACCE	Pfff... hajzle! Příště, když mě uvidíš, radši přejdi na druhou stranu ulice!
 53DC2C0E	Můžu nějak pomoct?
 55A6833E	Áá! Můj nos! Můj nos!
-5658069E	Nesnesu děti jako jsi ty!
 56BA4166	Ztrácíš svůj život!
 575D8B79	Mám dost, ne, ne.
 57DE36BF	Hotovo! Vystup z auta!
@@ -126,38 +161,28 @@ hash	text
 5C512D95	Jé, máme tu pěknej charakterek, co?
 5C537D4A	Přejedu tě!
 5C573131	Jdi se sakra projít!
-5C61F6DD	Co, kurva, jsi to právě řekl?
 5C7A9A2C	Zmizni mi z očí!
 5D8C9B59	Ne, tady mě timhle nasraným kecem nevezmeš!
 5DAC7C0E	Ne-ne! Radši zmiz odsud!
-5F7BF25D	Dotkni se mě! Uvidíme, co uděláš!
 5FAD21D9	Nesahej na mě!
-601EF295	Měl by ses stydět!
 610BD48D	Jseš šílenec?
 62444258	Pff. Věděla jsem, že od tebe nic nevyleze.
-6299DF50	Nespadni!
 636BC3BE	Uuu... je mi docela fajn...
-6406AE68	Co se s tebou děje, holko?
 641271BD	Dobře. Už s tebou nechci hrát.
 6443090E	Pfft, přísahám bohu, co je to za mládež teď...
 64B3B6FA	Pff... jdi do prdele s tím. Už mě nebaví tu uklízet...
 64CE9F5E	Teď o tom přemýšlej... No tak...
-64FAA3E3	Nemám čas na tyhle hovadiny...
-657FD8AB	Přece tě vychovali líp!
-66FA6C36	Moc práce.
 678638EB	Jasně, běž domů!
 68299663	Tak jo. Měj požehnaný den...
 69DD7D7D	O... do prdele... Bože, odpusť mi!
 6A6F2BD7	Co chceš?
 6AD68B39	Promiň? Kdo sakra jsi?
-6B84DFCE	Mmm. Jo...
 6B93E907	Á! Ne, do prdele!
 6BCBBC0B	Už konečně mě necháš být?
 6D0DCCFD	Ach ne, ne-ne. Nebojím se tě!
 6DE58489	Dobře, dobře!
 6E36760A	Áá! Bože můj!
 704CFDFA	Nežertuju!
-70587ACD	Dáte si od toho pohov!
 710488F9	Co uděláš? No tak! Udělej to!
 722A5572	Mm-mm! Neokrást mě, to né!
 72FACB55	Přehodnotila jsi to, co? Jo...
@@ -165,7 +190,6 @@ hash	text
 73E4F288	Hmm. Něco tu nesedí...
 75FAACC2	Bože! Jsi v pořádku?
 767DE82A	Mm-hm.
-77457C36	Nechceš to udělat!
 77639795	No, díky, asi tak...
 77C1702A	Promiň. Nevidíš, že mluvím?
 78E97E28	Radši se stáhni, do hajzlu!
@@ -177,10 +201,7 @@ hash	text
 7EAAE89A	Co po čertech mě sakra saháš?
 7F315D77	Co to sakra... viděl jsi to?
 8005A732	Kurva, jdi do prdele!
-831FA2FE	Běž domů! Malý hajzle!
-848A823D	Myslíš, že se tě bojím?
 848E6BCD	Počkej, počkej. Co sakra chceš?
-8502E0E4	Počkej... co to, do háje, je?
 86063D7E	No hele, holčičko...
 879493A8	Proto se sem nemá nikdo motat.
 87FA3DD4	Ne-ne, jsme v pohodě.
@@ -190,9 +211,8 @@ hash	text
 8C408559	Zmlkni, kurva.
 8C6743F8	Říkala jsem ti!
 8CEAAE22	Cože? Vím, že se se mnou nechceš hádat!
-8D7E3B1C	Co je to, kurva?
+8D7E3B1C	Co to má, proboha, bejt?
 8DDBF0AB	Mm-hm. Oni tu brzy budou.
-8FFAB9D9	Myslíš, že na to nemám koule?
 90156ED8	My se nekecáme!
 91295806	Jo, zkus to tak se mnou.
 9152138F	Ty vole, rozhodně ne!
@@ -202,22 +222,18 @@ hash	text
 9427F151	Dělej, co chceš. My jsme skončili!
 945B7B27	Ach!
 948821EC	Hele... někdo mi tady pomůže?
-94B70E96	Chvíli ti jednu vrazím, přísahám na boha!
 94BF30BE	Jo, přesně jsem si to myslela...
 953B7CEE	Ježiš, pořád si se mnou chceš zkusit něco?
-96BC26A0	Jdeme!
 9895F569	Nenuť mě to použít!
-992E98B7	Holka, vím, že mi nechceš dát důvod...
 9A6D6220	Ne, ne, ne, ne. Nebudeš sem chodit a vyskakovat si na mě. Ne! Tak to nebude! Ne od takovýho malýho nevědomýho floutka jako ty.
 9B15E346	Říkala jsem, že jsem skončila!
 9CA77EF1	Vím, že teď mě neignoruješ!
 9CFE32CC	Měj se.
 9DDA3131	Mm-hm... jsi ještě kluk, ne chlap.
 9E0B3A9B	Hej! Hej!! Použiju to! Fakt použiju!
-9E53900D	Promiň.
 9FC60BFC	Co?
 A47C87A5	Hej! Co to sakra je? Zvedni to!
-A4E37032	Kdo kurva jsi?
+A4E37032	Kdo, kurva, jsi?
 A59BE340	Proč zase lpíš na mě?
 A5E941BA	Postarám se o to.
 A6A4CD36	Radši vypadni, než ti jednu nandám!
@@ -227,16 +243,11 @@ A7C6C516	Neslyšel jsi mě? Ne, díky.
 A8C032F9	Nech mámě to vyřešit, maličká.
 AB23F2BD	Jestli ho pustím, radši zmiz!
 AB3CEC88	Hmm. Někdo je roztrhal...
-AD04D58E	Mám tě!
-AD26788D	Ne, nechci.
 ADE08C28	Dost... dost!
 B17EC310	Jéj... počkej!
-B1DAF7E3	Mm-mm. Nemusíš.
-B2053770	Vidíš, že jdu.
 B35A708B	Kam utečeš? Najdu tě!
 B37309E7	Jak mám vědět?
 B39140ED	Hele, takhle se na mě nekoukej.
-B3A3077D	Klidně k nim přijď!
 B3B95140	Aa! Bože můj!
 B591D123	No tak. Čekáme na tebe! Tak jak?
 B5E46023	Zavolám policajty, nepočítej, že nezavolám!
@@ -244,31 +255,25 @@ B685C35C	Ona si myslí, že je nějakej bůh nebo co...
 B7F9F3E9	Hej! To je moje auto!
 B8610CD6	Zavolám policajty! Přísahám na Boha!
 B87ACB39	Ahoj...
-B8C292A7	Opatrně.
 B90FAA63	Ty jsi právě takhle zacházel s mým autem?!
 BAB4C639	Hej... s kým to mluvíš?
 BC7E3E4F	Mmm... ne, už mám dost, dost
-BCD3CE0D	Jé, do prdele!
-BE87480F	Za chvíli mi rupne v bedně, přísahám na Boha!
+BCD3CE0D	A do prdele!
 BEAF654F	Mm-hm.
 C0507693	Hej, počkej, co jsi řekl?
 C1690284	Dobře. Tady se mi nelíbí, jdeme...
 C1A553BF	Vyskoč z auta. Uvidíme, co s tebou provedu!
-C461FC1F	Sundej ze mě ruce!
+C461FC1F	Pusť mě!
 C4F3C5CB	Máme to za sebou! Stačilo!
-C54E2AD3	Ne-ne! Tohle nemusíš snášet!
 C670479C	Co říkáš?
 C8523CBC	Jo...
 C8D69E77	Takže ty nic neřekneš? Srabe!
 CA252702	Netrhej mi teď nervy!
 CA9FF170	Víš co? Za tebe se pomodlím.
-CAED36FC	Dávej pozor, kam jdeš.
 CB09D84C	Fajn už... prostě nás nechte být...
 CB5E87F5	Užila jsem si života! Nebojím se!
 CB858C0F	Vím, že mě zase špehuješ!
 CD0E2EC7	No, s čím ještě můžu pomoct?
-CD5965B3	Napiš mamce, protože ti hned nakopu zadek!
-CDD40E3B	Tak? Co teď řekneš?
 D1D15742	Co ti je sakra?!
 D1F4A34E	Do prdele, moje auto!
 D2221200	Ty jsi pravý gangster? Jo?
@@ -283,7 +288,7 @@ D61A4EBC	Pfft, to si nemysli.
 D67CDBB0	Dobře, musím domů.
 D6CB78ED	Hej! Stůj!
 D746E7CE	Jestli mě budeš dál sledovat, vrazím ti do prdele!
-DCC604C5	Hej... dobře...
+DCC604C5	Ehm... dobře...
 DDCD6EC3	Do prdele...
 DE04ACEA	Díky, holčičko.
 DE04BC11	Víš, kde jsi? Myslíš, že jsem neviděla zbraň?
@@ -298,7 +303,6 @@ E958DFFC	Nemysli si, že tě z toho nevytáhnu!
 E9D3D58A	Chceš, ať ti vyčistím uši?
 EA429B4A	Použiju ho!
 EA74E03E	Nech, ať si tě s policajtama vyřídí.
-EA87F1CD	Jsi nula!
 EACE670A	Pokakal jsem se...
 EC3B8C3B	Jo! Věděla jsem, že na to nejsi připravenej!
 EC402F42	Ahoj...
@@ -308,15 +312,11 @@ EDC2E45C	Nevyhazuj to tady. Víme, že nás posloucháš.
 EE450E68	Zmizni ode mě, zmrde!
 EED70FF0	Ještě kecáš? Klaněj se víc, já tě umlčím!
 EF7B5E87	Jak to jde?
-EF8FD05E	Nedávej na mě ruce!
 F00C03E6	Hej!
 F05DA6D9	Prosím, už se nebudu snažit utéct!
 F41D54A8	Vychovala jsem tři kluky. Ty mě nevyděsíš.
-F42703BB	Ne, běž do prdele.
 F45146B5	Hej! Co to děláš?
-F5E0A593	Hej, už jeď!
 F64AB398	Ne-ne!
-F706D334	Chceš, abych ti nafackovala trochu rozumu?
 F91929B4	Prostě tady zmizíme, jasný?
 FA7652C7	To dělat nebudu. Jdi do prdele...
 FB439B19	Jo, takhle... Zmrdi...

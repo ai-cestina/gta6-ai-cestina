@@ -5,8 +5,8 @@
 The file is two LAR1 blocks: all texts by hash, then the double texts by key (see
 texts.py). Header field 0Ch holds the offset of the second block.
 """
-import os, re, struct, subprocess, sys
-from texts import files, key, parse, rel, root
+import os, re, struct, sys
+from texts import files, key, parse, rel, root, version_name
 
 
 def unesc(s):
@@ -23,11 +23,7 @@ def lar(entries):
 
 
 def main():
-    version = sys.argv[1] if len(sys.argv) > 1 else os.environ.get("VERSION")
-    if not version:
-        r = subprocess.run(["git", "describe", "--tags", "--always", "--dirty"], cwd=root, capture_output=True, text=True)
-        version = r.stdout.strip() or "dev"
-    version = re.sub(r"^v(?=\d)", "", version)
+    version = version_name(sys.argv[1] if len(sys.argv) > 1 else None)
     texts, more, count = {}, {}, 0
 
     def add(where, k, text):

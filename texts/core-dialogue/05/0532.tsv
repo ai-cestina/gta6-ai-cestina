@@ -1,4 +1,46 @@
 hash	text
+E7CD7D9D	Ty kurva jsi zcvoknul?
+9DBB6986	Kurva pusť mě, kámo!
+A078643F	Španělsky: Dívej, dívej, dívej.
+9218C780	Co to tu máme?
+99449895	Jak to bude?
+636BACDC	Stále se pokoušíš umřít kvůli dementní hovadině?
+545BBCCB	Co máš kurva za problém?
+A6D261B7	To snad nemyslíš vážně.
+3BC74311	Španělsky: Kdo to kurva je?
+3289B096	Španělsky: Nevypadá to, že by byli z naší party...
+88A565B1	Hej! Hej!
+4EBA71DC	Hej, hej! Hej!
+E6D94597	Španělsky: No, kde...
+34A9613A	Španělsky: Kde, kurva, jseš, kámo?
+88ABF548	Saj to můj péro, debile!
+08477481	Španělsky: Jdi do prdele i s mámou!
+F8354739	Čau.
+BEFE54CC	Ahoj...
+323D497C	Hulibrku!
+43EFECE1	Zmrde!
+2FBF5595	Španělsky: Modli se ke svým svatým, aby mě nenašel!
+23FD3E11	Španělsky: Vím, že tu ještě jsou... vím.
+357C6154	Španělsky: Co je, a?
+27AFC5BF	Co to kurva je? Máme problém?
+EBE5A199	Ty vole, jseš nic. Co kurva?
+27E41995	Dobře, nechci to... Jdi do háje, brácho!
+35C34213	Neznáš mě ani mou rodinu, chápeš? Tak se drž zpátky, dokud se nic nestalo.
+4630E2EE	Prostě mě nech na pokoji.
+70C5AD10	Španělsky: Blbče!
+BE96C8B5	Jdi do prdele!
+A492273D	Hej!
+B14FC0B8	Kurva!
+8725A161	Tenhle nemehlo nic neudělá, kámo. Jenom kecá.
+7BFB8B0D	Ukliďte toho hajzla, ať můžem jít domů.
+98A48C62	Nic neuděláš. Vypadá to, že jsi srab, malý srabe.
+147320CF	Včera mušličky ukázaly, že vyhraju, tak to radši vzdávejte hned.
+0C0E8F52	Španělsky: Příště vsadím víc, jste úplně k ničemu.
+A7DD23DD	To je fuk, brácho.
+F9C847BE	Jo. Přesně tak. Jdi domů a políbej maminku. Kurvo!
+6A72A167	Španělsky: Musí to bejt idiot, když si s náma zahrává.
+3C5AC544	Španělsky: Radši si nepřej, abych tě našel...
+8DDB6838	Španělsky: Kde sakra jsi?
 00E9ED2B	Vážně, vole?
 01CEB561	Jděte všichni do prdele...
 021087BA	Říkala jsem, hýbej se!
@@ -16,9 +58,7 @@ hash	text
 06AED326	Takhle jsem neutíkala od... ani nevím... co? Co uděláš?
 07BE8806	Co tohle kurva je...? Nejsi v pořádku na hlavu, co? Vypadni!
 08322F03	Znám kouzlo lásky, co ti pomůže se jí zbavit, brácho... Stačí říct.
-08477481	Španělsky: Ser na tvou mámu!
 08EC7857	Španělsky: Teď vezmi tu sračku.
-0C0E8F52	Španělsky: Příště vsadím víc, jste úplně k ničemu.
 0C1DFEB9	Aha? No ty jseš tak debilní, že tu pořád jseš.
 0C49C239	Dám ti šanci ty sračky zvednout.
 0CC5C4FB	Španělsky: Díky, kámo.
@@ -32,7 +72,6 @@ hash	text
 126EAB91	Španělsky: Víš sám.
 12F2C1CD	Dávej pozor.
 134E3AFD	Španělsky: Přijď sem... je třeba vynést odpadky.
-147320CF	Včera mušličky ukázaly, že vyhraju, tak to radši vzdávejte hned.
 14F16739	Brzy odjedou!
 1712093D	Co to...? Zmizni!
 18B7CF1D	Co?.. Dolů!
@@ -55,7 +94,6 @@ hash	text
 21D85146	Hej! Neseď s tím svým zmršeným zadkem tady.
 221415AC	No a? Myslíš, že se tě bojím? Orisha mě chrání.
 22B61FF6	Španělsky: Co se stalo?
-23FD3E11	Španělsky: Vím, že tu ještě jsou... vím.
 2433A187	Kdybys byl místní, věděl bys, že se se mnou nemažeš.
 2446084E	Španělsky: Vypadni!
 2480348E	Dívky musí mít život v pořádku, to je jejich problém.
@@ -63,9 +101,7 @@ hash	text
 25BCF25C	Hej, pohněte se, jasný?
 26B83E1B	Co chceš, kurva?
 26FD0F15	Máme zloděje!
-274A2ADF	Jdi do hajzlu!
-27AFC5BF	Co to kurva je? Máme problém?
-27E41995	Dobře, nechci to... Jdi do háje, brácho!
+274A2ADF	Jdi do prdele!
 28E6AC32	Dobrá práce.
 29AAF110	Učební moment: zavolej ex. Novýho kokota ti nepřijde!
 2A947DB5	Soukromý pozemek. Jseš blázen?
@@ -80,36 +116,28 @@ hash	text
 2F64A2EC	Poslouchej.
 2F979FB8	Španělsky: Přijď sem.
 2FA9539C	Španělsky: Jak sakra ses sem dostal?
-2FBF5595	Španělsky: Modli se ke svým svatým, aby mě nenašel!
 2FE94F0E	Haló?
 2FF9288F	Hej, kdo jsou ti lidi?
 30DEEFA0	Ne. Ty musíš odejít.
 310DF765	Ukrádá nám věci!
 3180AD6C	Španělsky: Hele, hele, někdo vlezl dovnitř!
-323D497C	Hulibrku!
 32444015	Aj, zlato! Mám pro tebe kouzlo lásky...
-3289B096	Španělsky: Nevypadá to, že by byli z naší party...
 335FBAAE	Neříkala jsem ti jasně, ať jdeš do prdele?
 33C4FABA	Zmiz sem, kámo. Jdi si odříkat modlitbu...
 3415576A	To je fuk. Prostě odsud kurva vypadni.
-34A9613A	Španělsky: Kde, kurva, jseš, kámo?
-357C6154	Španělsky: Co je, a?
-35C34213	Neznáš mě ani mou rodinu, chápeš? Tak se drž zpátky, dokud se nic nestalo.
 3698D6AC	Už dost? Páni. Tak snadno, co...
 36C73E1C	Španělsky: Je pryč.
 36CB81F2	Ten týpek ještě má koule, za chvíli mu je useknem a budem si s nima házet.
 37BF1A85	Španělsky: Nikdo ji nemohl zastavit?
-382AF904	Jdi na to.
+382AF904	Udělej to.
 399585C5	Španělsky: Hele, jedem.
 3B336F97	Dobře, jsi vážně vtipnej. Bylo to fajn. Čau!
 3B87AD4E	¡Oye! Dokud jsem tady, tak s mým kumpánem takhle nejednej!
-3BC74311	Španělsky: Kdo to kurva je?
 3BEE3841	Tak... Nevzal sis od něj číslo?
-3C5AC544	Španělsky: Radši si nepřej, abych tě našel...
 3C9FB746	Věc je, že se ti asi bude líbit můj kopanec do prdele. Vypadáš jako úchyl.
 3CCD8C5C	Koule. Opatrně.
 3CFC8B87	Dobře...
-3D073C1F	Vypadni k čertu!
+3D073C1F	Jdi do prdele!
 3D506149	Jdi, dostaneš, co si zasloužíš, kámo!
 3D516703	Chcípněte, debilové!
 3EC6035A	Zmiz, než ti rozbiju hubu, střelče.
@@ -125,12 +153,10 @@ hash	text
 4367E605	Dost. Jasný?
 43D89A12	Španělsky: Hej, bratříčku! Co je nového?
 43DBCAC8	Dobře! Tak co budeš dělat?
-43EFECE1	Psisko!
 450847BD	Dobře. Už jsem říkala, že dneska nikoho nezabiju.
 451A614C	Španělsky: Tak jdi, měj se.
 46173857	Jo, stejnej názor mám i já, jo?
 4624AA1E	Španělsky: Zastav ji.
-4630E2EE	Prostě mě nechej být.
 4661D8C9	Zvládl tě, brácho. Použijem tě na oběť. Proklejem celou tvou rodinu...
 469D01D7	Španělsky: Proboha... vypadni!
 4758748F	Čistá kačka, brácho.
@@ -140,9 +166,8 @@ hash	text
 49DFD340	Španělsky: Potřebujeme posilu, hned!
 4BCFBDD6	¡Oye! Ty nejsi nějakej neuniformovanej cop nebo co? Je to vidět na sto honů, vole...
 4C801AED	Co kurva udělal?
-4CC42301	Do prdele...
+4CC42301	Zmrd...
 4DA8A517	Tenhle pes tě sjebe.
-4EBA71DC	Hej, hej! Hej!
 4FFDAE4B	Proč nepromluví? Haló...
 51263896	Španělsky: Zmlkni, kurva.
 51537748	Španělsky: Kurva, Bože, pospíchejte!
@@ -151,7 +176,6 @@ hash	text
 52BD94CE	Španělsky: Chytil jsem tě!
 53D35750	Co si myslíš, že děláš, co?
 53FFEF31	Bojíš se, co?
-545BBCCB	Co máš kurva za problém?
 54F2F0EC	Vím, že ani takovej magor jako ty nezná toho loosera.
 557363B0	Hej!
 56A64D29	Pojď! Mluv dál! Uvidíš, co z toho bude!
@@ -167,7 +191,7 @@ hash	text
 5AC5E426	Španělsky: Někdo se vloupal!
 5B61AEB7	Mohla bych přísahat, že jsem něco viděla. Možná duch.
 5D86227A	Co?
-5E103EA8	Do píči.
+5E103EA8	Zmrd.
 5E19EBFF	Španělsky: Kurva, koukni, kdo je tady, kámo...
 5E77DC6E	A teď už se bojíš.
 5F8C153B	Malá... Co to máš s tím týpkem?
@@ -180,7 +204,6 @@ hash	text
 6318345D	Španělsky: Jděte hledat.
 632E8F4B	Španělsky: Kurva, neviděl jsi?
 6369ACF3	Tady. Vem to.
-636BACDC	Stále se pokoušíš umřít kvůli dementní hovadině?
 639AA66C	Španělsky: Kurva, řekni, kde je.
 63D2B91C	Jo? Pokračuj, a skončíš v true crime podcastu...
 6611C3C8	Hej... Chceš bejt moje první mrtvola tento týden?
@@ -188,7 +211,6 @@ hash	text
 6733178A	Od... odstup!
 6A591FEB	Teď už jsi při smyslech. Až přijedeš domů, dej tátovi pusu ode mě!
 6A70B638	Ty vole, teď už jsi hluchej? Jak, kurva, pohodlný.
-6A72A167	Španělsky: Musí to bejt idiot, když si s náma zahrává.
 6B2C02DF	Chovej se normálně.
 6B4FEE5D	Varovala jsem tě.
 6BA141F2	Jdu.
@@ -200,8 +222,7 @@ hash	text
 6E258A3C	Hej! Dobře, dobře...
 70003326	Nebojím se, že mě zastřelí, mám devět životů, brácho.
 70C2F60C	Španělsky: Ššš, něco jsem cítila.
-70C5AD10	Španělsky: Blbec!
-70DD907F	Španělsky: Přijď.
+70DD907F	Španělsky: Čau.
 70F04E22	No ty vole, myslí si o sobě, že jsou hvězdy.
 717D078D	Španělsky: Jdi pryč!
 71F7C124	Španělsky: Kurva, utíkaj!
@@ -216,7 +237,6 @@ hash	text
 78FD30BC	Hej, co je novýho?
 79B35F19	Španělsky: Utekl!
 7AEDE1A4	Vím, že mě slyšíš.
-7BFB8B0D	Ukliďte toho hajzla, ať můžem jít domů.
 7C4A2909	Španělsky: Co to bylo?
 7D88A19B	Španělsky: Zaskočíš později, probereme ten tvůj problém.
 7E8B6B51	Španělsky: Určitě!
@@ -236,12 +256,9 @@ hash	text
 85CDEEE9	Brácho, ty jsi teď úplně mimo...
 8634F1E6	Něco není v pořádku... Cítím to.
 865F6458	Jo, nevím.
-8725A161	Tenhle nemehlo nic neudělá, kámo. Jenom kecá.
 88642E2B	Říkal jsem, pojď sem, brácho. Ve Vice City neumíš španělsky?
 8870C18D	Co sakra chceš, vole?
 887F8E3B	Není možný, že všichni víte, kde teď jste.
-88A565B1	Hej! Hej!
-88ABF548	Saj to můj péro, debile!
 89CF38B8	Uklidni se, kámo. Nic vážnýho se nestalo.
 8A24C20F	Španělsky: No, radši už půjdu.
 8A5E26C0	Chceš se přidat?
@@ -253,7 +270,6 @@ hash	text
 8CE551BB	Španělsky: Přesně tak. Jdi.
 8CF51282	Můžeš se klidně jít vycpat, jo?
 8DC62A74	Určitě ne, kámo.
-8DDB6838	Španělsky: Kde sakra jsi?
 8DFDB461	Příště jak tě uvidím, hned na tebe skočím.
 8E682732	Co to kurva je?
 8F41C260	Španělsky: Někdo vnikl!
@@ -263,7 +279,6 @@ hash	text
 90C2843F	Dobře, rozhodni se sám...
 917F08CE	Španělsky: Ššš, ššš. Stačí, kámo.
 91E08BA3	To mluvíš se mnou?
-9218C780	Co to tu máme?
 92FD1403	Co teď, co?
 9339FDC0	Španělsky: Kurva, to je ten samý chlap.
 9437487B	Co jsi to právě řekl?
@@ -271,34 +286,27 @@ hash	text
 95E060E0	Vylez z tý zasraný káry! Hned!
 964F0A99	Mija, alespoň víš, kde jsi skončila?
 967A46C4	Vyřízla ti jazyk nebo co?
-98A48C62	Nic neuděláš. Vypadá to, že jsi srab, malý srabe.
 9912F155	Ani si nezasloužíš moji pozornost...
-99449895	Jak to bude?
 994ACFC9	Žádný člun tady nemáš. Hned to poznám.
 99C2AD63	Už s tím kurvovým neser, ty šílenci.
-9B1C95DC	Ano.
+9B1C95DC	Jo.
 9C094EFF	Já tenhle hajzl vyřeším.
 9D393063	Brácho! Vidíš ten provoz?
-9DBB6986	Kurva pusť mě, kámo!
 9DE5DFC3	Zlodějskej kretén.
 9E28550E	Španělsky: Běž.
 9E5CDC91	Španělsky: No kurva... prostě...
-A078643F	Španělsky: Dívej, dívej, dívej.
 A19BD1F5	Stůj! Kurva!
-A21A917C	Do prdele...
+A21A917C	Zmrd...
 A243CE89	Jo? Cože, co teď?
 A25B9589	Španělsky: Pomoz mi!
 A281458A	Španělsky: Jsou tady... hledejte dál.
 A326665B	Španělsky: Někdo venku dělá bordel.
 A37218C5	Teď ti dám takovej nasráný kopanec, brácho...
 A431250B	Španělsky: Kde je? Nikdy nepodporovala svoje holky.
-A492273D	Hej!
 A585C600	Španělsky: Najděte je!
 A6112D32	Španělsky: Teď se naučíš.
 A67FF9C9	Španělsky: Rychle, utíkejte!
-A6D261B7	To snad nemyslíš vážně.
 A7B00B4B	Vy blbci chcete spolu chcípnout, co? Myslíte si, že na nebi budete sdílet pokoj?
-A7DD23DD	To je fuk, brácho.
 A7F8FF73	Já to zvládnu, kámo.
 A86EC0F8	Konec s tímhle hovnem!
 A9C26689	Přesně tak, jak jsem říkala: vypadni, kámo.
@@ -316,8 +324,7 @@ AF17A1C6	Není žádnej záznam, že bys měl přijet.
 AF65F995	Brácho! Vypadni!
 B086B4BF	Španělsky: Přestaň s tím svinstvem!
 B1147366	Španělsky: Tady!
-B14FC0B8	Kurva!
-B2213FD5	Jdi do hajzlu.
+B2213FD5	Jdi do prdele.
 B25C878C	Hotovo. Jdi domů, estúpido.
 B37141B1	Španělsky: Zajistěte to, zajistěte to!
 B8510D06	Španělsky: Hele, vidíte je? Co dělají?
@@ -331,8 +338,6 @@ BCC38469	Udělej něco.
 BE12C910	Hej, musíš jít, lásko.
 BE19FDD0	Španělsky: Přijď sem.
 BE716E0D	Pravda.
-BE96C8B5	Jdi do hajzlu!
-BEFE54CC	Ahoj...
 C080E161	Víš, že tě teď budu muset zabít, co?
 C0A8E808	Ty fakt nevíš, jak sbalit ženský, vole!
 C0C89C29	Ale hele na tohle...
@@ -371,7 +376,7 @@ D04A1403	Španělsky: Jděte, dostaňte aspoň jednoho.
 D0C76747	Zklidni ji, než to udělám já.
 D25853F4	Vy to fakt nechápete. Za mnou stojí celá rodina, všechny generace.
 D276982D	Zkurveně plýtváš mým časem.
-D2EDA297	Ty vole, udělal jsi průšvih!
+D2EDA297	Tos posral!
 D3929ED5	Španělsky: Jdu vpřed.
 D45D149C	Namočím ti koule do vosku a udělám si z nich svíčky.
 D5CFD027	Jdeme, brácho! Kurva!
@@ -379,7 +384,7 @@ D642751A	Španělsky: Kam se poděli?
 D6C10F6F	Jo, máš pravdu. Jdi domů.
 D7B9AC9A	Fakt mě nezajímá, co řekneš. Prostě zmizni.
 D7CAEC75	Tak co to bude?
-D81096B9	Jdi do hajzlu.
+D81096B9	Jdi do prdele.
 D83485ED	I zezadu se mi líbíš.
 D838F44B	Tik ťak, hajzle.
 D848B108	Španělsky: Jsi blázen?
@@ -390,7 +395,7 @@ D95BFF32	Já vím, že mě slyšíš.
 D95CFCEC	Umím zacházet s tímhle hajzlem.
 D9A5040E	Co to za smrad? Posral ses?
 D9DCBDA2	Španělsky: Stále se někdo snaží strkat do našich věcí.
-DAA0795B	Zkurvený maniak na perník...
+DAA0795B	Zasranej perníkář...
 DAAB4123	Vážně, ty vole? Chceš víc?
 DAD8E4B1	Prostě je doraz.
 DAE00DE1	Pičo...
@@ -412,19 +417,16 @@ E2AEA932	Španělsky: Co to bylo?
 E2DC55FB	Dobře, bylo to fajn. Španělsky: Čau, brácho.
 E2F24AE2	Španělsky: Skvělý, mizím.
 E56D0A0C	Bože můj, to je moje auto!
-E59FAE8B	Co je to, kurva?
-E5E5C0DE	Ne, vážně ne.
-E6D94597	Španělsky: No, kde...
+E59FAE8B	Co to, kurva?
+E5E5C0DE	Jo, ne.
 E77799FE	Španělsky: Myslím, že nakonec odešli.
-E7CD7D9D	Ty kurva jsi zcvoknul?
 E889A311	Dnes budeš mou druhou mrtvolou. Pokračuj.
 E8936FE5	Ukaž jim, že tady, kurva, není žádná sranda.
 E9B5E3C8	Jen mě dál sleduj a uvidíš, co se stane
 E9F5B2D5	Do prdele. Tu kulku si schovám pro svého týpka...
 EA43864B	Měla štěstí, že je zasraně krásná.
 EB4DB484	Španělsky: Hej, něco není v pořádku!
-EBE5A199	Ty vole, jseš nic. Co kurva?
-EC28C24D	VPŘED!
+EC28C24D	Běž!
 EC584751	A tečka.
 EDD634B9	Jo. Jdi pryč. Uvědom si, že každý den je požehnání.
 EE12B37A	Věděla jsem, že uhnědneš... blbečku...
@@ -448,10 +450,8 @@ F6B3CC9D	Španělsky: Hni se, ty zmrde!
 F6FAFBF1	Ne ten debil.
 F74EDFEC	Co chceš teď, kámo?
 F7C9D63C	Španělsky: Teď už stačí. Zmizni.
-F8354739	Čau.
 F8762C18	Španělsky: Tvoje matka, běž do prdele!
 F979E828	Španělsky: A je to zase nějaká kurva?
-F9C847BE	Jo. Přesně tak. Jdi domů a políbej maminku. Kurvo!
 FA2A3135	Španělsky: Hele, nech mě to zkusit.
 FA5CBC8E	Dobře, tak zatím.
 FACA109F	Další kulka do hlavy, brácho.

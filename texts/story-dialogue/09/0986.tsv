@@ -1,4 +1,6 @@
 hash	text
+B5C362E8	Mluvím s tebou.
+AB884E72	Hej. Rozumíte mi?
 00E4FE02	Hej, ty! Policie!
 01D25557	Kryju tě!
 032048BF	Vystupte z vozidla! To je rozkaz!
@@ -14,7 +16,7 @@ hash	text
 11C337A1	Zůstaň tam, kde jsi!
 136B470F	Přestaň hned!
 13A6D001	Poslední varování: odejděte nyní!
-14610E0C	Ty vole, do prdele!
+14610E0C	A sakra!
 169BD90F	Kdykoliv.
 169C2F32	Centrálo, možná máme podezřelýho...
 1C6B6835	Poslední výstraha... Okamžitě zastavte vozidlo!
@@ -40,7 +42,7 @@ hash	text
 3CF695FE	Potřebuju krytí!
 40B9B518	Policie... Stůj!
 4A47BD7E	Podezřelý opustil auto!
-4A52E9FC	Čistý!
+4A52E9FC	Čisto!
 4AC50AC5	Nehýbej se!
 4CA547F1	Ty vole, lidi jsou fakt...
 4D84DF45	Tady něco je!
@@ -53,11 +55,11 @@ hash	text
 590B3A2E	Najděte je konečně!
 5BA5EE56	Podezřelý se pohybuje!
 5C71FBEB	Mám to!
-5CF3FAE5	Obklíčila mě ohněm!
+5CF3FAE5	Přišpendlili mě k zemi!
 62CE5B08	Stačí.
 6750D725	Hej... hej! Zóna s omezeným přístupem!
 6986EEF3	Viděl jsem něco!
-6A8BBE0E	Pomalu.
+6A8BBE0E	Klídek.
 6F1924E8	Hej! Tady nemáš povoleno.
 6F4B9CB3	Co to bylo...
 70BD2D04	Centrálo, potřebujeme rychle posilu!
@@ -72,7 +74,7 @@ hash	text
 7F0C1BD2	Vy... posuňte se dál!
 81DD35CB	Nedělejte to! Zastavte se!
 82C56B95	Promiň, nevím.
-838B68E1	Nemůžu pomoci.
+838B68E1	Nemůžu ti pomoct.
 83B84D72	Hej! Otočte se hned!
 86C74B71	Uvidíme se.
 875719B8	Poslední šance! Neutíkejte!
@@ -95,14 +97,12 @@ hash	text
 9D9A18DD	Jste obklíčeni!
 A15ED616	Pojď, pojď, jedeme!
 A9115183	Promiň, do tohoto prostoru vstup zakázán.
-AB884E72	Hej. Rozumíte mi?
 AD72BF50	Dolů! Slez!
 ADA405E6	Výstřely, výstřely! Trefili mě!
 B05B6915	Hele, co to je?
 B2A3827B	Poslední varování... vyhoď tu zbraň!
 B36824C1	Vypněte motor!
 B43FA267	Palte!
-B5C362E8	Mluvím s tebou.
 B5E1E4DB	Centrálo, nemůžeme je najít! Střelce nevidíme!
 B72BF338	Centrálo, jsem na místě!
 B7D6C3DC	Centrálo, potvrzeno! Blížíme se!
@@ -127,7 +127,7 @@ D18155B8	Z cesty!
 D1B8C400	Policie! Zůstaň stát tam, kde stojíš!
 D38C771D	Tak a dost, jdeš se mnou!
 D3FAFEE3	Použijte taser!
-D49A513F	Wow!
+D49A513F	Ty jo!
 D56F5685	Podezřelí utíkají!
 D7B3D253	Drž ruce, kde je vidím.
 DC7D074C	Potvrzeno, operátore.
@@ -140,5 +140,5 @@ E639043E	Odstraňte tohle vozidlo! Tady se nesmí stát!
 E6C1AE8B	Něco jsem slyšel!
 F39A2F03	Zastav auto!
 F4164251	Nezhoršujte to!
-F47B4394	Chápu!
+F47B4394	Potvrzuju!
 F59C9325	Vyčistěte oblast! Teď hned!

@@ -21,14 +21,14 @@ hash	text
 2DF1BB3E	La Güera
 2E28EF23	Burger Shot, podpoř mě, prosímtě
 3232ED49	Poslední kolo
-324E2633	Drž ~INPUT_RACE_RESPAWN~, abys přemístil vozidlo.
+324E2633	Podržením ~INPUT_RACE_RESPAWN~ vozidlo přemístíš.
 335B7773	Salto dozadu
 342A641C	Krypto miliardář McFuckyou
 348B86E5	11.
 363B0853	16.
 3641099B	9.
 38EA033B	Opakovat (~1$~)
-459B294C	Zase nasedni na svůj ~o~motorku~s~
+459B294C	Nasedni zpátky na svou ~o~motorku~s~
 499814C8	2.
 4A24E91F	Minutý checkpoint
 516AF56C	24.
@@ -86,7 +86,7 @@ EE0E85A1	6.
 EE1C616F	Další závod
 EE2CC200	Vzdáno
 EE3E1891	~e~~1~~s~ Vyhozen!
-EF25285C	Drž ~INPUT_RACE_QUIT~, abys odešel ze závodu.
+EF25285C	Podržením ~INPUT_RACE_QUIT~ závod vzdáš.
 F1A3AEBD	MSEC: Drift
 F26B0E99	8.
 FC2BB219	Skóre

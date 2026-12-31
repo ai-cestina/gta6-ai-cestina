@@ -1,10 +1,15 @@
 hash	text
-07F56467	Směrový kříž doleva
-1196DD5C	Levá páčka doleva a doprava
+DDE473C0	Pravý bumper
+B499A103	Pravá spoušť
+F8DC2B7F	Levý bumper
+33051FD0	Levá spoušť
+B0AB9953	Pravá páčka doleva a doprava
 2142FA80	Pravá páčka nahoru a dolů
+1196DD5C	Levá páčka doleva a doprava
+A36600FC	Levá páka nahoru a dolů
+07F56467	Směrový kříž doleva
 304ECC4F	Menu tlačítko
 3178FABA	Levá páčka dolů
-33051FD0	Levá spoušť
 45A2ADB7	Pravá páčka proti směru hodinových ručiček
 46314571	Pravá páčka nahoru
 48D33BDF	Levá páčka nahoru
@@ -17,17 +22,12 @@ hash	text
 7FC48710	Pravá páčka po směru hodinových ručiček
 841F43CE	Levá páčka
 96C712F3	Směrový kříž doprava
-A36600FC	Levá páka nahoru a dolů
 A651DFA2	Směrový kříž dolů
 A8E45CDD	Směrový kříž nahoru
-B0AB9953	Pravá páčka doleva a doprava
-B499A103	Pravá spoušť
 C188B800	Levá páčka doleva
 C7601F88	Levá páčka proti směru hodinových ručiček
 DBDF46C2	Pravá páčka
-DDE473C0	Pravý bumper
 F164185F	Levá páčka doprava
 F21CDFB8	D-pad vlevo / vpravo
-F8DC2B7F	Levý bumper
 FC88A3D1	Pravá páčka doleva
 FC9A3699	Tlačítko „Zobrazit“

@@ -9,9 +9,9 @@ hash	text
 4CBCE352	Potvrdit
 520CD22F	Pozitivní reakce
 5F320DDD	Nemáš dost peněz na cestu.
-62771874	Stiskni ~INPUT_ENTER~ pro nastoupení do auta.
+62771874	Stisknutím ~INPUT_ENTER~ nastup do svého vozu.
 639B539C	Nemáš dost peněz na cestu. Policajty budou informovány.
-64C8BB93	Stiskni ~INPUT_ENTER~, abys nastoupil do auta a využil bezplatnou řidičskou službu Y Hotelu.
+64C8BB93	Stisknutím ~INPUT_ENTER~ nastup do auta a využij bezplatného řidiče hotelu Y.
 7A07DF43	Vystoupil jsi z auta uprostřed jízdy. Policajti budou upozorněni.
 7B4FCE8E	Projevili jste agresivní chování. Policie bude informována.
 81DD18FF	Řidič ~1~
@@ -23,7 +23,7 @@ hash	text
 A22BEBFE	Zpomal
 A3645AE9	Pospěš (~1$~)
 AAB11812	Mluvit
-AD1EF10E	Otevři ~b~mapu~b~ ~INPUT_MAP~ a nastav cíl.
+AD1EF10E	Otevři ~b~mapu~b~ ~INPUT_MAP~ a nastav cíl cesty.
 AED4144E	Kroupy
 BC22035F	Nastavit cíl cesty
 C1B97445	Pohni se! (~1$~)
@@ -31,8 +31,8 @@ C920A15A	Potvrdit (~1$~)
 D34C72CE	Cestu nemůžeš přeskočit, když tě honí policajti.
 DCB0BB0A	Řidič ~1~
 DFC30E54	Nesmíš vynechat cestu, když zrovna zvoní telefon.
-E4C54BF1	Otevři si ~b~mapu~b~ v menu pauzy ~INPUT_FRONTEND_PAUSE~ a nastav si cíl cesty.
+E4C54BF1	Otevři ~b~mapu~b~ v pauzovacím menu ~INPUT_FRONTEND_PAUSE~ a nastav cíl cesty.
 EE75DB93	Zrušit cestu
 FBFE2404	Nedostatek peněz na přeskočení cesty.
-FDD46440	Změnit cíl cesty
+FDD46440	Změnit cíl
 FE7D2842	V oblasti pátrání policie nelze přeskočit cestu.

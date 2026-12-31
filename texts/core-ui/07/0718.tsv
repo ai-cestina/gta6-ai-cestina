@@ -1,4 +1,6 @@
 hash	text
+86BF4B08	Zvedni ~o~tělo~s~
+9916EFB7	Schovej tělo do ~o~skříně~s~
 01F5DB78	Otevřít
 02577ED8	Přeskoč ~o~zeď~s~
 0E771170	Vrátit
@@ -7,7 +9,7 @@ hash	text
 1CD56EB3	Vložit
 22F1A01B	Schovat tělo
 232CB2B2	Zkus nahodit věc do obýváku, abys přilákal tygra.
-279515C2	Strč ho do ~o~děrky~s~
+279515C2	Strč péro do ~o~díry~s~
 2C643AD4	Zpět
 2FD67FFE	Použij ~o~výtah~s~
 3852E3C7	Vrať se k ~o~Dre'Quanovi~s~
@@ -15,30 +17,28 @@ hash	text
 3B0BED51	Otočit
 3E736805	Vyhazovač
 50D50147	Posmívat se
-5C45F6DA	Dokud se kopírujou důkazy, projdi si ~o~soubory~s~
+5C45F6DA	Než se zkopírujou důkazy, projdi si ~o~soubory~s~
 5EDEF1E7	Vozidlo zničeno.
 608A3AE6	Přeskočit
 63CE66CA	Najdi, čím přilákat tygra
-64C61003	Setkej se s ~o~Dre'Quan~s~
-64EA7F37	Najdi sledovací místnost
+64C61003	Sejdi se s ~o~Dre'Quanem~s~
+64EA7F37	Najdi místnost s kamerami
 6951C5EB	Počkej na ~o~Dre'Quana~s~
 70DA9A51	Otoč ptákem
-72C375C6	Drž ~INPUT_GAME_MENU_LEFT~ nebo ~INPUT_GAME_MENU_RIGHT~, abys otočil tu věc jako klíč.
-72EF1BFF	Zahraj si kámen, nůžky, papír s ~o~Dre'Quan~s~
+72C375C6	Podrž ~INPUT_GAME_MENU_LEFT~ nebo ~INPUT_GAME_MENU_RIGHT~ a otoč pérem jako klíčem.
+72EF1BFF	Zahraj si kámen, nůžky, papír s ~o~Dre'Quanem~s~
 7BCD1B13	Vytáhnout
-80D66573	Najdi klíčovou kartu
-86BF4B08	Vem si ~o~tělo~s~
+80D66573	Najdi přístupovou kartu
 87A333C5	Vrať se ke ~o~výtahu~s~
 89BA87A0	Vyber tygra ven
 8A1108A5	Procházet
-8B941C05	Dre'Quan je zatčenej.
-8F104660	Vrať ten čuráckej péro zpátky do ~o~kolekce~s~
-9916EFB7	Schovej tělo ~o~do skříně~s~
+8B941C05	Dre'Quan zatčen.
+8F104660	Vrať péro zpátky do ~o~sbírky~s~
 9DF2D75A	Kámen
 A0A5EF76	Jsi připravený?
-A0A5F2AB	Přerušili jste vloupání.
+A0A5F2AB	Vloupání přerušeno.
 B0BF03B3	Nůžky
-B757C06C	Uteč z Danteho statku
+B757C06C	Uteč z Danteho sídla
 B8A0E294	Prohlédnout
 B8AEF25A	Uklidnit
 C09AF984	Vzít
@@ -47,12 +47,12 @@ CC26CC59	Výtah
 D53A29CA	Jdi ke ~o~výtahu~s~
 D5EADAA1	Prohlédni si čuráka
 D7AC6452	Prostě skoč
-D7E9F764	Vejdi do ~o~pozorovací místnosti~s~
+D7E9F764	Vejdi do ~o~místnosti s kamerami~s~
 D986EFD1	Tanečnice
 DDADB4F1	Mluvit
-E6A29030	Vezmi si ~o~čuráka~s~
+E6A29030	Vezmi ~o~péro~s~
 EB44CB74	Stopa
-EB7E9484	Utíkej, Dante, ~o~rychlou lodí~s~
+EB7E9484	Uteč Danteho ~o~rychločlunem~s~
 F01FB2D5	Změnit přiblížení
 F3E0ECEA	Papír
 F6736F3B	Bezpečnostní agent

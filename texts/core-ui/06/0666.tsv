@@ -4,7 +4,7 @@ hash	text
 072C01D2	Půlená koule potopena ~BLIP_ACTIVITY_POOL_STRIPE~
 091B4793	Počkej na Lucii
 1741A937	Bílá v kapse
-1945D688	Udeř první
+1945D688	Zahraj rozstřel
 1B8020A8	Hrát znovu (~1$~)
 1D5F3313	Počkej na soupeře
 21F7567D	Bleší trh
@@ -14,14 +14,14 @@ hash	text
 2EE9F9A5	Prohra
 3203A7C3	Hrát kulečník (~1$~)
 34325229	Špatný úder
-35338033	Změň pozici pomocí ~INPUTGROUP_MOVE|PromptId=CTX_CONTROL,Gutter~
+35338033	Pomocí ~INPUTGROUP_MOVE|PromptId=CTX_CONTROL,Gutter~ změň pozici
 390FFE3F	Pozvi Lucii zahrát kulečník ~BLIP_AMBIENT_ACTIVITY_POOL~
 3A4AD26B	Odemkl jsi nový tetování kulečníku. Můžeš ho dát udělat v jakémkoliv tetovacím salonu ~BLIP_STYLE_STORE_TATTOO~
 3A5AB8C1	Kulečníkový hráč
 3BD46A64	Přeskočit
 3FBB8ED0	Nejdřív zasažena půlená
 41A14FAB	Zrušit rotaci
-43604F7A	Vem si ~o~tyč~s~ na kulečník
+43604F7A	Vem si ~o~tágo~s~ a zahraj si kulečník
 46354396	Osmička potopena ~BLIP_ACTIVITY_POOL_BLACK~
 46CF54B1	Síla
 4ADFC4F0	Žádný zásah koule

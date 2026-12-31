@@ -1,31 +1,31 @@
 hash	text
 04E2D352	Obsaď ~o~záložní terminál~s~
 06945021	Nicole zemřela.
-08B32F2F	~o~Polož~s~ výbušniny
+08B32F2F	~o~Umísti~s~ výbušniny
 0B1F02C5	Zastřel ~e~vrtulník~s~
-0EDB0CDC	Knockoutuj ~e~ochranku~s~
+0EDB0CDC	Omrač ~e~ochrankáře~s~
 130469A9	Člen personálu
 1323480B	Najdi cestu dolů do ~o~sklepa~s~
-13416DB8	Projeď přes policejní ~e~barikádu~s~
+13416DB8	Probij se přes policejní ~e~zátaras~s~
 166BAFDF	Jason zemřel.
-1846D77A	Stiskni ~INPUT_CONTEXT_A~, aby sis zajistil pojistku.
+1846D77A	Stisknutím ~INPUT_CONTEXT_A~ zajisti pojistku.
 1B642BE9	Nastražit
 1D4C359D	Policie
 203B6237	Jdi do ~o~banky~s~
-24493DBC	Opustil jsi loupežnickou bandu.
+24493DBC	Parta na přepadení zůstala bez tebe.
 27964D20	Postav se k brašně se zbraněmi a náboje se načtou automaticky.
 281CC813	Kamiony, auta záchranky a auta s málo místa na nic okrást nehodíme.
 2842C3CB	Držet
-285D8880	Uteč ~o~po dálnici~s~
-289CB711	Proskákej se přes ~e~poldy~s~.
-294B6CB7	Ztratil jsi loupežnickou partu.
+285D8880	Ujeď po ~o~dálnici~s~
+289CB711	Probij se přes ~e~policii~s~
+294B6CB7	Parta na přepadení ti zmizela.
 2CBC2B20	Nastoupit do auta
 2E4850F8	Rukojmí
 2F3FD1F4	Vlez do ~o~výtahu~s~
 30787A52	Vozidlo SWAT
-32EDD678	Upozornil jsi policii ještě před loupeží.
+32EDD678	Policie byla varována předem.
 342CE180	Vzít vše
-343650AF	Zajeď k ~o~autobusu~s~
+343650AF	Zajeď vedle ~o~autobusu~s~
 3618E7CE	Skočit
 36730C31	~o~Provrtej se~s~ do trezoru
 3761C236	Kořist: $
@@ -33,49 +33,49 @@ hash	text
 3BCDD7EC	Bezpečnostní terminál
 3C1B7620	Najdi jiné vozidlo
 3D837A34	Jdi do ~o~serverovny~s~
-3E3023B4	Zrušil jsi plán přepadení.
+3E3023B4	Plán přepadení zrušen.
 3FA1F590	Prohledat
 486CDADF	Jdi hned
-4881F3D8	Drž ~INPUT_SCRIPT_LT~ a ~INPUT_SCRIPT_RT~, aby ochrana zůstala zapnutá.
-4AF4784D	Přerušil jsi loupež.
+4881F3D8	Podrž ~INPUT_SCRIPT_LT~ a ~INPUT_SCRIPT_RT~ a udrž pojistku na místě.
+4AF4784D	Přepadení přerušeno.
 50B6E6C2	Ukradni ~o~Brigade~s~
 50BDA939	Vyhodit do povětří
 52A6F3D9	Ukradni vozidlo
-52A83385	Vyřaď ~o~ochranku~s~
-53C1B8FD	Pro pohyb použij ~INPUTGROUP_MOVE~
-54C1ABA4	Jemně drž ~INPUT_SCRIPT_RT~ a drž se ve vyznačeném rozsahu vrtání.
+52A83385	Omrač ~o~ochrankáře~s~
+53C1B8FD	Pomocí ~INPUTGROUP_MOVE~ se pohybuj.
+54C1ABA4	Lehce drž ~INPUT_SCRIPT_RT~ a udržuj vrták ve vyznačeném rozsahu.
 56243030	Jdi na ~o~balkón~s~
-596213B4	Jez k ~o~komunikačním věžím~s~
-59E9DC03	Nejde řídit Brigade.
+596213B4	Jeď k ~o~vysílačům~s~
+59E9DC03	Brigade nejde řídit.
 5C194F82	Pomoct
-5DD7430D	~o~Zaparkuj~s~ to vozidlo
+5DD7430D	~o~Zaparkuj~s~ vozidlo
 5E21A049	Odpal výbušniny
 5E7CECC3	Policejní vrtulník
 5EDD298A	Andrea zemřela.
-5F4B01A7	Šéf banky byl zabit, než stačil dát přístup k trezoru.
+5F4B01A7	Ředitel banky zemřel a trezor zůstal zavřený.
 61A6B49E	Vyber ~o~trezor~s~
 63AFC132	Rukojmí
 6670E11F	Vrať se do ~o~místnosti s trezorem~s~
-688FAA18	Dojeď ~o~autobus~s~
+688FAA18	Dožeň ~o~autobus~s~
 6B7F53D4	Lucia zemřela.
 6C0AB8AF	Poraz SWAT tým
-6E71A35C	Opustil jsi Nicole.
+6E71A35C	Nicole zůstala sama.
 724DB63A	Zahal ~o~oblast~s~ kouřem
 72780ED7	Počkej na ~o~Nicole~s~
 72BA8742	Uteč do ~o~tunelu~s~
-739F4C98	Zneškodni ~e~ochranku~s~
+739F4C98	Zneškodni ~e~ochrankáře~s~
 756B7772	Nasedej do ~o~auta~s~
 7593E133	Opusť ~o~trezor~s~
 76218DCF	Trávit čas
 791C9B21	Přidej se k ~o~Raulovi~s~
 792839F3	Vzít
 7BDAF4B9	Zvládni dav
-7F9D1BA2	Odvez kořist k ~o~obrněnému kamionu~s~
-7FBB6AE7	Vyděs ~o~ochranu~s~
-7FBBCBBA	Prohledej ~o~SWATák~s~
-7FF23062	Počkej na svoje ~o~spolupachatelé~s~
+7F9D1BA2	Odnes kořist do ~o~obrněného vozu~s~
+7FBB6AE7	Zastraš ~o~ochrankáře~s~
+7FBBCBBA	Prohledej ~o~vůz SWAT~s~
+7FF23062	Počkej na svoje ~o~společníky~s~
 81D574E6	Zůstat v bance
-8277F9FB	Městský autobus byl zničen.
+8277F9FB	Autobus zničen.
 8296060C	Nedotýkej se žádných povrchů, aby se nezapnula alarm.
 83368B00	Přepni na Jasona
 8A872713	Nasedej do ~o~Brigade~s~
@@ -86,25 +86,25 @@ hash	text
 91C0F71C	Dodávky, nákladní auta a služební vozy nejsou na loupež vhodné.
 92C4DA50	V autě musí být aspoň tři sedadla.
 9407D17F	Odpal C4
-94A7637C	Drž ~INPUT_SCRIPT_RT~, aby bezpečnostní mechanismus zůstal na místě.
-94CC24B2	Drž ~INPUT_SCRIPT_LT~ a ~INPUT_SCRIPT_RT~ jemně a nepřekračuj danou úroveň vrtání.
+94A7637C	Podrž ~INPUT_SCRIPT_RT~ a udrž pojistku na místě.
+94CC24B2	Lehce drž ~INPUT_SCRIPT_LT~ a ~INPUT_SCRIPT_RT~ a udržuj vrták ve vyznačeném rozsahu.
 968E4835	Vyhodit do povětří
-9729634D	Zlikviduj ~e~SWAT jednotky~s~
+9729634D	Zlikviduj ~e~jednotky SWAT~s~
 9CD5F099	Opusť banku
 9D93EF5A	Schovej se do krytu
 9DA4FB30	Čekej na Karimův signál
-A4E4AF43	~o~Zaparkuj~s~ to vozidlo
-A61B6E87	Pohybuj se s ~INPUTGROUP_MOVE~.~n~Otoč s ~INPUTGROUP_LOOK~.
+A4E4AF43	~o~Zaparkuj~s~ vozidlo
+A61B6E87	Pomocí ~INPUTGROUP_MOVE~ se pohybuj.~n~Pomocí ~INPUTGROUP_LOOK~ se otáčej.
 A70E09F9	Vezmi si ~o~granátomet s dýmovými granáty~s~
 A8464D61	Kryj se
-A89BAA22	Stiskni ~INPUT_ATTACK~, abys zachytil spoušť pojistky.
+A89BAA22	Stisknutím ~INPUT_ATTACK~ zahákni spoušť pojistky.
 AB932074	Zůstat v autobuse
-AC89DFB6	Vozidlo pro loupež bylo znehybněno.
+AC89DFB6	Vozidlo na přepadení je nepojízdné.
 AD33B08C	Znič ~o~servery~s~
-B0349E63	Vyjeď ~o~výtah~s~ na střechu
+B0349E63	Jeď ~o~výtahem~s~ na střechu
 B2A4EB69	Postav se ~e~ochrance La Polilla Negra~s~
 BAD91C9B	Chraň autobus
-BB491D2C	Postav ~e~zátarasy~s~
+BB491D2C	Zadrž ~e~policii~s~
 BBDC1805	Agent SWAT
 BC6DB373	Zastav ~e~SWAT auta~s~
 BDD8CD5E	Strčit
@@ -112,29 +112,29 @@ C14B9C9C	Vrať se na ~o~střechu~s~ banky
 C49E9E91	Raul zemřel.
 C4E1C62C	Omráčit
 C55A8558	Přepni na Lucii
-C7CE610F	Použij ~o~telefon~s~, abys odpálil výbušniny
-C8A4A667	Jdi do ~o~zavážecí zóny~s~
+C7CE610F	~o~Telefonem~s~ odpal výbušniny
+C8A4A667	Jdi k ~o~vykládací rampě~s~
 C8B6AD8D	Zajisti střechu
 CEBEDF6A	Server
 CEFB20AD	Vem si ~o~výbušniny~s~
-D03CF0C1	Přijď k ~o~autobusu~s~
-D1F99F26	Najdi ochranný kohoutek
+D03CF0C1	Dostaň se k ~o~autobusu~s~
+D1F99F26	Najdi spoušť pojistky
 D54191C8	Zajistit
-D6B20D95	Zastav ~o~ochrankáře~s~
+D6B20D95	Znehybni ~o~ochrankáře~s~
 DD7AAAC7	Vejdi do ~o~banky~s~
 DFE1EF01	~o~Nahraj~s~ Karimův hack
-E350F0C2	Lup byl zničen.
+E350F0C2	Kořist zničena.
 E7F6D2AD	Policejní vozidlo
 E82FB8E8	Pomoz ~o~Nicole~s~
 E94FB0DE	Seber ~1~
 E97F25FA	Zadrž policajty
-EBDA5654	Drž ~INPUT_SCRIPT_LT~ a ~INPUT_SCRIPT_RT~, pak mačkej ~INPUT_CONTEXT_A~, a zajisti pojistku.
-EC8BF3CF	Byl jsi zatčenej.
+EBDA5654	Podrž ~INPUT_SCRIPT_LT~ a ~INPUT_SCRIPT_RT~, pak opakovaným mačkáním ~INPUT_CONTEXT_A~ zajisti pojistku.
+EC8BF3CF	Jsi v poutech.
 F0F041D4	Vytáhnout ~1~
-F7E63A7D	Vrať se zpátky na ~o~bank~s~
-FA765103	Obsaď a ochraň zabezpečovací mechanismus trezoru
+F7E63A7D	Vrať se do ~o~banky~s~
+FA765103	Podrž a zajisti pojistku trezoru
 FDE2B182	Uteč z oblasti
 FE4C8117	Hrozit
-FEC50A89	Odstraň ~e~závoru~s~
+FEC50A89	Probij se přes ~e~zátaras~s~
 FF7CBD05	Zahákni ~o~pojistku~s~ trezoru
-FFCD7E64	Postav ~e~zátarasy~s~
+FFCD7E64	Zadrž ~e~policii~s~
