@@ -56,11 +56,11 @@ hash	text
 55D126BD	Uff, nic vážnýho. Prostě jí dám rychlou objednávku.
 55D62600	Základní modrá karta: Wokester, záporák z "The Legends of Ratface".
 55DB76B7	Jsi ~b~Buckin' Set~b~. Pokračuj v doplňování svého Rodinného spořícího účtu, abys dosáhl dalšího cíle a dostal vyšší úrok.
-55E153A1	Přeštípnuté zámky
+55E153A1	Přeříznuté zámky
 55E1766A	4. jamka
 55E25205	Jdi k Dunkovi k dodávce a zjisti, jak chce sehnat lepší prášky proti bolesti pro Jasona.
 55E2FCF2	Psychedelicky nastříkaný Declasse Rancher z roku 1986. Nalezený ve stodole u Kalagoského rybníka.
-55E341D8	Do hajzlu, přesně tak! Sparky brzy pojede to vyzvednout. Tvůj velký plán se rozjíždí, Billy!
+55E341D8	No to si kurva piš! Sparky to brzo vyzvedne. Tvůj velkej plán se rýsuje, Billy!
 55EAFBCE	Divoká střelnice v saloonu ve stylu Divokého západu, plná budoucích banditů.
 55EB8F0F	Když N0de vezme moji DNA z výkalů, udělá můj klon a upraví ho, aby měl obří ptáka a koule, nebude to pak už klon?
 55ED623B	Otevřená střelnice, kde můžeš střílet na terče, kolik chceš, s libovolnou zbraní.
@@ -327,10 +327,10 @@ hash	text
 58BB28C1	Průliv Borrachero
 58BB72CF	Mrkni do garáže. Nechal jsem ti tam něco.
 58BD1579	Stav
-58C1DCFC	Ten večer, když se Sheila vracela domů limuzínou, nemohla posedět. Měla naplánovaný celý víkend a vypadal absolutně perfektně. Zařídila, že Miranda – její spolehlivá, ale trochu zanedbaná osobní asistentka – vyzvedne děti z elitní internátní školy na východním pobřeží a odveze je na letní vojenskou akademii, aby ona a Andrew měli konečně trochu potřebnýho času pro sebe. Ale hluboko v srdci to udělala hlavně kvůli Mirandě: její tragická porucha příjmu potravy – taková, kvůli které přibírá, ne hubne – se dala zvládnout jen tehdy, když měla silný pocit smyslu a naplnění a měla na pár týdnů úkoly, aby měla vždy na co pozitivně myslet. Sheila si během svého zaměstnání jako šéfka osvojila, že pomáhat ostatním si lépe, to jí přinášelo fakt skvělej pocit. Teď měla zaslouženej víkend, aby si konečně nastavila hranice a postavila sebe na první místo.~n~Kromě pořádného badmintonového zápasu v sobotu ráno a otevření prodejny jade yoni vajíček odpoledne – Jo! A samozřejmě triatlon v neděli ráno – ona a Andrew měli zabukovaných plných 48 hodin
+58C1DCFC	Když se Sheila toho večera vracela limuzínou domů, nedokázala v klidu sedět. Měla naplánovaný celý víkend a vypadalo to naprosto dokonale. Zařídila, aby Miranda, její věrná a svědomitě neupravená osobní asistentka, vyzvedla děti z elitní internátní školy na východním pobřeží a odvezla je na letní vojenskou akademii, aby na sebe ona a Andrew konečně měli čas. V hloubi duše to ale udělala pro Mirandino dobro: její tragickou poruchu příjmu potravy (tu, po které se tloustne, ne hubne) bylo možné udržet na uzdě, jen když cítila silný smysl a naplnění a měla několik týdenních úkolů, takže mohla pořád myslet na něco pozitivního. Sheila se za léta v roli šéfky naučila, že když pomáhá ostatním cítit se dobře, cítí se sama opravdu skvěle. Teď měla zasloužený víkend, aby si konečně nastavila hranice a dala na první místo sebe.~n~Kromě sobotního ranního tenisu s hot jógou a odpoledního otevření stánku s jadeitovými yoni vajíčky a, ach, samozřejmě, nedělního ranního triatlonu, měli s Andrewem vyhrazených celých 48 hodin
 58C2E97A	Uložená pokrývka hlavy
 58C3607F	Vypnuto
-58C4E747	Znič ~COLOR_MISSION_SIDE~laboratoř syntetických látek~s~
+58C4E747	Znič ~COLOR_MISSION_SIDE~laboratoř syntetických drog~s~
 58C8F5C6	Vyzvednout nákup
 58CA4532	Zbytky jídla se sebou
 58CBCF0A	Průliv Tybee – sever
@@ -633,7 +633,7 @@ hash	text
 5BCF8B58	Stiskni ~INPUT_DUCK~, aby ses skrčil. V pokleku jsi těžší k odhalení a pomalu seš můžeš dělat méně hluku.~n~~n~Drž ~INPUT_MELEE_GRAPPLE_AUTO_GRAB~, když se připlížíš zezadu k nepříteli, abys ho chytil, pak opakovaně stiskni ~INPUT_MELEE_ATTACK~, aby ses ho tajně zbavil.~n~~n~~b~Tip:~b~ Když vidíš, že tě protivník začíná hledat, rychle si najdi kryt a vypadni z jeho pole vidění.
 5BD04925	Zrušit odběr
 5BD2EDE8	Prodané dublony
-5BD61783	~b~Tip:~b~ ~b~Stiskni ~INPUT_SPECIAL_ABILITY~~b~, aby ses napojil na zvukový zdroj.
+5BD61783	~b~Tip:~b~ ~b~Soustřeď se ~INPUT_SPECIAL_ABILITY~~b~ a zjistíš, odkud zvuk vychází.
 5BD776F5	Parkoviště ~1~ a terminál
 5BDA219C	Střelnice – Lov
 5BDA3712	Zapnuto
@@ -663,7 +663,7 @@ hash	text
 5C03C7DC	Tak jo... dodávka je odepsaná, Kyle. Budeš muset hledat nový chemikálie.
 5C0421B8	Poslední letadlo
 5C052F43	Vyhraj zlatou medaili mistra ve třech různých střeleckých disciplínách v řadě. Nespadni a nedořekni zápas.
-5C09D592	Vezmi náklad a doruč ho Dodo Jeffovi.
+5C09D592	Získej objekt a doruč ho Dodo Jeffovi.
 5C0B7529	Slyšel jsi, jak ~b~La Polilla Negra~b~ najatej vrah mluví o VIP návštěvě v týhle chatě.
 5C0B9CE8	Po splatnosti
 5C0BDE53	Slušně zabuckovaný
@@ -769,7 +769,7 @@ hash	text
 5D23A68F	Už skoro? Můžu prostě vzít taxi...
 5D2B4DE2	Sestavit „Mamba GT“
 5D2B943B	Vytáhnout
-5D2CBB17	Malá část lidí, vystavená určitým světelným vzorům nebo blikajícím světům, včetně některých vizuálních efektů ve hrách, může dostat epileptický záchvat. I lidé, co nikdy neměli epilepsii nebo fotosenzitivitu, to můžou pocítit.
+5D2CBB17	U velmi malého procenta lidí můžou určité světelné vzory nebo blikající světla, včetně některých vizuálních efektů ve videohrách, vyvolat epileptický záchvat. Příznaky se můžou objevit i u lidí, kteří epilepsii ani fotosenzitivitu nikdy neměli.
 5D2F74D5	Vzdat se
 5D2FD5C1	Aktuální oblečení nelze uložit
 5D384B3A	Nabíječka elektromobilu
@@ -1021,7 +1021,7 @@ hash	text
 5F9DB34D	Výdrž
 5F9E9BBE	Zatroubit
 5F9EA289	Nějak mi tyhle místa chybí
-5F9F969A	Garáž nabízí opravy a lakování, aby se ~b~snížila rozpoznatelnost~b~ ~BLIP_STYLE_HEAT_VEHICLE~
+5F9F969A	Garáž, kde ti auto opraví a přelakují, aby se ~b~snížila rozpoznatelnost~b~ ~BLIP_STYLE_HEAT_VEHICLE~
 5FA15402	Muréna zelená
 5FA6F3F1	Získané tituly
 5FAEBB01	Zaplatit
@@ -1081,7 +1081,7 @@ hash	text
 603770D6	Utrať víc než 1 000 $ v kadeřnictvích, na vlasy nebo v salonech.
 6038A3B5	-~1~
 60397469	Neděle
-60398C8F	V tý laborce, co jsem právě uklidil, našel jsem účtenku z pumpy v okrese Lummox. Nevím, jestli to něco znamená.
+60398C8F	Hej. V laborce, co jsem zrovna vyřídil, jsem našel účtenku. Je z pumpy v okrese Lummox. Nevím, jestli to něco znamená.
 603ECD67	Parkoviště Banner Hotel & Spa
 60409296	12. jamka – „Uletěl z hnízda“
 6044102F	Vodní plavidlo
@@ -1113,7 +1113,7 @@ hash	text
 60897649	Bratři Guardia terorizujou místní obyvatele
 608A9649	Ušetřili jsme 5 tisíc $
 608E4FB4	Rozmyslím si to. Nechtěl bych se podívat do sebe a zjistit, že jsem hovno.
-608F2C3E	BABY BLAST: EMERALD SPRINGS, LEONIDA, LATINSKÉHO PŮVODU ŽENA, 5'2''-5'6~n~DODO UNESENA. MÁŠ INFO? VOLEJ 911 NEBO JDI DO SÍDLA SPRUNK.
+608F2C3E	BABY BLAST: EMERALD SPRINGS, LEONIDA, ŽENA, LATINA, 157–168 CM~n~UNESEN DODO. MÁTE INFORMACE? VOLEJTE 911 NEBO ÚSTŘEDÍ SPRUNKU.
 608F8786	Zaveď svůj Ganado k Joeyovi do Coastal Auto Care ~BLIP_STYLE_STORE_CAR_VINTAGE~ Nabídl, že ho opraví.
 6098A1DA	Sledování úkolů
 60998522	Gratuluju? Díky za podíl.
@@ -1162,7 +1162,7 @@ hash	text
 610E1503	Fotka
 610EBCA1	Ta podivná purpurová pantera v kožichu připomíná předka se sekerami a je neskutečně nebezpečná. Prý zabila a snědla pár kurýrů.
 61132D95	Elegantní závodní Pfister Growler. Nalezen v garáži Ocean Beach.
-6113F8A7	$ máš ve schránce. Znovu jsi mě vytáhl, brácho! Utekl jsi, co? Řekni, že jo. Dej vědět!
+6113F8A7	$ máš ve schránce. Zase jsi mě z toho vytáhl, brácho! Utekl jsi, že jo? Řekni mi, že jo. Dej vědět!
 6114629B	Nabíječka elektromobilu
 6114A140	Uteč z komplexu nebo pokračuj v přepadení
 6115F7B9	~1~
@@ -1364,7 +1364,7 @@ hash	text
 62F2649C	Tenhle ~b~Final Chapter~b~ komplex je obrovská fabrika na krystalický pervitin. Balíčky se balí a nakládají do náklaďáků, který hlídá gangu Final Chapter.
 62F64FB3	Odstřelovač La Perle
 62F6C840	Bar u bazénu „Básica Living“: pivo, koktejly a další pití.
-62FBF170	11. kapitola~n~Povinnosti, podmínky, omezení...
+62FBF170	Kapitola 11~n~Závazky, podmínky, omezení...
 62FE06B3	Jasone, doufám, že se máš tam dobře, kámo. Mluvil jsem s Calem. Nevystrkuj hlavu a brzo se znova uvidíme, jasný? V klidu, poklady počkaj.
 6304C051	~1~ (~2$~)
 630593E5	Síla a kardio tréninky zvyšují životy ~BLIP_STYLE_PSI_HEALTH~ a výdrž ~BLIP_STYLE_PSI_STAMINA~ Pokrok sleduj v aplikaci ~b~Fitness~b~ ~BLIP_APP_FITNESS~
@@ -1491,7 +1491,7 @@ hash	text
 63FAAC1B	Zanechala jsi~n~otisky tlap~n~v našich srdcích!~n~~n~MUFFINS
 63FB9915	B.A.M~n~BACKYARD AMERICAN MANIA~n~~n~ZÁVODY: 1,239~n~VÝHRY: 881~n~PROHRY: 358~n~ZÍSKANÉ MISTROVSTVÍ: 1
 63FFBA39	Tuningová dílna nabízí nestandardní díly a špičkovou úpravu.
-6400C905	Okruhem na oválu najed jednu jízdu a ujeď ji co nejrychleji.
+6400C905	Zajeď na oválu jedno kolo a dokonči ho co nejrychleji.
 64055711	Díky!
 6408EC31	[potlesk]
 640E95A9	Speciální stříbrná karta: Nikkander Orlov, basketbalista Los Santos Panic.
@@ -1773,7 +1773,7 @@ hash	text
 66B59711	91~n~~n~Ježiš! Probudil jsi Radioaktivního klokana!~n~Skočí z hnízda a přistane tak, že se země otřese a pošle ráznou ránu, kterou ucítíš v kostech (minus 25 životů), a zvedne obrovské víry prachu. Ještě hůř: uvízl v jejím hnusném pytli vidíš přeživšího, který ještě zápasí.~n~~n~Co teď:~n~Vytáhneš odříznutou pušku a sestřelíš toho zkurveného mutanta~n~Jdi na 110~n~Zkoušíš ho odlákat kouskem "pastičkového chleba", abys mohl vysvobodit jeho možný zajatý kus~n~Jdi na 123
 66B66F60	Najdi Vapid Riata a naskenuj je aplikací WAiNK.
 66B90732	Úvod do závodních okruhů
-66BA628C	Hodně štěstí s tvým šmejdem.
+66BA628C	Hodně štěstí, ať se dáte dohromady.
 66BE11B6	Napište mi! Napište cokoliv! Teď se s tímhle svinstvem nemůžu vypořádat.
 66C0E88B	Lucii právě pouštěj z nápravky v Hamletu, potřebuje odvoz.
 66C11BE1	Dobře, pak se uvidíme.

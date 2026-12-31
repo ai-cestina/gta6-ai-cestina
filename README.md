@@ -65,7 +65,7 @@ Základ je anglický originál. Samotná angličtina ale často neřekne, kdo ml
 - **polština**: hlavně význam a tón, protože má k češtině blízko,
 - **ruština, španělština a francouzština**: rod mluvčího a oslovené osoby a sporné významy.
 
-Texty procházejí umělou inteligencí po celých tabulkách, řádek po řádku, aby seděly i souvislosti mezi větami. Drží se přitom [pravidel stylu](CONTRIBUTING.md) a [slovníčku](SLOVNICEK.md), například:
+Texty procházejí umělou inteligencí po celých tabulkách, řádek po řádku, aby seděly i souvislosti mezi větami. K tomu se čtou texty zaznamenané přímo při hraní, v pořadí, v jakém ve hře zazní. Drží se přitom [pravidel stylu](CONTRIBUTING.md) a [slovníčku](SLOVNICEK.md), například:
 
 - lidé na ulici mluví obecnou češtinou, úřady a personál spisovně a vykají,
 - věty, které můžou zaznít k Jasonovi i Lucii, jsou bez rodu,
@@ -77,17 +77,17 @@ Nakonec se automaticky kontrolují značky pro tlačítka, barvy a časování. 
 ### Kdo co přeložil
 
 <!-- stats -->
-Stav k 30. 12. 2026, celkem 558 637 textů. Každý je započítaný jednou, podle toho, odkud je jeho dnešní znění:
+Stav k 31. 12. 2026, celkem 558 637 textů. Každý je započítaný jednou, podle toho, odkud je jeho dnešní znění:
 
 | Čí je dnešní znění | Jak vzniklo | Textů | Podíl |
 |---|---|---:|---:|
-| Claude Opus 5.5 a 5.6 | čtení celé tabulky v souvislostech, srovnání s angličtinou a polštinou, u sporných vět i s ruštinou, španělštinou a francouzštinou | 94 424 | 16,9 % |
-| Claude Opus 5.5 a 5.6 | oprava jednotlivých vět, které našla kontrola menším modelem, pravopisem nebo hledáním podobných chyb | 68 033 | 12,2 % |
+| Claude Opus 5.5 a 5.6 | čtení celé tabulky v souvislostech, srovnání s angličtinou a polštinou, u sporných vět i s ruštinou, španělštinou a francouzštinou | 94 459 | 16,9 % |
+| Claude Opus 5.5 a 5.6 | oprava jednotlivých vět, které našla kontrola menším modelem, pravopisem, čtením textů zaznamenaných ve hře nebo hledáním podobných chyb | 68 792 | 12,3 % |
 | Claude Opus 5.5 a 5.6 | hromadné pravidlo, hlavně rod u Lucie a jednotná jména | 21 749 | 3,9 % |
 | Claude Opus 5.5 a 5.6 | nový překlad textů, které v prvním překladu chyběly | 2 061 | 0,4 % |
-| Qwen 4 (35B, místní) | návrh opravy po jednotlivých větách podle angličtiny, polštiny a ruštiny, schválený Claudem | 17 875 | 3,2 % |
-| první překlad (model neznámý) | přečtený s celou tabulkou a ponechaný beze změny | 27 873 | 5,0 % |
-| první překlad (model neznámý) | zatím nepřečtený v souvislostech, tady je chyb nejvíc | 326 622 | 58,5 % |
+| Qwen 4 (35B, místní) | návrh opravy po jednotlivých větách podle angličtiny, polštiny a ruštiny, schválený Claudem | 17 830 | 3,2 % |
+| první překlad (model neznámý) | přečtený s celou tabulkou a ponechaný beze změny | 27 839 | 5,0 % |
+| první překlad (model neznámý) | zatím nepřečtený v souvislostech, tady je chyb nejvíc | 325 907 | 58,3 % |
 
 V souvislostech je zatím přečteno 301 z 1 227 tabulek, tedy 130 578 textů (23 %).
 <!-- /stats -->
@@ -115,7 +115,7 @@ hotkey=Ctrl+Alt+U
 
 Když vyšla novější verze, proužek ji na minutu nabídne:
 
-- **Aktualizovat** nebo zkratka texty stáhne, zkontroluje a začne hned používat. Co si hra načetla už předtím, zůstane ve starém znění, proto je lepší hru potom restartovat. Modul verze 1.0.2 a starší je použije až po restartu.
+- **Aktualizovat** nebo zkratka texty stáhne, zkontroluje a od verze 1.0.3 je začne hned používat. Co si hra načetla už předtím, zůstane ve starém znění, proto proužek zoranžoví a doporučí restart hry. Modul verze 1.0.2 a starší nové texty použije až po restartu.
 - **×** nabídku zavře. Zavře se i sama a při dalším spuštění se ukáže znovu.
 
 Když hra schová kurzor, tlačítko nereaguje na myš a funguje jen zkratka. Mění se jen soubor s texty, samotný modul nikdy. Předchozí texty zůstanou vedle jako `cs_ui.bin.bak`, vrátíš je přejmenováním na `cs_ui.bin`. Když se něco nepovede, zůstanou původní texty.
@@ -175,11 +175,11 @@ Unofficial Czech translation of the GTA 6 texts for PC: menus, subtitles, dialog
 **All of the texts are translated**, over 558,000; only street names, brands, names and codes stay English. They were not all made by the same model, so the quality varies.
 
 - The translation is made with AI and corrected against the other language versions of the game. Part of it comes from weaker models and has not been checked in detail yet.
-- How it is made: the English original is compared with the Polish, Russian, Spanish and French versions of the game to get the meaning, tone and gender right, following fixed style rules and a glossary. About a fifth of the texts has been read this way so far; about a third has been changed in some way since the first translation. The table under "Kdo co přeložil" counts the texts by model and method.
+- How it is made: the English original is compared with the Polish, Russian, Spanish and French versions of the game to get the meaning, tone and gender right, following fixed style rules and a glossary. Texts recorded while playing are also read in the order they appear in the game. About a fifth of the texts has been read this way so far; about a third has been changed in some way since the first translation. The table under "Kdo co přeložil" counts the texts by model and method.
 - Install: run `gta6-ai-cestina-setup-v….exe` from the [latest release](https://github.com/ai-cestina/gta6-ai-cestina/releases/latest) and tick your ports. It is not signed, so Windows may warn you. Or put `cs_hook.dll` and `cs_ui.bin` from the ZIP side by side in the folder your port loads DLL mods from, or add the ZIP in ViceLauncher. In AmericasLauncher, open **Mods**, then **Browse Portwatch mods**, search for `czech` and choose the file `cs_hook.dll`; it downloads the texts itself. Keep the game's text language set to **English**.
 - Found a mistake? Put `hash=1` under `[debug]` in `cs_hook.ini` (since 1.0.2) and the game shows a code before every text; search this repository for it. `logtexts=1` writes the texts to a file in the order the game asks for them (in 1.0.2 it was called `log=1`).
 - Something does not work? Put `log=1` under `[debug]` in `cs_hook.ini` and the module writes `cs_hook.log` next to itself (1.0.2 and older: an empty file `cs_log.txt` instead).
 - Remove: use the installer, or delete the two files. No game file is changed, and this repository contains none.
 - Unknown game version: the module changes nothing.
-- Network: if `cs_ui.bin` is missing, a released module downloads it once from this repository and starts using it right away. It also looks for newer texts once per game start, but installs them only after you click the button or press the hotkey. `check=0` in `cs_hook.ini` turns the network off completely.
+- Network: if `cs_ui.bin` is missing, a released module downloads it once from this repository and starts using it right away. It also looks for newer texts once per game start, but installs them only after you click the button or press the hotkey. Since 1.0.3 the new texts are used right away, though a restart is still recommended. `check=0` in `cs_hook.ini` turns the network off completely.
 - The source of the module is in `src/`. Only the data describing the game version (`game_sites.h`) is not public; without it the module builds but changes nothing.

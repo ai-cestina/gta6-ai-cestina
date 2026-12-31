@@ -1,4 +1,15 @@
 hash	text
+BE057602	Hej!
+B0D35B9E	My už se známe, ne?
+BA9D1A14	Ty jsi ale rychlík, co? Před kámošem utíkat nemusíš. My si jen povídáme!
+F5066C01	Už jsem na tebe párkrát narazil v La Perle. Bydlíš tady někde?
+0B266305	Viděl jsem tě v Conch Kingu. Zdržoval jsi frontu a snažil se mluvit kreolsky.
+DD7B87B0	Jo! Dave, že jo?
+58C01346	Jak můžeš ignorovat kámoše, jako bysme se neznali odjakživa?
+7653C648	Do prdele, pamatuju si, že s tebou bejvala řeč. To už mluvit neumíš?
+93B1C0D3	No, tak to budu muset zjistit, kde bydlí tvoje máma, a promluvit si s ní.
+0B9FFC7B	Věděl jsem, že to jsi ty.
+7FED036C	Nemáš ani hovno.
 0094CE32	Hej! Tihle hejskové to vždycky musej pochopit po zlým!
 02B37525	Hej! Hej! Musím si s tebou o něčem rychle promluvit.
 03B4E882	Tohle... bys říkat neměl, kámo...
@@ -6,9 +17,7 @@ hash	text
 05834156	Tohle není vůbec podezřelý.
 05DB24FC	Ty jsou kurva úplně zelený!
 0A4E0A3A	Hoďte do chatu W! W za lup, W za lup!
-0B266305	Viděl jsem tě v Conch Kingu. Zdržoval jsi frontu a snažil se mluvit kreolsky.
 0B3424E1	Když jsi na tom s prachama tak blbě, můžu ti dát leda kulku.
-0B9FFC7B	Věděl jsem, že to jsi ty.
 0BA59460	Vy jste ale mrchy, vole! Chat chtěl mrtvolu!
 0C2E1665	To je vtipný...
 0C52EB23	Hej, díky, že posloucháš. Poslouchej dál a bude to rychlý.
@@ -105,7 +114,6 @@ hash	text
 56EAA447	Hej, trochu jsem se ztratil, brácho. Můžu se ti v mobilu podívat na mapu?
 5708120B	Vážně. Běž domů. Vyhoň si ho. A můžeš se rvát zas jindy.
 5886CBD6	Hele... nechci ti ublížit.
-58C01346	Jak můžeš ignorovat kámoše, jako bysme se neznali odjakživa?
 58CF31F9	Hele... udělali jste chybu. Prostě to vezměte zpátky.
 5952DB0C	Hele... vybrali jste si špatnýho. To se stane i těm nejlepším.
 59A4CF44	Dej to sem!
@@ -141,7 +149,6 @@ hash	text
 74E16D26	Nevím, kdo kurva Sofia je, ale nech na pokoji i ji.
 7511FA73	Do prdele! Kurva, bylo to tak blízko... Na...
 7554098A	Srabe.
-7653C648	Do prdele, pamatuju si, že s tebou bejvala řeč. To už mluvit neumíš?
 76B0A1D8	Ani nemrkni, jo?
 771BF93B	~t~Španělsky: Sláva bestii!
 7757498D	Kámo, fakt mi nedáváš moc důvodů tě nezastřelit...
@@ -157,7 +164,6 @@ hash	text
 7EBE1727	Hou, hou, hou! Nemusíš se hned bát! Já si chci jen promluvit.
 7ECFE52E	Je čas přispět na mládež! Pohni zadkem!
 7ED66CF5	Kam se poděl pan drsňák?
-7FED036C	Nemáš ani hovno.
 813317F2	Dobře, kámo, nadechni se.
 81F81158	Jednohubka...
 81FD1E9F	Mám pro tebe zprávu... Od mary...
@@ -189,7 +195,6 @@ hash	text
 90DD38DA	Seru na to běhání, já to sejmu z dálky. Trojka z odskoku!
 916E76ED	Hej! Slyšíš vůbec, že s tebou mluvím?
 91E3CC7E	Ne, ty jsi úplně na dně. Začni radši okrádat lidi.
-93B1C0D3	No, tak to budu muset zjistit, kde bydlí tvoje máma, a promluvit si s ní.
 93DA6C12	Hej, brácho! Kdo tě sem pustil?
 94945A35	Ty vole, kde se to dá sehnat? To tady ani nemaj v obchodech.
 95D2991B	Jen se vrať! Stáhnu z tebe tu zasranou kůži!
@@ -244,17 +249,14 @@ AEE5EF71	Na sladký řečičky tu nehrajem.
 AFDD4FB4	Hej, co si myslíš, že to je? Okrádat mám já tebe! Kámo, seru na to!
 B03DC019	To je jedno, brácho. Na.
 B0A48C9B	Zasraně hezký městečko tu máte...
-B0D35B9E	My už se známe, ne?
 B290DE50	Kam to kurva jedeš?
 B40B9A66	Dobře. Klid.
 B46781A5	Hej, s kým to mluvíš, vole? S kým to mluvíš? To tě mám zeškubat dvakrát za den?
 B4742F8B	Tak pozor, teď jsou to tvoje prachy, můžu tě okrást...
 B60FF5C7	Jo, takže ty jsi teď gangster, co?
 B9D2CA0A	Nebuď takovej! Pojď sem na chvilku.
-BA9D1A14	Ty jsi ale rychlík, co? Před kámošem utíkat nemusíš. My si jen povídáme!
 BBD69EE0	Přestaň kurva zdržovat! Dělej!
 BD056C01	Klid, drsňáku.
-BE057602	Hej!
 BE1F5320	Měl bych ti prostě ustřelit prdel...
 BE8E1C82	Už mi nic nezbylo...
 BF3996ED	Já, ehm, já... kurva!
@@ -303,7 +305,6 @@ DA5C72BA	Ne, chate, teď uvidíte střílečku.
 DA643BA2	Ty nechceš slyšet, co se o tobě říká na ulici?
 DCBB03C6	Myslíš si, že jsem kurva debil?
 DD643544	Z tohohle uděláme balík. Sledujte ty tahy, chate!
-DD7B87B0	Jo! Dave, že jo?
 DE3C3460	Kámo, tvoje záda jsou obrovskej terč...
 DF33B3EA	Hej! To mě fakt chceš ignorovat, kámo?
 E2330133	Už nemám žádnou hotovost. Ale kdybych mohla, dala bych ti.
@@ -329,7 +330,6 @@ F15C8061	Chceš to tady schytat? Tak pojď!
 F218FCAB	Zasraná Leonida, kámo! Musím se přestěhovat do San Andreas a obírat liberály...
 F45B276F	Kámo, máma ti nakope prdel...
 F4E53878	A co když žádný nemám?
-F5066C01	Už jsem na tebe párkrát narazil v La Perle. Bydlíš tady někde?
 F6962945	Hej, PG-KA, zlato! Reprezentuju partu! Já jsem ten střelec!
 F6BD4D90	Já řeknu „ne, děkuju“.
 F79328D7	Všichni se nadechněme, jo?

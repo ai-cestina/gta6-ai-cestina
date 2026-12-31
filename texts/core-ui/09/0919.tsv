@@ -415,7 +415,7 @@ hash	text
 481A4C23	Světla střešního nosiče
 48698A69	Tričkové šaty
 48895457	Čepice „Chceš vidět mojí udici?“
-48A264CF	Nastavuje to tahovou váhu a cit.
+48A264CF	Upravuje odpor a chod spouště.
 48C6D7C5	Pokrývky hlavy
 48EE2E89	Zásobníky
 48F89121	Po instalaci to bude smazáno ~1~
@@ -445,7 +445,7 @@ hash	text
 4F13451D	Bikiny
 4F403B3B	Krátké tričko
 4F831ED0	Kompletní motor
-4FADE850	Krátký dosah
+4FADE850	Malá vzdálenost
 4FAE02BC	Výjimečné
 4FCFA01F	Ležérní
 4FD7C606	Vzorovaná kůže
@@ -458,7 +458,7 @@ hash	text
 50DDE52B	Tílko
 50F178C2	Masky
 5171A764	Svítilny
-51817E48	Automatický samopaly.
+51817E48	Automatické zbraně se zásobníkem.
 5191F464	Koupit a změnit jméno?
 51F0A428	Sportovní dresy
 521EA393	Slevy
@@ -585,7 +585,7 @@ hash	text
 6A533FA0	Sportovní
 6A55759C	Tričko Shunt
 6A6BC1FC	Trička bez rukávů
-6A751C62	Dlouhé hody
+6A751C62	Velká vzdálenost
 6A8A3B86	Barvené
 6A8B506D	Uloženo: ~1~
 6AA69571	Hořčíkové
@@ -608,7 +608,7 @@ hash	text
 6DDE2344	Rozpěrná tyč
 6DF090C6	Výbušné granáty velkého kalibru.
 6DF31CF2	Hodinky
-6E1CD5DE	Střední dosah
+6E1CD5DE	Střední vzdálenost
 6EA386E6	Styly z časopisů
 6EE081A2	Taktický
 6F614643	Ochranná deska
@@ -1197,7 +1197,7 @@ DB8F830B	Zapíná pohled z první osoby.
 DBA01671	Světla
 DBB4EBA6	Fólie
 DBC181AD	Výjimečné
-DBEC8BAF	Nastavuje to tahovou váhu a cit.
+DBEC8BAF	Upravuje odpor a chod spouště.
 DC065CBC	Výkonné
 DC612E15	Dres na americký fotbal
 DC7148AC	Kožešinové bundy
@@ -1294,7 +1294,7 @@ EAF9924F	Tričko Frontier Adventure Golf
 EB774D14	Rozpěrná tyč
 EBA902A9	Varianty
 EBAAAF65	Šrot
-EBD4F598	Tajně nošené poloautomaty.
+EBD4F598	Poloautomatické pistole, které se dají snadno schovat.
 EBE2BE14	Classic Rodova závodní čepice
 EC191FB7	Vyhraj všechny závody Hit 'n' Run VC
 EC1C81D5	Tepláky

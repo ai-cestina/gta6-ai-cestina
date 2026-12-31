@@ -255,7 +255,7 @@ hash	text
 427E6D2C	Jdi do kterékoli ~o~pozice~s~
 427E760A	Nabíječka elektromobilu
 427F1E59	Proběhni trať a střílej na cíle na každým úseku. Při trati sbírej zbraně. Traf každý cíl, nebo hrozí pokuty.
-427FB3D8	Chuckovo rybářské a střelecké potřeby
+427FB3D8	Chuck's Tackle & Shot
 428100C5	Nákladní auto
 42859D25	Přidá nový světelný efekt.
 42871579	Mlčoch
@@ -309,7 +309,7 @@ hash	text
 4329B668	~BLIP_OBJECTIVE|COLOR_MISSION_SIDE~ Novak hodinky
 432A2707	Luxusní bar na střeše ‚Harrison Harbor‘ s výhledem na město.
 432BE6C4	Vzácná albínská varianta kajmana brýlového, malého druhu krokodýla žijícího v mokřadech Leonidy. Slabá puška ho složí v jednom kuse.
-432D0DB7	Hej, Jasone. Jde všechno v pohodě? Viděl jsem, jak tě ti zmrdi napadli u obchodu, a chtěl jsem říct: kdyby bylo potřeba, svědčím, že ses bránil.
+432D0DB7	Hej, Jasone. Jsi v pohodě? Viděl jsem, jak na tebe ti hajzlové před obchodem vlítli, a chtěl jsem jen říct, že kdyby bylo potřeba, dosvědčím, že to byla sebeobrana.
 4334ED58	Není internetové připojení
 433662B0	Ostré zatáčky
 4337D139	Cal ti dává výzvu – ulovit sumce přes 2,8 kg.
@@ -428,7 +428,7 @@ hash	text
 4451008B	MÁM HO ZAHNANÝHO, JSI BLÍZKO???
 44510EBC	Divadlo poslušnosti
 44540A49	CHCÍPNI
-44572089	~BLIP_PICKER_LUCIA~ Lucie ~1~
+44572089	~BLIP_PICKER_LUCIA~ Lucia: ~1~
 44589986	Počkej, jsi trochu daleko. Napiš mi, až budeš blíž
 4461665D	Plavání v Tequestě
 4463140D	Pod mostem
@@ -474,7 +474,7 @@ hash	text
 44C423F6	Přijmout
 44C55732	Jsem zpátky, asi jsi ještě venku. Dávej na sebe pozor. Dobrou noc.
 44C78013	Distributor Ammu-Nation, který prodává zbraně, vylepšení, munici a vybavení.
-44CAB361	Fitness centrum pro holky se špičkovým silovým a kardio vybavením.
+44CAB361	Posilovna pro ženy s nejnovějšími posilovacími a kardio stroji.
 44CDEBE4	Na co čekáme? Víš, že jsem už zaplatil za stůl, ne?
 44CEFB98	Vylez ze skútru
 44CF7D1E	Soudci jsou úplně normální lidi jako my, mají taky svoje předsudky, nudu, nejistotu, nerozhodnost, podrážděnost, impulzivitu a změny nálad.~n~~n~Ale pamatuj, protože je nikdo moc nekontroluje, nejlepší psychickou reakcí je úplné smíření se situací. Pokud si ale myslíš, že jsi utrpěl kvůli špatnému chování soudce, klid – existuje oficiální proces: formální odvolání k jeho kolegovi.~n~~n~A. Buď slušný~n~Vždycky prokaž soudci a ostatním v soudní síni respekt. Sexuální gesta dělej jen pokud dostaneš jasný signál. Nikdy nezkoušej dělat rap, když soudce mluví.
@@ -496,7 +496,7 @@ hash	text
 44F2A550	Extrémně brutální chování vytvoří ~b~psychopatický ~BLIP_EMOJI_TEMPERAMENT_01~~b~ profil pachatele.
 44F307A3	Ropucha jižní
 44F43B8C	Vyber „Pošli sobě“
-44FC4427	Okruhem na oválu najed jednu jízdu a ujeď ji co nejrychleji.
+44FC4427	Zajeď na oválu jedno kolo a dokonči ho co nejrychleji.
 4504FF10	Osobní
 45084A02	Slyšel jsem, že letadlo zmizelo. Schoval jsem trochu výplaty, abych zaplatil. Peníze máš na účtu. Hodně štěstí, brácho.
 450A0055	Rybář
@@ -866,7 +866,7 @@ hash	text
 486D957F	Dobře, začínáme. Kobija. 21 liber 1 unce s velkou mořskou návnadou.
 4871E1E6	Bože můj...
 487E79D9	Obchod
-487F4C2E	~BLIP_PICKER_JASON~ Jasonovy tetování a náušnice
+487F4C2E	~BLIP_PICKER_JASON~ Jasonova tetování a piercingy
 48837782	Dalekohled
 4884F750	Přímo do černýho, Jasone! Influenceři chrlí obsah o „AudaCity“, zatímco technologický bráchové zase pumpujou svoje úspory do „DacityCoin“! Přesně to jsme potřebovali, aby nám neubylo tempo!
 488C39CD	Meditace na převislém útesu
@@ -903,7 +903,7 @@ hash	text
 48D89E37	Lu!? Najdeme ho, nebo co?
 48D98975	Gangu Salvadora v Hamletu poznáš podle výrazných tetování na obličeji a spousty nadpisů v „Weazel News“. Proslavili se brutálními útoky a vydíráním majetku, vydělávaj si prodejem perníku.
 48DB69F9	Máš čas? Sejdeme se, pošlu ti místo.
-48DC5C8C	Jé, rozpoznala beštiálka – nebyl to nikdo jiný než neandrtálec. Její oči se zúžily. Slyšela jen příběhy od starších o těchhle stvořeních, která považovala za vyhynulá, ale tady jeden posedával a jeho mohutné obočí vrhalo stín na jeho pohled.~n~~n~„Uga uga buga,“ pomyslela si. Pokud je to fakt poslední neandrtálec na světě, zabije ho, protože z těch všech zabitých oblud, co by mohla přinést domů k náčelníkovi, právě tenhle by jí zajistil svobodu.~n~~n~Nathalia a bestie bojovaly o převahu, drásaly si krky. Neandrtálec vytáhl vyleštěnou kopí a přitiskl ji na prsa, zamkl ji v pasti. Nathalia byla zase u vchodu do jeskyně smrti. Zápasil s ním, tlačila boky dopředu jako Bos primigenius, až neandrtálec ztratil rovnováhu. Když spadl, kopí mu vypadlo z ruky a náhodou přestřihlo její košili, odhalujíc její kulaté jeskynní ženské prsa.~n~~n~„Aooooooga,“ zařval tvor. Jeho oči se rozšířily blahem, jak se jeho pohled upíral na Nathaliiny mohutné kopečky. Přišel blíž k jejímu obličeji a očichal ji; hrubé vousy švihly přes její kůži a prohnaly jí vlny po těle. Naposledy se zhluboka nadechl, přenesl váhu pryč a odešel zpátky do lesa.~n~~n~„Uga?“ volala za ním Nathalia. Zastavil se, aby se otočil, jeho husté černé vlasy plály kolem šikmé čela.
+48DC5C8C	spelaeus. Poznala, že ta bestie není nic jiného než neandertálec. Přimhouřila oči. O těchhle tvorech slyšela jen vyprávět starší. Prý ten druh vyhynul, ale tady jeden dřepěl a jeho vystouplé srostlé obočí mu vrhalo stín přes pohled.~n~~n~Uga uga buga, pomyslela si. Jestli je to opravdu poslední žijící neandertálec, zabije ho, protože ze všech ulovených zvířat, která by mohla dovléct domů tatínkovi kmenovému králi, by jí právě tohle určitě zajistilo svobodu.~n~~n~Nathalia a ten surovec se tvrdě rvali o převahu a drápali se po krku. Neandertálci se podařilo vyhrabat otesaný hrot oštěpu, přitiskl jí ho na hruď a měl ji v pasti. Nathalia se znovu ocitla u vchodu do jeskyně smrti. Zmítala se pod ním a vyrážela boky vzhůru jako Bos primigenius, až neandertálec ztratil rovnováhu. Jak padal, hrot mu v ruce sklouzl, omylem rozřízl Nathaliinu košili a odhalil její bujná ňadra jeskynní ženy.~n~~n~„Aúúúúga,“ vykřikl tvor. Oči se mu rozšířily rozkoší a pohled se mu přilepil k Nathaliiným obřím hrbům. Naklonil se blíž k její tváři a očichával ji. Když se jeho hrubé vousy otřely o její kůži, projela jí celým tělem vlna. Naposledy začenichal, svalil se z ní a zamířil do lesa.~n~~n~„Uga?“ zavolala za ním Nathalia. Zastavil se a otočil, svůdné černé vlasy mu dokonale vlály kolem ustupujícího čela.
 48DCF677	Potkej se s Raulem v plánovací místnosti a proberte, jak okrást Kordellův gang.
 48DE8DE2	Zloděj
 48E358E0	Hele, Donnie mi může vykouřit koule.
@@ -1062,7 +1062,7 @@ hash	text
 4A8BF958	[pás se zapíná]
 4A8D4193	Už máš lístek na autobus.
 4A8DAC96	Lávka stanice SND
-4A8EAE32	Tohle tetovací studio je na párový tetování. Přijďte se podívat oba dva.
+4A8EAE32	Tenhle salon se specializuje na párová tetování. Zajděte se tam spolu podívat.
 4A9470FF	Hele, brácho, nemáš pro nás něco většího? Potřebujeme na naší straně posunout level.
 4A96F633	Pohybuj se pomocí ~INPUTGROUP_MOVE~
 4A99D8CC	Greg Beaumont~n~~n~Hnutí konspiračních teoretiků Prázdná země se střetlo s podobně smýšlejícími konspirátory z Nenuledejů. Proč? Prázdnozemci vnikli na území Nenuledejů.~n~~n~Všechno začalo, když se skupina prázdnozemců sešla v Bayside parku, aby prokopali vrchní vrstvu půdy až k prázdnotě dole. Aspoň si to mysleli. Vůdce prázdnozemců DeAndre Wilkins, bývalý městský fotbalový trenér a občas kazatel, dal posvěcení jejich poslání. Pak začalo kopání. Za pár minut udělali překvapivý objev – obrovskou jeskyni zhruba metr a půl pod zemí. Ale oslava brzy přešla v zklamání: uvědomili si, že ve skutečnosti vykopali starou kanalizaci.~n~~n~Zklamání se proměnilo v krutou potyčku, když o objevu věděli Nenuledejové – doslova! Zápach opuštěné kanalizace přilákal hordu rozzlobených fekálních protestujících, co věřili, že prázdnozemci jsou jen součástí plánu miliardáře Andrewa Nodea ukrást jejich hovna. Když Nenuledejové křičeli svoje bojové heslo „Kusy hovna na zemi!“, střet skončil, až když byl zápach staré kanalizace nepřijatelný a byla povolána policie.
@@ -1275,7 +1275,7 @@ hash	text
 4C72975C	Nemáš na sobě upravené: ~1~
 4C732090	Reproduktor drive-thru
 4C7723D8	Hry ve dvou
-4C7D2E45	Ekologická kuchyně, která nabízí zdravé jídlo a pití.
+4C7D2E45	Bistro s biopotravinami, které nabízí zdravé jídlo a pití.
 4C7E46B9	~1eh~
 4C803015	Vrakoviště Nova Auto
 4C80EB0E	Letištní autobus
@@ -1515,7 +1515,7 @@ hash	text
 4EAC05B6	auto
 4EAE9377	Rytmicky drž a pouštěj ~INPUT_SCRIPT_LT~ a ~INPUT_SCRIPT_RT~ pro plynulé švihy kettlebellem.
 4EAF8B29	Základní růžová karta: Fornicator, hrdina "ED Comics Universe".
-4EAFE833	Letěla přes vodu rychlostí Machairodontinae, vylézala na břeh, chytila zbraň a běžela za kořistí, která se pohybovala s přesností Muscardinus avellanarius.~n~~n~Prolétala větvemi a ostré štípání kůry jí připomínalo, že je živá. Poprvé po dobách ledových se usmála. Přibližovala se k trofeji a už slyšela otcova blahopřejná slova. 'Bůh ušáku, ušáku, buď vítán', slyšela ho říkat, vítá ji doma. Když Nathalia vyskočila a čekajíc zaskřípala podpatky, ztratila půdu pod nohama.~n~~n~Její nohy se rozjely pod ní a poslaly ji klouzat zalesněným svahem směrem k okraji útesu, narážela do stromů a zoufale se snažila zastavit. Okraj byl blízko a nebylo čeho se chytit. Když Nathalia zavřela oči a prosila o rychlý konec, něco – nebo někdo – ji chytil za ruku a odtáhl na bezpečné místo.~n~~n~Nathalia se nadechla a podívala se na svého zachránce. K jejímu překvapení uviděla ty samé hnědé oči, které ještě nedávno prchala. Vrhla se po něm a přimáčkla zvíře k zemi. To, co viděla, nebyl ani Mammuthus primigenius, ani Ursus
+4EAFE833	Řítila se vodou rychlostí Machairodontinae, vyškrábala se na souš, sevřela zbraň a rozběhla se za kořistí, která se teď pohybovala s přesností Muscardinus avellanarius.~n~~n~Mihala se mezi větvemi a ostré šlehance kůry jí připomínaly, že žije. Poprvé po několika dobách ledových se usmála. Doháněla svou trofej a už slyšela otcova slova chvály. „Buga uga unga uga,“ řekne a přivítá ji doma. Nathalia nedočkavostí vyskočila, srazila paty k sobě a ztratila půdu pod nohama.~n~~n~Nohy se pod ní rozjely a ona letěla dolů zalesněným svahem k okraji útesu, narážela do stromů a zoufale se snažila zpomalit. Okraj byl blízko a nebylo se čeho chytit. Když Nathalia zavřela oči a modlila se za rychlý konec, něco, nebo někdo, ji popadlo za paži a odtáhlo do bezpečí.~n~~n~Nathalia popadla dech a vzhlédla ke svému zachránci. K jejímu překvapení to byly tytéž hnědé oči, které před chvílí pronásledovala. Vrhla se vpřed a přišpendlila zvíře k zemi. To, co spatřila, nebyl žádný Mammuthus primigenius a nebyl to ani Ursus
 4EB19768	Na večírek.
 4EB24DB1	V každém holičství si teď můžeš vybrat nový Jasonův sestřih.
 4EB7576D	Butik, prodává denní oblečení, boty a doplňky.
@@ -1539,7 +1539,7 @@ hash	text
 4EDC786B	Poslat žádanou částku
 4EDCE76B	Taneční prvek
 4EDDD505	Ne, tvůj názor nepotřebuju, díky.
-4EDF5ABE	Tyrone bude v bytě kupovat ~b~ukradený věci~b~. Za příplatek se dohodne, že je vyzvedne v tvém garáži.
+4EDF5ABE	Tyrone ve svém bytě vykupuje ~b~kradené zboží~b~. Za podíl navíc zařídí vyzvednutí z tvojí garáže.
 4EE0DD1D	Přerušit
 4EE14EF7	Jason a Lucia se nesmí potkat ani spolu nic podnikat, dokud je Lucia v utajení.
 4EE29883	Vytisknuto pro Ambrosii na objednávku rychlé záchranné služby okresu Lummox
@@ -1611,7 +1611,7 @@ hash	text
 4F937492	Tak jo. Kousky mám hotový. Jak na tom je DacityCoin?
 4F969FDB	Právě jsem si uvědomil, že nesnáším celou tuhle sračku. Hodně štěstí při lhaní lidem.
 4F9BEA1D	Pokročilý ~BLIP_STYLE_VEHICLE_STAT_TRK_ADV~
-4F9C6639	Sundat
+4F9C6639	Odložit
 4F9D7CC0	Tento dům je v ~b~PTT Youngin$~b~ čtvrti a stále ho využívá parta, co často chodí ven ukazovat svoje nejnovější ukradený šmejdy.
 4F9DA3CD	Přepínání obsahu zablokováno
 4FA3AE46	Najdi murály od 1010
@@ -1684,7 +1684,7 @@ hash	text
 5044BF86	Distributor Ammu-Nation, který prodává zbraně, vylepšení, munici a vybavení.
 504BA0F1	Brzy!
 5050F0E1	Když je pobřežní stráž rozptýlená, pronikni do jejího velitelství a získej zpět kokain.
-5052DE71	Drž ~INPUT_INTERACT_LOCKON|UrgentPulse~, abys mluvil s ~o~Andrew~s~
+5052DE71	Podrž ~INPUT_INTERACT_LOCKON|UrgentPulse~ a promluv si s ~o~Andrewem~s~
 5053D5B3	Hej, Kyle, přidal jsem Jasona. Možná taky pomůže.
 5056FB77	SLADKÉ SNY
 505A7E66	O krok blížžžž
@@ -1855,7 +1855,7 @@ hash	text
 51BE35E5	VĚTŠINA LIDÍ SI NEUVĚDOMUJE, ŽE JSME CHODÍCÍ TOVÁRNY NA HOVNA, KTERÉ VYRÁBĚJÍ NEJSPOLEHLIVĚJŠÍ A NEJUNIVERZÁLNĚJŠÍ ZDROJ NA BOŽÍ ZELENÉ ZEMI. MĚJTE NA PAMĚTI: NEPLÝTVEJTE SVÝMI VÝKALY! TADY MÁTE PĚT PEVNÝCH DŮVODŮ, PROČ:~n~~n~1. HNOJIVO~n~MOŽNÁ JSI NESLYŠEL O „LIDSKÝM HNOJI“, ALE LIDI UŽ TISÍCE LET POUŽÍVAJ VÝKALY NA HNOJENÍ PLODIN. K čertu, NENÍ TO JENOM TAK DOBRÝ JAKO HNOJ OD KRAV NEBO KUŘAT... JE TO LEPŠÍ!~n~DRASLÍK, DUSÍK, FOSFOR, KUKUŘICE – AŤ UŽ TO NAZVEŠ JAK CHCEŠ, V KAŽDÉM TVÝM HOVNĚ JE TO, CO POTŘEBUJE JAKÁKOLI ROSTLINA, OVOCE NEBO ZELENINA. VĚŘ MI – ČETL JSEM TO V LITERATUŘE. PROSTĚ SE PODÍVEJ NA MOU ZELENOU ÚRODU A UVIDÍŠ. MOHOU ŘÍKAT, ŽE POTŘEBUJE „VELKOU ÚPRAVU“, ABY SE DALO BEZPEČNĚ POUŽÍVAT, ALE TO JE JEN JEDEN ZPŮSOBŮ, JAK TĚ VELKÝ KOMPOST TLAČÍ, BRÁCHO.~n~~n~2. ENERGIE~n~TURISMUS MOŽNÁ DRŽÍ SVĚTLA VE VICE CITY, ALE HÁDEJ, CO POHÁNÍ MŮJ MALÝ KOUTEK RÁJE? SPRÁVNĚ: SKORO KAŽDÁ ROZSVÍCENÁ ŽÁROVKA A ROZPÁLENÝ SPORÁK JEDE NA MOJE NÁDHERNÝ HOVNA. PRVNÍ KROK – UKRÁST SI BIOMASOVÝ GENERÁTOR. OD TÉ DOBY JE TO TAK JEDNODUCHÝ JAK PÁLIT HOVNA. STÁHNI SI GATĚ PŘÍMO NAD KAMNY, ZAPAL TO A UŽÍVEJ SI SVOU BEZFOSILNÍ, UHLÍKOVĚ NEUTRÁLNÍ ENERGII, ZLATO!
 51BFB702	Nenápadnost
 51C06B1B	Lehnout si
-51C1D508	Wyman chce, aby starý ‚Impaler‘ ukradli a odvezli na místo předání.
+51C1D508	Wyman chce, abys ukradl starý Impaler a odvezl ho na místo předání.
 51C4A001	20 liber 2 unce povolenka, kluci! Žerte! Musel jsem na tu obrovskou mrchu použít velkou mořskou návnadu.
 51C4BEB3	Nate umřel.
 51C50FF6	Jak jsme se domluvili. Sejdeme se tady.

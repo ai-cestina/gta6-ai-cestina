@@ -24,7 +24,7 @@ hash	text
 0759F733	Manuální
 07675E82	Jasný
 081452DA	Výchozí
-084D29E6	Jak moc musíte naklopit ~INPUT_17~, aby hra zachytila pohyb. Čím větší mrtvá zóna, tím víc budete muset ~INPUT_17~ naklopit.~n~~n~Pokud se páčka ~b~sama od sebe odchyluje~b~, větší zóna umožní ignorovat malé posuny.~n~~n~Snížením této hodnoty může hra zaznamenat pohyb i bez dotyku páčky.
+084D29E6	Jak moc musíš naklonit ~INPUT_17~, aby hra zaznamenala pohyb. Čím větší mrtvá zóna, tím víc musíš ~INPUT_17~ naklonit.~n~~n~Když ovladač trpí ~b~samovolným pohybem páčky~b~, nebude hra díky tomu vnímat drobné pohyby.~n~~n~Snížení téhle hodnoty může způsobit nečekaný pohyb páčky.
 08C35FB9	Horizontální rychlost kamery, když se vrací za tvou postavou při řízení pozemního nebo vodního vozidla.
 092F4820	Čte nahlas text na obrazovce ve většině menu a rozhraní.~n~~n~Dostupné jen v ~b~angličtině~b~.
 093AA533	Jak rychle tvá ~b~kamera~b~ dosáhne maximální rychlosti při zaměřování pomocí ~INPUTGROUP_LOOK~.
@@ -40,7 +40,7 @@ hash	text
 0ADE8518	Držet
 0AFF4982	Velikost značek na minimapě.
 0B001B34	Ukazuje luk, když míříš s ~b~házecím předmětem~b~.~n~~n~~b~Vždy zapnuto:~b~ Luk je vždy zobrazen.
-0B0C1BD2	V centru obrazovky se stále zobrazuje bod, který může usnadnit nevolnost vyvolanou pohybem.
+0B0C1BD2	Uprostřed obrazovky je stále vidět tečka, která může zmírnit nevolnost z pohybu.
 0B150028	Výchozí
 0B18F99A	Vyber, kdy nad mini mapou zobrazovat blížící se zatáčky.~n~~n~Zapnuto: zobrazují se ukazatele zatáček na všech silnicích.~n~~n~Dálnice: ukazatele zatáček se zobrazují jen na dálnicích.~n~~n~Vypnuto: ukazatele zatáček se nezobrazují.
 0B5F5AA5	Otočit
@@ -57,7 +57,7 @@ hash	text
 0FEE49E0	Viditelnost nápovědy tlačítek
 0FEEAB8A	Indikátory hrozeb (policie a bezpečnost)
 1024C43F	Horizontální rychlost kamery
-107614F0	Citlivost vertikálního ~b~rychlosti kamery~b~ při zaměřování pomocí ~INPUTGROUP_LOOK~.
+107614F0	Citlivost svislé ~b~rychlosti kamery~b~ při míření pomocí ~INPUTGROUP_LOOK~.
 110A93FE	Umožňuje kalibrovat HDR.
 11DDB8A6	Ztlumí veškerou licencovanou hudbu.~n~~n~Pokud máš zapnuté popisky zvuků, zůstanou viditelné i při ztlumené hudbě.
 12111510	Vyber, kdy ukazovat popisy zvuků.~n~~n~~b~Prostředí:~b~ Popisují se jen zvuky ~b~prostředí~b~.
@@ -100,7 +100,7 @@ hash	text
 20718561	Náhled
 20E7110D	Zadní brzda / zpátečka
 21461E52	Velikost
-214B229C	Vyber si ~b~řízení navíjení~b~ při rybaření.~n~~n~~b~Otáčení:~b~ Otoč ~INPUTGROUP_MINIGAME_FISHING_RSTICK_ALL~, aby sis přitáhl rybu.
+214B229C	Zvol ~b~ovládání navíjení~b~ při rybaření.~n~~n~~b~Otáčet:~b~ Otáčej ~INPUTGROUP_MINIGAME_FISHING_RSTICK_ALL~ a přitáhni rybu.
 217E41EE	Velikost textu, ikon a tlačítek na obrazovce.~n~~n~Když zvolíš ~b~„Malý“~b~, některý herní prvky se zmenší, ale menu zůstane beze změny.
 219C9672	Vždy vypnuto
 219EAF5D	Ukázat minimapu, když je nastavený cíl cesty
@@ -128,7 +128,7 @@ hash	text
 287C24A7	Na HUDu vidíš počet nábojů ve vytažené zbrani.
 28D06033	Horizontální citlivost myši při zaměřování
 28DB1B3D	Držet
-29021AFE	Automatická jízda tě doveze k vybranému cíli. Ovládá se pomocí ~b~zadní kamery~b~.~n~~n~Limitovaná: funguje jen v bezpečných situacích.~n~~n~Neomezená: funguje kdykoliv, i v nebezpečných situacích, třeba v terénu s možností kolize.
+29021AFE	Automatická jízda tě doveze k vybranému cíli. Zapnout ji můžeš jen ve ~b~filmové kameře~b~.~n~~n~Omezená: funguje jen v bezpečných situacích.~n~~n~Neomezená: funguje kdykoliv, i v méně bezpečných situacích, třeba v terénu, kde hrozí kolize.
 29DA2B37	Pozastavit náhled
 2AC65D75	Ukazuje upozornění, když je přidáno nové místo nebo úkol.
 2C1EECAB	Rychlost vertikálního sledování (cestující)
@@ -172,14 +172,14 @@ hash	text
 375825B1	Velikost světových ukazatelů a kompasových ikon.
 379EBAD2	Zobrazí zprávu, až bude výzva splněná.
 37A2C32B	Názvy ulic
-37E3747F	Vyber si, kdy ukazovat příjezdové směry v HUDu, když jsi v autě.~n~~n~~b~Zapnuto:~b~ Blinkry ukazují směr všude na silnici.
+37E3747F	Vyber, kdy se má v HUDu ukazovat nejbližší odbočení, když jsi ve vozidle.~n~~n~~b~Zapnuto:~b~ Ukazatele odbočení se zobrazují na všech silnicích.
 386C5C3B	Běžné
 388ADFE7	Ukazatele hrozeb
 399521B7	Viditelnost zakrytého zaměřovače
 39DE729B	Hlasitost čtečky obrazovky
 3A516343	Kamera se naklání s letadlem, když rotuje kolem podélné osy.
 3A8ECF51	Tritanopie
-3A92F7DD	Obracení vertikálního pohybu s ~INPUT_VEH_PLANE_PITCH_UD~ při ovládání letadla.
+3A92F7DD	Obrátí svislý pohyb ~INPUT_VEH_PLANE_PITCH_UD~ při ovládání letadla.
 3AB0AB2C	Pomalý 3
 3AD1F26C	Kamera
 3AEAFB5F	Vyber, co se stane, když nastoupíš do auta.~n~~n~U každého auta se spustí poslední nastavení rádia.
@@ -252,7 +252,7 @@ hash	text
 536C9BF1	Držet
 541A0B45	Náklon kamery
 546E8CFF	Vyber si, jak má fungovat zaměřování.~n~~n~~b~Zapnuto:~b~ Vždycky se bude snažit zaměřit na nejbližší cíl.~n~~n~~b~Částečně:~b~ Cíl se zaměří, pokud je blízko zaměřovače.~n~~n~~b~Vypnuto:~b~ Pouze volné zaměřování.
-549B9B7F	Filtr na svět, ztlumí ostrý světla a nemění HUD.~n~~n~~b~Varování:~b~ Ovlivní herní a scénický obraz.
+549B9B7F	Nanese na svět filtr, který ztlumí ostrá světla a neovlivní HUD.~n~~n~~b~Varování:~b~ Ovlivní to vzhled hry a scén.
 54C388D1	Vibrace a hmatová odezva
 55303E62	Výkon
 5542828B	Jak ~INPUTGROUP_LOOK~ reaguje při míření.~n~~n~~b~Standardní:~b~ Citlivost míření vyvážená mezi rychlostí a přesností.
@@ -316,7 +316,7 @@ hash	text
 6BC3D628	Otočit / naklonit
 6C3F075B	Automatické řízení
 6C458624	Pomoc s mačkáním
-6C4F0475	Jasnost krve a ran, když dostaneš ~b~poškození~b~ a ~b~zranění~b~.
+6C4F0475	Intenzita krve a násilí při ~b~poškození~b~ a ~b~zraněních~b~.
 6D12819C	Jazyk
 6E222546	Zpoždění sledování (řidič)
 6EF068B2	Klakson / Nitro
@@ -391,14 +391,14 @@ hash	text
 86300763	Když začneš sprintovat, postava se automaticky postaví, místo aby běžela v podřepu.
 8703756E	Zprávy
 87972318	Metrický
-87A72AA6	Zvol ~b~ovládání tažení~b~ při rybaření.~n~~n~Točit: natáhni ~INPUTGROUP_MINIGAME_FISHING_RSTICK_ALL~~n~~n~Držet: drž nebo párkrát zmáčkni ~INPUT_MINIGAME_FISHING_MANUAL_REEL_IN~~n~~n~Táhnout: táhni ~INPUTGROUP_MINIGAME_FISHING_RSTICK_ALL~
+87A72AA6	Zvol ~b~ovládání navíjení~b~ při rybaření.~n~~n~Otáčet: otáčej ~INPUTGROUP_MINIGAME_FISHING_RSTICK_ALL~~n~~n~Držet: drž nebo opakovaně mačkej ~INPUT_MINIGAME_FISHING_MANUAL_REEL_IN~~n~~n~Táhnout: táhni ~INPUTGROUP_MINIGAME_FISHING_RSTICK_ALL~
 88689087	Rozsah mrtvé zóny náklonu
 88B58009	Výchozí
 88C15863	Myš a klávesnice
 890CDB85	Ruční brzda
 89145D61	Vyber si, jak provést akci s opakovaným stiskem tlačítka.~n~~n~Jedno stisknutí může být započítáno jako 2, 3 nebo 4 stisky, nebo změněno na podržení.
 8937E53F	Zapnuto: zobrazí se automaticky, když jsi hledanej.~n~~n~Vypnuto: nezobrazí se automaticky, když jsi hledanej.
-893EE9D9	Vyber si, jestli chceš, aby se vytažené zbraně v autě automaticky nebo ručně po chvíli zase strčily zpátky.
+893EE9D9	Vyber si, jestli se vytažené zbraně ve vozidle mimo boj po chvíli schovají samy, nebo je budeš schovávat ručně.
 89F55AEB	Zaměřit / úkrok
 89F6A43E	Zapnuto
 8A5702AE	Plavání pod vodou
@@ -465,7 +465,7 @@ hash	text
 9B99D8F3	Jak se zaměřovač zobrazuje na obrazovce.~n~~n~Komplexní: zaměřovač záleží na tom, ~b~jakou zbraň máš vytáhnutou~b~.~n~~n~Jednoduchý: ~b~bod~b~ s kruhem, který se při míření zužuje.~n~~n~Bod: jeden bod.~n~~n~Vypnuto: žádný zaměřovač.
 9BB2756D	Intenzita efektů na okrajích obrazovky, třeba když létaj ~b~cákance krve~b~, ~b~pískaj kolem kulky~b~ nebo ~b~zasáhnou vestu~b~.
 9BB416F2	Dynamický
-9BBD3BF3	Ukazuje zpřetrhání končetin u určitých ~b~typů poškození~b~ a ~b~zranění~b~.
+9BBD3BF3	Ukazuje oddělení končetin u určitých ~b~typů poškození~b~ a ~b~zranění~b~.
 9BE4BE9F	Odpočítávání aktivit a statistiky
 9C27E015	Zjednodušený boj
 9CC4F218	Brzdit / couvat
@@ -493,7 +493,7 @@ A44C2DCD	Vyber si, jak funguje zaměřování.~n~~n~~b~Zaměřování:~b~ Zamě�
 A4551666	Zprávy u zaměřovače
 A45C1DF8	Zbraň se houpá při míření – pocit je mnohem realističtější.
 A4C3C86D	Hustota zaparkovaných vozidel
-A57F558F	Vyber, jestli se nitro zapíná jedním ~INPUT_VEH_HORN~ stiskem, nebo držet tlačítko.
+A57F558F	Vyber, jestli se nitro ve vozidle zapíná podržením, nebo stiskem ~INPUT_VEH_HORN~.
 A5D36BD3	Maximální rychlost pohybu při použití ~INPUTGROUP_MOVE~~n~~n~~b~Běh:~b~ Když ~INPUTGROUP_MOVE~ nakloníš úplně dopředu, tvá maximální rychlost bude běh. Páčku nakloň míň, abys šel pomaleji.
 A5D89052	Třes kamery
 A5E9C5DE	Menu rádia
@@ -536,7 +536,7 @@ B150D8A8	S velkým kontrastem zvýrazní tvou postavu.
 B1CA184F	Pamatuje si nastavení kamery v různých situacích, třeba ~b~při chůzi~b~, ~b~v autech~b~, ~b~na motorce~b~, ~b~v lodi~b~ nebo ~b~v letadle~b~.
 B1F5BB39	Hrozby
 B1FC3FF2	Střílet
-B21075B1	Přiřaď vstup k použití ~b~soustředění~b~ a ~b~bojového soustředění~b~.~n~~n~~b~Varování:~b~ Použitím ~INPUT_39~ nemusí být ostatní akce na stejný vstup dostupný.
+B21075B1	Přiřaď tlačítko pro ~b~soustředění~b~ a ~b~bojové soustředění~b~.~n~~n~~b~Varování:~b~ Použití ~INPUT_39~ může znepřístupnit další akce na stejném tlačítku.
 B2FD675D	Oznámení na telefonu
 B324B5D7	Celsius
 B34EAE49	Barvy stop soustředění pro barvoslepé
@@ -620,7 +620,7 @@ CC61D8CC	První osoba
 CC6BCAAA	Stisknout
 CC833D13	Vystoupit z vozu
 CCDE6AE5	Zpoždění
-CDBBF7F1	Vyber si, jestli bude světlo oslepovací granáty jasný, nebo tmavý.
+CDBBF7F1	Vyber si, jestli bude záblesk oslepujících granátů světlý, nebo tmavý.
 CDC3CA4E	Přehraj titulky Grand Theft Auto VI.
 CDC60E3F	Neprůhlednost výplně
 CE1BB007	Blízký boj
@@ -698,7 +698,7 @@ E2134CFA	Pozemní a vodní doprava
 E22DDE53	Vyber pozadí titulků a zvukových popisů.~n~~n~~b~Neprůhledné:~b~ pozadí úplně neprůhledné.
 E2CB7807	Výkon (1080p)
 E2F9A830	Výškoměr
-E2FA4608	Jak moc musíš naklonit ~INPUT_26~, aby si to hra zapamatovala. Čím větší mrtvá zóna, tím víc musíš naklonit ~INPUT_26~.~n~~n~Jestli páčka ovladače ~b~se sama naklání~b~, větší mrtvá zóna ti pomůže ignorovat drobné pohyby.~n~~n~Když tu hodnotu snížíš, hra může reagovat i na sebemenší pohyb bez dotyku.
+E2FA4608	Jak moc musíš naklonit ~INPUT_26~, aby hra zaznamenala pohyb. Čím větší mrtvá zóna, tím víc musíš ~INPUT_26~ naklonit.~n~~n~Když ovladač trpí ~b~samovolným pohybem páčky~b~, nebude hra díky tomu vnímat drobné pohyby.~n~~n~Snížení téhle hodnoty může způsobit nečekaný pohyb páčky.
 E30571AC	Síla motion blur při rychlém pohybu ~b~postavy~b~ nebo ~b~kamery~b~.
 E34554CD	Navigace
 E3511ED1	Jak se kamera třese při takových situacích jako ~b~chůze~b~, ~b~běhu~b~ nebo ~b~plavání~b~.
@@ -779,7 +779,7 @@ F99540C8	Jen ve vozidle
 F99CBD83	Efekt zábleskových granátů
 FA04DF2F	Vyber si, jestli se rádio zapne při nastoupení do auta.~n~~n~Při nastoupení bude rádio vypnuto.
 FA34D305	Jméno a stav vozidla
-FA5B9355	Automaticky ti dá přilbu, když nastupuješ na některý vozidlo, třeba ~b~motorku~b~ nebo ~b~kolo~b~. Po vystoupení se přilba sundá.
+FA5B9355	Automaticky ti nasadí přilbu, když nasedáš na některá vozidla, třeba ~b~motorku~b~ nebo ~b~kolo~b~. Když slezeš, přilba se sundá.
 FA6E3194	Stisknout
 FAC94707	HUD ukazuje zprávy o změnách v trestních profilech Jasona a Lucie.
 FB836C24	Stisknout

@@ -6,7 +6,7 @@ hash	text
 1AD161A0	Policajt tě viděl. Když přijde moc blízko, pozná tě podle vzhledu. Jez opatrně, ať nevzbudíš podezření.
 203D1176	Opusť oblast
 268F21F3	Minimapa teď ukazuje oblasti se zásahy policie. Uteč z centra, abys začal ztrácet policii.
-26DC67BB	~o~Oprav~s~ Phoenixe
+26DC67BB	~o~Oprav~s~ Phoenix
 2A272E2C	Stiskni ~INPUT_GAME_MENU_ACCEPT~, aby sis nasadil kšiltovku.
 2AA22C55	Koupit oblečení
 2F6BFBDA	Big Shots
@@ -19,7 +19,7 @@ hash	text
 57988823	Po aktualizaci telefonu už vidíš a slyšíš hlášení policie.
 57F4E975	Kdykoli stiskni ~INPUT_REVEAL_HUD~ pro zobrazení aktuálního úkolu.
 590100CE	Stiskni ~INPUT_GAME_MENU_ACCEPT~, aby sis nasadil sluneční brýle
-5EA18283	Přiveď Phoenixe do Brianova ~o~garáže~s~
+5EA18283	Odvez Phoenix do Brianovy ~o~garáže~s~
 616E1D73	Calův truck
 65098485	Cal byl zavražděn.
 787B7D2E	Úkol
@@ -35,12 +35,12 @@ A7821F6A	Kup si oblečení ve ~o~zbrojním obchodě~s~
 B365F181	Kup si ~o~oblečení~s~
 C04F5AD0	Ukradni ~o~Phoenix~s~
 C808F27E	Vem si ~o~hotovost~s~
-CDE607C9	Zaveď Phoenixe do ~o~Pay 'n' Spray~s~.
+CDE607C9	Odvez Phoenix do ~o~Pay 'n' Spray~s~.
 D3B388FF	Stiskni ~INPUT_SELECT_NEXT_WHEEL~, abys přešel ke svým věcem
 D8D58D5D	Znovu se sejdi s ~o~Cal~s~
-DFBBAE20	Hledej Phoenix ~o~na zadržovacím parkovišti~s~
-E0DE6909	Nasedni do Calova ~o~náklaďáku~s~
-E15390EC	~o~Přelakuj~s~ Phoenixe
+DFBBAE20	Najdi Phoenix ~o~na odtahovce~s~
+E0DE6909	Nasedni do Calova ~o~pickupu~s~
+E15390EC	~o~Přelakuj~s~ Phoenix
 E5C20FF9	Vrať se na ~o~záchytné parkoviště~s~
 E99C7F5C	Počkej, až ~o~Cal~s~ nastoupí do svého pickupu
 EADE61D3	~o~Kup si~s~ oblečení

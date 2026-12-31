@@ -1,10 +1,12 @@
 hash	text
+1967654A	Potřebuješ taxi? Kam jedeme?
+07B6C1E9	Jo, zdravím. Můžu si objednat auto?
+D5ED5E53	Dobře, váš kočár už jede.
 00B89F87	Taxi. Jak Vám můžeme pomoci?
 02AA9DA8	Dobrý den, tady Paradise Taxi. Jak můžeme pomoci?
 04F22651	Do hajzlu, promiň, musím odmítnout objednávku.
 0620B88C	„Paradise Taxi“ k službám.
 07238D0B	Taxík přijede hned. Díky!
-07B6C1E9	Jo, zdravím. Můžu si objednat auto?
 07C907F7	Jo, můžete mě někdy vzít se sebou?
 08D3EED2	Paradise Taxi. Jak vám můžeme pomoci?
 08F265A6	Bohužel, momentálně nemáme volného řidiče, který by vás mohl vyzvednout.
@@ -23,7 +25,6 @@ hash	text
 157AA35A	Nemůžeme poslat řidiče, protože k vám nevede sjízdná cesta.
 1647B04C	Díky, že jste si objednali „Paradise“. Řidič brzy dorazí.
 17E8CCEF	Jo, můžete mě někdy vzít se sebou?
-1967654A	Potřebuješ taxi? Kam jedeme?
 1A4C210C	Taxi už jede k vám.
 1A5E5129	Dobrý den, tady taxi?
 1C5F4962	Právě k vám vysíláme taxi Paradise.
@@ -217,7 +218,6 @@ D25187AB	Jo, můžete mě někdy vzít se sebou?
 D34342F4	Jo, můžete mě někdy vzít se sebou?
 D4668378	Řidič už jede, díky, že jsi objednal Paradise.
 D5D606A5	„Paradise Taxi“ k službám.
-D5ED5E53	Dobře, váš kočár už jede.
 D68991C7	Dobrý den. Můžete poslat auto?
 D6A90BA1	Jo, zdravím. Můžu si objednat auto?
 D761CC70	Jo, zdravím. Můžu si objednat auto?

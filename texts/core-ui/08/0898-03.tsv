@@ -147,7 +147,7 @@ hash	text
 2C251AF3	Jestli chceš vykrást tenhle podnik, můžeš držet ~INPUT_SHOW_SWITCH_CHARACTER~ a povolat si ~1~ na pomoc.
 2C2A2CB1	U Skeetera. Brian tady.
 2C2F5649	199~n~~n~Městský opilec narazí do tebe a hodí zbraň do prachu. "Počkej chviličku, kámo..." – mumlá, jeho řeč je rozmazaná a natažená. "Co kdybychom si dali opravdovou duelu...?" Obyvatelé města ho sledují od dveří baru.~n~~n~Co uděláš:~n~Zlom mu držku, ať už neztratí víc důstojnosti~n~Jdi do 219~n~Zlom mu držku, že přerušil tvou pomstu~n~Jdi do 242~n~Zlom mu držku, aby ses vyhnul opravdovému duelu~n~Jdi do 221
-2C3083A5	Velký levný klenotnictví s různými věcmi.
+2C3083A5	Velké levné klenotnictví s různým zbožím.
 2C335EB2	Malá zastavárna, prodává vykoupené šperky. Kupuje taky sběratelské věci, třeba ~b~karty~b~, ~b~dublony~b~ a ~b~meteority~b~.
 2C343063	Skladovací boxy
 2C35A2C6	Detektor kovu
@@ -192,7 +192,7 @@ hash	text
 2CA27683	Unikátní „Pfister Growler“, stojí v garáži v Rockridge jako dárek pro Vanessu, bývalou obyvatelku bytu v Bayside.
 2CA72CCA	Zkus to později.
 2CA8C555	Jen sportuju.
-2CA8D1B1	~BLIP_AMBIENT_RENTAL_BICYCLE~ Půjčovna (~1$~)
+2CA8D1B1	~BLIP_AMBIENT_RENTAL_BICYCLE~ Půjčit (~1$~)
 2CA9BDF5	Bývalý prodavač
 2CA9E89D	Parkoviště závodiště
 2CAA59C1	ANON vyhodil ANON z chatu
@@ -305,7 +305,7 @@ hash	text
 2DEB48EC	Modrý suchozemský krab
 2DED19AD	31. patro
 2DED23C6	Tady, sejdem se tady...
-2DEF1CAA	Velký levný klenotnictví s různými věcmi.
+2DEF1CAA	Velké levné klenotnictví s různým zbožím.
 2DF2C69D	Plán potřeboval úpravy.
 2DF5B0D1	Americký aligátor s dvěma hlavami – výsledek neobvyklý mutace.
 2DF5DFCD	Zrcadlo
@@ -325,7 +325,7 @@ hash	text
 2E21307C	Rotvajler
 2E215849	Dej si trochu Astro Air a na všechno zapomeneš.
 2E23BC46	Změnit pohled
-2E261783	~b~Užitek:~b~ ~b~Použij soustředění ~INPUT_SPECIAL_ABILITY~~b~, abys zvýraznil lidi, zvířata a věci, se kterými můžeš interagovat.
+2E261783	~b~Tip:~b~ ~b~Soustřeď se ~INPUT_SPECIAL_ABILITY~~b~ a zvýrazní se lidé, zvířata a předměty, se kterými můžeš interagovat.
 2E289468	Prohledej varnu perníku a najdi všechny unikátní cennosti.
 2E2A2A4F	Jednorázový
 2E2FAFBC	Vypnuto
@@ -340,7 +340,7 @@ hash	text
 2E3C0D48	Dostupné odpovědi
 2E3C3BA2	Vykradené trezory
 2E3E4ED5	Omg. Vypadá tu tak obrovsky. Jak takhle narostl?
-2E48A4D8	BABY BLAST: EMERALD SPRINGS, LEONIDA. DODO UNESEN. CCA 25 LIBER, VELKÝ ZOBÁK.~n~MÁTE INFORMACE – VOLEJTE 911 NEBO DO SPRUNK ÚSTŘEDNY.
+2E48A4D8	BABY BLAST: EMERALD SPRINGS, LEONIDA. UNESEN DODO. CCA 11 KG, VELKÝ ZOBÁK.~n~MÁTE INFORMACE? VOLEJTE 911 NEBO ÚSTŘEDÍ SPRUNKU.
 2E499A9F	Brácho, volnej? Boobie se tě ptal v klubu. Najdi mě ve studiu.
 2E4B9A39	Odstín
 2E5207E3	Naskenované sochy
@@ -578,7 +578,7 @@ hash	text
 30A32C6C	Experimentální dům Bobcat Key
 30A34A5B	Kira O'Conner~n~~n~Dvojice zločinců, která vystřelila na lidi v centru Grassrivers a v nemocnici Vice City, oficiálně prohlášena za mrtvou. Kapitán Aldo Méndez z vicecityjské policie si myslí, že mají na svědomí i spoustu přepadů po celém státě a řekl, že tihle dva zloduchové předvedli svůj poslední únikářský kousek.~n~~n~Protože těla ještě nenašli, mnoho lidí v Leonidě teď trochu litují, že nemohli těmhle dvěma lupičům poděkovat za tolik zábavy a za to, že je drželi od nudy života pryč.
 30A36C9B	To jsou Jasonovy úspory na horší časy. Teď je nemůžeš vybrat.
-30A5F3BE	V opuštěnym pokoji motel Starlet je ukrytej krystal.
+30A5F3BE	V opuštěném pokoji v motelu Starlet je schovaný perník.
 30A87AF2	Vyměnit předmět
 30AA7311	Zakřičet - ~1~
 30AB17CB	Rybařský místo na červený škorpioní ryby, kde se objevujou fakt velký kusy.
@@ -661,7 +661,7 @@ hash	text
 316186D8	PRAVÉ KŘÍDLO~n~~n~Síla | 81~n~Patriotismus | 99~n~Fanatismus | 96~n~Rychlost | 63
 3161F5BE	Leonidský divoký bílý krocan
 31626B86	Setřesené jednotky K9
-31637D18	Naložil jsem ti pár věcí.
+31637D18	Nechal jsem ti pár věcí u tebe.
 31650661	Malá
 31652A13	Dneska už nemáš kredity.
 31659D99	Doskoč na zem se ~b~čtyřkolkou~b~
@@ -829,7 +829,7 @@ hash	text
 3345BB6C	Drž ~INPUT_AIM~ a táhni dolů ~INPUT_MINIGAME_FISHING_RIGHT_AXIS_DOWN_ONLY~, abys nalákal rybu. Stiskni ~INPUT_ATTACK~, až ucítíš tahání.
 334AC695	Měli bychom počkat. Nech ho dělat svoje.
 334FB363	Dojič
-33532569	Nedostupný
+33532569	Nedostupné
 335500C7	Poslední den JOH. V klubu pořádám malou rozlučkovou párty. Nic moc šílenýho.
 335A92F6	Koupit informace?
 335FDDA9	1. TEORIE JEDNOHO TÝMU~n~Oficiální verze: tři agenti kubánské rozvědky, vydávající se za rumba kapelu, vnikli do hotelu na Lampeduse a po několika dobře přijatých skladbách prezidenta Russoa smrtelně postřelili.~n~~n~Analýza DI: „Zkoumání jemného vztahu mezi rumbovou hudbou a vraždou hlavy amerického státu poskytuje důležitý kulturní kontext každé zodpovědné historické teorii. Někteří uživatelé fóra poukázali na možnost, že hudba pocházela od druhé, skryté rumba skupiny, díky všeobecnému přesvědčení, že vycvičení vrazi nedokáží kompetentně zahrát flamenco.“~n~~n~Verdikt: TEORIE JEDNOHO TÝMU = NEPRAVDIVÁ~n~Oficiální verze: SPADLA
@@ -875,7 +875,7 @@ hash	text
 33CF27EB	Nedávno jsme zaznamenali vklad +250 000 $, tak připomínáme: klientům FAMILY SAVINGS s vysokými vklady platíme střední úroky krátkodobě. Chudí tupě bučí, zatímco bohatí se nechávají vybílit!
 33D00524	MENU
 33D0AD40	Mně to vyhovuje. Díky.
-33D5374F	Bayside byt
+33D5374F	Byt v Bayside
 33D78CEF	~COLOR_METER_FILL_VEHICLE_LOW~Skok do vody se nepovedl ~BLIP_AMBIENT_STUNT_JUMPS|COLOR_METER_FILL_VEHICLE_LOW~
 33D8B6DB	Závodní výzva – bažinatá trať
 33D9026F	Autor: Lacy Reid~n~~n~Když nepřesvědčuje obyvatele Leonidy, aby se ukryli před hurikánem páté kategorie a nezpůsobuje sexuální vzrušení znuděným hospodyním, Bianca Celestino ráda vaří v kuchyni: „Má oblíbená sladkost je klasika Little Cuba, pastelitos de guayaba. Dokud Megamundo neotevře nový studio, proč to nezkusit sám?“~n~~n~Ingredience~n~- Krémový sýr~n~- Listové těsto (můžeš si ho udělat sám, ale Tiny Frank’s má hotový s chutí chemie, kterou jinde neseženeš)~n~- Guava pasta~n~- Mexický vanilkový extrakt~n~- Cukr~n~~n~Recept~n~1. Rozšlehej krémový sýr s vanilkovým extraktem. Vanilka dodá trochu latinské jiskry nudnému americkému krémovému sýru – přesně jako v pořadech Megamundo!~n~2. Nakrájej těsto na 20 stejných trojúhelníků – s přesností největšího španělsky mluvícího řetězce na světě!~n~3. Lžící nanes na 10 trojúhelníků vanilkový krém a přikryj plátkem guava pasty, aby to pořádně vystoupilo – přesně jako naše nová základna v Downtown ve čtvrti Vice City!~n~4. Přidej další trojúhelník těsta a pevně zaškrtni okraje – jako můj outfit ve zprávách o počasí!~n~5. Dej dortíčky na půl hodiny do mrazáku – zhruba na jednu epizodu El Destino Extiende Sus Alas, nejoblíbenější telenovely všech dob!~n~6. Upeč je dozlatova, jako náš krasavec generální ředitel César Navarro!~n~~n~Dobrou chuť!
@@ -1482,7 +1482,7 @@ hash	text
 39A0AD05	Ústředí s označenými bankovkami. Teď, když máš ~b~rušičku barvicích patron~b~, je to ideální cíl na přepad.
 39A35D55	vypadá to, že opravdový klon by hned zapíral, takže možná je to dobrý znamení?
 39A9184B	Tenhle vůz nepřelakuješ
-39A992E4	Yvonne začala skupinovej chat.
+39A992E4	Yvonne založila skupinový chat
 39B2174E	Down Time Café
 39B79911	Služební vozidlo
 39B80DDA	Slunečnice červenobřichá
@@ -1855,7 +1855,7 @@ hash	text
 3D7C7067	Nenech se zmást mým hezkým holčičím jménem. Jsem ŠPÍNA.
 3D7F9010	Vyraž z ~o~klubu~s~
 3D819159	Způsob doručení
-3D89A478	Luxusní obchod s botama, kde najdeš společenský boty, kozačky a sandály.
+3D89A478	Luxusní obchod s obuví, kde najdeš společenské boty, kozačky a sandály.
 3D8B5D44	Nárazník na nárazník
 3D8BFBDC	Přívěs
 3D8D0BE3	Kolo
@@ -2016,7 +2016,7 @@ hash	text
 3F1B2707	Čisté zločiny s omezenou agresí vedou k ~b~profil profesionálního~BLIP_EMOJI_TEMPERAMENT_04~~b~ zločince.
 3F2532C4	Podplatit
 3F25767F	Pawn Stash
-3F259E3A	~BLIP_STYLE_FRIENDLY~ Satelit
+3F259E3A	~BLIP_STYLE_FRIENDLY~ Parťák
 3F260B31	Téměř nenapravitelný
 3F26EBFB	Prohlédnout pouzdro
 3F29AE8C	Benzínka Xero
@@ -2034,7 +2034,7 @@ hash	text
 3F4467DE	Přidej se ke Kirkovi – znova se snaží najít pana Mangrovea, toho nepolapitelnýho skunkopaviána.
 3F4AF0A6	Vrať se do ~o~obchodu s rychlým úvěrem~s~
 3F4C0338	~1~ bowlingová dráha
-3F5156E9	Hej, ten kočičí hajzl je horší, než jsme mysleli, brácho, už je po celým VC. Říkaj, že je tam, kde jsou ty černí, ti latinoši, i bílí, ty kámo. Dělá se z toho multikulturní sračka. Ale máme něco info o pár místech, kde dělaj. Pojďme na to.
+3F5156E9	Hej, to kočičí stelivo je horší, než jsme mysleli, brácho, je po celým VC. Prej je u černejch, u chicos, dokonce i u bílejch. Maj to tu pěkně multikulti. Ale máme pár info o místech, kde se usazujou. Jdem na to
 3F5382A9	1979 ručně natřenej Bravado Youga XL z party domu vedle závodní dráhy Gellhorn.
 3F5396A2	Kde jsi? Stále chceš jezdit sbírat? Čekám na tebe.
 3F553F82	RATFACE~n~~n~1998 ED COMICS

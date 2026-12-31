@@ -44,7 +44,7 @@ hash	text
 00650C04	Počkej, Kyle
 00650F24	Postup
 0066BF52	[bagažník bouchá]
-006DB7F2	Díky, že jste Sweat Juicyho a jeho koule srovnali! Můj kámoš má dílnu v Port Gellhorn – řeknu mu, že jste zničili Sweat Juicyho koule, a opraví ti to zadarmo. Sleduj mě a Sweatyho J na snapmatic! Tam pořád děláme kraviny.
+006DB7F2	Díky, žes srovnala Sweat Juicyho a jeho koule! Můj kámoš má servis v Port Gellhornu, řeknu mu, že jsi Sweat Juicymu rozbila koule, a udělá ti to zadarmo. A sleduj mě a Sweatyho J na Snapmaticu! Pořád tam děláme kraviny.
 006EF1DA	Pizzerie, co nabízí kousky, snacky a pití se sebou.
 0074AF06	Nasedni na svůj ~o~vlak~s~
 0079CB43	Patrioticky natřený Declasse Rancher 1986. Nalezeno v garáži v Port Gellhornu.
@@ -268,7 +268,7 @@ hash	text
 02C87BFE	Členství v posilovně Zenith
 02C8B278	Nabíječka elektromobilu
 02CBFF44	[motor nastartován]
-02D01E74	Pokud identita ~BLIP_STYLE_HEAT_OUTFIT~~BLIP_STYLE_HEAT_APPEARANCE~~BLIP_STYLE_HEAT_VEHICLE~ není rozpoznatelná, policajti tě nemohou identifikovat ~BLIP_STYLE_WANTED_HEAT_UNKNOWN~
+02D01E74	Když se zbavíš rozpoznatelnosti ~BLIP_STYLE_HEAT_OUTFIT~~BLIP_STYLE_HEAT_APPEARANCE~~BLIP_STYLE_HEAT_VEHICLE~, policajti tě nepoznají ~BLIP_STYLE_WANTED_HEAT_UNKNOWN~
 02D30451	Vykrást kancelářský sejf
 02D33CB6	Endzone – Ocean Beach
 02D77B5B	Změnit cíl cesty
@@ -399,11 +399,11 @@ hash	text
 03FBDED1	Okupuj ‚Casa de Empeño‘
 03FC8B70	Sumeček skvrnitý
 03FDB644	Tom Alvarez~n~~n~Senátorka za Leonidu Camila Fuentes v novém rozhovoru tvrdě kritizovala orgány činné v trestním řízení.~n~~n~Ve spojitosti s nedávným násilným přepadením na mezinárodním letišti ve Vice City požadovala od státní správy vyslání NOOSE, aby „zastavili další útok, než k němu vůbec dojde“.~n~~n~Zmiňujíc se o vysokém počtu přepadení obrněných vozů a násilných útocích drogových teroristů FAP v poslední době, senátorka nešetřila kritikou na adresu policejních orgánů a prevence kriminality: „Už jsou to dva týdny od toho hrozného útoku na letišti a naši zákonodárci z Vice Dale nám stále neřekli, jak těm zrůdám vůbec mohlo dojít ke vniknutí a vypnutí našich nejmodernějších bezpečnostních systémů. Příliš mnoho chyb, příliš mnoho omylů. Dost.“~n~~n~Komentáře senátorky přišly ve chvíli, kdy policie potvrdila, že pátrání po páru, který byl viděn utíkat z mola Ocean Beach a je hledán v souvislosti s řadou známých zločinů po celé Leonidě, pokračuje.
-03FF1802	Karim zmínil, že ~b~Guardia Brothers~b~ skladují drogy na tomto nákladním terminálu.
+03FF1802	Karim zmínil, že ~b~Guardia Brothers~b~ skladují drogy v tomhle překladišti.
 03FFF36E	Lucia musí na veřejně prospěšné práce a hodil by se jí odvoz.
 0402E551	1000 hod.~n~Šéf Harrison se se mnou setkává na stanici. „Máme nejmenší kriminalitu v celé Leonidě,“ hrdě říká. „Ale někdy zmetci přece jen protečou skrze díry.“ Nasedáme do jeho „Coquette“ a po pár chcíplých startech motoru vyrážíme do ulic Capri.~n~~n~1200 hod.~n~„Coquette mi umožňuje všechno vidět, ale zůstat neviděn,“ vysvětluje šéf, zatímco popíjíme cortado. „Sledujeme Bean Machine, protože je to nejlevnější kavárna na Capri – hnízdo nezaměstnaných radikálů a nekonformistů.“~n~~n~1500 hod.~n~Se skřípěním pneumatik uháníme městskými ulicemi a konečně chytáme zločince, který svým útěkem rychlostí 45 mil za hodinu potvrzuje svou vinu. „Ti vandálové jsou bičem Capri,“ říká Harrison. Příliš pomalu, důchodci!~n~~n~2000 hod.~n~„Zvrhlost nikdy nevyhraje, když mám velké Coquette,“ triumfálně oznamuje šéf a zařve motor u zločincovy hlavy, aby zpráva opravdu pronikla. Po posledním focení uháníme zpět na základnu a on se se mnou loučí.~n~~n~Nepropásněte příští měsíční článek o posílených popelářských vozech v Liberty City.
 0404506D	Střelnice – Mimozemšťani
-040452D9	Fabian, poslední žijící neandrtálec, potkává Nathalii, dceru krále kromaňonců. Pomůže jejich vášeň přežít zimu? Nebo jejich láska... zmizí? Sledujte, jak člověk skutečně objeví oheň...~n~~n~25,00 USD~n~45,00 CAD~n~Vytisknuto v Americe
+040452D9	Fabian, poslední žijící neandertálec, potkává Nathalii, dceru krále kromaňonského kmene. Bude žár jejich vášně stačit, aby přežili zimu? Nebo jejich láska... vyhyne? Sledujte, jak člověk doopravdy objeví oheň...~n~~n~25,00 USD~n~45,00 CAD~n~Vytištěno v Americe
 04065AC3	Udělej skok ~b~přes~b~ stodolu Howe Dairy, zatímco hraje ~b~Gloriana Blues Radio~b~
 040AF4FE	Dej vědět, jak to dopadlo
 040DDFE2	Půjčovna Stockyard Speedshop
@@ -578,7 +578,7 @@ hash	text
 05937FFE	Dobrý den. Pardon, asi došlo k omylu. Už jsem to s vámi řešila. Moje poradkyně Stefanie Gates k tomu měla přidat poznámku. Je to v pohodě.
 0595091C	Další zločinci
 05956E04	Zprávy~n~Terrance Ericks~n~~n~neotravuj mě, fakt jsem to já~n~~n~Miláčku, neurážej se, ale jak, sakra, mám věřit, že jsi vážně ten pravý Terrance Ericks?~n~~n~Byl jsem v Jack of Hearts předminulý měsíc a upoutala jsi mě. Tady, ať ti to osvěží paměť – poslal jsem ti $3 000 dýško. Teď věříš?~n~~n~do prdele, jo, věřím, kde jsi teď??~n~~n~sedím v hale VCIA, je tu hrozná nuda, našel jsem tě tady. pořád jsi sakra krásná, až se vrátím do VC, chci se s tebou sejít~n~~n~Fajn, ráda bych x~n~~n~takže mi teď ukážeš tu kundičku, než vlezu do letadla, jo?
-05958837	Kámoš všechny výhry z loterie utratil, aby se cítil populární
+05958837	Muž utratil celou výhru z loterie, aby si připadal populární
 059A0891	Zadržet
 059A441A	Autor: Rebecca Nollis~n~~n~Když zasáhne tragédie kapitolské policie, kdo bude hlídat ulice tohoto krásného a finančně stabilního města? Domácí uklízečka našla spoustu mrtvol v domě u řeky Muspachee, mezi nimi těla policistů Cummings, Beaverson, Dickover a Sackrider.~n~~n~„Uklízela jsem ten týden dům, vešla jsem dovnitř a všude krev. První myšlenka byla: 'jaký příšera to udělala', a druhá: 'sakra, ty podlahy budou potřebovat hodně Oja, aby byly zase čisté“, řekla 52letá uklízečka Catalina Sanz, která dojíždí z Port Gellhorn.“~n~~n~Zástupce kapitolské policie řekl, že vyšetřovatelé našli v domě několik klecí s vybitými zámky, které nedávno sloužily k zadržování lidí. Vyvracejíc jakýkoli povstání ve vězení, kapitolská policie tvrdí, že všechny důkazy ukazují, že patřily jakési síti poprav.~n~~n~„Protože Capri je poslední známé místo několika zmizelých osob, věříme, že policisté unášeli a zabíjeli každého chodce, kterého pokládali za nevhodného - tuláky, cestovatele, dokonce i pouliční umělce. Je to odporné. No kdo by neměl rád pouličního umělce, zvlášť toho chlápka se živou sochou, co vypadá jako z mědi?“
 059A5169	Jízda na výpary
@@ -648,7 +648,7 @@ hash	text
 063DD282	Zabij 3 nepřátele dřív než za 30 s.
 063E7F85	Převléct
 06443C36	Promiň, jsem v pohodě. Ale asi jsem narazil na skunkopaviána?
-06448D48	Jestli ty nebo někdo z tvý rodiny trpíte epilepsií nebo jste citliví na světelný záblesky, konzultujte hraní našich her s lékařem.
+06448D48	Pokud vy nebo někdo z vaší rodiny trpíte epilepsií nebo fotosenzitivitou, poraďte se před hraním našich videoher s lékařem.
 0645D5E6	Obsluha posilovny
 06492769	Vzít čepici
 064B7E18	Vypnout
@@ -677,7 +677,7 @@ hash	text
 067737E9	Fanoušci porna truchlí: Coochie Camper odjíždí do západu slunce
 067B0CEA	Upozornil jsi na plánovací místnost.
 067D71F8	Otočit stránku doleva
-067E3A49	Yago je konečně zapojen do smlouvy. Podpoř ho a zajisti, že vše proběhne hladce.
+067E3A49	Yaga konečně berou na kšeft. Kryj mu záda a postarej se, ať to proběhne hladce.
 067EA17A	Maximální rychlost
 067EE163	Jdi do hajzlu.
 068F5498	Pacientky
@@ -698,7 +698,7 @@ hash	text
 06B76F0F	Co se stalo?!?
 06B84C9E	RATFACE~n~~n~1998 ED COMICS
 06BA5777	KRÁDEŽ
-06BBCE73	Přijď k ~o~Andrew~s~
+06BBCE73	Přijď k ~o~Andrewovi~s~
 06BF12A2	Dostaneš nové styly zdarma v jakémkoliv salonu ~1b~, obal na zbraň zase v jakémkoliv Ammu-Nation ~2b~
 06C10842	Ne, co?? Mám asi 2 minuty...
 06C1CB53	35. patro
@@ -763,7 +763,7 @@ hash	text
 07630415	„Banner Hotel“: východ na střechu
 0764940C	Malý bar v komplexu „Vice Civic Center“. Nabízí tu pivo, koktejly s drceným ledem a další nápoje.
 0767CA2E	Projdi se po Capri a zastav se v několika obchodech.
-076A7347	Yasmani chce diamantový prsten, který je uložen v trezoru tady.
+076A7347	Yasmani chce diamantový prsten, který je tady v sejfu.
 07703896	V garáži je volné parkovací místo
 07782097	Spát
 077905FB	Vrať se do motelu a podívej se, jak Jasonovi to jde.
@@ -984,7 +984,7 @@ hash	text
 095B734D	Líbí se mi tenhle obchod...
 09604F7B	Sluneční brýle kočičí oči
 09605DCC	Investice
-0964EB17	Umyj se v sprše
+0964EB17	Osprchovat se
 0968799F	Rychlost
 0970D4E7	Ostrost
 097295F0	Speciální modrá karta: Samuel Buono, legendární hráč baseballu z „Los Santos Corkers“, nyní v důchodu.
@@ -1201,7 +1201,7 @@ hash	text
 0B91E61E	Náboje
 0B99BFBE	BuckMe~n~~n~Ahoj, Nancy,~n~Dostala jsi 5 000 $ od „Golden Data Harvesting“~n~~n~Informace o transakci~n~ID transakce: 729YTDKJSIEF4B67~n~Přijatá částka: 5 000 $
 0BA0B089	Kanál Leonida – jih
-0BA10EA7	Díky, že jste Sweat Juicyho a jeho koule srovnali! Můj kámoš má dílnu v Port Gellhorn – řeknu mu, že jste zničili Sweat Juicyho koule, a opraví ti to zadarmo. Sleduj mě a Sweatyho J na snapmatic! Tam pořád děláme kraviny.
+0BA10EA7	Díky, žes srovnala Sweat Juicyho a jeho koule! Můj kámoš má servis v Port Gellhornu, řeknu mu, že jsi Sweat Juicymu rozbila koule, a udělá ti to zadarmo. A sleduj mě a Sweatyho J na Snapmaticu! Pořád tam děláme kraviny.
 0BA3F905	Nech ~1b~ v Donnieho staré bedně nářadí, aby si ho později vyzvedl.
 0BA43A22	Pojízdný stánek u moře v Gellhornu, nabízí burgery a nealko nápoje.
 0BA5F70D	Nic takového jsem neřekla.
@@ -1609,7 +1609,7 @@ hash	text
 0FC45055	JASNO PO ŠPÍNĚ~n~Jaký je život vítězky soutěže „America's Next Top Hooker 2008“?
 0FC9378F	Často viděná v sladkovodních nádržích po celé Leonidě, kachnička skvrnitá je rozpoznatelná podle lesklé modré skvrny na obou křídlech; snadno ji sestřelíte slabou puškou.
 0FC95734	Setkej se s Raulem a týmem v plánovací místnosti. Čas na loupež v Národní bance Sinfrontery.
-0FCA5899	Rozpoznatelná podle dlouhého červeného kožíšku. Často viděná ve městech a mimo ně, skvěle se přizpůsobuje mnoha podmínkám.
+0FCA5899	Pozná se podle dlouhé zrzavé srsti. Často je k vidění ve městech i mimo ně, daří se jí téměř v každém prostředí.
 0FCC5977	Socha
 0FCEE618	B.A.M~n~BACKYARD AMERICAN MANIA~n~~n~Zápasy: 306~n~Vítězství: 253~n~Prohry: 53~n~Získané šampionáty: 2
 0FD29481	Střešní bar La Villette
@@ -1652,7 +1652,7 @@ hash	text
 102E3333	Bronzová karta legendy: Sapphire vyhrála America's Next Top Hooker 2012.
 10315B86	Prodat ~1~~s~ kartu za $~2~?
 10351F92	Sundej policajty a sejdem se u motelu. Nemůžu k tobě přijít.
-10356152	Brianova práce bude vyžadovat pár věcí z Ammu-Nation. Pušku si vem v Chuck's Tackle & Shot.
+10356152	Práce pro Briana si žádá výbavu z Ammu-Nation. Kup si dlouhou zbraň v Chuck's Tackle & Shot.
 1039866B	Ohnout
 103B2200	Poslat
 103B400E	Pneumatiky 51 – La Perle
@@ -1818,7 +1818,7 @@ hash	text
 11DA7538	Speciální modrá karta: Terrence Jackson, baseballista týmu Los Santos Corkers.
 11DE4E1C	50.~case_lower~~case_end~ léta · historické
 11E8626E	Vrátit předměty z Nuestra Señora Lujuriosa
-11EC0660	Uprav klobouk a brýle, aby tě méně poznali ~BLIP_STYLE_HEAT_APPEARANCE~
+11EC0660	Uprav si čepici a brýle, ať tě hůř poznají ~BLIP_STYLE_HEAT_APPEARANCE~
 11F0C18C	Dobře, souhlasím. Blockchainová revoluce dřív nebo později znamená i peníze, ne?
 11F164F9	~BLIP_STYLE_STORE_MOD_CAR~~BLIP_STYLE_STORE_MOD_BIKE~ Tuningové dílny
 11F329CB	Prodejní cena
@@ -1899,7 +1899,7 @@ hash	text
 12AF91D4	Hoď tašky do kufru ~BLIP_STYLE_FENCE_VEHICLE~, aby sis je mohl prodat Yasmanimu. Za doručení bude odečtena částka.
 12AFA247	Co se dá dělat. Díky za peníze.
 12B43C95	Ty narkomani, se kterými je, mají taky tábor přímo naproti Aline's. NW 11th a Del Rio. Možná tam sedí
-12B5B8D1	Yago čeká v restauraci – jdi na schůzku s místním dealerem.
+12B5B8D1	Přidej se k Yagovi na schůzce s místním drogovým dealerem. Čeká v restauraci.
 12B70999	Omyj se ve sprše nebo u umyvadla ve svém úkrytu ~BLIP_STYLE_SAFEHOUSE~, aby ses uzdravil a na chvíli posílil svou ~b~soustředěnost~b~.~n~~n~Můžeš se ~b~omýt~b~ i na toaletách nebo v obchodech po celém Leonidě.~n~~n~~b~Tip:~b~ Stopy krve mohou vyvolat podezření u policie. Můžeš je smýt ve sprše.
 12BEFD36	Podívám se, co můžu udělat
 12BFB138	Lucia právě udělala nejlepší finanční rozhodnutí ve vašich životech! Decentralizovaný blockchain je budoucnost! Kdo tvrdí opak, je pochybovač a umře chudý a bez majetku! Připravte se na příjmy!
@@ -1939,7 +1939,7 @@ hash	text
 1320B403	Chřestýš diamantový se pozná podle typického chrastění, které se často ozývá v lesích. Jeho jed může být smrtelný, takže lov opatrně a s mírou – tak dosáhneš nejlepších výsledků.
 132223E2	Fitness
 1329311F	Území
-1329F124	Najednou z křoví vyskočil tyranosaurus rex a běžel po čtyřech rovnou na ni. Přisklapl zuby, pěnil a rozevíral čelist, aby kousl. Právě tehdy jí kolem prolétla oštěp a zabodl se zvířeti do boku. Nathalia s hrůzou sledovala, jak tyranosaurus rex padá na zem a silně krvácí z rány. Když se otočil, uviděla ty hnědé oči. Fabian ji znovu zachránil.~n~~n~„Ůga búga,“ poděkovala.~n~~n~„Búga úga úga,“ odpověděl s jemným úsměvem, „úga unga?“~n~~n~Další hodiny Nathalia vyprávěla svému zachránci všechno: jak odmítla s Jarcem tančit 'jeskynního sasla' a pářit se s ním, kvůli čemuž byla vyhozena z kmene. Chytil každé slovo, zatímco plakala na jeho kožešinu. Když skončila, podívala se na něj. Možná to byl moment slabosti, možná ty oči, ale nemohla přestat.~n~~n~„Ůga–“ ani nedokončila větu, když Fabian tak vášnivě mlátil nohou o její, že si byla jistá, že se začnou šířit jiskry. Poprvé nemyslela na to, co by řekl táta. To bylo její tělo a udělala rozhodnutí: bude se pářit s neandertálcem.
+1329F124	Najednou ze stromů vyskočil Tyrannosaurus rex a hnal se k ní po všech čtyřech. Cenil zuby, od tlamy mu šla pěna a rozevíral čelist, aby se zakousl. Vtom kolem ní prosvištěl oštěp a zabodl se bestii do boku. Nathalia s hrůzou sledovala, jak Tyrannosaurus rex padá k zemi a z rány mu proudem teče krev. Když se otočila, setkala se s těma hnědýma očima. Fabian ji znovu zachránil.~n~~n~„Uga buga,“ řekla vděčně.~n~~n~„Buga uga uga,“ odpověděl s jemným úsměvem, „uga unga?“~n~~n~Několik dalších hodin Nathalia svému zachránci všechno vyprávěla: jak před pářením odmítla s Jarcem zatančit „Šouravý tanec jeskyňáků“, a za to ji vyhnali z kmene. Visel jí na rtech, zatímco mu vzlykala do chlupatého ramene. Když skončila, vzhlédla k němu. Možná to byla chvilka slabosti, možná za to mohly ty oči, ale už se nedokázala ovládnout.~n~~n~„Uga...“ ani nestihla povel dokončit a Fabian už se jí třel o nohu s takovou vervou, že si byla jistá, že vykřeše plameny. Poprvé nemyslela na to, co by řekl otec. Bylo to její tělo a ona se rozhodla: ojede neandertálce.
 132EAB30	Čas na trénink končí...
 13305921	~COLOR_METER_FILL_VEHICLE_LOW~~1~~s~ se porouchal
 133561E9	Setkej se s Vinnym

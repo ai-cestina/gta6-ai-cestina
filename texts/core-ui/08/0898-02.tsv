@@ -354,7 +354,7 @@ hash	text
 18A63A3A	Dobře, hodně policajtů. Může být průšvih
 18AAA293	Teď můžeš vykrást i pár míst – sám nebo s někým.
 18AE5186	6.
-18B2733E	Hledej ~COLOR_MISSION_SIDE~oblast~s~ a najdi laboratoř na syntetiku
+18B2733E	Prohledej ~COLOR_MISSION_SIDE~oblast~s~ a najdi laboratoř syntetických drog
 18B37C51	V trezoru je spousta označených bankovek.
 18B5EA59	Archivní zlatá karta: Serena, tanečnice z „NINE1NINE“.
 18BCEE25	Kaskadér
@@ -539,7 +539,7 @@ hash	text
 1A6CA02D	Stiskni ~INPUT_VEH_TOGGLE_HOLSTER|UrgentPulse~, abys vzal zbraň
 1A6EE210	Marbles – okres West Vice-Dale
 1A71EE46	Pegassi Infernus, Vice City. Na rohu osmé a druhé ulice. Ale opatrně, je to policejní auto, lol. Používají ho na tajné operace s Guardias. Kód parkoviště stanice – 5270. Hodně štěstí.
-1A730348	~BLIP_PICKER_MULTI~ Objednávka
+1A730348	~BLIP_PICKER_MULTI~ Objednat
 1A769F1D	Pospěš si.
 1A781F79	[Kingfishers se smějí]
 1A7A7955	Dobrý věc, brácho.
@@ -637,7 +637,7 @@ hash	text
 1B65B45E	Tak to ti asi gratuluju?
 1B65FC68	Lov od malých zvířat po velkou zvěř.
 1B6603EF	Automatický
-1B6A8E38	Cíl nastaven...
+1B6A8E38	Hledám polohu...
 1B716564	~1b~ Nový cíl
 1B751C12	Speciální purpurová karta: Christel, tanečnice z „Jack of Hearts“.
 1B77B2A4	Speciální modrozelená karta: Ellie Burke, fotbalistka „Vice City Club de Fútbol“.
@@ -876,7 +876,7 @@ hash	text
 1DD29E8E	V tomhle voze je imobilizér ~BLIP_STYLE_VEH_STAT_KEYLESS_ON~ – bez signálu klíče nenastartuje.
 1DD529A0	Rozumím. Už se to nestane.
 1DD5CEF9	Kolo
-1DDB40B3	Právě jsem tu hodila k policejnímu autu.
+1DDB40B3	Zrovna jsem odevzdala to policejní auto.
 1DE120BF	[vrzání dveří]
 1DE5708E	Najdi a znič laboratoř kočičího steliva na jihu Balsero.
 1DEDCA71	Lagoon Schafter
@@ -976,7 +976,7 @@ hash	text
 1EBA12D2	Hodnota elektroniky
 1EBC3A8E	Nancyin Crawler
 1EBD24F1	11. jáma – Mezi dvěma pilíři
-1EBEE5EA	Hledej v týhle lokaci syntetickou laboratoř, co hledá Tyrone.
+1EBEE5EA	Najdi v oblasti laboratoř syntetických drog, kterou hledá Tyrone.
 1EC14E7B	Profanaldi žádá leteckou podporu pro narkobiznis
 1EC7589F	Boxer
 1ECA823C	Superbike
@@ -1042,7 +1042,7 @@ hash	text
 1F65E29D	Unikátní automatická pistole od ztracených feťáků v motelu Ambrosia.
 1F6C4CBD	Uložit hru?
 1F6E0A3A	Ovoce
-1F716BE5	Cal tě poslal chytit papouščí rybu větší než 0,9 kg.
+1F716BE5	Cal tě vyzval, abys chytil ploskozubce zeleného těžšího než 0,9 kg.
 1F7193D2	Pěstování trávy
 1F746FE6	Začátečník - ~1~
 1F778757	Odehraný čas za Lucii
@@ -1187,7 +1187,7 @@ hash	text
 20E6E626	Miluj se se svým osudem!~n~Chyť budoucnost za křišťálový koule se Señor Estrella a jeho astrologickým věštěním.
 20ED402C	Sedan
 20EF55E3	Prodal jsem věci z Urca de Santa Sierra. Tady máš výplatu.
-20F00CB4	Nathalia strávila odpoledne u nedaleké vodní díry, smývajíc z těla neklidné ráno. „Uga buga unga buga,“ zněla jí v uších slova otce.~n~~n~Ačkoliv se snažila sebevíc, nemohla svým větším rozumem pochopit, jak ji mohl nabídnout k sňatku s Jarcem. Jasně, Jarc bude brzy vládcem jejich kromaňonského kmene, a možná je pravda, že letos v zimě byl nejúspěšnější lovec, ale pořád to nebylo fér. Měla si moct vybrat svého ženicha sama, vždyť jsou velké 40 000 let před naším letopočtem.~n~~n~Náhlý pohyb od stromové hranice jí způsobil mrazení v zádech. Dobře znala ten pocit, že ji někdo sleduje, protože byla nejkrásnější dcerou krále kmene, podle jejího bratra / otce budoucího dítěte Jarce.~n~~n~Pomalu se pohnula, vyhnula se prudkým pohybům a tiše se natáhla pro kopí... a pak spatřila: dvě blátivě hnědé oči hledící skrz křoví. Její srdce bušilo rychle jako křídla sokola stěhovavého; obvykle by utíkala, ale tohle byl její okamžik. Když by mohla dokázat, že je užitečná jako lovkyně, možná by otec změnil melodii své Divje Babe flétny.
+20F00CB4	Nathalia strávila odpoledne u nedalekého napajedla, kde ze sebe drhla to bouřlivé ráno. V uších jí zněla otcova slova: „Uga buga unga buga.“~n~~n~Ať se snažila sebevíc, do její tlusté lebky prostě nešlo, že ji mohl nabídnout Jarcovi k páření. Jistě, Jarc měl brzy vládnout jejich kromaňonskému kmeni a možná byla i pravda, že byl letos v zimě nejúspěšnějším lovcem, ale stejně to nebylo fér. Měla by si nápadníka vybrat sama, vždyť už se psal rok 40 000 před naším letopočtem.~n~~n~Náhlý pohyb na kraji lesa jí vyvolal mrazení v chlupatých zádech. Až moc dobře znala pocit, že ji někdo pozoruje, protože byla nejkrásnější z dcer kmenového krále. Aspoň podle Jarca, jejího bratra a brzy i otce jejích dětí.~n~~n~Pomalu se otočila, vyhnula se prudkým pohybům a potichu sáhla po oštěpu... a pak je uviděla: skrz křoví ji probodávaly dvě oči hnědé jako bažina. Srdce se jí roztlouklo rychle jako křídla Falco peregrinus. Obvykle by utekla, ale tohle byla její chvíle. Kdyby dokázala, že může být užitečná jako lovkyně, možná by otec začal na svou flétnu z Divje Babe pískat jinou.
 20F186A4	díky. Pak se stavím.
 20F1EE7F	Jízda Rialtem
 20F23932	Plážová tramvaj
@@ -1325,7 +1325,7 @@ hash	text
 2244E4C5	~COLOR_GRAY_LIGHT~Žádný~s~
 224817EF	Lu, co se děje?
 224882C7	Mimozemšťan - začátečník
-224972AE	Luxusní obchod s botama, kde najdeš společenský boty, kozačky a sandály.
+224972AE	Luxusní obchod s obuví, kde najdeš společenské boty, kozačky a sandály.
 224AFD66	Zápasit
 224CB814	Yasmani prásknul na inkasák, který stojí za to. Sleduj ho až do banky, pak střež hlídače a vyloupíš trezor.
 224E9A8C	Jason a Lucia pomáhají Dre'Quanovi udělat focení Dimeze s helikoptérou nahoře na mrakodrapu. Dre'Quan sjíždí do lobby, potkává tam KD, pořadatele klubu, ale je napaden a unesen skupinou Cash City. Jason, Lucia a Dimez ho zachrání. KD slíbí Dre'Quanovi setkání s Royce Jonesem, pořadatelem klubu, aby to urovnal.
@@ -1334,7 +1334,7 @@ hash	text
 2250B3DF	Musím dělat, co musím. Pošlu ti prachy.
 225281D5	Samoobslužnej bar se šampaňským zdarma pro místní i hosty.
 22528EAA	Zakřičet
-22581459	Ochrana skladišť s různě velkými boxy na samoobsluhu.
+22581459	Zabezpečené samoobslužné sklady s boxy různých velikostí.
 225CF376	BUCKLE UP
 225D75DD	JEN TAK DÁL
 2261A7C8	Cha cha, ne, vážím si tě, brácho.
@@ -1348,7 +1348,7 @@ hash	text
 226A4A4A	Yasmani chce, aby někdo ukradl náhrdelník. Je to v jednom obchodu v Rockridge, ale není jasné kde přesně.
 226AD481	Rebecca Nollis~n~~n~Okresní hasičsko-záchranný sbor uvádí: byli obviněni z vyvolání požáru lesa, který zpustošil lesy poblíž malého města Grayson v severní Leonidě. I když to nebyla přímá hrozba pro obyvatele, kouř se stal nebezpečím při řízení.~n~~n~Ve Graysonu nejsou lesní požáry ničím neobvyklým, většinou za to mohou odhozené cigarety nebo ohně. Ukázalo se však, že hasiči byli poblíž, když požár začal, a možná jeho příčinou. Na sociálních sítích byly zveřejněny videa, kde při demonstraci o požární bezpečnosti jeden hasič náhodou zapálil sám sebe, lekli se a utekli do lesa.~n~~n~Obyvatelé Graysonu na ten incident mávli rukou a řekli, že se to stává, když si vláda míchá do místních záležitostí. "Ve Graysonu se o sebe postaráme sami. Nechceme cizí, co přijdou a radí, jak hasit požáry. Co bude dál – bude mi kanalizační mistr radit, jak si utírat zadek?" řekl jeden místní.
 226CFEC9	Dobře, vidím, že na účtu máte míň než sto tisíc. Ještě máte daleko k cíli. Jestli to myslíte vážně a chcete si našetřit na budoucnost rodiny, než přijdete něco podepsat, musíte se dostat na všechny možné max. limity. Navrhuju začít spořit.
-226DCBBE	Wymane, jsem na odstavném parkovišti v Ambrosii.
+226DCBBE	Wymane, jsem na odtahovce v Ambrosii.
 227108B4	Tábory
 2271AD3B	[vřísknutí z extáze]
 22728418	20 % sleva na garáže
@@ -1357,7 +1357,7 @@ hash	text
 227ACCC1	Dobře, brácho
 2280FB41	Laboratoř Vice Dale
 228327B1	Laboratoř Tequesta
-2285E8C5	Samonabíjecí puška s motivem Final Chapter, zabavená ve skladu v Ambrosii.
+2285E8C5	Plně automatická brokovnice s motivem Final Chapter. Sebraná ve skladu v Ambrosii.
 228A351D	Speciální žlutá karta: Jakob Markic, basketbalista „Los Santos Panic“.
 228A5340	Napsal Jared Parker~n~~n~Spojení kartelů, korporací a politiky ve Vice City jsou možná neviditelná, ale pevná a neodbytná.~n~~n~Starosta Vice City Donny Profanaldi často vyjadřoval svůj odpor vůči poradkyni Alaia Gomez, která s ním nedávno soupeřila ve volbách. Tento konflikt vygradoval tak, že Profanaldi přiznal, že jen pohled na Gomez mu způsobuje migrénu.~n~~n~Přesto tito protivníci podivně jednotně podporují „RydeMe“ — taxislužbu se sídlem v Downtown Vice City. Ve společném prohlášení tvrdili, že „RydeMe“ je pro Vice City přínosem a nikdy by neměla být trestána za podporu ambicí svých řidičů“ — ať už jde o snahu skloubit rodinný život, nebo dvacetihodinové směny den co den.~n~~n~Byla to tedy náhoda? Nebo schůzka bankovních účtů? Oba — Profanaldi i Gomez — během svých kampaní získali značné příspěvky od „RydeMe“ a povídá se, že Profanaldi se přidá do jejich představenstva, pokud bude někdy odvolán z funkce starosty.~n~~n~Ale zkaženost nekončí. Když se podíváš na majitele „RydeMe“, najdeš firmy jménem „Exentee“ a „Farn Industries“. Zdánlivě nic zvláštního, dokud nezjistíš, že všechny údajně patří drogovému kartelu „Perros Malos“. Znamená to, že naši politici sedí v kapse korporátně maskovaných kartelů? Samozřejmě ne. Ale možná - v kapse s tanga.~n~~n~Lidé říkají, že v životě jsou jen dvě jistoty: smrt a daně. Když žiješ ve Vice City, můžeš klidně vyškrtnout „daně“. Místo toho si zapiš „korupce“, protože úplatky, šedé obchody a podvody jsou zdrojem života, který udržuje tep srdce tohoto města.
 228AACC3	Objekt 3~n~~n~F1 vypadá nestabilně. Slyšel jsem, že tam zavádějí extrakci?? Už nedodržujeme protokol kontaminace?????~n~~n~Přímý rozkaz Burga...~n~~n~Kurva~n~Tohle je všechno na hovno. Kariérní sebevražda. Pak už nikdo nebude makat.~n~~n~FIB je příliš zaneprázdněný Burgem, drž hubu a dělej. Bude to v pohodě.~n~~n~Nevím
@@ -1519,7 +1519,7 @@ hash	text
 24211945	PTT Youngin$ tu živě vysílali, jak střílejí do opuštěnýho auta.
 2423D260	Získej zlato na všech střelnicích v Rodgers Ranch
 2424E255	Přepsat
-242621CA	Další Brianův nájemník mu dluží nájem. Zajdi do „Mandy's“ a vyber to.
+242621CA	Další Brianova nájemnice mu dluží nájem. Zajeď k Mandy a vyber ho.
 2426235F	Uniknuto z hledanosti 6 hvězdiček
 242B298C	Potraviny Xero – Rockridge
 242C48A3	Používání Rockstar Games online služeb zakázáno
@@ -1685,7 +1685,7 @@ hash	text
 257F31D6	Poražení soupeři v kulečníku
 257FB767	Zastavit zbraň
 2581915E	Amethyst
-25843D35	Nežertuju, jedu pryč a už se nevracím. Do prdele s tou "Starlet"! Budete v pohodě??
+25843D35	to si piš, jedu pryč a nikdy se nevrátím. seru na starlet! budete v pohodě??
 25885334	Předat předmět
 258B365F	jo, je to tvůj klon, ale jako chlap s pérem, samozřejmě
 258D92D8	Kira O'Conner~n~~n~Kapitán policejního oddělení Vice City Aldo Méndez vydal prohlášení, že pár, co terorizoval Leonida, už brzy nemá šanci ujet a on bude tam, aby je chytil nebo zabil.~n~~n~Na dotaz, proč se jim tak dlouho daří unikat, Méndez řekl: „Mohli ujet, ale víme, kdo to jsou, a víme, kde je hledat. Je to jen otázka času a nepřestanu, dokud je nedáme k odpovědnosti.“~n~~n~Pak vyzval veřejnost, zejména média, aby přestala policii kritizovat a začala pomáhat najít „tyhle hajzly“.
@@ -1713,8 +1713,8 @@ hash	text
 25C31970	Mám pro tebe něco v autě.
 25C3303E	[♪ Everything I Own – Ken Boothe ♪]
 25C357BB	Jo, jasně. Zastav se, někoho pošlu, aby ho odtáhl.
-25C3F014	Zaměstnanec
-25C45E20	Ganado už má lepší časy za sebou. Oprav ho a přelakuj v Joeyho tuningový dílně, než pustí Lucii.
+25C3F014	Zaměstnankyně
+25C45E20	Ganado má nejlepší léta za sebou. Nech ho v Joeyho tuningové dílně opravit a přelakovat, než pustí Lucii.
 25C6036C	Soutěž v droních závodech kolem millportských pil a chat u jezera.
 25C71FCA	Ulož postup do nového slotu.
 25C7494E	Autor: Forrest Simon~n~~n~Komentátoři z obou politických táborů chválí senátorku Leonidu Camilu Fuentes za nedávný Snapmatic, kde pomohla bezdomovci s polydaktylií.~n~~n~„Konečně kandidátka, která se nebojí umazat ruce,“ hlásal titulek AI generovaného příspěvku. Její příznivci hned zaplavili video lajky a komentáři:~n~~n~„Camila zase dělá víc, než by měla. Dát bezdomovci trilion v bankovkách a navíc mu přihodit pár raketových bot... to je moje senátorka,“ psal @ZorraTiradora.~n~~n~Ne všichni jsou tak snadno přesvědčeni. Kandidát na starostu Liberty City Brandon Hertzberg během live streamu kampaně řekl:~n~„Čau lidi, je bláznovství věřit, že to video je pravý,“ řekl Hertzberg, zatímco jeho fanoušci platili tisíce, aby mu dali na tvář kočičí filtr. „Ale zároveň to ukazuje, jak je Camila skvělej člověk. Není tak těžký uvěřit, že pomůže týmu chlapovi s novou nohou.“~n~~n~Senátorka Fuentes veřejně uvedla, že i když jejich kampaň používá AI na sběr podporovatelů, nikdy neukáží senátorku dělat něco, co neumí:~n~„Když moje kampaň zveřejní video, kde zachraňuju malý hrošíka z hořící budovy nebo stavím rukama novou zeď na hranicích, je to proto, že to buď plánuju, nebo už jsem udělala mimo kameru,“ řekla Fuentes.
@@ -1914,7 +1914,7 @@ hash	text
 27C6FC3E	JIŽ BRZY
 27C8C659	Odskočit
 27CB5919	Díky, Dor. Jak jsi to věděla?
-27CBBCBF	Rozhraní a barvy HUD.
+27CBBCBF	Barvy rozhraní a HUD.
 27CC27C7	Vysílač
 27CD0D60	[telefon vibruje]
 27CDB968	Prvotřídní bar s venkovními stoly, pohodovou atmosférou a koktejly.
@@ -1977,7 +1977,7 @@ hash	text
 28636E96	Venkovská trať
 2864256B	ÚPLNĚ NOVÝ DECLASSE AKANE.
 286695C3	119~n~~n~Zapálíš si ještě jednu cigaretu Redwood a hluboce vdechneš. Není to poprvé dnes, co ti žena praští mezi nohy. Podíváš se dolů na tu drzou slečnu a se zmatkem zjistíš, že její tvář vůbec není zarudlá.~n~"Nebudu se ptát podruhé, zlato," řekneš ostrým zasyčením. "Kde je slečna Mahoney?"~n~Cvak. Pak si všimneš .38 mířený přímo mezi nohy.~n~~n~Co vybereš:~n~Skončit a zkusit jí dát pořádně přes druhou tvář~n~Jdi na 145~n~Zavrtět hlavou a vypustit hloupou srandičku, aby ses odvedl od mokrých kalhot~n~Jdi na 132~n~Zapálit si další cigaretu~n~Jdi na 124
-28693BCE	Malý levný klenotnictví s různým krámem.
+28693BCE	Malé levné klenotnictví s různým zbožím.
 2869BEB4	Karta: Lupin Juarez, fotbalista „Vice City Club de Fútbol“.
 286A46E8	~1~ nový příspěvek
 286D7556	Odemkl jsi nové nálepky na zadní okna pro vybrané vozy „Wasteland Off-Road“ ~BLIP_STYLE_STORE_CAR_OFFRD~
@@ -2005,7 +2005,7 @@ hash	text
 28A21AEB	94~n~~n~Vypadá to úplně jako ten orientační bod, který jsi pořád hledal, ale Deviant jel tak bláznivě, že jsi ho přejel. První věc, co jsi rozmontoval, byl bezpečnostní pás, aby ses zbavil pár uncí. Když teď prudce zabrzdíš, fakt vylítneš přes čelní sklo.~n~~n~Co uděláš:~n~Dát si pivo a prudce brzdit~n~Jdi na 209~n~Stlačit plyn na podlahu~n~Jdi na 194
 28A4562A	Hej Ricky, tvůj kámoš pořád drží ten krám v Hamletu? Musím něco zařídit
 28AAF482	Sejf porno krále byl vyloupen
-28AD158C	Automatický řízení vypnuto
+28AD158C	Automatické řízení: vypnuto
 28AE34B4	Vzít
 28AF0B54	Úkol najdeš na ~b~mapě~b~ v pauzovém menu ~INPUT_FRONTEND_PAUSE~ a zkontroluj, co si máš koupit.
 28B03B90	Millport tu nebude věčně.
@@ -2168,7 +2168,7 @@ hash	text
 2A09A6FD	Dokonči ~b~Rybaření~b~, aby ses odemkl.
 2A0A042F	Už to řeším.
 2A0F1B4D	Kulturistka
-2A0FC64C	Jo. Vrátila jsem se pro poslední věci a začala ten bordel. Zasypali mě spoustou otázek, ale chovala jsem se jako blbec. Bylo to jako v práci, haha
+2A0FC64C	jo. vrátila jsem se pro zbytek věcí a rozpoutalo se peklo. na všechno se mě ptali, ale dělala jsem blbou. bylo to jako v práci lol
 2A117B00	Furgon
 2A11E41C	Mladý americký krokodýl
 2A133B83	Potřebuju tvou pomoc!
@@ -2226,7 +2226,7 @@ hash	text
 2A81C1B1	Hej, kde jsi zmizel?
 2A845780	Objeveno
 2A890094	Neznámé
-2A890BE9	Kadeřnictví, co je známý módníma copánkama a loknama.
+2A890BE9	Kosmetický salon známý módními copánky a loknami.
 2A918E8A	Klid. Pomůžu ti.
 2A91DEA1	Mořské
 2A91E044	Nic, a ty?
