@@ -41,7 +41,11 @@ def main():
         sys.exit(f"only {len(texts)} texts, expected at least 500000")
     if len(sys.argv) == 3 and version != sys.argv[2]:
         sys.exit(f"the bin has version {version}, expected {sys.argv[2]}")
-    print(f"OK: {len(texts)} texts, {len(more)} collision entries, version {version}")
+    at, size = struct.unpack_from("<I", data, extra + 12)[0], (len(texts) + len(more) + 7) // 8
+    if at and len(data) - at != size:
+        sys.exit("the change flags have a wrong size")
+    changed = f"{sum(b.bit_count() for b in data[at:])} changed" if at else "no change flags"
+    print(f"OK: {len(texts)} texts, {len(more)} collision entries, version {version}, {changed}")
 
 
 main()

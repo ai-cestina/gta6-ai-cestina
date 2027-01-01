@@ -1,112 +1,112 @@
 hash	text
-E5472C17	~sl:0:2.4~Sráči...! To je vše, co chceš říct?~sl:0.14:1.82~Když jsi mi zničil všechny moje věci?~sl:0.5~Kéž bych tě, neuctivej hajzle, proměnil v prach...
-7C7B3D03	~sl:0:1~Hej... poslouchej.~sl:0.15~Nevím, jak ses sem dostal, ale zjistím to.
-D142E691	~sl:0:2.6~Vrať se, až vylepším obranu týhle pasti,~sl:0.34~uvidíme, jestli to znovu vyjde.
-A2FB8A03	~sl:0:4.33~~tone~ [odfrkne si] ~tone~Vidím podle tvý nafoukaný ksichtu, že je to pro tebe hračka,~sl:0.49:2.35~ale moje ochranka je na nejvyšší úrovni.~sl:0~Dnes jsi mě prostě chytil nepřipraveného... stane se i tohle.
-B5D12FAE	~sl:0:2.17~Seru na to… vyzkoušej si mě, zmrde.~sl:0.49~Ozvu se, až budu připravený.
-9AF7E40E	Vypnu všechno a otevřu přední bránu, abys mohla odejít.
-8DB1C982	Napíšu ti, kdy se vrátit. Když se dostaneš znova dovnitř, hodím ti nějaký prachy. Ale nevyjde ti to.
-B53C4E74	Hele! Vyprdni se z mýho kurníku. Sem tě nikdo nezval.
-D959ACB8	Vypadni jinam! Kurva... Mám si dovést svoji španělku, ať to přeloží?
+E5472C17	~sl:0:2.4~Do pr-! To je všechno, co mi řekneš?~sl:0.14:1.82~Potom, cos mi všechno kurva zničil?~sl:0.5~Óó, kéž bych tě moh prostě vypařit, ty neuctivej...
+7C7B3D03	~sl:0:1~Hej... poslouchej.~sl:0.15~Nevím, jak ses sem dostal, ale zatraceně jistě to zjistím.
+D142E691	~sl:0:2.6~Vrať se, až dodělám vylepšení obrany týhle pevnosti,~sl:0.34~a uvidíme, jestli to dáš znova.
+A2FB8A03	~sl:0:4.33~~tone~ [odfrkne si] ~tone~Vidím na tom tvým samolibým ksichtu, že si myslíš, že to byla procházka růžovou zahradou,~sl:0.49:2.35~ale já mám prvotřídní zabezpečení.~sl:0~Jen jsi mě dneska nachytal nepřipravenýho... to se stává.
+B5D12FAE	~sl:0:2.17~Myslím to vážně... jen to zkus, hajzle.~sl:0.49~Až budu hotovej, napíšu ti.
+9AF7E40E	Já všechno vypnu a otevřu přední bránu, ať můžeš ven.
+8DB1C982	Napíšu ti, kdy se vrátit. Jestli se dostaneš dovnitř znova, hodím ti nějaký prachy. Ale to se nestane.
+B53C4E74	Hej! Vypadni z mýho pozemku. Tebe sem nikdo nezval.
+D959ACB8	Běž někam jinam! Kurva... Mám ti jít pro svou Španělku, aby ti to přeložila?
 180AE5FC	Dron aktivován.
-5960E219	Varování. Blíží se dron. Opusťte oblast.
+5960E219	Varování. Blíží se dron. Opusťte prostor.
 FB81B305	Dron zničen.
-01EF3445	Cíl zasažen. Opusťte prosím oblast.
-EDC59248	Druhý dron je aktivovanej.
-546CB19A	Varování. Blíží se druhý dron. Aktivovaná smrtící síla.
-C66E5286	Hej, drony za chvilku někoho upečou, lidi, pojďte se podívat...
-6591881F	Co to, kurva?
-86822493	Narušitele přivítají výbušné drony, než se rozprchnou.
-AD891613	Vstup bez povolení přísně zakázán. Prosíme, opusťte prostor.
-E91A83E9	Vstup bez povolení přísně zakázán. Prosíme, opusťte prostor.
+01EF3445	Cíl zasažen. Opusťte prosím prostor.
+EDC59248	Záložní dron aktivován.
+546CB19A	Varování. Blíží se záložní dron. Smrtící síla aktivována.
+C66E5286	Hej, drony tu za chvíli někoho usmaží, lidi, pojďte se podívat...
+6591881F	Co to kurva?
+86822493	Narušitele budou vítat explodující drony, dokud se nerozejdou.
+AD891613	Neoprávněný vstup přísně zakázán. Opusťte prosím prostor.
+E91A83E9	Neoprávněný vstup přísně zakázán. Opusťte prosím prostor.
 29526D28	Blíží se dron.
-BB786545	Čau, hajzle. A pamatuj, napíšu ti, až budu připravenej, abys přišel zpátky...
-AD4F2ADE	Varování. Elektrický plot zapnutý.
-6DDD6EB8	Varování. Tenhle perimetr je pod proudem.
+BB786545	Nashle, hajzle. A pamatuj, napíšu ti, až budu připravenej, aby ses vrátil...
+AD4F2ADE	Varování. Elektrický plot v provozu.
+6DDD6EB8	Varování. Tento perimetr je pod proudem.
 FF39C759	Protipěchotní mina zničena.
-5305CC61	Pěšinka s minu je zničena. Nenašli jsme vetřelce.
-AEA5C262	Hej, kdo tam, kurva, do mých věcí střílí?
+5305CC61	Protipěchotní mina zničena. Žádný narušitel nezjištěn.
+AEA5C262	Hej, kdo to tam venku kurva střílí do mejch věcí?
 6B6511CA	Dobře, super.
 A09A0223	Je doma někdo?
-92D26694	Dobře, jak, kurva, jsi se dostal tak daleko?
-850C4B08	Eee, čau?
-E4782C39	Asi nejlepší teď vyzvednout prachy za celý tenhle průser, dokud to jde...
+92D26694	Tak jo, jak ses kurva dostal až sem?
+850C4B08	Ehm, ahoj?
+E4782C39	Asi by sis za to všechno měl nechat vrátit peníze, dokud můžeš...
 A77CD0D8	Ahoj.
 54F6B87C	Haló?
-6BACF884	Ehm... čau.
+6BACF884	Ehm... ahoj.
 8099769C	Je doma někdo?
-1B28ABB8	Dobře, jak, kurva, jsi se dostal tak daleko?
-09D70915	Eee, čau?
+1B28ABB8	Tak jo, jak ses kurva dostal až sem?
+09D70915	Ehm, ahoj?
 A739159D	Haló?
-9BFB06D7	Tady se do toho dostaneš docela snadno, ty vole...
-B93A52C1	Zní to dobře.
+9BFB06D7	Dostat se sem je docela snadný, vole...
+B93A52C1	To zní dobře.
 B2772612	Otevři.
 06A50C4F	Tak... co je tohle za místo?
 E6D6F6C0	Otevři.
-FBC0556C	Co se tady sakra opravdu děje?
-13E5ECB5	Obranné systémy zapnuty. Okamžitě se stáhněte. Obranné systémy zapnuty. Okamžitě se stáhněte.
-251BB1D3	Varování. Toto území hlídají automatické obranné systémy. Nepřibližuj se.
-02F7EF71	Varování. Perimetr prolomen.
-663DC1A5	A co si o tom myslíš? Je konec světa, debile! Ty vůbec nic nevíš?
-7DA8D8D7	Hele, drž hubu. Přijď za pár dní. Uvidíš.
-236E6690	Varování. Nepřekračujte zabezpečený prostor.
-9F4292D9	Ten hajzl právě... ?
-B18F668F	Jo, projdi si to pořádně. Tady mám všechno pevně v rukou...
-BA907DA5	Varování. Automatická obrana aktivní. Nepokoušejte se překročit perimetr. Život ohrožen.
-08FA7E8E	Zachycen neoprávněný člen. Opusťte oblast.
-B988EDE5	Jak tě trefili, a jsi pořád tady? Jestli jsi přišel o nohy nebo co, odnes si zadek do nemocnice. Tady šetříme zdravotnický zásoby.
-82EBACF5	Vy dva, zasraní debilové, zmizte odsud...
-A57DB63A	Varování. Obranné systémy aktivovány. Nevstupujte do bunkru.
-2787DB34	Aktivována smrtící protipěší mina. Ti, co přežijí, musí okamžitě opustit oblast.
-893107C6	Výstraha. Obranné systémy aktivní. Nepřekračuj obvod.
-3F4416AC	~sl:0:2.86~Aktivována neletální protipěší mina.~sl:0.46:5.72~Smrtící nálože zapnuty. Opakuju, smrtící nálože zapnuty.~sl:0.07~Opusťte zónu.
-4584C6FC	Varování. Soukromý pozemek. Aktivní automatizovaný obranný systém. Nebezpečí života.
-692EB423	Varování. Neoprávněný vstup hlavní branou.
-D348C911	Varování. V případě vetřelců bude automaticky použita smrtící síla.
+FBC0556C	Tak co se tu přesně děje?
+13E5ECB5	Obranné systémy aktivovány. Okamžitě odejděte. Obranné systémy aktivovány. Okamžitě odejděte.
+251BB1D3	Varování. Tento areál je chráněn automatickou obranou. Nepřibližujte se.
+02F7EF71	Varování. Perimetr narušen.
+663DC1A5	Jak to asi vypadá? Přichází konec světa, blbečku! To hovno víš?
+7DA8D8D7	Kámo, drž hubu. Prostě se za pár dní vrať. Uvidíš.
+236E6690	Varování. Nepřekračujte bezpečnostní perimetr.
+9F4292D9	To ten hajzl právě...?
+B18F668F	Jo, dobře se podívej. Mám to tu pod kontrolou...
+BA907DA5	Varování. Automatická obrana v provozu. Nepokoušejte se překročit perimetr. Nebezpečí smrti.
+08FA7E8E	Zjištěna přítomnost neoprávněné osoby. Opusťte prostor.
+B988EDE5	Jak to, že máš zásah a pořád jsi tady? Jestli ti chybí noha nebo tak něco, koukej jet do nemocnice. My tu se zdravotnickým materiálem šetříme.
+82EBACF5	Vy oba hajzlové odsud koukejte sakra vypadnout...
+A57DB63A	Varování. Obranné systémy v provozu. Nepřibližujte se k bunkru.
+2787DB34	Smrtící protipěchotní mina aktivována. Přeživší musí opustit prostor.
+893107C6	Varování. Obranné systémy aktivní. Nepřekračujte perimetr.
+3F4416AC	~sl:0:2.86~Nesmrtící protipěchotní mina aktivována.~sl:0.46:5.72~Smrtící nálože jsou nyní v provozu. Opakuji, smrtící nálože jsou nyní v provozu.~sl:0.07~Opusťte prosím prostor.
+4584C6FC	Varování. Soukromý pozemek. Automatické obranné systémy v provozu. Nebezpečí smrti.
+692EB423	Varování. Neoprávněný vstup u hlavní brány.
+D348C911	Varování. Proti narušitelům bude použita automatická smrtící síla.
 09CA4292	Kamera zničena.
-FD797CDD	Promiňte! Tady, kurva, stavba. Jděte jinam...
-5BE1AE99	Zjištěna cizí osoba. Výstraha. Nepřibližujte se k areálu.
+FD797CDD	S dovolením! Tady se kurva staví. Běž někam jinam...
+5BE1AE99	Zjištěna přítomnost neoprávněné osoby. Varování. Nevstupujte do areálu.
 DA9BE7AB	Hej, co to kurva? Co se děje s kamerama?
-075870AE	Varování. Pokusy o překročení bezpečnostního obvodu budou setkány s automatickou smrtící silou.
-2279A2F6	Zřejmě tady prostě počkám... Užij si to.
-1DBB2E93	Varování. Proti neoprávněným vniklým do ochranného pásma bude automaticky použita smrtící síla.
-3F7C93C5	Hej, teď mám svoje věci, na cizí tu je zavřeno, kopni nohy a zmiz...
-B268698C	Varování. Obrana bunkru aktivní. Nepřibližujte se.
-02F9CE52	Hej, jak tenhle kokot ještě žije?
-7E2C8FB2	Detekováno přiblížení k perimetru. Nevstupovat dovnitř. Obranné systémy bunkru aktivovány.
-6C428015	Varování. Neoprávněný přístup k bunkru bude řešen smrtící silou.
-A11C3173	Varování. Přístup do ochranného bunkru přísně zakázán.
-3DEFE106	Varování. Nepřibližuj se k bunkru.
-4A4C43F7	Říkal jsem, počkej pár dní, do prdele. Co ti, kurva, je?
+075870AE	Varování. Při pokusu o překročení bezpečnostního perimetru bude použita automatická smrtící síla.
+2279A2F6	Já tu asi zůstanu v klidu... Užij si to.
+1DBB2E93	Varování. Při přítomnosti neoprávněné osoby uvnitř bezpečnostního perimetru bude použita automatická smrtící síla.
+3F7C93C5	Hej, teď makám na svejch věcech. Tenhle areál je stejně pro veřejnost zavřenej, koukej vypadnout...
+B268698C	Varování. Obrana bunkru v provozu. Nepřibližujte se.
+02F9CE52	Hej, jak to, že ten hajzl není mrtvej?
+7E2C8FB2	Zjištěno přiblížení k perimetru. Nevstupujte. Obranné systémy bunkru v provozu.
+6C428015	Varování. Při neoprávněném přiblížení k bunkru bude použita automatická smrtící síla.
+A11C3173	Varování. Vstup do bezpečnostního bunkru přísně zakázán.
+3DEFE106	Varování. Nepřibližujte se k bunkru.
+4A4C43F7	Říkal jsem ti, počkej pár dní, sakra. Co je to s tebou kurva?
 2AA05426	Hej, co se stalo s kamerama?
-812F1090	Varování. Elektrický plot vypnutý.
-FA228A0B	Varování. Nevstupujte k bunkru. Nebezpečí života.
-5FA43DCF	Varování. Neoprávněný vstup letounu.
-CFC9D493	Hej, neříkal jsem, že napíšu, až budu připravenej? Hajzlové neposlouchaj...
+812F1090	Varování. Elektrický plot vyřazen z provozu.
+FA228A0B	Varování. Nepřibližujte se k bunkru. Nebezpečí smrti.
+5FA43DCF	Varování. Neoprávněný vstup letadla.
+CFC9D493	Hej, neříkal jsem ti snad, že ti napíšu, až budu připravenej? Hajzlové neposlouchaj...
 DF97541E	Varování. Narušitelé budou vypařeni.
-0C738A12	Nalezeni místní policisté. Pozor, policie, tuto oblast chrání automatizované obranné systémy.
+0C738A12	Zjištěna místní policie. Pozor, strážníci, tento prostor je chráněn automatickými obrannými systémy.
 689CDE21	Můžeš otevřít bránu?
-F5E57E8D	Varování. Nevstupovat dovnitř. Aktivovány automatické obranné systémy.
-F4920F6E	Co s tím do prdele uděláš?
-E7F27F99	Otevřeš bránu?
-6C25A614	Varování. Zjištěno nepovolené přistání.
-64C02A9B	Zadrženi místní strážníci. Pozor, strážníku, bez soudního příkazu majitel objektu vaše požadavky nevyhoví.
-774ACFB0	Přesně tak, kurva... vypadněte, fízlové!
-5A56D5A3	Proč už jsi zpátky? Vracej se, až ti řeknu...
-A7E34FC4	Zjištěna cizí osoba. Okamžitě opusťte oblast.
-37FE9A22	Já tu počkám... užij si to.
-04F6BF1D	Varování. Toto území je chráněno automatickými obrannými systémy. Hrozí nebezpečí života.
+F5E57E8D	Varování. Nevstupujte. Automatické obranné systémy v provozu.
+F4920F6E	Co s tím sakra chceš dělat?
+E7F27F99	Otevřeš tu bránu?
+6C25A614	Varování. Zjištěno neoprávněné přistání.
+64C02A9B	Zjištěna přítomnost místních ochránců zákona. Pozor, strážníku, bez soudního příkazu nebude obyvatel tohoto objektu vašim požadavkům vyhovovat.
+774ACFB0	To si kurva piš... vypadněte odsud, poldové!
+5A56D5A3	Proč už jsi zpátky? Vrať se, až ti řeknu...
+A7E34FC4	Zjištěna přítomnost neoprávněné osoby. Okamžitě prosím opusťte prostor.
+37FE9A22	Já tu zůstanu... bav se.
+04F6BF1D	Varování. Tento areál je chráněn automatickou obranou. Nebezpečí smrti.
 A5B2CA0F	Varování. Neoprávněný vstup ze vzduchu.
-5FD09093	Podívej se na sebe... našel jsi cestu dovnitř. Budu u vrat, jestli se Ti povede vylézt ven...
-B69E13F8	Hej, kdo sakra střílí na moje kamery?
-509FDC8D	Varování. Aktivován obranný systém bunkru. Spuštěn protokol smrtící síly.
-789E999C	Hej, dostal ses dovnitř! Až najdeš cestu ven, potkáme se u bran.
-94E3F9E2	Hele, chápu, že je konec světa, ale do prdele, zmrd, stejně se musíš oblíct...
-01914D63	Dobře, jak ses, sakra, dostal až sem tak daleko?
-C31571C2	Varování. Překročen ochranný perimetr.
-CB76B950	Aktivovaná nesmrtelná pešácká mina.
-92F6261F	Jo, jasně. Obrana je zase zapnutá. Najdi si cestu ven, debile.
-A8235079	Ochrana znovu zapnutá.
-4AA2912B	Varování. Obranný systém bunkru je zapnutý. Neoprávněným vniknutím bude použita smrtící síla.
-26C6FE59	Jste právně varováni. Obyvatelé tohoto krytu neberou odpovědnost za zranění nebo smrt vetřelců.
-06EDBB23	O, určitě dostáváš super síly nahý... jak ses sem dostal...
+5FD09093	Koukejme na tebe... našels cestu dovnitř. Budu u brány, jestli se dokážeš dostat zas ven...
+B69E13F8	Hej, kdo mi sakra střílí do kamer?
+509FDC8D	Varování. Obranné systémy bunkru aktivovány. Protokol smrtící síly zahájen.
+789E999C	Hej, dostala ses dovnitř! Sejdem se u brány, jestli přijdeš na to, jak ven.
+94E3F9E2	Kámo, já vím, že je konec světa, ale zatraceně, hajzle, stejně se musíš oblíct...
+01914D63	Dobře, jak ses sakra dostal až sem dovnitř?
+C31571C2	Varování. Bezpečnostní perimetr překročen.
+CB76B950	Nesmrtící protipěchotní mina aktivována.
+92F6261F	Jo, jasně. Obrana zase zapnutá. Najdi si cestu ven, blbče.
+A8235079	Obrana znovu aktivována.
+4AA2912B	Varování. Obranné systémy bunkru v provozu. Při neoprávněném vstupu bude použita smrtící síla.
+26C6FE59	Byli jste právně varováni. Obyvatelé tohoto bunkru nenesou odpovědnost za zranění nebo smrt narušitelů.
+06EDBB23	Óó, ty musíš mít tu supersílu naháčů... proto ses sem dostal...

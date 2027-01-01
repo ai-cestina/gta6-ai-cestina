@@ -15,7 +15,7 @@ DC972F17	Hasák
 0A1A9ED3	Bojová puška
 0A24C376	Jednoduchá čepel. Malá a ostrá.
 0CFB4649	Moreland 850 brokovnice
-0D0940B5	Dukův revolver se silnějším zpětným rázem. Ideální na jeden výstřel.
+0D0940B5	Revolver Duke s větším kopnutím. Skvělý na zabití jednou ranou.
 0D8D730A	Revolver
 0E1E5FB9	Taktická puška
 10082FA0	„Hawk & Little“ limitovaná edice .44 Magnum. Stylový, nadčasový. Odměna za Ultimate Edition.
@@ -51,10 +51,10 @@ DC972F17	Hasák
 318E1251	Zlomit hlaveň
 331E81BD	LMG 6 kulomet
 34AF1DB6	Mikro SMG
-35424337	Samopal sériově vyráběný firmou Zhang Wu. Malý, ale smrtící, hlavně zblízka.
+35424337	Automatická pistole sériově vyráběná firmou Zhang Wu. Malá, ale smrtící, hlavně zblízka.
 36973E2B	Aktualizovaná verze odstřelovačky Shrewsbury SM-69. Oblíbená u speciálních jednotek.
 369B15FB	Malorážka
-385B1B9B	Špičková moderní pistolka Schlamm. Připravená na všechno.
+385B1B9B	Efektní moderní pistole od firmy Schlamm. Připravená na cokoliv.
 3942E17B	Pevný, spolehlivý a snadno se s ní mává.
 3A06D479	Sportovní zkrácená brokovnice
 3AC267B2	Malá dálkově ovládaná bomba. Skvělá na překvapivé útoky.
@@ -72,7 +72,7 @@ DC972F17	Hasák
 44B3E022	Rýč
 457BFA09	Samopal Schlamm DW-9
 47DA1DB2	Poloautomatická brokovnice
-47FCEA4E	Kompaktní, pevný pistoleťák od AdB. Ideální na osobní obranu.
+47FCEA4E	Kompaktní robustní samopal od firmy AdB. Ideální na osobní obranu.
 48281305	Disk Wheee
 48E84F9C	.45 Cal
 4969611C	Bojový nůž
@@ -84,9 +84,9 @@ DC972F17	Hasák
 4F9E6ACE	Klíč
 517AB3F0	Molotov
 518BD089	Plně automatická brokovnice Kozlov. Střílí skoro tak rychle jako útočná puška.
-530961EC	Teleskopická obušek z tvrzené oceli, co se rozkládá a skládá.
+530961EC	Obušek z kalené oceli, který se dá vysunout a zasunout.
 534C170A	Pokročilá odstřelovačka
-54B1F69A	Jasná velkokalibrová pistole střílející signálními raketami.
+54B1F69A	Zářivě barevná velkorážní pistole na světlice.
 54BE4720	Duke 556 automatická puška
 55230E04	Laird 350 sniperka
 5595784F	Bez zbraně
@@ -95,17 +95,17 @@ DC972F17	Hasák
 57DC3578	Výkonná poloautomatická puška od Hillingera. Dřív používaná v armádě.
 57F8C9B6	H&L Morgan revolver
 58BF5D52	Worthamova puška na malou zvěř. Skvělá na drobnou zvěř.
-5B043C76	Vhozený předmět exploduje po krátkém zpoždění.
-5B0D8E1A	Těžká pistole Fairview. Udeří silněji než by její váha napovídala.
+5B043C76	Po hození vybuchne s krátkým zpožděním.
+5B0D8E1A	Těžká pistole od firmy Fairview. Na svou váhu má pořádnou ránu.
 5B1A798E	Vzplane při nárazu. Skvělý na šíření chaosu.
 5B5C4885	Mini putter
 5BCC9B46	Paralyzér Shocker
 5C8D3FBB	Bojový samopal
 5CDDCF5F	Puška pro ostrostřelce
-5D14609D	Jenom obyčejný kladivo, co umí pořádně praštit.
+5D14609D	Základní kladivo s pořádnou razancí.
 5EDE2C73	Nenápadný, dodá větší sílu úderu.
 5EED823D	Italská klasika Girardi. Perfektní na útok i obranu.
-5F507641	Ikonická útočná puška od AdB. Velká síla, velkej zpětný ráz.
+5F507641	Ikonická bitevní puška od firmy AdB. Velká síla a velký zpětný ráz.
 61608186	Pistole Schlamm DRX
 632318EC	Krátká brokovnice
 665A20B5	Basketbalový míč
@@ -144,13 +144,13 @@ DC972F17	Hasák
 86F4CC1D	Odpalovač H-AT
 886950EC	Automatická brokovnice
 88996B66	Kompaktní útočná puška
-8A32AA1D	Neletální výbušnina, která na chvíli oslepí nepřátele.
+8A32AA1D	Nesmrtící výbušnina, která nepřátele krátce oslepí.
 8A545EC9	Nůž na zeleninu
 8B79A666	Taktická puška
 8C3F48AA	Harpuňová puška na střelbu pod vodou. Pojme jeden harpun.
 8CB4B0FD	Pevný ocelový klíč, kterým můžeš pořádně ublížit.
 8D6185FC	Nůž na přežití
-8DFBEAD0	Proslulý plně automatický samopal značky BZI.
+8DFBEAD0	Proslulý plně automatický samopal od firmy BZI.
 8FC7EF8A	Těžká pistole
 900714B7	Automatická
 901E5FDC	Odpalovač Boomer
@@ -163,7 +163,7 @@ DC972F17	Hasák
 92B24A47	Palice
 92F5E3A1	.357 Magnum
 9310BF43	Pevný, spolehlivý a snadno se s ní mává.
-97725ACF	Výkonná lehká kulometka od Goodwina. Umí dlouho likvidovat bez pauzy.
+97725ACF	Výkonný lehký kulomet od firmy Goodwin. Zvládne dlouhotrvající ničivou palbu.
 98E79C22	Kuchařský nůž
 98FD64C0	Duke Mustang .357 revolver
 9A4E3D8B	Odstřelovačka FF-50
@@ -179,7 +179,7 @@ A2FB1CAE	Kanystr
 A3A53E1C	Klose K17 MCD pistole
 A482D414	Spolehlivá odstřelovačka Shrewsbury. Používají ji lovci i policajti.
 A4C79BDE	KVGA-12 brokovnice
-A4D3469A	Jenom obyčejný kladivo, co umí pořádně praštit.
+A4D3469A	Základní kladivo s pořádnou razancí.
 A50E7DA7	Bullhead harpunová puška
 A6023444	Fotoaparát
 A699D2B1	Rameno vystřelovač raket od Hauners. Smrtící na auta.
@@ -211,7 +211,7 @@ BD7738E4	Pistole Nipper .38
 C0AEFBCA	Dlouhá čepel s ostrým ostřím a pořádnou vahou.
 C24E18BF	Tříštivý granát
 C35C9BF1	Volejbalový míč
-C43A8436	Taktická pistole s kulometnou přesností od Schlammu. Skvělá rychlopalná zbraň.
+C43A8436	Taktický samopal s přesností značky Schlamm. Účinná rychlopalná dlouhá zbraň.
 C5377222	Odstřelovačka
 C64CC482	Momentový klíč
 C6685296	Britský Mason & Keen brokovnice. Elegantní a rafinovaná.
@@ -221,7 +221,7 @@ C9112B30	66mm raketa
 C911BFE8	Kompaktní pistole
 C92DC245	Kompaktní granátomet
 C9B42369	Kladivo
-CB22A0DC	Pevná poloautomatická puška od Goodwina. Skvělá na vyčištění budovy.
+CB22A0DC	Robustní samonabíjecí brokovnice od firmy Goodwin. Skvělá na vyčištění budovy.
 CCCA787D	Prut
 CD64ED9F	Bullpupová puška
 CF54BB17	Brokovnice Shrewsbury Drifter
@@ -238,7 +238,7 @@ D733B1A7	.338 Magnum
 D75ABF0B	Poloautomatická zkrácená brokovnice
 D8C4E146	Poloautomat
 D993F28B	Vojenský samopal
-D9B3DCFA	Deever Tech samopal se sériovou střelbou. Ideální na přesné přestřelky.
+D9B3DCFA	Samopal s krátkou dávkou od firmy Deever Tech. Ideální pro přesné přestřelky.
 D9B59571	Lovecká odstřelovací puška
 DA8C5BF2	Girardi AZ1200 brokovnice
 DBF16A2E	Útočný samopal
@@ -262,7 +262,7 @@ EC26DA4A	Potápěčský nůž
 ECD5BD09	.50 BFG
 ED6E6008	Mačeta
 EF095C0C	Útočná puška Heathen
-F009BF63	Miniaturní taktický kulomet od Worthama. Přesnej a fakt pevnej.
+F009BF63	Miniaturní taktická puška od firmy Wortham. Přesná a pekelně odolná.
 F238661C	Fortune & Son Moreland 850
 F30B0622	Kompaktní revolver WCR1
 F31CA13A	Malorážka

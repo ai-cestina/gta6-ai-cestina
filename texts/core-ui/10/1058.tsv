@@ -1,15 +1,15 @@
 hash	text
-992C5F30	Tohle je tvůj domov ~BLIP_STYLE_SAFEHOUSE~ Brian ti dovolil tady bydlet, ale údržba je tvoje starost.
-C7E83CA7	Pití v kuchyni, oblečení ve skříni ~BLIP_STYLE_PERSONAL_WARDROBE~
-71A9902B	V ložnici si můžeš na chvíli zdřímnout: odpočineš si a trochu času uběhne ~BLIP_AMBIENT_BED~. Tady taky můžeš sebrat schovanou hotovost ~BLIP_STYLE_CASH_TYPE_STASH~.
+992C5F30	Tohle je tvůj dům ~BLIP_STYLE_SAFEHOUSE~ Brian tě tu nechává bydlet, ale o údržbu se staráš ty.
+C7E83CA7	V kuchyni je pití a ve skříni oblečení ~BLIP_STYLE_PERSONAL_WARDROBE~
+71A9902B	V ložnici se můžeš vyspat, odpočinout si a posunout čas ~BLIP_AMBIENT_BED~ Najdeš tam i svou skrýš s penězi ~BLIP_STYLE_CASH_TYPE_STASH~
 A4487568	Dál poznávej svůj dům a okolí, najdeš spoustu dalších věcí, co se dají dělat.
-6026ED22	Postel slouží k odpočinku a spánku. Při spánku čas plyne dopředu a zdraví se obnovuje.
+6026ED22	V posteli se dá odpočívat a spát. Spánek posune čas a obnoví zdraví.
 82DD3292	Svůj dům můžeš opravovat a vylepšovat různými způsoby.
-3CB22639	Automobily lze bezpečně zaparkovat a uložit před domem.
-2F930BFB	Prozkoumej svůj barák a najdi víc aktivit.
-1B8CE3EF	Peníze si můžeš bezpečně schovat v ložnici – vždycky si je můžeš vzít a použít kdykoliv.
-E50F274E	Kolem domu najdeš různé vozy, který můžeš použít.
-04E940F6	Letadlo zničeno.
+3CB22639	Vozidla se dají bezpečně zaparkovat a uložit kolem domu.
+2F930BFB	Prozkoumej dům a objev další činnosti.
+1B8CE3EF	V ložnici si také můžeš bezpečně uložit peníze, které jde kdykoli vzít a použít.
+E50F274E	Kolem domu najdeš různá vozidla, která můžeš používat.
+04E940F6	Letadlo je zničené.
 051D085D	Vem si ~o~balíček~s~
 06559FDA	Dožeň ~o~letadlo~s~
 0D5EF5DB	Vedlejší cíle najdeš na ~b~mapě ~INPUT_MAP~~b~
@@ -23,7 +23,7 @@ E50F274E	Kolem domu najdeš různé vozy, který můžeš použít.
 229F170B	Řiď ~o~loď~s~
 2850CDEC	Nezískal jsi zpátky drogy.
 2923A664	Člun nejde řídit.
-36B119C6	Člun zničen.
+36B119C6	Loď je zničená.
 3C596161	Zůstat na lodi
 48664B63	~INPUT_VEH_PLANE_THROTTLE_UP~ Zrychlit~n~~INPUT_VEH_PLANE_PITCH_UP_ONLY~ Vzlet
 4B606774	Počkej na ~o~Cala~s~

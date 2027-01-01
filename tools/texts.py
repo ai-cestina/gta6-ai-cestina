@@ -9,7 +9,7 @@ sorted by hash. The order does not matter for the build.
 double-texts.tsv holds the hashes the game uses for two different texts. key is
 FNV-1a(hash + English text); "default" is used when no key matches.
 """
-import os, pathlib, re, subprocess
+import io, os, pathlib, re, subprocess, tarfile
 
 root = pathlib.Path(__file__).resolve().parent.parent
 folder = root / "texts"
@@ -77,3 +77,22 @@ def version_name(given=None):
         r = subprocess.run(["git", "describe", "--tags", "--always", "--dirty"], cwd=root, capture_output=True, text=True)
         version = r.stdout.strip() or "dev"
     return re.sub(r"^v(?=\d)", "", version)
+
+def last_release(version):
+    """The newest release tag before `version`, or the newest one of all if that is not a release. None without tags."""
+    def numbers(name):
+        m = re.fullmatch(r"v?(\d+)\.(\d+)\.(\d+)", name)
+        return m and tuple(map(int, m.groups()))
+    r = subprocess.run(["git", "tag", "--list", "v*"], cwd=root, capture_output=True, text=True)
+    limit = numbers(version)
+    tags = [(numbers(t), t) for t in r.stdout.split() if numbers(t) and (not limit or numbers(t) < limit)]
+    return max(tags)[1] if tags else None
+
+
+def files_of(tag):
+    """(name, content) of every file the texts folder had in a release."""
+    r = subprocess.run(["git", "archive", "--format=tar", tag, folder.name], cwd=root, capture_output=True, check=True)
+    with tarfile.open(fileobj=io.BytesIO(r.stdout)) as tar:
+        for m in tar:
+            if m.isfile():
+                yield m.name.partition("/")[2], tar.extractfile(m).read()

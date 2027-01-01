@@ -71,7 +71,7 @@ CD0013B6	367, pošlete posily!
 1E9D9EC6	Jé, tady jsou!
 F1CF452A	Hele! Tady! Hned!
 56CBCCAC	Střílím do pneumatik!
-814621A8	Vypráskám pneumatiky!
+814621A8	Vyřadím pneumatiky!
 51DBD6B2	Zahoď to! Zahoď tu zbraň!
 6D120D22	Hoď zbraň, hned!
 9B5CE9B7	Zahoď zbraň!
@@ -173,10 +173,10 @@ AE89EB62	Akorát si děláš problémy, uvědomuješ si to, ne?
 0ECA566B	Podezřelý se schovává za krytím!
 0F929C26	Poslední šance, zahoď!
 10AFD664	Do prdele. Kreténe.
-122E728C	Cože, s policajtama nemluvíš? Takovej přístup tě nikam nepovede. Nejspíš jen do cely.
+122E728C	Co, ty se s policajtama nebavíš? To je negativní přístup. A za negativní přístup tě zatknou.
 1345937E	Schovává se!
 13998166	Jo, srandovní...
-14618AB8	Vnikli! Vnikli!
+14618AB8	Vnikli sem! Vnikli sem!
 14EEA8C7	Snažím se ti pomoct! Vypadni teď, jinak to bude hodně horší!
 155972C3	Nic se neděje, jen dělám svou práci.
 1644D244	Poslední možnost, dokud to ještě říkám slušně! Vypadni odsud!
@@ -195,7 +195,7 @@ AE89EB62	Akorát si děláš problémy, uvědomuješ si to, ne?
 248EE9CA	A teď vypadni!
 25B777EE	Centrálo, máme problém.
 25FAED3A	Můžeme nějak pomoct?
-262729C6	Chováš se jako zvěř, tak s tebou taky budem zacházet jako se zvěří!
+262729C6	Chováš se jak zvíře, tak s tebou budou jako se zvířetem zacházet!
 26A77E1A	Dobře, dost řidič, pojedeš se mnou!
 26E3C698	Hej, co tam děláš? Máš důvod se tak schovávat?
 2750C831	Dobrý den, paní, zkouším zjistit, co se tady děje. Můžete mi pomoct?
@@ -224,15 +224,15 @@ AE89EB62	Akorát si děláš problémy, uvědomuješ si to, ne?
 3ABE8519	Stůj, stoj, hej!
 3B634A0F	Hej! Sem nesmíš, otoč se!
 3C3386A0	Ne, tohle není auto našeho podezřelýho.
-3E1E079A	Hned ho obkličte ze všech stran.
+3E1E079A	Zablokujte je, hned.
 3E7F2B38	Hele, dostaneš se do pořádnýho průseru.
 3E9CCE9C	Odpověď záporná.
 3EFEBC16	Jo, přesně tak!
 4358E4B2	Centrálo, tohle není náš podezřelý. Už odcházím...
-45677848	Je obklopená ze všech stran!
+45677848	Je zablokovaná!
 47622907	Schovej to, prosím.
 4777FE8E	Zase tady? Dobře, myslím, že si musíme promluvit.
-47E1F496	Schovává se za krytem!
+47E1F496	Kryje se!
 48438593	Stůj. Stůj!
 48F560E6	Centrálo, 367, už nic nevidím.
 4AFC6C2D	Toto musíme donést ven. Věř mi, chápu to, ale takový máme pořádek...
@@ -246,7 +246,7 @@ AE89EB62	Akorát si děláš problémy, uvědomuješ si to, ne?
 5267FB88	Viděl jsem auto, co musíme proklepnout.
 52AB15F9	Hele, víš co? Jinde mě potřebujou, takže tohle nechám být.
 55F0E936	Máme dalšího ozbrojenýho podezřelýho!
-5685F417	367, potřebujeme další hlídky!
+5685F417	367, žádám další jednotky!
 56C648D3	Koukni na jeho ruce!
 574A1E06	Do prdele! Dispečinku, nevidím...
 57662E6F	Myslím, že stačilo, už končím.
@@ -265,7 +265,7 @@ AE89EB62	Akorát si děláš problémy, uvědomuješ si to, ne?
 622B07E3	Vyser se odsud s tím!
 6243A1E4	Jak to jde? Neviděli jste tady něco zajímavého?
 64B256D1	Zatýkám tě!
-66C36866	Elektrošok, pozor!
+66C36866	Paralyzér, bacha!
 68BFFA15	Podezřelý na motorce!
 6BD78483	Ne, dělat to nebudem. Jdi dál...
 6BFA3A51	Mohl byste se, prosím, přesunout?
@@ -279,7 +279,7 @@ AE89EB62	Akorát si děláš problémy, uvědomuješ si to, ne?
 6F249B75	Nevidím ho.
 6FB448E4	Nevidím ji.
 704C5972	Musí být někde blízko.
-72F25AA0	367, tady civil s profilem podle předchozí zprávy.
+72F25AA0	367, mám tu civilistu, který odpovídá dřívějšímu popisu.
 73D826EA	Sejmi ji!
 73E2B9ED	Pozor na tu zbraň!
 7454E6BB	Teď hledám podezřelýho.
@@ -306,7 +306,7 @@ AE89EB62	Akorát si děláš problémy, uvědomuješ si to, ne?
 8917D0BD	Hele! Neděláš si problémy?
 897E1329	Máme několik raněných, dispečinku!
 89AF98B4	Poslední varování, polož zbraň! Nezopakuj to!
-8A1A9C04	Neubírají plyn!
+8A1A9C04	Nezpomalujou!
 8A4176A4	Potřebuješ něco?
 8A678FA3	Asi ho poznal ze Snapmatic a vyděsil se... to se stává často.
 8A730199	Hoď zbraň! Hoď zbraň!
@@ -327,7 +327,7 @@ AE89EB62	Akorát si děláš problémy, uvědomuješ si to, ne?
 9FDCE7D1	Sledujte její ruce!
 9FE25803	Sleduj jejich ruce!
 A0209D46	Potřebujem podporu ze vzduchu!
-A0898948	Ještě jeden krok a sežereš to!
+A0898948	Jestli se ještě hneš, budeš litovat!
 A0C308CD	Ano, to je pravda.
 A173630E	Podezřelý naskočil do vlaku!
 A52A52EA	Sejměte je, sejměte je!
@@ -335,7 +335,7 @@ A65CB3AA	Poslouchej, nejsem žádnej hajzl, tentokrát ti můžu přimhouřit o�
 A6F95AB1	Kurva, zastav, nebo budu střílet!
 AAD18C10	Počkej, nevidíš, že jsem zaneprázdněnej? Chápu, že působím přístupně, ale musíš se naučit situaci číst, jasný?
 AC7AEE20	Mají zbraň!
-ACDED7DA	Zablokujte všechno ze všech stran.
+ACDED7DA	Zablokujte je.
 ACEDB199	Dobře, dej se dohromady.
 AEC6CF3A	Hej! Jdi z cesty!
 AF22E745	Co děláš? Vylez odtamtud!
@@ -344,27 +344,27 @@ B080B94A	Dost, ticho.
 B160D659	Lidi tady prostě šílí.
 B41D3B7F	Centrálo, auto je moc rozbité, jsme zaseklí!
 B5029672	Dělej, co řekli!
-B5865ECA	Nepokoušej se vystřelit!
+B5865ECA	Tu zbraň nezvedej!
 B7C4A756	Hej! Okamžitě opusť oblast, jinak tě zatknu.
 B9463CE7	Kdokoli z nich může přijít, tak buďte připravení...
 B971BF0F	TAK! TEĎ TĚ MÁM!
 BA56D780	Zahoď ten nůž!
 BA9199AC	Policie! Vylezte s rukama nahoře!
 BB521504	Co to, sakra, bylo?
-BD66F6B8	To je ten, zatýkám ho.
+BD66F6B8	To je on, zatýkám ho.
 C2D6FF76	Vypni motor!
 C496F021	Musíš couvnout.
 C5F7D11E	Jedem, beru tě na stanici.
 C630FD8E	Tady nic není, dispečinku.
 C7CB6DCE	Hej, dávej pozor, kam jdeš...
-C7DAB923	Centrálo, vzdávám to.
+C7DAB923	Centrálo, končím to.
 C82CAA89	Jdu dovnitř!
 CB1341A2	Podezřelý nastupuje do auta.
 CC9D271C	Vypadá to na nehodu. Ale nic vážnýho...
 CCAAB6B5	Poslední šance. Odejdeš sám, nebo se mnou.
 CF6DE576	Hej, hej, pojďme s tímhle autem pohnout.
 D09178A8	Lehni, teď hned.
-D0A3A71B	Centrálo, mám místo na PIT manévr. Můžu?
+D0A3A71B	Centrálo, mám volnou cestu na PIT manévr. Můžu?
 D0F15C93	Jo, co chceš?
 D11BAD41	Pozor, mají nůž!
 D1EF8C0B	Centrálo, myslím, že můžu ještě jednou udělat PIT manévr!
@@ -407,7 +407,7 @@ F141092B	Hej! Radši mi netestuj nervy...
 F170D020	Vidím ji!
 F3010E3E	Hej, hej! Sundej ruce z těla!
 F330F8F5	Hej! Je vše v pořádku?
-F36A3C7A	Akustická granátová rána!
+F36A3C7A	Omračující granát!
 F36CEAFD	Do prdele, dispečinku! Našel jsem našeho furryho! Opakuju, našel jsem našeho furryho!
 F45555DD	Zase? Radši tentokrát nedělej průšvih...
 F4B509A6	367 právě dorazil.

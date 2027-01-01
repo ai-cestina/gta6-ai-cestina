@@ -142,7 +142,7 @@ B4A68A55	Prosím, řekni, že jsme našli toho malýho sráče!
 287F65F8	Hej! Stoupni zpátky!
 138CB893	Co je za problém?
 1AEEC757	Jestli budeš dělat problémy, budu je muset vyřešit.
-A8338BB3	313, jedu na výjezd.
+A8338BB3	313, už jedu.
 CDE1D70F	Centrálo, jedu na místo činu.
 8BDC212D	Hej! Policie!
 9BEA4149	Ty! Hej! Hej!
@@ -166,8 +166,8 @@ F7A7E719	Nehýbej se!
 01F2D4D3	Em... Přestaň utíkat! Hej! Stůj!
 0270C4F8	Sledujte jejich ruce!
 03C0CD22	Schovává se!
-055C5339	Schovává se za krytem!
-05A976B6	Sám sis to způsobil!
+055C5339	Kryje se!
+05A976B6	Za to si můžeš!
 06DF76E6	Jdi do prdele, prosím!
 08798EC6	Zmizeli, dispečere... Musím se vzdát... už nemám sílu...
 08B4E002	Centrálo, nějaký blázen jede naším náklaďákem!
@@ -177,7 +177,7 @@ F7A7E719	Nehýbej se!
 0B1F6581	Podezřelý má taser! Pozor!
 0B79095B	Dobře...
 0D470EAB	Jo, tady jsou. Jdu blíž.
-0D9F1D59	Nebojíš se, hochu!!
+0D9F1D59	Ty máš teda nervy, synku!!
 0DCC0C38	Nepohybuj se. Začni se hýbat.
 0E805407	Něco jsi chtěl?
 0F8D0B72	Hej! De to do pouzdra.
@@ -203,10 +203,10 @@ F7A7E719	Nehýbej se!
 1BE494AC	Dobře... do prdele... navždy neutečeš, hajzle!
 1C14EB10	Tady policie! Vyjděte s rukama nahoře!
 1D4EF6C6	Přestaň se chovat jako dítě a vypadni!
-1E4DC212	Policie! Jasná věc!
+1E4DC212	Policie! Vy vypadáte na jasnej případ!
 1E7510BE	Dobře, jedem domů. Má tu kdo uklidit.
 2064F54F	Teď je přitlačená!
-217F08BC	Pomoc. To není film.
+217F08BC	Polož to. Tohle není film.
 228C074F	Nemůžu se dočkat důchodu...
 229145B2	Hledáš problémy, synku?
 22BE5E69	Promiň, stojíš mi v cestě.
@@ -216,7 +216,7 @@ F7A7E719	Nehýbej se!
 25854874	Ta slečna musí být někde tady poblíž...
 2616A66B	Jestli mě teď ignoruješ, brzo skončíš v poutech.
 26F39A03	313, naléhavě potřebujeme leteckou podporu!
-279F52F9	Hej! Hej! Tady je zákaz řízení!
+279F52F9	Hej! Hej! Tady nemáte povoleno řídit!
 27D4A3F5	Hele. Můžeš říct, co se tu děje?
 2812749A	313, hlásím další zraněné.
 28A71159	Myslíš, že mě to vyděsí? Už dávno sloužím. Ani se nebudu namáhat. Mm-mm.
@@ -226,7 +226,7 @@ F7A7E719	Nehýbej se!
 2FDED063	Vím, že máš uši. Zmizni.
 300FC0B4	Jsem v pozici!
 30A58DEC	Jo! Hasiči nekecaj, kurva!
-319AF461	313, připraven!
+319AF461	313, můžeme!
 31B068D4	Zastřelte ho!
 327B4932	Tak co to tam děláš?
 332CD666	Dispečer, oblast je čistá.
@@ -239,9 +239,9 @@ F7A7E719	Nehýbej se!
 36C7A562	Polož to! Nehrozíš mi, ty malej!
 3893AE3E	Samozřejmě.
 393142B9	Zasáhl důstojníka! Tady je zraněný policajt!
-39F4ACC1	Ty jsi fakt drzý.
+39F4ACC1	Ty máš teda nervy.
 3BF3B86A	Táhni mi z prdele od motoru.
-3CCBC910	Podezřelí odchází!
+3CCBC910	Podezřelí vystupují!
 3D1959E1	Potvrzuju, to je náš podezřelý. Jdu ho zadržet.
 3D997F57	Zbraň! Zbraň! Vidím zbraň!
 3DD85FA2	Tak co! Dispečer, kde jsou moje posily?
@@ -287,7 +287,7 @@ F7A7E719	Nehýbej se!
 6401F680	Hej, budu potřebovat posilu.
 64B9FC55	Hej! Hej! Tohle si vzít nesmíš!
 6513B13A	Dávej pozor na východy!
-65899FC2	Schovávaj se za krytem!
+65899FC2	Kryjou se!
 675A676A	Mm-mm. Na to jsem moc starej.
 6885EB54	Ale ne, to nepůjde!
 68FACA0B	Centrálo, je to zbytečný. Věřte mi, viděl jsem to už milionkrát...
@@ -302,7 +302,7 @@ F7A7E719	Nehýbej se!
 78364609	Pustím tě s varováním, jasný? Ale už tě tady nechci vidět.
 791E43E1	Stůj, nebo... já... vystřelím... udělám to... dokážu to!
 796ABA84	Přestaň utíkat, nebo tě budu muset zastřelit!
-7A20FDB9	Dobře! 313, připraveno!
+7A20FDB9	Tak jo! 313, můžeme!
 7C7928D2	Hej, kdo ho vidí?
 7DE746E8	Něco slyším!
 7EA78767	Použij svůj zasraný mozek, kluku.
@@ -313,15 +313,15 @@ F7A7E719	Nehýbej se!
 833D179A	Neskončí to podle tebe, kluku! Věř mi!
 843884EA	Hej, obejdu to bokem!
 852724E2	Bude něco dělat, uvidíš!
-87B65751	Uzavřít oblast! Hlídky do rohů!
+87B65751	Uzavřete oblast! Kryjte rohy!
 87C65F2C	Uf... Už jsem tu dost dlouho na to, abych věděl, kdy odejít.
 8ACE62C5	Paní... paní! Musíte jít dál.
 8BCC463A	To byl pokus o vraždu!
 8C42C929	Dobře, dobře. Není kam utíkat. Teď ruce vzhůru.
-8DEFBB81	Daj tomu klaunovi elektrický šok!
+8DEFBB81	Dej tomu vtipálkovi elektrošok!
 8EEB3D11	Hoď nůž! Hoď!
 9102E37D	Co se děje?
-91143C71	Vnikli k nám!
+91143C71	Vnikli sem!
 91B2BF8B	Teď mi dej ruce, jo?
 921E340D	313, podezřelý se snaží utéct!
 924B532A	Vidím je! Jedu k nim!
@@ -374,7 +374,7 @@ BD9C8264	Jdu teď!
 BDE74366	Kdo je vidí?
 BE47ED64	Vypni motor!
 C03E3D3F	Tohle nepotřebuju vědět.
-C100F3F5	Zvědavci rychle shoří. Šup dál.
+C100F3F5	Čumilové se rychle spálí. Jdi dál.
 C1A92CCD	Buď vyjdeš sám, nebo zavolám policajty, aby tě vykopli ven.
 C3091B29	Hele, dám ti radu. Nemluv blbosti před policajtem, pokud se sám nechceš nechat zatknout.
 C36E8263	Dobře! Srovnám tě! Půjdeš se mnou!
@@ -406,8 +406,8 @@ D2674CA1	Nesmíš použít tu zbraň! Ani nezkoušej!
 D2D4BE00	Ani hnout se.
 D3A5CA99	Teď! Hned to zahoď!
 D3BFC134	Odstraňte vozidlo! Odstraňte!
-D3EB87DB	313, přijíždím! 
-D4218E7D	313, možná to sedí na auto. Teď kontroluju.
+D3EB87DB	313, na místě!
+D4218E7D	313, to vozidlo se možná shoduje. Prověřuju to.
 D587FBDC	Máme víc střelců!
 D5EE62A9	Negativní.
 D61E02A5	Hej! Klid! Hoď zbraň! Hoď ji!
@@ -417,7 +417,7 @@ DB9EEA7F	Musíš zmizet!
 DBCB06E1	Co to, sakra, bylo?
 DD3F816B	Tady je pár mrtvol, dispečere! Dneska nebyl jejich den.
 DDF8A871	Hej! Hej! Ten podezřelý úplně šílí!
-DE8446C6	No jasně...
+DE8446C6	Jasněěě...
 DEB468CA	Hej! Podezřelý je teď pěšky!
 E0E2BD5B	Otoč se. Okamžitě!
 E2CE50DC	Podezřelej je v autě!
@@ -426,14 +426,14 @@ E58CD708	Vím, že je tu!
 E5A64D91	Slečno, můžete říct, co se tady děje?
 E6958378	Přestaň s tím hovnem.
 E6DDA783	Máme na některýho z nich vizuál?
-E6E25073	313, pal! Pal!
+E6E25073	313, střelba! Střelba!
 E72848EF	Sejdi sem dolů! Stačilo blbostí!
 E7BF1439	Hej! Hej! Vím, kdy se vzdát, jasný? Mám dost! Chytil jsi mě.
 E9EEB104	313, hlásím několik zraněných na místě...
 EAA801FF	Podezřelý je tam dole!
 EAE4498E	Je ozbrojená! Pozor!
 EB040366	Jen ne... Aaa, přestaň!
-EB6DFDA3	Centrálo, došlo k hromadné havárii.
+EB6DFDA3	Centrálo, máme tu pořádnou hromadnou nehodu.
 EC85B5C9	Podezřelý na motorce!
 EFCFB0D7	Už není čas. Buď se pohneš, nebo s tebou pohnem my.
 F27EE95A	Dospělí pracujou, synku. Koukej na svý věci.

@@ -1,7 +1,7 @@
 hash	text
 96B43633	Chudák
 A53DD346	Ježiš!
-A19DEA08	Pád!
+A19DEA08	Držkopád!
 68F2F8B3	Tohle muselo bolet!
 02EA66E9	Únik!
 037717B3	Podržením ~INPUT_FRONTEND_CANCEL~ výzvu vzdáš.
@@ -23,26 +23,26 @@ A19DEA08	Pád!
 2D20CC1D	Přejdi startovní čáru a spusť časovku na oválný trati
 31ABE428	Vzlétni, ať můžeš začít výzvu „Čas ve vzduchu“
 359198C9	Z bunkru!
-35D998CB	Zlotřilec!
-36C60540	Gól!
+35D998CB	Ničemo!
+36C60540	Gól z pole!
 36E76164	Tightwood!
 373B9E94	ČAS VYPRŠEL
 37E6A5CF	MTB sjezd
 392BEECB	Přes propast
 39C7D065	Projeď ~o~kontrolním bodem~s~ a zkus to znovu
 3B0E744F	Počkej na soupeře
-4061F854	Přehnaný zásah!
+4061F854	Příliš pod kontrolou!
 40BC8320	ZLATÁ MEDAILE
 42218E42	Okruh: časovka
 45D316D7	Restartovat
 462084C6	Nasedni zpátky na svou ~o~motorku~s~
 470DF892	Po hraně!
-4852A693	Celý areál plnej!
+4852A693	Plnej bullpen!
 4937DD5E	Vnitřní kruh
 494BF914	Na střeše!
 4ACC9051	Překroč startovní čáru, abys vyzkoušel šotolinovou trať
 50134C49	MIMO OBLAST
-53262575	Bažinovej trojskok!
+53262575	Triple z bažiny!
 597AED5D	Dostaň se do cíle, než vyprší čas na kontrolní body
 5995FCDC	Vzdušný čas - výzva
 5A2ACFC3	Zlepšit čas na trati
@@ -54,7 +54,7 @@ A19DEA08	Pád!
 66738B2F	Dostaň se k patě kopce
 690D8728	Projeď ~o~kontrolním bodem~s~ a začni výzvu
 69E65F64	Široká zatáčka
-7282F005	Bunkr na dno!
+7282F005	Potápěč Bunkernů!
 74F66853	Přemet!!!
 78684EAC	Na tuhle výzvu si najdi motorku.
 797E6487	Začít výzvu
@@ -64,11 +64,11 @@ A19DEA08	Pád!
 7D60B75B	Stoupání: časovka
 7F2A963A	Vrať se do bažiny
 803DD7AE	Vzhůru vzduchem
-80A4CF0B	Lávka!
+80A4CF0B	Promenáda!
 82631D1C	Jeď na prkně!
 8563A273	Podržením ~ACTION_INTERACT~ výzvu přijmi.
 87826E9E	Prachová bouře!
-8862CE81	Pád!
+8862CE81	Vybouchl to!
 89428396	Opouští se: Bažina.
 899E9339	Objížďka
 8F577511	Časovka – drag
@@ -116,10 +116,10 @@ E126CC9A	Uděláš co nejvíc triků v daným čase, aby ses nasbíral co nejví
 E9B37296	Čas ve vzduchu
 EC78B199	Časovka – drag
 EFF1617D	Okruh Oval: časovka
-F059F249	Sražení!
+F059F249	Přejetej!
 F217256B	Vrať se na startovní čáru a zkus to znovu
 F46C3F62	Přejdi startovní čáru a začni měřit čas
-F57EDB87	Ve výškách!
+F57EDB87	In the Heights!
 F66AD805	Bažina, bažina, bažina!
 F99A9D4B	BMX na dvorek
 FDAEB053	Velodrom

@@ -1,10 +1,10 @@
 hash	text
-FD2A908B	DCTY dosáhlo novýho rekordu – 1,98 $
-0CD7AFE5	DCTY dosáhlo nového rekordu – $2,25
-61B5D9A0	DCTY stanovilo nový rekord – $2.41
-6EEBF40C	DCTY zlomil nový rekord – 2,67 $
-D3CFBDDA	DCTY dosáhla novýho rekordu – $2,92
-E1A2597F	DCTY dosáhlo nového rekordu – $3,18
+FD2A908B	DCTY dosáhl nového maxima 1,98 $
+0CD7AFE5	DCTY dosáhl nového maxima 2,25 $
+61B5D9A0	DCTY dosáhla nového maxima $2.41
+6EEBF40C	DCTY dosáhla nového maxima $2.67
+D3CFBDDA	DCTY dosáhla nového maxima $2.92
+E1A2597F	DCTY dosáhl nového maxima 3,18 $
 05D9E7BC	Stisknutím ~INPUT_VEH_PLANE_THROTTLE_DOWN~ zpomal. Podržením ~INPUT_VEH_PLANE_YAW_LEFT~ nebo ~INPUT_VEH_PLANE_YAW_RIGHT~ se natoč doleva nebo doprava.
 0B0B452E	Obleť ~o~golfové hřiště~s~
 0E0209B0	Vzlétni
@@ -23,7 +23,7 @@ E1A2597F	DCTY dosáhlo nového rekordu – $3,18
 651B9FFA	Dělej akrobatický šílenosti kolem přístavu
 8B6324C7	Předváděj triky kolem ~o~přístavu~s~
 90F457F5	Naber výšku
-ADC4CFAE	Letadlo zničeno.
+ADC4CFAE	Letadlo je zničené.
 BFB1B493	Leť do ~o~přístavu~s~
 C053C471	Skok
 D3BA185B	Leť k ~o~soudní budově~s~

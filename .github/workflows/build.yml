@@ -35,6 +35,9 @@ jobs:
           # Built-in address for missing and newer texts. check=0 in cs_hook.ini turns it off.
           UPDATE_URL: https://github.com/${{ github.repository }}/releases/latest/download
         run: |
+          # The texts of the last release, to flag what changed since then.
+          git fetch --quiet --force --depth=1 origin '+refs/tags/v*:refs/tags/v*'
+          if ($LASTEXITCODE) { exit 1 }
           $env:VERSION = if ($env:GITHUB_REF_TYPE -eq 'tag') { $env:GITHUB_REF_NAME } else { $env:GITHUB_SHA.Substring(0, 7) }
           # The secret holds game_sites.h. Pull requests from forks do not get it and build without game data.
           if ($env:GAME_SITES_B64) {

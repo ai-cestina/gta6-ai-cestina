@@ -118,14 +118,18 @@ struct Pack {
     const Entry* entries = nullptr;
     size_t count = 0;
     char* blob = nullptr;
+    const uint8_t* flags = nullptr;  // one bit per entry, starting at firstFlag: changed since the last release
+    size_t firstFlag = 0;
 
-    char* Find(uint32_t hash) const {
+    char* Find(uint32_t hash, bool* changed = nullptr) const {
         size_t lo = 0, hi = count;
         while (lo < hi) {
             size_t mid = lo + (hi - lo) / 2;
             if (entries[mid].hash < hash) lo = mid + 1; else hi = mid;
         }
-        return lo < count && entries[lo].hash == hash ? blob + entries[lo].offset : nullptr;
+        if (lo == count || entries[lo].hash != hash) return nullptr;
+        if (changed) *changed = flags && flags[(firstFlag + lo) / 8] >> (firstFlag + lo) % 8 & 1;
+        return blob + entries[lo].offset;
     }
 };
 struct Texts {
@@ -138,6 +142,7 @@ std::wstring g_packPath;  // the file they came from
 bool g_packFromEnv;
 bool g_showHashes;             // [debug] hash=1 in cs_hook.ini; written once, by EnsurePack
 bool g_logTexts;               // [debug] logtexts=1, the same
+bool g_showChanged;            // [debug] changed=1, the same
 std::atomic<bool> g_live;      // downloaded texts were loaded into the running game
 
 // A few hashes exist in two game tables with different texts. The game picks the
@@ -168,11 +173,13 @@ const char* ParsePack(uint8_t* data, size_t size, Pack& out) {
         if (end >= blobSize) return "string out of bounds";
         if (blob[end] != 0) return "string is not NUL-terminated";
     }
-    out = {e, count, reinterpret_cast<char*>(blob)};
+    out = {e, count, reinterpret_cast<char*>(blob)};  // no flags, see ParseFile
     return nullptr;
 }
 
-// Header field 0Ch: 0, or the file offset of a second LAR1 block with the collisions.
+// Header field 0Ch: 0, or the file offset of a second LAR1 block with the collisions. The same field
+// of that block: 0, or the file offset of the change flags (see tools/build_bin.py). They only help
+// translators, so a wrong offset means no flags, not a rejected file.
 const char* ParseFile(uint8_t* data, size_t size, Pack& main, Pack& collisions) {
     uint32_t extra = 0;
     if (size >= 16) memcpy(&extra, data + 12, 4);
@@ -180,6 +187,12 @@ const char* ParseFile(uint8_t* data, size_t size, Pack& main, Pack& collisions) 
     if (const char* error = ParsePack(data, extra ? extra : size, main)) return error;
     if (extra)
         if (ParsePack(data + extra, size - extra, collisions)) return "damaged collision block";
+    uint32_t flags = 0;
+    if (extra) memcpy(&flags, data + extra + 12, 4);
+    if (flags > extra && flags <= size && (main.count + collisions.count + 7) / 8 <= size - flags) {
+        main.flags = collisions.flags = data + flags;
+        collisions.firstFlag = main.count;
+    }
     return nullptr;
 }
 
@@ -215,6 +228,7 @@ bool LoadPackFile(const std::wstring& path) {
     }
     g_packPath = path;
     Log("loaded %zu strings and %zu collision entries from %ls", main.count, collisions.count, path.c_str());
+    if (g_showChanged) Log(main.flags ? "cs_hook.ini: texts changed since the last release show *" : "changed=1: this file does not say which texts changed");
     if (!g_texts.load()) g_collisions = collisions;
     g_texts.store(new Texts{main, collisions}, std::memory_order_release);
     return true;
@@ -231,6 +245,7 @@ bool FindPackFile(const wchar_t* name) {
 BOOL CALLBACK LoadPackOnce(PINIT_ONCE, PVOID, PVOID*) {
     g_showHashes = DebugSwitch(L"hash");
     g_logTexts = DebugSwitch(L"logtexts");
+    g_showChanged = DebugSwitch(L"changed");
     if (g_showHashes) Log("cs_hook.ini: every text shows its hash");
     static wchar_t env[32768];
     DWORD n = GetEnvironmentVariableW(L"CS_HOOK_PACK", env, ARRAYSIZE(env));
@@ -287,10 +302,11 @@ void LogCollisionOnce(const char* entry, const char* result, uint32_t hash, cons
     }
 }
 
-// For translators: the text with its hash in front, "[1A2B3C4D] text". Tags at the start stay
-// first, they set the timing of the whole line. Texts without a letter are left alone. A text
-// gets one copy that is never freed: the game holds on to the pointers.
-char* WithHash(uint32_t hash, char* text) {
+// For translators: the text with a star in front if it changed since the last release, with its hash,
+// or both, "*[1A2B3C4D] text". Tags at the start stay first, they set the timing of the whole line.
+// Texts without a letter are left alone. A text gets one copy that is never freed: the game holds
+// on to the pointers. `star` is always the same for one text.
+char* Marked(uint32_t hash, char* text, bool star) {
     static SRWLOCK lock = SRWLOCK_INIT;
     static auto& copies = *new std::map<std::pair<uint32_t, char*>, char*>;
     const std::pair key{hash, text};
@@ -309,10 +325,12 @@ char* WithHash(uint32_t hash, char* text) {
             else if (!tag && (static_cast<uint8_t>(*c) >= 0x80 || isalpha(static_cast<uint8_t>(*c)))) letter = true;
         }
         char* copy = text;
-        const size_t size = strlen(text) + 12;  // "[1A2B3C4D] " and the end
+        const size_t size = strlen(text) + 13;  // "*[1A2B3C4D] " and the end
         if (letter)
             if (auto* memory = static_cast<char*>(malloc(size))) {
-                snprintf(memory, size, "%.*s[%08X] %s", static_cast<int>(at - text), text, hash, at);
+                char code[12] = "";
+                if (g_showHashes) snprintf(code, sizeof code, "[%08X] ", hash);
+                snprintf(memory, size, "%.*s%s%s%s", static_cast<int>(at - text), text, star ? "*" : "", code, at);
                 copy = memory;
             }
         found = copies.emplace(key, copy).first;
@@ -324,9 +342,9 @@ char* WithHash(uint32_t hash, char* text) {
 
 // Also for translators: the texts in the order the game asks for them, one new file per start.
 // The game asks for a visible text again and again; it is written once, and again only after
-// nobody asked for it for a while. "-" marks a text that is not in our file.
+// nobody asked for it for a while. "-" marks a text that is not in our file, "*" a changed one (changed=1).
 constexpr ULONGLONG kRepeatMs = 2000;
-void LogText(uint32_t hash, const char* text, bool ours) {
+void LogText(uint32_t hash, const char* text, const char* mark) {
     static SRWLOCK lock = SRWLOCK_INIT;
     static auto& asked = *new std::unordered_map<uint64_t, ULONGLONG>;
     static HANDLE file;
@@ -348,7 +366,7 @@ void LogText(uint32_t hash, const char* text, bool ours) {
         }
         if (file != INVALID_HANDLE_VALUE) {
             char start[64];
-            snprintf(start, sizeof start, "%02u:%02u:%02u.%03u\t%08X\t%s", t.wHour, t.wMinute, t.wSecond, t.wMilliseconds, hash, ours ? "" : "- ");
+            snprintf(start, sizeof start, "%02u:%02u:%02u.%03u\t%08X\t%s", t.wHour, t.wMinute, t.wSecond, t.wMilliseconds, hash, mark);
             std::string line = start;
             for (const char* c = text; *c; ++c) line += static_cast<uint8_t>(*c) < 0x20 ? ' ' : *c;
             line += "\r\n";
@@ -360,30 +378,32 @@ void LogText(uint32_t hash, const char* text, bool ours) {
 }
 
 // What the game gets for a text, with the help for translators if it is on.
-char* Shown(uint32_t hash, char* text, bool ours) {
-    if (g_logTexts && *text) LogText(hash, text, ours);
-    return ours && g_showHashes ? WithHash(hash, text) : text;
+char* Shown(uint32_t hash, char* text, bool ours, bool changed = false) {
+    const bool star = changed && g_showChanged;
+    if (g_logTexts && *text) LogText(hash, text, !ours ? "- " : star ? "*" : "");
+    return star || (ours && g_showHashes) ? Marked(hash, text, star) : text;
 }
 
 char* Translate(uint32_t hash, char* original, std::atomic<bool>& seen, const char* site) {
     if (!original) return nullptr;  // the game has no such text; keep that visible to it
     const Texts* const texts = CurrentTexts();
     if (!texts) return Shown(hash, original, false);
+    bool changed = false;
     if (texts->collisions.count) {
-        if (char* text = texts->collisions.Find(CollisionKey(hash, original))) {
+        if (char* text = texts->collisions.Find(CollisionKey(hash, original), &changed)) {
             LogCollisionOnce(text, "ok", hash, original, site);
-            return Shown(hash, text, true);
+            return Shown(hash, text, true, changed);
         }
         // Every colliding hash also has a marker entry, so a text that should have
         // matched but did not (e.g. game not in English) is visible in the log.
         if (char* marker = texts->collisions.Find(CollisionKey(hash, "\x01")))
             LogCollisionOnce(marker, "NOT MATCHED, main pack used", hash, original, site);
     }
-    char* text = texts->main.Find(hash);
+    char* text = texts->main.Find(hash, &changed);
     if (!text) return Shown(hash, original, false);
     if (!seen.load(std::memory_order_relaxed) && !seen.exchange(true))
         Log("first translation via %s: %08X", site, hash);
-    return Shown(hash, text, true);
+    return Shown(hash, text, true, changed);
 }
 
 // ----------------------------------------------------------- finding the game
@@ -497,8 +517,12 @@ char* DetourGetText(void* ctx, uint32_t hash) {
     return Translate(hash, g_origGetText(ctx, hash), seen, "hook 1");
 }
 
+void HookFunctionLate();
+std::atomic<bool> g_late;  // hook 1 waits for the first text that comes through hook 2
+
 char* DetourFetched(uint32_t hash, char* original) {
     static std::atomic<bool> seen;
+    if (g_late.load(std::memory_order_relaxed) && g_late.exchange(false)) HookFunctionLate();
     return Translate(hash, original, seen, "hook 2");
 }
 
@@ -663,6 +687,28 @@ bool PatchJmp(uint8_t* at, size_t len, const uint8_t* target) {
     return true;
 }
 
+// Darner adds its own items to the pause menu. For their names it patches the entry of the same function,
+// just before the game starts, and it adds nothing if that code is no longer the original. So there hook 1
+// comes later, when the game runs, and goes in front of Darner's jump: what we do not know, Darner answers.
+constexpr const wchar_t* kPatchesFirst = L"darner_native.dll";
+
+const uint8_t* g_lateEntry;  // our stub for hook 1; with g_sites written before g_late is set
+size_t g_lateLength;
+
+void WatchSites() {
+    for (int i = 0; i < 2; ++i) memcpy(g_siteBytes[i], g_sites[i], 8);
+    g_watch.store(true, std::memory_order_release);
+}
+
+void HookFunctionLate() {
+    uint8_t* const at = g_sites[0];
+    const uint8_t* const jump = JumpTarget(at);
+    if (jump) g_origGetText = reinterpret_cast<GetTextFn>(const_cast<uint8_t*>(jump));
+    const bool ok = PatchJmp(at, jump ? 5 : g_lateLength, g_lateEntry);
+    Log("hook 1 %s, %ls", ok ? "ok" : "FAILED", jump ? L"in front of the other module's jump" : L"nobody else uses the function");
+    if (ok) WatchSites();
+}
+
 void InstallHooks(const Image& image, const Game& game, uint8_t* first, uint8_t* second) {
     uint8_t* page = AllocNear(image.base, image.size);
     if (!page) return Log("FAILED: no free memory within 2 GB of the game image");
@@ -691,18 +737,21 @@ void InstallHooks(const Image& image, const Game& game, uint8_t* first, uint8_t*
     FlushInstructionCache(GetCurrentProcess(), page, 0x1000);
 
     if (DebugSwitch(L"collisions")) InitSelfTest(image);
-    bool a = PatchJmp(first, game.function.length, entry1);
+    g_game = image.base;
+    g_sites[0] = first;
+    g_sites[1] = second;
+    const bool late = GetModuleHandleW(kPatchesFirst) != nullptr;
+    if (late) {
+        g_lateEntry = entry1;
+        g_lateLength = game.function.length;
+        g_late.store(true);
+    }
+    bool a = late || PatchJmp(first, game.function.length, entry1);
     bool b = PatchJmp(second, game.inside.length, entry2);
-    Log("hooks: 1 %s, 2 %s (game version %s, image %p, size 0x%zX, at %zX and %zX)", a ? "ok" : "FAILED", b ? "ok" : "FAILED",
+    Log("hooks: 1 %s, 2 %s (game version %s, image %p, size 0x%zX, at %zX and %zX)", !a ? "FAILED" : late ? "later" : "ok", b ? "ok" : "FAILED",
         game.name, static_cast<void*>(image.base), image.size, static_cast<size_t>(first - image.base),
         static_cast<size_t>(second - image.base));
-    if (a && b) {
-        g_game = image.base;
-        g_sites[0] = first;
-        g_sites[1] = second;
-        for (int i = 0; i < 2; ++i) memcpy(g_siteBytes[i], g_sites[i], 8);
-        g_watch.store(true, std::memory_order_release);
-    }
+    if (a && b && !late) WatchSites();
 }
 
 std::atomic<bool> g_installed;
@@ -1349,7 +1398,7 @@ DWORD WINAPI InitThread(void*) {
         Log("the game code was not found: different game build, or not the game process");
     int seen = g_update.load();
     // Keep watching for a module that patches over us later, and show it once.
-    while (!g_conflict.load() && g_watch.load()) {
+    while (!g_conflict.load() && (g_watch.load() || g_late.load())) {
         Sleep(5000);
         CheckSites();
         if (const int state = g_update.load(); g_conflict.load() || (state != kIdle && state != seen)) {

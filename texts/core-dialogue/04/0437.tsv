@@ -39,7 +39,7 @@ D1BBEEF1	Výstřely!
 9D8BB4A6	Vidíš je?
 8B4E102B	Kdo ho vidí?
 6EDA335C	Tlapky vzhůru! Nezkoušej nic, furry!
-28B62711	Tlapy vzhůru! Ukaž tlapy!
+28B62711	Tlapky nahoru! Ukaž mi ty tlapky!
 72C4079D	Nesnaž se bránit!
 5D1DDC51	Zůstaň ležet na zemi!
 5A7A92D1	Jo, takhle. Teď se nehni...
@@ -114,7 +114,7 @@ F722AAF6	Zastav vozidlo!
 A4C79EE9	Na zem, civilisto. Hned!
 B3063B66	Slez odtamtud!
 4BE6B747	Centrálo, služební pes puštěn!
-6626EBC7	741, služební pes začal službu!
+6626EBC7	741, služební pes je v akci!
 FC1A8F85	Vpřed!
 69E0EB10	Hej! Pojďme dál!
 32967D43	Tudy!
@@ -134,7 +134,7 @@ F76C1766	Všichni jděte dál!
 5DD24AF1	Přestaň!
 438B1663	Hej, zastav! Hned teď!
 B9B3877F	Rozjížděj! Hned!
-CB6DAAF3	Civilistům vstup zakázán! Vzdalte se! Vzdalte se!
+CB6DAAF3	Žádní civilisté! Zpátky! Zpátky!
 32E9F3DD	741, potřeba záloh!
 3F1D0C3B	741, potřebujem posilu, hned!
 4D096CA9	Vpřed!
@@ -145,7 +145,7 @@ CB6DAAF3	Civilistům vstup zakázán! Vzdalte se! Vzdalte se!
 80348FAB	Podezřelý se právě schoval támhle!
 565888BA	Ehm, co?
 697E2F05	Hej! Ee...
-503EC763	Zastav, kde stojíš!
+503EC763	Ani hnout!
 605C679E	Ani se nepohneš, kurva.
 00912D49	A dost! Zatýkám tě!
 02360B5C	Střílejte do ní! Střílejte do ní!
@@ -162,7 +162,7 @@ CB6DAAF3	Civilistům vstup zakázán! Vzdalte se! Vzdalte se!
 0E6649DE	Odhoď to! Odhoď to!
 0F379205	Policejní akce! Vystupte s rukama nahoře!
 13148BEF	Už to nezkoušej.
-1418AD8F	741, přijel jsem!
+1418AD8F	741, na místě!
 1581230D	Všichni ven! Dokud to jde po dobrým!
 16425214	Pane! Musíte ustoupit.
 165E46FA	741, ztratil jsem skupinu z dohledu. Začínám pátrat.
@@ -182,7 +182,7 @@ CB6DAAF3	Civilistům vstup zakázán! Vzdalte se! Vzdalte se!
 2527D101	Neschovávej se, zasranče! Vylez sem!
 2550ADE4	Vidím, co máš v ruce. Hned budeme mít průšvih. Rozumíš?
 271C195F	Jen dělám svou práci.
-272B8A98	741, místo je obsazeno. Začínám prohlídku.
+272B8A98	741, na místě. Začínám obhlídku.
 2803D438	741, nevidím! Začínám hledat...
 29EF434E	Hele. Jedem? Protože já jsem připraven.
 2B860DA8	Dost. Vypadni. Tak.
@@ -194,10 +194,10 @@ CB6DAAF3	Civilistům vstup zakázán! Vzdalte se! Vzdalte se!
 308E9C22	Poslední varování! Vylez, hned!
 3496F362	Více varování nebude! Stůj, nebo vystřelím!
 34B0F175	Negativní.
-352F8361	Hej, dispečinku, popíšeš ten hledaný vůz?
+352F8361	Hej, centrálo, popíšete mi to vozidlo?
 35DC7E9F	741, potřebuji posilu!
 35E65C03	Chytíme ji!
-36492CED	741, připravenej!
+36492CED	741, můžeme!
 37F0B3A5	Za míň lidí zastřelí...
 39720C6B	Jdu hledat podezřelýho!
 3A57EBB2	Hej! Odstup to vozidlo, civile!
@@ -207,9 +207,9 @@ CB6DAAF3	Civilistům vstup zakázán! Vzdalte se! Vzdalte se!
 3BD43EA7	Polož zbraň!
 3C033BDD	Ještě jeden!
 3C1B7EF3	Víš co? Dokud neuslyším řev, není to moje starost.
-40B99243	Prorážíme! Hej! Prorážíme!
+40B99243	Vnikli dovnitř! Hej! Vnikli dovnitř!
 4110FD87	Říkal jsem, ani se nehni. Poslední varování!
-42A147A1	741, to je on! Jdu na to!
+42A147A1	741, to je on! Zasahuju!
 44326685	Hej! Nemáte povolení být v týhle zóně.
 455899E3	741, nedaří se mi najít ani jedno. Hledám...
 468319BE	Proč ti zatracený lidi nechápou? Je potřeba pár facek, aby věděli, kdo tady velí.
@@ -220,7 +220,7 @@ CB6DAAF3	Civilistům vstup zakázán! Vzdalte se! Vzdalte se!
 4B2A20C4	Nikde ho nevidím!
 4BBD2ACA	Centrálo, jedu.
 4C2AFAB1	Kdo ho chytil?
-503DFD48	Centrála, mám tu vážnou nehodu!
+503DFD48	Hlásím vážnou dopravní nehodu, centrálo!
 516A187A	Nevidím střelce! Střílí na mě!
 5374AB47	Otočte se. Tudy se nesmí jet!
 574B5512	Musíš mě respektovat. Jasný? Sleduju tě.
@@ -232,9 +232,9 @@ CB6DAAF3	Civilistům vstup zakázán! Vzdalte se! Vzdalte se!
 5C18C85B	Vidíte je někde?
 5C718779	Co to, sakra, bylo?
 5D35907D	Jdu dovnitř!
-5D70CD1F	741, potřebujem urgentně leteckou podporu!
+5D70CD1F	741, okamžitě žádám vzdušnou podporu!
 5D76CB13	Hej.
-5DA646E2	Blokujte ze všech stran! Do toho!
+5DA646E2	Zablokujte je! Jdeme!
 5DB13C5B	Vypadni! Říkám, vypadni, kurva!
 64485189	Stůj, nebo vystřelím!
 65A6A38D	Podezřelý má taser! Pozor!
@@ -249,7 +249,7 @@ CB6DAAF3	Civilistům vstup zakázán! Vzdalte se! Vzdalte se!
 6BF92DA9	Identita potvrzena! 741, blížím se!
 6C0C1605	Nestřílej! Přestaň! Nedělej to!
 6C110A5C	Vidím ho!
-6C33CA5F	Kupředu, civile.
+6C33CA5F	Pokračujte, civile.
 6C63234D	Dali jim elektrošok!
 6C63AAAB	Našla něco!
 6D6235BC	Policie! Co jsi udělal?
@@ -297,7 +297,7 @@ CB6DAAF3	Civilistům vstup zakázán! Vzdalte se! Vzdalte se!
 9DC77926	Centrálo, myslím, že nás někdo sleduje. Sleduju je.
 9EC9EFB5	Zahoď ten nůž!
 9FD0358D	Fuj. Do toho se nebudem kurvy šťourat. Mám důležitější věci.
-A0293384	Nezvolňují plyn!
+A0293384	Nezpomalujou!
 A13B23D9	Sledujte východy!
 A5B5F578	Mluví s tebou policista.
 A65DF1FD	Slez z motorky.
@@ -350,7 +350,7 @@ D9171E05	Paní, budete muset přesně říct, co se tu stalo.
 DA3AE202	Posily! Kde je mrdanej posila?
 DA3D6EB5	Rozumím. Dobře. A teď vypadni. Tak nazdar.
 DA947981	Na pozici!
-DB2369AE	741, identita potvrzena! Jdu do akce!
+DB2369AE	741, totožnost potvrzena! Zasahuju!
 DB2F8FA0	Toto není prosba, civile, ale rozkaz!
 DBA2061A	Už dost toho... Pojď se mnou! To se stane, když se chováš neuctivě!
 DCDE3777	Hej! Dost!
@@ -359,7 +359,7 @@ DD1DF585	Centrálo, tady je pár zraněnejch!
 DE3E1245	Tentokrát ti to pustím. Ale příště už upozornění nebude. Pamatuj si to.
 E04685E9	Hej! Slyšíš mě?
 E05C5F00	741, rychle potřebujem SWAT!
-E0AB7A91	741, podezřelý nevidím! Začínám pátrat!
+E0AB7A91	741, nevidím je! Hledám!
 E114AC48	Pohněte, paní!
 E1B8343C	Podezřelý má loď!
 E3E230A3	Nic nenajdem. Konec hledání, dispečerko.
@@ -371,7 +371,7 @@ E7F44F7E	Dobře, blbe, zatýkám tě. Ohrožuješ sebe i ostatní.
 E80ABBB0	Hotovo! Ruce vzhůru, kurva!
 E8E2BB1F	Víš co, mohl bych tě za to zatknout.
 EC2CE508	Hej! Jsem policajt!
-EC31CA94	Nevrtej se! Zastav, kde stojíš!
+EC31CA94	Stůj! Zůstaň stát!
 EC77D4D3	Centrálo, možná spatřen furry!
 ED16856E	Potvrzuju, drobná nehoda.
 EDB52EA6	Chceš, abych tě chytil za překážení policii? Tohle je vážný.
@@ -383,7 +383,7 @@ F272A301	Ty... co se tady děje?
 F28C9792	Hej! Auto je na šrot! Uvízli jsme!
 F28DE0A3	Je tam!
 F2E3920C	Sakra! Furry! Vidím furryho!
-F3FEE8B2	Jsi blbej? Takhle se to nedá. Jdi ven.
+F3FEE8B2	Máš něco s hlavou? Takhle se to nedá. Jdi ven.
 F410A2FC	Vypadni, do prdele!
 F411E7F1	Hej! Zůstaň, kde stojíš.
 F53862D3	741, právě jsem přijel taky.

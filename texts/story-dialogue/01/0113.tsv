@@ -25,19 +25,19 @@ hash	text
 1F9AE7B7	Tak jo! Hotovo.
 1FC49D7D	Jdi do prdele!
 207B94CE	Chceš, abych zavolal policajty?
-20BAF6EE	Tady máš všechno, teď jdi! Hned pryč!
+20BAF6EE	Tady máš všechno, tak už běž! Běž hned!
 21A74AC5	Můžu ti s něčím pomoct?
 21D5BD5D	Poslouchej... já... já prostě půjdu, jo?
 2434A76B	Hej! Mluvím na tebe!
 28096A0B	Nevím...
 28A80AB2	Dobře...
-2919CB04	Nevím, co se tu snažíš udělat...
+2919CB04	Nevím, o co se tu snažíš...
 2A2711ED	Security, tady!
 2A68C16F	No tak...
 2BC939FC	Ne, ne, ne! Jdi si čurat!
 2CE2AD09	To je ono.
 2D9799B7	Bože můj... Dobře, dobře!
-2FD67428	Promiň, bereme jen hotovost. Ale můžete použít ten bankomat tamhle.
+2FD67428	Pardon, bereme jen hotovost. Ale támhle můžeš použít bankomat.
 371EAED2	To je fakt otravný...
 3BBEE96A	Dobře, tak jo!
 3BE6DF83	Ne! To neudělám!
@@ -53,12 +53,12 @@ hash	text
 496E06A3	Co to děláš?
 4B41C35B	Jdu! Dej mi jen vteřinu.
 4BC9D826	Potřebuju policajty. Někdo se vloupal.
-4C4CC372	Dochází k loupeži. Potřebujeme policii okamžitě!
+4C4CC372	Máme tu loupež, potřebuju tu policajty, hned!
 51C90852	Teď opatrně.
 5290A39C	Zavolám policajty, fakt zavolám...
 559A3732	Vážně? Zase?
 579518A2	Žádný prachy, žádný nákup.
-581CBB0D	Proč ses vrátil?
+581CBB0D	Co tu zase děláš?
 591A5A9A	Jdu! Jdu!
 5A3F766F	Užij si to s tím cvokem.
 5B03E19D	Kurva, běž do prdele!
@@ -66,15 +66,15 @@ hash	text
 5CF5FED7	Díky, stavte zase.
 5D267D15	Děkuju.
 5D6738B8	Dobře. Tentokrát tě pustím.
-5E37ED90	Radši bych tě tu už neviděl!
+5E37ED90	Ať už tě tu nikdy nevidím!
 5FDE1C6D	Jdu na to.
-6074B6F8	Prostě to vem, jasný? Vem všechno!
+6074B6F8	Prostě si to vem, jo? Vem si všechno!
 610A3393	Teď je na vás, abyste s nimi něco vyřešili.
 62F76E6E	Ach!
 6665D2E0	Vážně, odjeb se ode mě, kurva!
 6907CA85	Hej, co to sakra děláš?
-6D45921E	Prosím, dal jsem ti všechno, jen mě nech být...
-6F22F08F	Bože... jen... nemůžu dýchat... Bože...
+6D45921E	Prosím, dal jsem ti všechno, prostě mě nech bejt...
+6F22F08F	Bože... Já... nemůžu dejchat... Bože...
 6F68CB69	Jen ne ty znova!
 7269D21C	Jo, tady jsme skončili.
 735C8F8D	Hele... díky...
@@ -91,7 +91,7 @@ hash	text
 84796425	Hej! Opatrně!
 85736C74	Hej, no tak.
 87379874	Jo? Haló?
-8C60E958	Chceš, abych zavolal policajty? Rád bych.
+8C60E958	Chceš, abych zavolal policajty? Zavolám je moc rád.
 8CD40D53	Prosím, nedělej to!
 8D7FC1B6	Čau...
 8E0A76AD	Věř, že se nechce vracet.
@@ -99,7 +99,7 @@ hash	text
 8F626BAB	Našel jsem tě.
 8FEE7839	Nech mě bejt!
 945B6118	Kurva, kurva...
-94DD09F1	Zavolám ochranku! Opravdu to chceš?
+94DD09F1	Zavolám ochranku! Určitě to chceš?
 9521CD79	Stojí to za hovno...
 96632BEB	S dovolením.
 98365A4A	Hej, hej! Co?
@@ -121,8 +121,8 @@ AEC89907	Je mi to jedno.
 B02C4C40	Prostě... vypadni s tímhle!
 B58B6289	Bude potřeba kopnout víc!
 B59693A2	Hej! Tam nesmíš!
-B60C9242	Mrkni dozadu. Když se ti něco bude líbit, je to tvoje, jasný?
-B7E23398	Ne, ne, ne. Tady tohle neprojde.
+B60C9242	Podívej se dozadu. Jestli se ti tam něco líbí, je to tvoje, jo?
+B7E23398	Ne, ne, ne. Tady tohle dělat nebudeš.
 BD19E73F	Neopovažuj se!
 BF09FFC1	Kurva! Střílel jsi do mě!
 C20402B3	Není to moje věc.
@@ -160,7 +160,7 @@ F34B17E7	Co tady děláš? Odejdi!
 F5F978E0	Ne!
 F8AA44FD	Co to sakra bylo?
 F9E492CC	Hej! Nedělej to!
-FA5586E5	Tohle nebudu tolerovat! Fakt ne!
+FA5586E5	Tohle si líbit nenechám! Nenechám!
 FA8AA092	Ne. Ne, ne, zas ne!
 FADC9684	Teď je čas odejít.
 FC7773B5	Pomoz mi... Bože, pomoz...

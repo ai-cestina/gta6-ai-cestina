@@ -5,7 +5,7 @@ CB3B723C	Co to, sakra?
 B9434E4C	Hej, co?
 786ACD44	Čisto!
 A22120B0	Mám čisto!
-4BE77234	Střílej!
+4BE77234	Vystřílejte to!
 41925D8A	Střílej do nich!
 6F6DC440	Aha. Máš štěstí, že jsem v práci. Jdi...
 98C296F1	Jo, dobře, na to neskočím. Zmizni odsud.
@@ -57,7 +57,7 @@ D3B44771	Okamžitě do zadku dostaneš elektrošok!
 5E27599C	Žádný prudký pohyby, stůj klidně.
 3F9DD724	Vypadni! Nebo tě tady rovnou pošlu k zemi!
 2D5C32A1	Jdi odsud dřív, než to bude problém.
-0F57ABC2	Jsi v prdeli, kurva! Sám sis to způsobil!
+0F57ABC2	Jsi v prdeli, kurva! Za to si můžeš!
 F9D580BE	Mí chlapi už jedou, konec hry pro tebe!
 BD743F50	Jseš další idiot, kterej si to vryl do hlavy, že nemá mluvit s poldama?
 0132C684	Haló? Mluv.
@@ -99,12 +99,12 @@ D5B9AEA7	Ruce! Ukažte okamžitě ruce!
 0C679547	Hej! Policie! Stůj!
 5167BAA4	Vidí to někdo?
 153D4220	Vidí to někdo?
-27439B43	Slyšíš? Splň to!
+27439B43	Slyšíš mě? Poslechni!
 70CBAE52	Hej, hned teď!
 3A9541E6	Žádný srandičky!
 B36A38EE	Říkal jsem, stůj! Znamená teď!
 8185D52A	Říkal jsem zastav! Hned teď!
-182A44CE	Sakra – zastav, zastav!
+182A44CE	Sakra... ani hnout, ani hnout!
 DB29CA96	Hej! Stůj!
 8E1EBB04	No, jak hezký, chytráčku. Ty chytrý jdu rovnou do basy. Jdeme.
 A0765FB3	Tak vtipný, že vyhráváš cenu! Noc v cele. Čas si to vyzvednout.
@@ -123,7 +123,7 @@ CE72B20A	Kurva, ztratil jsem ho z očí!
 B8485BA2	Vyčistěte terén! No tak, pojďte, pojďte...
 2A8D402E	Dobře, ustupte! Všichni zpět!
 B75219CC	Do prdele! Nevím, proč to nechytlo. Podezřelý se ještě hýbe...
-E921FD6B	PIT se nepovedl! PIT se nepovedl!
+E921FD6B	PIT manévr se nepovedl! PIT manévr se nepovedl!
 0D2C7D18	Hej! Jsem tu přišpendlenej! Pomozte!
 DB66998D	Do prdele! Pomozte mi tady!
 D119922A	Policie! Ani hnout!
@@ -138,7 +138,7 @@ FFF7F86E	Ustupte, prosím!
 F2495D11	Hej, couvni!
 39A60DD6	Hele, tady, tady!
 49D92E3C	Do hajzlu! Ke mně!
-AF0E098A	Ještě krok – a dostaneš taser!
+AF0E098A	Jsem kousek od toho, abych ti dal paralyzérem!
 77E81B33	Dám ti bouchnout! Spolupracuj, nebo to rozpálím!
 0856C5D3	Hej, přestaň!
 348D1E3F	Přestaň!
@@ -152,7 +152,7 @@ DC97B70F	Výstřely!
 CAE213A4	Střelba! Opakuju, střelba!
 FC98F711	Máme střelbu!
 47D23F86	Tohle není představení. Hýbejte se, hýbejte...
-10054FF1	Udržujte průchod volný! Pohněte se!
+10054FF1	Nestůjte tu, lidi! Jděte dál!
 039AA8DD	Hlídej ho! Má zbraň!
 07A13B26	Paní, řekněte, co se tu děje?
 0CD20148	Zpátky! Koukej couvnout!
@@ -162,7 +162,7 @@ FC98F711	Máme střelbu!
 11076F28	Nezastaví se! Sakra, nezastaví se!
 120C73AA	Koukni na jeho ruce!
 17920BDA	Použijeme sílu...
-17D67DA9	Wow! Ztrácí kontrolu, dispečerko!
+17D67DA9	Jú! Dostali smyk, centrálo!
 180ED3F5	Hej, schovej tu zbraň. Tady ji držet nesmíš.
 196D9374	Sakra! Oni utíkají! Podezřelý pěšky! Honím je!
 19BBF278	Centrálo... podezřelý může být opilý. Jdu to zkontrolovat.
@@ -188,14 +188,14 @@ FC98F711	Máme střelbu!
 29778EE5	528, máme dopravní nehodu, nic vážnýho...
 2ACBF8BC	Mají zbraň!
 2E40805B	Chytil jsem tě, ty furry zrůdo!
-3093A1FC	Zasaď mu to!
+3093A1FC	Našij to do něj!
 31304D91	Dej elektrošok!
 345C8686	Už jdou!
 3462062D	Pane, řekněte mi, co se tady děje.
 353CC394	Sakra, dispečere! Ztratil jsem je z dohledu...
 353FFC60	528, připraven!
 359FD3D0	Poslední varování, polož zbraň!
-35C70A2E	Dispečer, můžu PIT manévr?
+35C70A2E	Můžu na PIT manévr, centrálo?
 35D5F011	Hej, hej! Žádný takový hovadiny!
 367CB143	Jo, to je ona! Jdu na to!
 36CED9C6	Vylez z auta hned!
@@ -228,9 +228,9 @@ FC98F711	Máme střelbu!
 53BEA2F1	Dostanu policejní posilu?
 541569FA	Jé, mají taser! Dávej pozor!
 54D2E6AF	Neopakuj to! Slyšíš? Vypadni!
-55DF68C0	Jsi blbej? Tady to nejde! Ven s tím.
+55DF68C0	Máš něco s hlavou? Tady to nejde! Ven s tím.
 560DECD6	Hoď to! Poslední varování!
-56C4AEBA	Probojovali se!
+56C4AEBA	Vnikli sem!
 56E139A9	Někdo ji viděl?
 5781D901	Zavřete všechno! Neutíkaj!
 58CB67A4	Na místě, dispečere.
@@ -308,8 +308,8 @@ FC98F711	Máme střelbu!
 9C969E2C	Identita potvrzena. Identita potvrzena, startuju!
 9EB50F96	Zablokujte ho! Zablokujte!
 9EF9CDAA	A dost! Zatýkám tě!
-A016D529	Schovává se za krytem!
-A1DA39AC	Schovává se za krytem!
+A016D529	Kryje se!
+A1DA39AC	Kryje se!
 A267D20F	~sl:0:2.52~Centrálo, potvrzuju, máme tu vozidlo furryho!~sl:0.29~Kdo ví, jaký zkurvený hovna tam maj, jdu dovnitř!
 A26C5506	Jo, tady jsou, dispečere. Přibližuju se...
 A2AA7B43	Lehni! Lehni na zem!
@@ -318,7 +318,7 @@ A44CE194	Musíš jít hned teď!
 A460A886	Ztratili jsme je... pročesáváme území!
 A49AE1D6	Nebudeme se ptát podruhé!
 A49DDEDA	Tak jo, naštval jsi mě, už s tím končíme!
-A4DC1158	Zamkni se. Zamkni se!
+A4DC1158	Sklapni. Sklapni!
 A51D4CDA	Zmrde!
 A5FFCDEE	Nezáleží, nemám na to čas...
 A74A318A	Ustup z cesty!
@@ -366,7 +366,7 @@ CB9C4E6B	Tohle není hra, jasný? Pohněte se!
 CC14D158	528, možná tam je jeden z těch furries! Drž posily připravený, půjdu to zkontrolovat...
 CC8CC881	Kurva ty civilisti... přísahám bohu...
 CCC031DC	Nestřílej! Už jsem skončil! Prostě jdi!
-CF1C14F1	Jo, 528 jedou.
+CF1C14F1	Jo, 528 na cestě.
 CF3A9300	Jen chci získat odpovědi. Nepomůžeš – budem mít průšvihy...
 D02759AD	Nemám ponětí...
 D032FA1B	Vypadněme odsud. Ať ty detektivové konečně něco dělají...
@@ -375,13 +375,13 @@ D1758F4C	Jo, mám na očích možný auto.
 D413B8BE	Co to, kurva, bylo?
 D57FA27D	Nepodněcuj mě, jdi svou cestou.
 D5ED0C68	Poslední výzva! Vypadni hned!
-D8A67603	Hýbni se, hýbni!
+D8A67603	Hýbej se!
 D8BF1B12	Musí být někde tady, do prdele!
 D9E689AE	Hej! Co sis myslel, že tě nenajdem?
 DA0ABA83	Policie! Mám tě! Konec hry!
 DBCF7F3C	Centrálo, můžete, prosím, ještě jednou popsat auto?
 DCD14EBE	Podezřelý teď v autě!
-DF0276D5	Jo, tihle jsou to. Chytám je.
+DF0276D5	Jo, jsou to oni. Jdu je zatknout.
 E05848DE	Hej, čau...
 E05EF867	Potřebuješ něco od nás, že jo?
 E06A7169	Jé, máme tu pěknou bouračku!
@@ -390,7 +390,7 @@ E1F3DEB3	~sl:0.76:2.34~Jo, nestojím o to, aby po mně pojmenovali ulici.~sl:0.3
 E2AAC17F	Hej, schovej tu zatracenou věc.
 E2F59DBF	Uch, kurva! Kurva... do prdele se vším...
 E3F28AD5	Hej! Neběž!
-E436207A	Na to zapomeň!
+E436207A	Ani náhodou!
 E9846037	Aaaaa, zastav! Přestaň utíkat!
 E9BFFD91	Máš štěstí, že se mi nechce vyplňovat papíry. Ber to jako varování. Už se neser!
 EA8A8371	Ruce nahoru, ať vidím!
@@ -404,7 +404,7 @@ EDAE69C7	Centrálo, utíkaj!
 EF282E6A	Ztratil jsem je z dohledu
 EFC5DDBD	Zkusím další PIT, dispečerko!
 F133743C	Ach! Za to zemřeš!
-F19CBEAE	Další auto! Zloduch přestoupil do jinýho auta!
+F19CBEAE	Nové vozidlo! Pachatel je v novém vozidle!
 F55ADA92	Mám tě, blbče!
 F6457BBF	Jo, jsem tady.
 F7C366E4	Do úkrytu!

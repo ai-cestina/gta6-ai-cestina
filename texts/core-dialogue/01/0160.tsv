@@ -24,7 +24,7 @@ D146D8E3	V trailer parku jsem našel nějaký divný boxerský zápas. Připouta
 4C642537	Vidí to někdo, aspoň někdo?
 D24075D5	Musíš odejít, tady být nemůžeš...
 DFDC1110	Hej! Tohle je zakázané pro veřejnost, vypadni odsud!
-157B177E	Zkurvený ozbrojenec!
+157B177E	Ten hajzl má zbraň..!
 EF33CAEC	Pozor na tu zbraň!
 B6BF9AB4	Hej! Hej, ty!
 C8733E1B	Hej! Hej!
@@ -40,10 +40,10 @@ DD07959C	Dobře, teď klid...
 D3FBAFE7	Prostě... jdi.
 6CF105DF	Ne, jdi do háje, jsi zatčenej!
 7EAB2953	Dobře, dost. Jsi zatčenej.
-3ABBDB56	Jedem po pneu!
+3ABBDB56	Střílím po pneumatikách!
 EB79BCD3	Střílím do pneumatik!
 0458FA04	Tamhle jsou!
-8416797D	Hej! Zastav!
+8416797D	Hej! Stůj!
 4F9140ED	Policajt je zraněnej!
 6162E490	Máme tu zraněnýho policajta!
 E82B94C2	Přestaň hned!
@@ -75,7 +75,7 @@ D593BE0E	Všichni hned zpátky!
 55C96477	Ukaž ruce!
 E3FE00E2	Ruce vzhůru! Teď hned!
 76623470	Jasně, jedu na místo.
-2870988E	632 přijíždí...
+2870988E	632, jedu tam...
 BC73C31B	Centrálo, potřebuji posily!
 92426EB5	632, potřebujem posily, hned!
 A7658727	Radši se uklidni, nebo budem mít problém, chápeš?
@@ -123,7 +123,7 @@ E3C500E7	Vpřed!
 563465C4	Tak jdeme!
 1348C84D	Nevidíš, že mám něco na práci?
 25826CC0	Nemůžu pomoct, jděte dál...
-E84A5D2D	Vypadá to na lehkou havárii, nic vážnýho...
+E84A5D2D	Vypadá to na menší ťukanec, nic moc vážného...
 A0B74E08	Kurva, auta jsou tu rozházena všude...
 B6485B60	Centrálo! Možná vidím našeho podezřelýho! Zkouším potvrdit...
 6E284B19	Centrálo! Zdá se, že vidím našeho podezřelýho!
@@ -174,17 +174,17 @@ E650CC39	Hoď ten nůž pryč!
 5C03A98A	No tak... stůj!
 A4E48AEE	Hej, zastav tady!
 C81BD15C	Tak, dostal jsem tě!
-A66C3A16	Všechny ke vzduchu!
+A66C3A16	Dej ty tlapky nahoru!
 9426158A	Tlapky nad hlavu!
 415F71EF	Zůstaň na místě. Nepohybuj se.
-521B136A	Zastav.
+521B136A	Ani hnout.
 B0E539B4	Policie! Zastav hned!
 1E119427	Policie! Zůstaň stát!
 449FF95A	Ruce vzhůru a nehybně!
 3234D484	Ruce, ať vidím!
 3F67610D	Ztratil jsem ho z dohledu!
 2E283E8F	Ztratil jsem podezřelého z očí!
-6F33E6F1	Dávej se!
+6F33E6F1	Seberte se!
 09971BB5	Když uvidíš pohyb, střílej!
 13A72A77	Ti prodavači tablet radši ať nic nedělají, aniž by nám řekli...
 DF5BC1E1	Dejte vědět, jestli na místě najdou nějaký zbylý prášky.
@@ -204,7 +204,7 @@ C0296178	Na zem! Na zem!
 60625722	Už někdo zkontroloval Delights? Sám bych to udělal, ale nedostanu se tam.
 6B166C8A	Prohlídneme to u parkoviště přívěsů? Odtamtud lezou všechna ta opilá zmrdská svinstva.
 10B0B808	Pamatujte, ten zmrd může bejt sjetej. Nemusí ani cejtit bolest, takže jak ho uvidíte, vyprázdněte do něj zásobník!
-015E3A41	Přijel jsem 632!
+015E3A41	632, jsem na místě!
 036399F3	Poslouchej, nezajímá mě, co děláš, jen mě do toho netahej.
 0495DFE3	Někdo je vidí?
 05A65D8B	Chceš bejt zatčenej? Jdi dál.
@@ -225,7 +225,7 @@ C0296178	Na zem! Na zem!
 157E5662	Narazil jsi na špatnýho!
 15CDBCCC	Buď odejdeš, nebo budeš zatčen!
 1ACF4100	Centrálo, jsem na místě události.
-1B9EA811	Chraňte budovu!
+1B9EA811	Zajistěte budovu!
 1C7E88AF	Poslední šance, vzdáš se!
 1C9E40A9	Nezajímá mě to, ale teď jsi na mým černým seznamu...
 205FA8A3	Je ozbrojená!
@@ -272,7 +272,7 @@ C0296178	Na zem! Na zem!
 4BA311AA	Ztratil jsem ji!
 4F18EEF7	632, taky přímo na místě činu...
 5007FEB9	Potvrzeno.
-506AEDC4	632, na místě mrtvej strážník...
+506AEDC4	632, máme na místě mrtvého policistu...
 508B6ECF	Hej, poslednímu civilovi, co se mnou tak mluvil, má pořád drát přes čelist. Chceš taky?
 50CDE20D	Centrálo, potřebujem vzdušnou podporu, jsme pod palbou!
 512787F3	Ehm, dobře?
@@ -288,7 +288,7 @@ C0296178	Na zem! Na zem!
 5AAC63EA	Člověče, jdi dál...
 5B0655CF	Ššš, něco jsem slyšel!
 5BBAB38A	Do hajzlu, náš podezřelý zrovna někoho napadl!
-5CF6394A	632... žádný tam není...
+5CF6394A	#... nic tu není...
 5EDFF477	Kurva, ech... Za to sedíš, ty nemocnej hajzle!
 5F2F7763	Blesk! Blesk!
 5F40FC2B	Policie! Už není úniku! Vylez s rukama nahoře, ať tě vidíme!
@@ -296,7 +296,7 @@ C0296178	Na zem! Na zem!
 5FD53340	Potřebuješ něco?
 62C86DB1	Centrálo, myslím, že nás někdo sleduje...
 630FF4F2	Vidíš ho?
-648B789A	Hej, elektrošok, elektrošok!
+648B789A	Hej, paralyzér, paralyzér!
 65E856BA	Jo, jasně, žádný problém...
 665BD62A	Jsou tam nahoře!
 66B1E83B	Kde jsi? Schoval ses na díru nebo co, úchyle?
@@ -308,7 +308,7 @@ C0296178	Na zem! Na zem!
 6C9396AF	Na zem!
 6D660528	Podezřelý přestoupil do jinýho auta!
 6F325789	Lehni si na zem...
-70546C97	Zanechali auto.
+70546C97	Odstavili vozidlo.
 70F91F37	Stůj! Stůj! Otoč se zpátky!
 72A4672A	Policie! Vzdávejte se!
 72CC5E5A	Uhni stranou, hned!
@@ -317,7 +317,7 @@ C0296178	Na zem! Na zem!
 7475D7B1	Jste tu dlouho, paní? Možná byste řekla, co se děje?
 759F0A02	Jestli se hned nevzdáte, bude vám HODNĚ hůř!
 75D41DDC	Můžu sem dostat posily?
-760B04BE	Zatlačili jsme ho do kouta!
+760B04BE	Máme ho v pasti!
 76533B7A	Budeš se mnou mluvit, nebo budu muset použít pouta?
 76699AF7	Střílej na něj!
 774E52CB	Hej! Příliš blízko, couvni!
@@ -325,7 +325,7 @@ C0296178	Na zem! Na zem!
 77EB7807	Tady jsou, naši hlavní podezřelí. Blížím se, dispečere...
 791CED57	S tebou si nehraju, přestaň!
 7AF211F7	Ty! Tady nesmíš, otoč se...
-7B056455	Hej, ty, nehni se!
+7B056455	Hej, ty, stůj!
 7B472E18	Co jsi mi to právě řekl? Jsem policajt, hňupe!
 7BEA0908	Tak by nemluvil, kdyby dýchal přes trubku...
 7E06590D	Můžu je zastavit! Dispečere, můžu to zkusit otočit?
@@ -421,11 +421,11 @@ D493C1AE	Nemáš kam utéct, vzdej se!
 D5EC39E5	Centrálo, nutně potřebujem SWAT!
 D63251B4	Vypni motor!
 D6DEE371	Radši se ukliďte, nebo si budu muset odpracovat svůj.
-D8024BA1	Opatrně, elektrošok!
+D8024BA1	Bacha na paralyzér!
 D843D10D	Kde je střelec?! Nevidím ho!
 D99D3D68	Kurva. Tady je pár mrtvol...
 D9DDB2BB	Znovu je omráčte!
-DE52D667	Použijte elektrošok!
+DE52D667	Dejte mu paralyzérem!
 DFB3FBF1	Centrálo, končím.
 E0E623B3	Podezřelý na motorce!
 E0E8949C	Hej, řekneš mi, co se tady děje?
@@ -433,7 +433,7 @@ E192557B	632, možná tady něco mám... Snažím se ověřit totožnost, počke
 E22DEF91	Málem jsi přejel policajta, šílenče!
 E2B04BDA	Hej, odkud se bere taková neúcta?
 E34C4F86	No, super, tentokrát budeš hodnej?
-E579BDA8	Pfff, jednou tě někdo pořádně praští po palici...
+E579BDA8	Pff, jednou ti někdo ten rozum do hlavy vtluče...
 E5AA1F8A	Mohl bys položit tu věc?
 E722C7B5	Řekl jsem, mlč!
 E8B5C149	Policie! Všichni mi tu přijdete vinní!

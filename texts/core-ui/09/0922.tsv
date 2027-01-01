@@ -1,6 +1,6 @@
 hash	text
 019F901B	Spolehlivý pickup s docela velkou ložnou plochou. Plynulý a aerodynamický.
-01EF05D1	Pevný moderní pickup s velkou kabinou, vhodný pro různé práce.
+01EF05D1	Robustní moderní pick-up s velkou kabinou, ideální na nejrůznější práce.
 0264DC64	Tradiční lehké sportovní kupé s klasickým designem 1980~case_lower~s~case_end~.
 028CD3A1	Vysoce specializované terénní vozidlo určené k rychlé přepravě několika pasažérů v mokrém terénu.
 03390CBC	Malé SUV, které policie používá tam, kde by větší auto neprošlo či bylo nepraktické.
@@ -32,23 +32,23 @@ hash	text
 1620C914	Rychlá motorová loď se dvěma motory. Malá, ale spolehlivá, často používaná ke sportovnímu rybaření.
 16887F07	Crusher
 16FD328A	Lehký terénní motocykl, ideální na motokros. Velmi mrštný.
-17DFDB05	Extrémně lehká terénní motorka. Ta nejjednodušší, jaká jen existuje.
+17DFDB05	Ultralehká terénní motorka. Jednodušší motorku nenajdeš.
 19600FAD	Superauto připravené na trať s hydraulickým spoilerem. Často s pokročilou ochranou.
-19EC9FA7	Pevný těžký náklaďák, většinou převáží ten nejšpinavější a nebezpečný náklad.
+19EC9FA7	Robustní těžký náklaďák, často se používá na nejšpinavější a nejnebezpečnější zakázky.
 1A6C0997	Pevně postavený luxusní sedan. Všestranný a schopný, s odvážným moderním tvarem.
 1A752935	Dvouvrtulový lehký letoun pro náklad nebo malé skupiny cestujících.
 1A92CCE7	Taco dodávka
 1AB23370	Lehký, nízký offroad bugina. Speciálně navržená pro bláto, písek a podobný povrchy.
 1B644F90	Přívěs
 1BFB883A	Rychlý čtyřmotorový motorový člun, používaný policajty na hlídky a pronásledování. Má pokročilé ochranné funkce.
-1D4B1BBC	Všestranný offroadovej terenák. Malej, ale pevnej a hodně obratnej.
+1D4B1BBC	Všestranný užitkový terénní vůz. Malý, ale robustní a velmi obratný.
 1D4E18E2	Autobus k pronájmu
 1D988D94	Lehká elektrická koloběžka, oblíbená mezi dojíždějícími do práce pro pohodlí a nízké náklady.
 1DAC6AF1	Ikonické sportovní auto se zaobleným profilem a kompaktním designem z 80. let~case_lower~. s~case_end~. Často má pokročilé zabezpečení.
 1DF34D1C	Jasnej, velkej SUV s mohutnou a dominantní siluetou. Obvykle má moderní ochranu.
 1F286ACE	Sportovní luxusní sedan s aerodynamickým tvarem, často má moderní zabezpečovací systémy.
 1F2BD642	Drsný americkej pick-up, co ustál zkoušku času. Pevnej a univerzální.
-1FDC54A6	Elektrická tříkolka na pomoc s přesunem.
+1FDC54A6	Tříkolový elektrický skútr sloužící jako pomůcka pro osoby s omezenou pohyblivostí.
 20B842BF	Pevný nafukovací člun se dvěma motory. Obratnej a univerzální, docela rychlej.
 21F75F93	Elegantní superjachta s pěkným interiérem. Většinou má hi-tech zabezpečení.
 22B1035D	Nákladní přívěs
@@ -57,7 +57,7 @@ hash	text
 247E12A8	Přívěs na obilí
 25218EB2	Běžný moderní sedan s pevným designem a prostorným interiérem. Odolný a spolehlivý.
 26F8DFC6	Těžkej pick-up s dlouhou korbou a dvojitýma zadníma kolama. Často má moderní zabezpečení.
-2781F64F	Starýho americkýho kabrioletu s legendárním tvarem z 60.~case_lower~-ých~case_end~. Věčná klasika.
+2781F64F	Starožitný muscle car, kabriolet s ikonickou siluetou z 60~case_lower~. let~case_end~. Nadčasová klasika.
 27BA38B1	Přívěs
 27BE069D	Střední třída užitkových nákladních aut – od stavebnictví po obchod. V Leonidě se dají potkat všude.
 28B42AC7	Těžkej chopper s prodlouženou vidlicí, nízkým sedlem a fakt širokým zadním kolem.
@@ -95,7 +95,7 @@ hash	text
 3A6630FD	Univerzální středně velký pick-up, používaný v mnoha obchodních oborech. Může mít moderní zabezpečení.
 3AC8906B	Populární luxusní sedan s moderním sportovním designem a dostatkem místa pro pasažéry.
 3AD64076	Rozprašovač
-3B7180F4	Lehký vrtulník s prodlouženou kabinou pro víc pasažérů. Častý obrázek na obloze.
+3B7180F4	Lehký vrtulník s prodlouženou kabinou pro více cestujících. Na nebi nad tímhle krajem je běžně k vidění.
 3BBFAD00	Nízký, aerodynamický 1990~case_lower~s~case_end~ sportovní kupé. Občas má moderní zabezpečení.
 3E1B44B7	Policejní Valkyrie
 3E470834	Přívěs
@@ -103,7 +103,7 @@ hash	text
 3F5F0721	Stylové a výkonné americké auto. Pod kapotou není nouze o sílu, někdy má i moderní zabezpečení.
 415B56A0	Sportovní motorka ve stylu 60.~case_lower~-ých~case_end~ let. Pevná, stylová, agresivní.
 4192CA0E	Malá nafukovací člun s tuhou podlahou, co používaj policajti. Ochráněnej moderníma bezpečnostníma funkcema.
-428887C8	Silná dvoumotorová katamaránová loď. Nejlepší do otevřenýho moře.
+428887C8	Výkonný dvoumotorový rychlostní katamaran. Nejlépe se hodí na otevřenou vodu.
 4314B016	Klasický pickup z 80.~case_lower~. let~case_end~ s dlouhou ložnou plochou. Pevnej a drsnej – přežil zkoušku času.
 43502B13	Reklamní přívěs
 438ABB2E	Sportovní, luxusní SUV s agresivním postojem. Pravděpodobně má moderní zabezpečení.
@@ -111,7 +111,7 @@ hash	text
 460B2EE9	Kompaktní moderní pickup s vysokým, masivním profilem. Může mít moderní zabezpečení.
 483A9B33	Policejní Como
 48989456	Stylový americkej muscle car ze 70~case_lower~-ých let~case_end~ s ostrými, agresivními liniemi. Odměna "Ultimate Edition".
-48E935B7	Kompaktní SUV na přelom tisíciletí. Co mu chybí na váze, dohání obratností.
+48E935B7	Kompaktní SUV z přelomu tisíciletí. Co mu chybí na váze, dohání obratností.
 4B163BA1	Policejní Verus
 4B536AFF	Plošinový nákladní vagón
 4BDD8DFA	Kompaktní sedan. Obratný a praktický, může mít moderní zabezpečovačky.
@@ -125,7 +125,7 @@ hash	text
 51534844	Policejní Sandking XT
 516D0F27	Dobře vybavená kompaktní jachta. Štíhlá, sportovní a elegantní.
 5251F9A6	Minivan taxi
-52DEC416	Luxusní sportovní kupé s hladkými, plastickými tvary.
+52DEC416	Luxusní sportovní kupé s tvarovaným organickým profilem.
 53B0F088	Exkluzivní muscle pickup. Klasický styl 50~case_lower~s~case_end~, občas s moderní ochranou.
 56F96A78	Kompaktnej, svalnatej chopper s extra širokým zadním kolem. Rychlej a těžkej.
 570800F0	Klasická ikona Ameriky 80~case_lower~s~case_end~. Poznáš podle širokýho postoje a hranatýho designu.
@@ -143,31 +143,31 @@ hash	text
 5C9A1F3D	Policejní Montagne
 5D59EB5D	Kompaktní a sportovní – ideální pro bláznivý provoz v centru.
 5DE81160	Přívěs za čtyřkolku
-5FD46DCA	Vrcholný vodní skútr: hodně místa a síly na rozdávání.
+5FD46DCA	Špičkový vodní skútr se spoustou míst a výkonem na rozdávání.
 60D007D2	Ikonický 1980~case_lower~s~case_end~ pickup, snadno k poznání podle hranatého tvaru a širokých kol.
 61FFC254	Luxusní italský sporťák, poznáš ho podle velkých větracích otvorů na kapotě. Rychlej, obratnej a většinou s pokročilým zabezpečením.
 62201986	Teleskopický nakladač TH42
-65167B14	Nejmodernější dvoumístný kupé se štíhlým a aerodynamickým tvarem. Obratný a citlivý.
+65167B14	Špičkové moderní kupé se štíhlým aerodynamickým profilem. Obratné a citlivé.
 6591E51B	Prostorný SUV, který kombinuje komfort a luxus s praktičností. Může mít moderní zabezpečení.
 65F104B0	Horské kolo určené do těžkého terénu.
 66E7C38E	Sportovní kompaktní SUV s hladkým, kulatým tvarem. Pravděpodobně má moderní bezpečnostní systémy.
 67088F9E	Spolehlivý furgon s úplně uzavřeným nákladovým prostorem a různými komerčními funkcemi.
 673FFFAF	Přívěs
-68856005	Odolný dodávkový vůz, populární od 1970~case_lower~s~case_end~ díky dlouhé životnosti a jednoduchosti.
-699EE782	Středně velký byznys letadlo na soukromé lety. Už desetiletí volba bohatých Leonidů.
-69B6B24A	Klasický mohutný americkej vůz z roku 1970~case_lower~-ých~case_end~ s přímýma liniema a agresivním vzhledem.
+68856005	Robustní užitková dodávka, od 70~case_lower~. let~case_end~ oblíbená pro svou odolnost a snadné ovládání.
+699EE782	Středně velký tryskáč, často se používá pro soukromé charterové lety. Už desítky let je oblíbený u nejbohatších obyvatel Leonidy.
+69B6B24A	Hranatý muscle car ze 70~case_lower~. let~case_end~, který poznáte podle čistých rovných linií a agresivního postoje.
 6AD459D4	1990~case_lower~s~case_end~ kupé s elegantní siluetou a delším rozvorem než u většiny aut ve třídě.
 6B464BB0	Klasický BMX, ideální na triky a kaskadérský kousky.
 6B532C5F	Moderní, silný americký kabriolet s působivou siluetou. Pravděpodobně má moderní zabezpečení.
 6BE1FC10	Letištní autobus
 6C96C013	Přívěs
 6DB8991D	Klasický sportovní kupé. Agresivní design, nízký podvozek.
-6E188DEA	Elegantní sedan z 90. ~case_lower~let~case_end~ s originálním klínovitým tvarem. Pohodlný a prostorný.
+6E188DEA	Elegantní sedan z 90~case_lower~. let~case_end~ s výrazným klínovitým tvarem. Pohodlný a prostorný.
 6E6C87BB	Moderní luxusní sedan s čistým kulatým tvarem. Prostorný, pohodlný a spolehlivý.
 6F31CEC3	Luxusní SUV s pevným, solidním vzhledem. Často má pokročilý bezpečnostní systém.
 70695C3F	Nafukovací plameňák
 7145074D	Klasický 1990~case_lower~s~case_end~ SUV s jednoduchým, robustním designem a zvýšeným podvozkem. Dobře se jezdí jak po silnici, tak v terénu.
-717F40E1	Rychlá, hbité a neobyčejně prostorná motorová loď téhle velikosti.
+717F40E1	Rychlý, hbitý a na svou velikost neobyčejně prostorný motorový člun.
 71CF7964	Těžký vojenský vrtulník schopný přepravit obrovský náklady. Má pokročilý bezpečnostní systém.
 71F69BC3	Moderní těžký pick-up se širokým, mohutným tvarem a velkým nákladním prostorem. Má moderní zabezpečení.
 72E00B10	Těžký pickup s dvojitýma zadníma kolama a velkou nákladní plochou. Často má moderní bezpečnostní systém.
@@ -185,60 +185,60 @@ hash	text
 7A190FE3	Autobus
 7A7B5BF8	Obratný lehký vrtulník, armáda ho používá už desítky let. S pokročilou ochranou.
 7A9B7105	Přívěsy na kontejnery
-7A9F9264	Luxusní katamaránová jachta. Prostorná a elegantní s velkou zadní palubou. Obvykle má špičkovou ochranu.
+7A9F9264	Luxusní katamaránová jachta. Prostorná a elegantní, s velkou zadní palubou. Obvykle má pokročilé zabezpečení.
 7B1EDB4E	Stará motorka s klasickým designem 70~case_lower~.let~case_end~. Dobře ovladatelná jak v terénu, tak na asfaltu.
 7BA67316	Kit car
 7BA88DD8	Luxusní kupé. Výkonné a stylové, může mít pokročilé bezpečnostní systémy.
-7BCBD756	Starý 1950~case_lower~s~case_end~ pick-up, má sílu a váhu na rozdávání. Někdy střežený moderní ochrankou.
+7BCBD756	Starožitný pick-up z 50~case_lower~. let~case_end~, má síly i váhy na rozdávání. Někdy ho chrání moderní zabezpečení.
 7C3A1F4E	Kompaktní terénní vozidlo, které plavčíci používají k hlídkování na pláži. Ideální do písku.
 7F79EDEE	Vojenský Buzzard
-7FC5515E	Obří rychlý italský sportovní motocykl s velkým výkonem a perfektním ovládáním.
+7FC5515E	Obratný italský superbike se spoustou výkonu a dostatečnou ovladatelností, aby se dal zkrotit.
 8026324E	1950~case_lower~s~case_end~ americká ikona. Výstřední a stylová. Může mít moderní zabezpečení.
 8051AFED	Mrštný vozík, určený pro golfisty a jejich hole po hřišti.
-83052E2D	Obrovský komerční letadlo s dvěma palubami pro cestující – více místa.
+83052E2D	Obrovské tryskové dopravní letadlo komerčních aerolinek. Větší kapacitu mu dávají dvě paluby pro cestující.
 83E76613	Odolnej vozík, od roku 1980~case_lower~s~case_end~ vozí pasažéry po golfových hřištích v Leonidě.
-84BDE358	Kompaktní, pevný terénní vůz do náročného, nerovného terénu. Všestranný, praktický a obratný.
+84BDE358	Kompaktní robustní SUV, které vyniká v náročném a nerovném terénu. Všestranné, praktické a obratné.
 857B1C43	Stále populární americký silák z 70.~case_lower~~case_end~ let. Štíhlý a silný; občas má moderní zabezpečení.
 86D9EBF4	Pevný SUV s kulatýma tvarama a zvýšeným podvozkem, určený na těžší offroad.
 8759A84B	Středně velký obchodní vůz, oblíbený mezi malými podnikateli a řemeslníky. Prostorný a spolehlivý.
 87B21323	Retro sportovní auto s hladkými tvary a nízkým podvozkem. Často má moderní zabezpečení.
-886EC72B	Dvoumotorový lehký vrtulník se štíhlým, aerodynamickým trupem.
-89050E99	Elegantní kompaktní sedan s výraznou siluetou 60.~case_lower~s~case_end~. Někdy má i moderní zabezpečení.
+886EC72B	Dvoumotorový lehký dopravní vrtulník se štíhlým aerodynamickým trupem.
+89050E99	Elegantní kompaktní sedan s nezaměnitelnou siluetou 60~case_lower~. let~case_end~. Někdy má moderní zabezpečení.
 8A2735C1	Všestranný náklaďák, používaný v různých obchodních a průmyslových pracích. Může mít moderní bezpečnostní funkce.
 8AA888BB	Starodávný muscle truck s výjimečně čistými liniemi. Může mít moderní bezpečnostní systémy.
 8B205D2B	Blast
-8B3BFBB0	Čistě 70~case_lower~s~case_end~ styl. Přímky, dlouhá kapota a prostorný kufr.
+8B3BFBB0	Čistý styl 70~case_lower~. let~case_end~. Elegantní rovné linie s výraznou protáhlou kapotou a prostorným kufrem.
 8BE51C47	Velké, pevné SUV s dost koní a spoustou prostoru. Hodí se na různé účely.
 8CC1910E	Kompaktní auto, přizpůsobené do terénu. Má typické křivky a zvýšený podvozek.
-8E3BA1EB	Oblíbený pick-up s vyšším podvozkem a většíma kolama na jízdu v terénu.
+8E3BA1EB	Oblíbený pick-up se zvýšeným podvozkem a velkými koly do nerovného terénu.
 8E3CDC75	Kontejnerové přívěsy
-8EA79A7D	Univerzální střední náklaďák – od sběru odpadu po přepravu nákladu.
+8EA79A7D	Univerzální střední náklaďák s využitím od svozu odpadu po přepravu nákladu.
 8EC6F5C1	Vodní taxi
-90AD4D31	Lehkej skútr, ideální na jízdu přeplněnými ulicemi a úzkýma uličkama.
+90AD4D31	Lehký skútr, ideální na přeplněné městské ulice a úzké uličky.
 9152E03E	Pneumatický nakladač na zvedání a přemísťování těžkých břemen. Často vídán ve skladech.
 91CAE007	Stanier G2 taxi
 91EA935D	Velká limuzína, populární od 80~case_lower~těch~case_end~, s tehdejším hranatým designem.
 923BC005	Těžká sanitka, často vyslaná na vážný případy. Má pokročilý bezpečnostní systém.
-935C2E69	Moderní upgrade klasickýho sportovního auta, který zachovává původní linky. Může mít špičkovou ochranu.
+935C2E69	Moderní verze klasického sporťáku, která si zachovala typické křivky svého předchůdce. Může mít pokročilé zabezpečení.
 9479EA85	Moderní dodávka s bočními i zadními nákladními dveřmi. Praktická a flexibilní.
 9548F38A	Nadčasová americká klasika s elegantníma liniema. Některý kusy můžou mít moderní zabezpečení.
-95A5EBE3	Kompaktní mininákladák, co se dostane tam, kam velký auta ne.
+95A5EBE3	Kompaktní mininákladák, který doveze těžký náklad i tam, kam se větší vozidla nedostanou.
 95DCB724	Wymanův přívěs
 978C9EE7	Přívěs
-97BFB940	Elegantní dvoumotorový letoun pro malé skupinky cestujících. Většinou soukromé lety elity Leonidy.
-98DBFCC1	Spolehlivý střední SUV, hodí se na všechno. Pevný a prostorný.
+97BFB940	Elegantní dvoumotorový tryskáč pro malé skupiny cestujících. Leonidská smetánka si ho obvykle objednává na soukromé lety.
+98DBFCC1	Spolehlivé středně velké SUV, které zvládne nejrůznější úkoly. Pevné a prostorné.
 98E2D8A1	Výkonný sedan s agresivním designem a vzhledem závodního auta. Obvykle s moderní ochranou.
 9B1D8DA5	Velký sportovní sedan. Rychlej, obratnej, univerzální, prostornější než konkurence ve třídě.
-9B54BB8E	Víceúčelový vůz pro menší skupiny pasažérů.
-9B63C8B1	Moderní bojový tank, co může střílet granáty ve všech úhlech 360 stupňů. Hodně odolný.
+9B54BB8E	Víceúčelové vozidlo určené pro převoz malých skupin cestujících.
+9B63C8B1	Moderní bojový tank, který střílí výbušné granáty v rozsahu 360 stupňů. Mimořádně odolný.
 9BD59922	Oblíbený lehký letoun, který soukromí piloti používají na přepravu nákladu a pasažérů.
-9C9F3AA7	Velký sedan, oblíbený mezi orgány činnými v trestním řízení. Vybavený pokročilými bezpečnostními prvky.
-9D534A64	Legendární coupe s typickým designem 1980~case_lower~s~case_end~ a vysouvacími předními světlomety.
+9C9F3AA7	Velký sedan, oblíbený u policejních složek. Vybavený pokročilým zabezpečením.
+9D534A64	Ikonické kupé s nezaměnitelným designem 80~case_lower~. let~case_end~ a výklopnými světlomety.
 9E30AB53	Cisterenový přívěs
 9E4A937E	Tahač s plochým předkem a motorem pod řidičem. Pevný a odolný.
-9EE84E10	Prostorný moderní sedan, navržený pro komfort a univerzálnost.
+9EE84E10	Prostorný moderní sedan navržený s důrazem na pohodlí a všestrannost.
 9F54ABF7	Prostorný, multifunkční SUV, neodmítá luxus ani výkon. Pravděpodobně má moderní zabezpečení.
-A018F0A2	Klasický superauto z roku 1990~case_lower~s~case_end~. Jeho klidný vzhled skrývá sílu. Obvykle má pokročilou ochranu.
+A018F0A2	Klasický superauto z 90~case_lower~. let~case_end~. Uvolněný vzhled maskuje jeho sílu. Obvykle má pokročilé zabezpečení.
 A02C91BE	Silný, sportovní SUV s velkým vnitřním prostorem. Často má moderní bezpečnostní systémy.
 A0CA24BD	Výkonný nafukovací člun s pevným dnem; pobřežní hlídka ho používá k hlídce a záchraně. Obvykle má pokročilou ochranu.
 A0E9B0D0	Sportovní, citlivé kupé s moderním designem. Může mít moderní zabezpečovací systémy.
@@ -268,15 +268,15 @@ B079EC8F	Výrazný sportovní kabriolet s elegantním italským designem. Mrštn
 B0E96110	Vintage křižník z 70.~case_lower~.let~case_end~. Pevná konstrukce, ideální pro pohodlnou jízdu.
 B273592C	Elegantní 1960~case_lower~s~case_end~ sedan s roztáhlým hranatým designem. Může mít moderní zabezpečení.
 B2BE5F52	Retro sportovní motorka, postavená moderní technologií. Rychlá a stylová.
-B3160DB6	Střední motorový člun, často používaný na potápěčské výpravy u pobřeží Leonidy.
+B3160DB6	Středně velký motorový člun, běžně používaný na potápěčské výpravy u pobřeží Leonidy.
 B34E1586	Návěsy
 B36EDE78	Velká komerční rybářská loď určená speciálně na krevety.
 B454E4A5	Policejní Garda
 B546D0B5	Populární středně velký pickup s malou ložnou plochou. Univerzální a spolehlivý.
 B56865F7	Elegantní moderní chopper ve stylu retro 1950~case_lower~let~case_end~ Pohodlný, kulatých tvarů.
 B5A818D2	Policejní Buffalo
-B5D1DEE3	Takový golfovej vozík, přestavěnej na mini starodávný roadster.
-B63342E4	Pásový bagr s pořádnou kloubovou lopatou. Využívá se v různých odvětvích těžkého průmyslu.
+B5D1DEE3	Osobitý golfový vozík upravený tak, aby připomínal miniaturní historický roadster.
+B63342E4	Pásový bagr s výkonným kloubovým ramenem. Využívá se v různých odvětvích těžkého průmyslu.
 B66F855E	Velký jídlo furgon s výdejným oknem a prostornou přípravnou zónou.
 B8AC965B	Pevný univerzální vojenský náklaďák, lehce zdolává terén. Má moderní ochranu.
 B9F22E13	Kompaktní sportovní sedan s umírněným minimalistickým designem. Ideální do města.
@@ -288,7 +288,7 @@ BC658DD9	Policejní Riot
 BC7E5C2B	Univerzální lehký vrtulník, používaný po celé Leonidě pro soukromé i komerční účely.
 BF5A505E	Buldozer
 C1DC9D9B	Spolehlivý univerzální van s velkým prostorem pro náklad. Používá se na různý komerční účely.
-C314133C	Starý 1970~case_lower~s~case_end~ crossový motocykl. Těžší než většina dnešních, s masivnějším rámem.
+C314133C	Starožitná terénní motorka ze 70~case_lower~. let~case_end~. Je těžší než mnohé moderní stroje a má robustnější rám.
 C37D98CF	Moderní střední vrtulník pro cestující. Rychlej a obratnej, hodí se na cokoliv.
 C3A950AD	Přívěs na zavazadla
 C3B2F8FF	Velké luxusní SUV s prostorným interiérem a výrazným, agresivním vzhledem. Hodí se na různé účely.
@@ -305,29 +305,29 @@ C9A7B5F8	Nákladní vagón
 CCE2E907	Moderní tahač s elegantním designem a velkou spací kabinou na dlouhé cesty.
 CD16E08F	Malá motorová loď, co policie používá na hlídky a zásahy. Má pokročilý obranný systémy.
 CD66C701	Agresivní sportovní sedan s masivním profilem a velkým výkonem.
-CE3847B2	Luxusní čtyřmotorová motorová jachta, vhodná na rybaření i rekreaci.
+CE3847B2	Luxusní čtyřmotorový člun, ideální na rybaření i rekreační plavby.
 CEA7AF94	Retro 1970~case_lower~s~case_end~ obytný vůz, poznatelný podle hranatého designu a útulného interiéru.
-CF364785	Elegantní skútr v retro designu, ideální do města.
+CF364785	Elegantní skútr v retro stylu, ideální do města.
 CF67F109	Je to specializovaný vůz na tažení velkých letadel po přistávací dráze.
 CF7E305C	Kompaktní dvoumístný s hrubým designem z 80. let.~case_lower~s~case_end~ Pravý dělník.
 CFFB5F32	Těžký nakladač s teleskopickým ramenem. Používá se ve stavbě, zemědělství a jinde.
 D0B577C6	Typický univerzál z osmdesátých~case_lower~~case_end~ let. Pevnej, hranatej a hodně prostorný.
 D1D6A071	Šikovný, moderní sportovní kupé se zaobleným designem. Skvělé do ostrých zatáček.
-D299EF58	Starej biplán s ikonickým dvouplošným designem. Ideální na přesný triky díky super obratnosti.
-D3BF0497	Sportovní středně velký sedan. Od 90~case_lower~těch~case_end~ let spolehlivý, všestranný a prostorný.
+D299EF58	Starožitný dvouplošník s ikonickými dvěma páry křídel. Díky skvělé ovladatelnosti je ideální na přesnou akrobacii.
+D3BF0497	Sportovní středně velký sedan. Od 90~case_lower~. let~case_end~ oblíbený pro svou spolehlivost, všestrannost a prostornost.
 D3E3D569	Policejní Maverick
 D496E859	Neon
 D5149852	Klasický silný americký auto s okamžitě rozeznatelným tvarem. Občas má moderní zabezpečení.
 D54ADED9	Přívěs
-D55388CD	Městský autobus, co jezdí v leonidské MHD.
+D55388CD	Městský autobus, součást leonidské veřejné dopravy.
 D55BB989	Soukromou taxi si můžeš objednat v celé Leonidě.
 D58AA510	Pevný, robustní čtyřkolka pro zemědělství a venkovské práce. Ideální v terénu.
 D6338DC1	Vzácnej terénní vůz. Silnej a odolnej, s velkou ložnou plochou vzadu.
 D6675526	Lehkej čtyřkolka, ideální na jízdu v terénu. Obratná, stabilní a opravdu dobře skáče do vzduchu.
 D7140272	Sportovní sedan s mohutnou siluetou, často s moderními bezpečnostními systémy.
-D80E3263	Střední třída sedan z přelomu století. Praktický univerzální vůz.
-D83B8F72	Obrovský průmyslový sklápěč, nejvíc používaný v dolování a těžkých zemních pracích.
-D87F3C3D	Populární středně velký náklaďák. Leonidské garáže a sklady jím často tahaj auta.
+D80E3263	Sedan střední třídy z přelomu tisíciletí. Funkční a univerzální auto.
+D83B8F72	Obrovský průmyslový sklápěč používaný hlavně při těžbě a rozsáhlých výkopových pracích.
+D87F3C3D	Oblíbený středně velký náklaďák. Leonidské autoservisy a odtahovky ho často používají k odtahování.
 D8A70FA1	To je služební vůz městské hromadné dopravy. Datum výroby neznám.
 D8D5BB32	Prémiové taxi s extra místama pro cestující.
 DA7F50BA	Nákladní kontejner
@@ -341,7 +341,7 @@ E19A4242	Platformové přívěsy
 E23C56E0	Kompaktní, rychlý sportovní kupé s muskulozním designem. Většinou má moderní bezpečnostní systémy.
 E262D3DD	Elegantní třídveřový kupé, prostornější než průměr. Často má moderní zabezpečení.
 E35E14A0	Spolehlivý tahač na těžké náklady. Široce používaný po celé Leonidě.
-E3FD94B9	Kompakt skútr na vodu. Rychlý a obratný.
+E3FD94B9	Kompaktní lehký vodní skútr. Rychlý a mrštný.
 E4BF0D7B	Ikonický rodster z 60.~case_lower~.let~case_end~ – styl a nekontrolovatelná síla. Americká klasika.
 E518FF7E	Vikrus, asketický náklaďák ve stylu 80. let.~case_lower~osmdesátých~case_end~ kompaktní a funkční.
 E569D872	Brigade
@@ -349,8 +349,8 @@ E5D8E05D	Výkonná tuhá nafukovací loďka s aerodynamickým tvarem. Ideální 
 E608545A	Bison '95 s věžičkou
 E6D36C92	Mini náklaďák, používaný hlavně na krátký jízdy, oblíbený u menších podniků.
 E8151738	Elegantní sportovní auto z 60.~case_lower~s~case_end~ let s hladkým, kulatým tvarem. Často má pokročilou ochranu.
-E89675BB	Kompaktní mocné americké auto s výjimečnými liniemi 60~case_lower~-těch~case_end~ let. Pravděpodobně má moderní zabezpečení.
-E909845D	Nadzvukový stíhač. Silně ozbrojený a dosahující obrovské rychlosti.
+E89675BB	Kompaktní muscle car s výraznými křivkami 60~case_lower~. let~case_end~. Nejspíš má moderní zabezpečení.
+E909845D	Nadzvuková stíhačka. Těžce vyzbrojená a schopná extrémních rychlostí.
 E920DBA8	Hbité jednopropellerové letadlo. Určené na postřik plodin, ale skvěle se hodí i na akrobacii.
 E9B7A78A	Přívěs k lodi
 E9CB4062	Vysoký pásový jeřáb, používaný na stavbách s kloubovým ramenem pro těžké náklady.
@@ -359,7 +359,7 @@ EAEFC685	Luxusní sportovní auto s 'nůžkovýma' dveřma a výkonem na závody
 EBD75B78	Luxusní kabriolet kupé s úžasným designem, často má i pokročilé zabezpečení.
 ED0206AA	Přívěs
 ED062465	Policejní Stanier G2
-ED4A303D	Populární, prostorný sedan navržený pro pohodlí, pocházející z 90~case_lower~-těch~case_end~ let.
+ED4A303D	Oblíbený prostorný sedan z 90~case_lower~. let~case_end~ navržený s důrazem na pohodlí.
 ED78ADEE	Přívěs
 EEE54143	Aphid
 EFE1DB01	Přívěs k lodi
@@ -367,19 +367,19 @@ F0EE7D0F	Přívěs na zavazadla
 F1108618	Cisterna
 F395BA8D	Přívěs
 F42AAB8B	Plavčický Blast
-F53D3182	Malá, dobře vybavená motorová loď, ideální na výlet a relax.
+F53D3182	Malý, dobře vybavený motorový člun, ideální na rekreační plavby.
 F54F0FD1	Kompaktní sportovní auto s kulatými tvary. Může mít pokročilou ochranu.
 F55B5EA0	Iota
 F6E35FF6	Hasičské auto
 F8A119A1	Nejvyšší třída SUV s aerodynamickým designem a sportovnějším vzhledem než většina aut ve třídě.
-F8A653F8	Populární silný americkej auto s působivou siluetou a výkonným motorem.
+F8A653F8	Oblíbený muscle car s impozantním vzhledem a spoustou výkonu.
 F8E29A0C	Obrněná dodávka, kterým policajti vozí lidi na důležitý akce. Má špičkovou ochranu.
 F8EA5F36	Moderní luxusní sedan s hladkým designem. Prostorný a spolehlivý.
-F915430B	Lehkej jednoproudovej hydroplán, co může přistát na vodě. Perfektní pro leonidský terén.
+F915430B	Lehký jednomotorový hydroplán schopný přistát na vodě. Ideální pro zeměpis Leonidy.
 F9F80501	Vodní taxi na přepravu pasažérů na krátké vzdálenosti.
 FAEEF906	Tradiční americký pickup, proslulý svojí výdrží. Jednoduchej a spolehlivej.
 FB5A6AEA	Oblíbená terénní motorka, parádně drží i v nerovném terénu, blátě a písku. Pevná a spolehlivá.
 FB9867B6	Špičkový sportovní SUV. Pohodlný, prostorný, ideální do města i na venkov.
 FBA2A8F3	Luxusní kabriolet kupé s elegantním futuristickým karosářským designem. Často má pokročilé bezpečnostní systémy.
 FCA6070C	Kompaktní, pevný pick-up se štíhlým funkčním designem. Jednoduchý, ale odvede práci.
-FEEECD67	Špičková rychlá loď: nekontrolovatelná síla a luxus.
+FEEECD67	Špičkový rychlostní člun, který spojuje surový výkon s vkusnou elegancí.

@@ -246,7 +246,7 @@ DE414E69	Jo, jsem na cestě.
 1058C52A	Jo, už jdu.
 3813F7FF	Jsi tam?! Je jich moc! Kde jsi?
 D22FC65F	Už jsem skoro u tebe, Lu. Vydrž.
-330339E2	Jay, potřebuju tě tady, hned! Nevypadá to dobře.
+330339E2	Jayi, potřebuju tě tady, hned! Nevypadá to dobře.
 BED781C6	Hej, musím nastoupit do toho letadla!
 33F76C04	Kam to, kurva, jde?
 2249C8A9	Musím být v tom letadle!
@@ -361,7 +361,7 @@ EC959D37	Vidíš tu mezeru pod podvozkem?
 81073D2A	To je ono. Dej jim, Lu.
 0982BF06	Lu! Co se stalo?
 DCE265D2	~sl:0:1.32~KG má Raula!~sl:0.05:1.21~Vzal ho do letadla!~sl:0.19~A na palubě má taky partu svalnatejch goril.
-275A3202	Jay, nemůžeme nechat Raula v tom letadle!
+275A3202	Jayi, nemůžeme nechat Raula v tom letadle!
 1E0D1F68	Nemůžeme je jen tak nechat jít!
 653E2D75	Jasone! Kde sakra jsi, kurva?
 6D35D3BF	~sl:0:4.16~Hele... já to chápu. Je na hovno, že se Raina vrátila, a jo,~sl:0:2.92~KG možná měl něco říct, ale neřekl.~sl:0:3.15~Takže můžu říct jen, že mě to mrzí a musíš se přes to přenést.
@@ -676,7 +676,7 @@ CAAB35DB	Dobře, hotovo. Je tam.
 77F04708	Argh! Co do prdele?
 A285D6C5	Andreo?
 ACD8EB6B	Mám to, mám to.
-BDB98D2C	Jay, přehoď!
+BDB98D2C	Jayi, přehoď!
 C843A240	Bude jich víc, kámo, jedem!
 FE8B9FE3	Jasone, potřebuju tě zpátky u sebe.
 28C2C045	A kurva. Lidi? Míří k vám.
@@ -741,7 +741,7 @@ B69CB924	Když vydržíš takhle, budeme do snídaně bohatý.
 5C571BF4	Hej! Proč nejdeš po nich?
 1C231BAD	Utečou nám!
 423967D9	Letadlo každou chvíli vzlétne!
-2EA6C0B4	Dělej, musím se dostat na to letadlo, Jay.
+2EA6C0B4	Dělej, musím se dostat na to letadlo, Jayi.
 65E42F2E	Necháváš je moc ujet.
 BA200E72	Dostaň se do řídící věže. Dělej.
 D6B547A0	No tak, Jasone. Čekáme na tebe.
@@ -822,8 +822,8 @@ A315AB76	Posloucháš? Musíme jít!
 3E3DCA3D	Drž se blízko.
 7074AEAA	Blíž.
 1AB20326	Pomalu...
-4D1DE7FD	Jeď rovně, Jay. Dostaň mě blíž, jo?
-AADC237C	Musíš se držet blízko, Jay.
+4D1DE7FD	Jeď rovně, Jayi. Dostaň mě blíž, jo?
+AADC237C	Musíš se držet blízko, Jayi.
 0F171EF6	Tak, dobrá práce!
 A97353B0	Tak vidíš, hezky a plynule...
 9B2DB725	Hezky. Hezky plynule!
@@ -971,9 +971,9 @@ F6F052E7	Pořád dokola řešíme to samý.
 08A8F658	~sl:0:1.51~Musíte odejít, pane.~sl:0.13:2.46~Je mi líto, že to byla jen ztráta vašeho času.~sl:0.37~Nemůžu s tím nic dělat.
 D9C14792	Zkouška hlasu...
 9D0ACE1A	Zkouška hlasu...
-B8E53BF4	Jay, co to děláš? Jeď, Raul je v tom letadle!
+B8E53BF4	Jayi, co to děláš? Jeď, Raul je v tom letadle!
 C86EDB0F	Zpátky za volant a jeď!
-D620F673	Musím bejt v tom letadle, Jay. Co děláš?
+D620F673	Musím bejt v tom letadle, Jayi. Co děláš?
 A0F28C17	Raula tu nenecháme. Jeď!
 AF2C288A	Zpátky do auta a dostaň mě do toho zasranýho letadla!
 5B0928D3	Jasone? Nevidím žádný pohyb.
@@ -1023,7 +1023,7 @@ E2195639	~sl:0:1~Pomoc!~sl:2.62:3.14~Potřebuju sem někoho, hned!
 B08B749B	~sl:0:1.25~Janice, ano, samozřejmě,~sl:0:2.43~já jsem tady manažer, takže vás provedu.~sl:0~Vlastně jdete právě včas. Vaše bedny už přijíždějí.
 B6CA011C	Paráda. Líbí se mi to!
 3DA8DC9F	Rychlejc!
-28DEB30B	Nejsi dost rychlej.
+28DEB30B	Musíš se hejbat rychlejc.
 534287D2	Rychlejc než takhle, kámo.
 BC9607E4	Támhle je kontejner na zavazadla, pojď.
 C9F0A299	Chceš, aby ho někdo přišel najít?
@@ -1054,7 +1054,7 @@ FE22A907	Vážně, dej se dohromady.
 99B46030	Tohle jsem nečekal, kámo.
 93F9FF03	Neměla jsem KG nechat jít. Posrala jsem to!
 3F6855DD	~sl:0:1.56~Ví, že jsme ty prachy vyměnili.~sl:0.15~Ví, že v letadle nejsou. Přemejšlej, co udělá teď!
-2F8DB628	~sl:0:2.37~Nechci čekat, jestli KG blafuje, Jay.~sl:0.27~Musíme dostat Raula, než se něco stane.
+2F8DB628	~sl:0:2.37~Nechci čekat, jestli KG blafuje, Jayi.~sl:0.27~Musíme dostat Raula, než se něco stane.
 596C09E8	Roztrhaj ho na kusy. Jestli vzlítnou, je po Raulovi!
 FCFA855D	Čekaj tě v tom výtahu.
 13F83354	~sl:0:1.82~Teď to vypadá, že tu děláme scénu.~sl:0.43~Kéž bychom všichni mohli prostě dělat svou práci.
@@ -1246,7 +1246,7 @@ BB364BE5	Janice, pojď sem!
 87F22E38	Jsme moc daleko.
 76BB8BCB	To si ze mě děláš srandu? Dostaň mě blíž.
 1446C6DB	Jsme moc daleko!
-0787AD5D	Jsme moc daleko, Jay. No tak.
+0787AD5D	Jsme moc daleko, Jayi. No tak.
 4DC4B9D6	Nejsme dost blízko.
 9AABB07A	Drž to... drž to přesně tady!
 8CDA14D7	Přesně tady, drž to!
@@ -1457,7 +1457,7 @@ DCA2462D	~sl:0:2.34~Malá dávka z tý jehly a bude tuhá.~sl:0.26~Je to jen na 
 EACBE280	Ehm, propásneme příležitost. Můžeš dovnitř?
 012B0F42	Juice, teď není čas se podělat. Dělej.
 0F81ABEF	Na co čekáme?
-8E7425E2	Hej, Jay! No tak.
+8E7425E2	Hej, Jayi! No tak.
 48D29A9C	Rovně! Drž to rovně!
 BAF0FEDB	Ách! No tak!
 D6E936CB	Hej! Jeď rovně, nebo nemůžu skočit!
@@ -1505,7 +1505,7 @@ D4CFB659	~sl:0:2.34~Hej, KG, ty zmrde!
 C2FC92B3	Vypadni, vole! V mým letadle ne!
 1E16D202	Vyber si, kurva, stranu!
 D0C7B765	Přestaň přejíždět ze strany na stranu.
-C3099BE9	Moc sebou házíš, Jay. Přestaň!
+C3099BE9	Moc sebou házíš, Jayi. Přestaň!
 F4F67FC2	Nemůžu najít rovnováhu, když pořád přejíždíš.
 E79364F8	Dobře, zkusím to odsud. Nepřejížděj na druhou stranu!
 C7EB1434	Jestli chceš pomoct, co kdybys tu nestál jak solnej sloup?

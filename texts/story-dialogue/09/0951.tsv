@@ -4,7 +4,7 @@ hash	text
 3573F445	Cíl se snaží utéct!
 04983059	Palte!
 04B7A5FE	Kurva, kurva!
-0A5ED091	Hey! Slez dolů odtamtud!
+0A5ED091	Hej! Musíš odtamtud slízt dolů!
 0A7FD47E	Nepohni se! Nepohni se!
 0DB2D3F9	Přestaň! Hned přestaň!
 0F998551	Na zem! Teď!
@@ -14,23 +14,23 @@ hash	text
 13F61EA0	Počkej, co to bylo?
 153A435F	Výstřely! Kontakt!
 172B1502	Máš štěstí, že se umím ovládat. Jdi pryč...
-1925AFD4	Hej, uděláš mi problémy, civile?
+1925AFD4	Hej, budeš mi dělat problémy, civile?
 19A9B829	Jsem ve službě...
-205FBF84	Stůj hned, nenuť mě to opakovat, občane!
+205FBF84	Okamžitě stůj, nenuť mě to opakovat, civile!
 22171A09	Ách!
 22CBC139	Negativní!
 22CFE295	Jen pro americký vojáky, rozumíš?
-23393ECC	Už jsme skoro tam! Musíme odstranit hrozbu!
+23393ECC	Jsme blízko! Musíme tu hrozbu zneškodnit!
 25F921E1	Potřebuješ pomoc?
 284D93D2	Dělej, co ti říkám, civilisto. Nevyvolávej problémy!
 2BCEAC9E	Zmizni odsud, slyšíš?
 2D5AC876	Schovej se!
 2E68FA3A	Vyklidit zónu, příkaz!
-2F635B89	Musíme zajistit bezpečnost zóny! Najděte cíl hned!
+2F635B89	Musíme zajistit oblast! Okamžitě najděte cíl!
 30983D02	To je vše! Sám tě zastavím!
 321BEB34	Zakryjte mě! Rychle!
 3D134759	Střílejí na nás! Couvejte!
-3D3DAF1A	Dostaneš se do všech černých seznamů vlády. Hodně štěstí při nastupování do letadla...
+3D3DAF1A	Budeš na každým černým seznamu, co vláda má. Hodně štěstí, až budeš chtít letět letadlem...
 40CAA6A4	Možná jsem právě zahlídnul cíl. Jdu to zkontrolovat...
 40E58FC3	Hej! Potřebuju teď posily!
 43278BDB	Cíl právě nastoupil do auta!
@@ -39,7 +39,7 @@ hash	text
 4FE2B78F	Mám čisto!
 50D21927	Hele! Kurva! Co to děláš?
 50D9BA61	Hej, opatrně.
-5671B98F	Nemůžeš tady bloudit. Jdi dál...
+5671B98F	Tady se poflakovat nemůžeš. Běž dál...
 5B313C27	Kurva! Jeden spadnul, druhej spadnul!
 5B45E4D3	Hej, hej, hej! Nedělej to!
 5B5EE25C	Ukaž ruce!
@@ -59,10 +59,10 @@ hash	text
 795A3BD5	Kurva, vidím cíl!
 79BAA30D	Chceš smrt? Zastav!
 7CBC14D4	Neklaď odpor! Neklaď odpor!
-7E40863C	Může bejt průšvih. Přichází ozbrojenej člověk.
-81BA3100	Kdo je vidí? Ať je radši někdo vidí!
+7E40863C	Možná máme problém. Blíží se ozbrojená osoba.
+81BA3100	Kdo je vidí? Doufám, že je kurva někdo vidí!
 847B5C80	Hej!
-84898C27	Hej! Tam nemůžete být, nemáte povolení!
+84898C27	Hej! Tam bejt nemůžeš, nemáš oprávnění!
 8497466B	Ách!
 84DF7ECB	Jasně, blbost!
 85DBABAD	Jste obklíčeni! Vzdávejte se teď hned!
@@ -70,7 +70,7 @@ hash	text
 88576580	Hej, hej!
 8A14EF7E	Co to, sakra...
 8FE94041	Dobře.
-90DBE868	Poslední varování, civile, opusť zónu!
+90DBE868	Tohle je poslední varování, opusťte prostor, civile!
 90FDCD9D	Cíl zaznamenán!
 941292AB	Hej! Přestaň!
 9422F962	Do prdele!
@@ -79,9 +79,9 @@ hash	text
 A53652F6	Hlavu dolů! Dolů!
 A54C4791	Dělej, co se ti říká!
 A60C64F9	Střílím do pneumatik!
-A7A2A552	Hm, s vojáky si to lepší nepleť.
-A7C6B69D	Už sem se chystal s nima na blízko prát...
-A82D349B	No tak! Musíme to tu hned uzavřít!
+A7A2A552	Ehm, takhle se s vojákem mluvit nevyplácí.
+A7C6B69D	Už jsem na ně chtěl použít boj zblízka...
+A82D349B	Dělejte! Musíme to tu hned uzavřít!
 A8EFF53C	Co to, sakra?
 A93ADE5D	Cíl ozbrojený!
 AA08AC97	Potvrzuju!
@@ -103,7 +103,7 @@ CA62C42F	Co to bylo?
 CB33280B	Zahoď tu zbraň! Hned!
 CDFD7273	Rozumím!
 D1F6E4CA	Kde do prdele je medik?
-D26B9AA9	Hej, odstup ode mě, slyšíš?
+D26B9AA9	Hej, nelez mi na záda, slyšíš?
 D45632D7	Cíl zraněn!
 D85B41A7	Kryju tě! Jsem tady!
 D8B550F1	Stůj hned! Už tě nebudu varovat!
@@ -112,13 +112,13 @@ DB9C34FD	Hej, počkej, počkej!
 DFB83081	Vyskoč z tý kopy, hned!
 DFF44F53	Jo, jo, nevadí. Ale nepustím tě z očí...
 E4AEF458	Hrozba je přišpendlená!
-EE7229A2	Hej! Zakázaná zóna! Okamžitě odejděte!
+EE7229A2	Hej! Zakázaná oblast! Okamžitě musíš odejít!
 EE82A1FB	Hej! Neignorujte mě! To je rozkaz!
 EF9C8FEC	Chvíli počkej... To není tvoje věc, civile.
 F147A6A0	Nevidím, opakuju, nevidím!
 F1C24405	Nový vozidlo! Cíl mění vozidlo!
 F3509569	Co je tentokrát, co?
 F4704834	Tohle si nezasloužím...
-FBD5C115	Vystupujte hned, nebo vás budu považovat za hrozbu!
+FBD5C115	Okamžitě odejdi, nebo tě budu považovat za hrozbu!
 FF122CAA	Zůstaň v krytu, zůstaň v krytu!
 FF189B5D	Hej, hej, zastav! Zastav!

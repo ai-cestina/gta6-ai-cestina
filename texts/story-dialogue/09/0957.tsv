@@ -8,13 +8,13 @@ D2B49113	Tam! Tudy!
 EE3540BD	Připravte se na boj! Blížíme se!
 03F06C33	Blížíme se! Připravte se jednat!
 0152006F	Musíš dělat, co ti řeknou!
-02D1902B	Radím ti, dej se dohromady, nebo budeme mít problém.
+02D1902B	Radím ti, dej se do kupy, nebo budeme mít problém.
 15EFA6E8	Jen pro zaměstnance s povolením...
 16454E1C	Tohle je rozkaz!
 1CD1D863	Hej, hej! Stůj!
 24381B17	Cíle utíkají!
 24D7E885	No, tak čau...
-24ED1905	Počkej... nemáš oprávnění se na tenhle rozhovor zapojit.
+24ED1905	Moment... k účasti na tomhle rozhovoru nemáš prověrku.
 26F5C03A	Zmlkni.
 270D42A2	No, tak dobře...
 28757CFB	Sakra, nemůžu k nim přijít!
@@ -30,18 +30,18 @@ EE3540BD	Připravte se na boj! Blížíme se!
 3C8D524E	Co to děláš, ty debile?
 3CFE6EAE	Jsi zpátky. Proč?
 3DCDC6C6	Nepřítel na nás střílí!
-3E5188A7	Blíží se ozbrojený člověk. Může to být hrozba.
+3E5188A7	Blíží se ozbrojená osoba. Možná hrozba.
 3E8126CD	Zůstaň v krytu!
 413E1FC3	Hážu granát!
 41E088C3	Slez odtamtud!
 42365E3D	Zahoď zbraň!
 4594FCB6	Okamžitě opusťte prostor! Pohyb!
-462D58F8	Nemáš povolení tu být! Musíš odejít!
+462D58F8	Nemáš oprávnění tu bejt! Musíš jít!
 48014D4D	Můžu dostat posily sem!
 49CD24E6	A kurva!
 4EF6040B	Do prdele...
 500A296F	Na pozici, připraven k boji!
-50458B68	Už to říkat nebudu... zastav to vozidlo!
+50458B68	Podruhý ti to říkat nebudu... zastav to vozidlo!
 5088151F	Ztratil jsem je z očí!
 51B8A0AA	Cíl vystoupil z auta!
 599EBE23	Tady!
@@ -65,26 +65,26 @@ EE3540BD	Připravte se na boj! Blížíme se!
 7D739866	Rozumím!
 7D7FF498	Co?
 80CAE447	Ztratil jsem cíl z dohledu!
-8151B3C2	Hej! Ty tam! Vlezl jsi na soukromý pozemek, zmizni!
+8151B3C2	Hej! Ty tam! Tohle je soukromej pozemek, musíš odejít!
 82995825	Hej, stůj, stůj!
 83F8AD8A	Oj, oj, oj, hele!
 84DBDE90	Hej, hej!
 87758221	Počkej!
-8830C129	Území není bezpečné, dokud je nenajdem! Hledej dál!
+8830C129	Dokud je nenajdeme, není oblast bezpečná! Hledejte dál!
 8A5314DC	Vidím cíl... jdu to zkontrolovat...
 8A81B0E0	Střílí po nás, drž hlavu dole!
 8AED70C2	Pozor na tu zbraň!
 8E1BCA39	Člověk spadnul! Člověk... spadnul!
 8E558205	Zablokujte! Musíme zajistit bezpečnost oblasti!
 902F235C	Musíš okamžitě opustit území!
-9040D6DE	Dávejte se dohromady a najděte terč! Do toho!
+9040D6DE	Dejte se dohromady a najděte cíl! Dělejte!
 95EA6CFB	Hej! Cože?
 9756535D	Střelba, střelba!
 98D520F3	Všechno v pořádku?
 9C04CADF	Ruce nahoru, teď!
 9CA073CE	Co to, sakra?
 9DFB398A	Hrozba je přišpendlená!
-A08DB128	Ten kretén byl kousek od obvinění z terorismu.
+A08DB128	Hajzl měl takhle blízko k obvinění z terorismu.
 A1740FBC	Buď připraven!
 A7E30940	Hej, hej, zastav!
 A9E1CD3E	Á! Co?
@@ -94,16 +94,16 @@ AFCCEBE1	Do prdele!
 B251D952	Cíl na mušce, vidím!
 B2C3809E	Jsem zaneprázdněný...
 B51497FF	Nedal jsem ti svolení mluvit!
-B93600E5	Nemá cenu utíkat. Mám tvoji výšku, váhu i popis vzhledu. S naší technikou... tě najdeme.
-B980E589	Hej, slyšíš mě? Chci slyšet „jo, pane“.
-BAFC3EC2	Vypadni hned, nebo tě budu brát jako hrozbu!
+B93600E5	Utíkat nemá cenu. Mám tvoji vejšku, váhu i popis. S technikou, co máme... my tě najdeme.
+B980E589	Hej, posloucháš mě? Chci slyšet „ano, pane“.
+BAFC3EC2	Okamžitě odejdi, nebo tě budeme považovat za hrozbu!
 BB16C3AD	Nehýbej se!
-C06B9432	Přísahám, někteří civili fakt chtějí, aby jim někdo vylámal ruce...
+C06B9432	Někteří civilisti si tu vážně koledujou o zlomenou ruku, přísahám...
 C2BDBAB6	Vidí to někdo?
 C657307B	Do prdele!
-C73EAC0A	Zmizni, nebo tě budu považovat za hrozbu!
+C73EAC0A	Vypadni, nebo tě budu považovat za hrozbu!
 C81EA887	Dobře, dost. Zmizni.
-CADDAF38	Hej! Nic nezkoušej, nebo tě tady hned srovnám!
+CADDAF38	Hej! Nic nedělej, nebo tě na místě složím!
 CFBC72F5	Cíl právě nasedl do auta!
 D198DAD9	Neodporuj, nebo ti něco zlomím!
 D27ED578	Máme zraněného!
@@ -118,10 +118,10 @@ E37130B1	Hej, hej, zastav tady.
 E42B4303	Hej! Přeháníš to, přestaň!
 E5040E6B	Vystup z vozidla!
 E605A9D7	Nesleduj mě, civile.
-ED5D9086	Hoď zbraň, jinak tě odprásknem!
+ED5D9086	Odhoď zbraň, nebo tě zneškodníme!
 EDFB235B	Musíš okamžitě opustit území!
 F036101D	Potřebuju pomoc! Jeden z našich byl střelenej!
 F045B9D1	Au! Ježíš!
-F32C4B93	Chceš, abych tě považoval za hrozbu? Nech už toho!
+F32C4B93	Chceš, abych tě bral jako hrozbu? Nech toho!
 F8E11CC5	Seber se! Kryju tě!
 FBAE9378	Útoč na cíl!

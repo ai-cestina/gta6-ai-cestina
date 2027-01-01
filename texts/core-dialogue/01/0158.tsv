@@ -75,12 +75,12 @@ E3FF3AFA	Zahoď zbraň!
 6C29E92B	Jdi dál, dobře?
 3304F2C6	Dám ti elektrošok!
 B538772F	Chceš, abych použil taser? Tak ho použiju!
-83E29484	Dám ti ránu taserem! Chápeš?!
+83E29484	Dám ti paralyzérem! Chápeš?!
 E262EAB2	Čisto!
 B02C8646	U mě je čisto!
 F9334169	Běželi tamtudy!
 EAECA4DC	Tam! Tudy!
-B5ADE6C5	Sledujte, jestli se někdo nehýbe!
+B5ADE6C5	Sledujte pohyb!
 A3874278	Hej, připravte se!
 4EE59531	Ne, tady nesmíš být!
 A2053B6F	Musíš odsud hned zmizet!
@@ -189,13 +189,13 @@ C664F4A6	Postupujte, no tak!
 24069CA3	Fajn, fajn! Kurva, vzdávám se! Mám dost...
 242EC2DD	Podezřelý má zbraň!
 243461E3	Hej, musíš odtamtud slézt!
-243A58F3	Asi ti hrozně chybí elektrický šok...
+243A58F3	Asi zoufale toužíš po paralyzéru...
 2838AC26	Hej, co tu děláš?
 2846D107	Drž hubu, jasný?!
 28B9AE63	Okamžitě odtáhněte to vozidlo!
 28C8CEA5	Tady 344. Možná někoho mám...
 297E0957	Jsou na motorce!
-297FC8C9	Házím taneční granát!
+297FC8C9	Házím zábleskáč!
 2A67139F	Někdo ty týpky vidí?
 2BBB328C	Ti policajti ti dají takovou na prdel, že tě to nepůjde ani líbit. Mě jo...
 2D08FD16	Centrálo... stahuju se... už dál nemůžu...
@@ -217,7 +217,7 @@ C664F4A6	Postupujte, no tak!
 3F6BD080	Hej, no tak, hej, přestaň!
 3FC79E59	Podezřelý nastupuje do auta!
 400B3E96	K zemi, teď!
-42754059	344, tohle je možný auto spojený s incidentem...
+42754059	344, možná tu mám hledané vozidlo...
 429316E2	Zamkli jsme je v koutě. Dokončeme to!
 4330EA6D	Jedem!
 44A7F6F9	Hoď to! Už to nebudu opakovat!
@@ -232,13 +232,13 @@ C664F4A6	Postupujte, no tak!
 4F34ADA0	Dost! Ruce vzhůru, teď hned!
 4FD14A5F	Hej, jak se držíš?
 512C57BE	Hej. Tudy nesmíš.
-522D03CD	Nedovolte tomu hajzlovi utéct!
+522D03CD	Držte toho hajzla zablokovanýho!
 53BDD5F3	Podezřelí odchází!
 5452C925	Viděl ho někdo?
 54740D71	Ruce za záda.
 547FDD6C	Ó! Hej! Zahoď to! Zahoď zbraň!
 554CFEDC	Cože, teď mlčíš? Jsi chytrej nebo co?
-554D28DC	344, připraven!
+554D28DC	344, můžeme!
 567B7E88	No teda, jsou na kole!
 56B8D841	Vidím ho!
 56F87541	Hele, počkej chvilku!
@@ -248,7 +248,7 @@ C664F4A6	Postupujte, no tak!
 598AB8A0	Pustím tě s varováním, protože jsem hodná. Ale kdybych chtěla, mohla bych ti zničit život.
 5A9FF91F	Vyskoč z auta.
 5B6A9133	Dobře, obklopte je! Zablokujte to!
-5B91A9E4	344, prosím urgentní posilu ze vzduchu!
+5B91A9E4	344, okamžitě žádám vzdušnou podporu!
 5C049D5A	Otoč se na mě.
 5C426419	Centrálo, kde sakra jsou moje zálohy?
 5CC362C8	Tady jsou! Jdu!
@@ -279,7 +279,7 @@ C664F4A6	Postupujte, no tak!
 78215D6A	Centrálo, připomeňte mi značku auta podezřelýho?
 784F0C09	Ty vážně? Přestaň!
 78D96927	Jasně, mě to vyhovuje. Ty radši mizni, nech to na policajtech...
-78F23927	344, slyším střelbu!
+78F23927	344, střelba!
 798D214B	Podezřelý opustil auto!
 79FA2F97	344, nevidíme, ale pořád hledáme...
 7A3FD67B	Kam se poděla?
@@ -298,7 +298,7 @@ C664F4A6	Postupujte, no tak!
 867A7490	Ustup stranou
 86A3AE64	Šerif okresu Lummox! Půjdeš se mnou.
 8872171E	Nehýbej se! Nedělám si srandu!
-89F2F903	Teď sis zadělal na průšvih!
+89F2F903	Teď z toho máš průšvih!
 8A69296E	Vidíš to?
 8A7ACE7E	Co? Slyšela jsem dobře, nebo jsi právě řekl něco, za co bys mohl bejt uškrcenej?
 8C922F0A	344, mám tu nějakýho feťáka. Může být náš podezřelý...
@@ -319,7 +319,7 @@ C664F4A6	Postupujte, no tak!
 9BCE1C37	Hej, zastav! Přestaň utíkat!
 9BE5CCF5	Hledám našeho podezřelýho...
 9D5965C1	Zakryjte východy!
-9E467EAA	Vyrazili dveře!
+9E467EAA	Vyhodili dveře do vzduchu!
 9EC6B823	Policie! Nehni se! Špatně to pro tebe dopadne!
 9FCD290F	No tak. Je mi jedno, jestli jseš opilej, zhulenej nebo prostě neumíš řídit, stačilo ti. Jdeme.
 9FECBE2C	Pane, budete muset pokračovat dál...
@@ -389,7 +389,7 @@ E2250571	Ne, tohle ne! Vypadni!
 E230CDB4	Centrálo, máme nehodu, nic vážnýho.
 E5A999CF	Centrálo, právě utekla postava, jde pěšky.
 E600461B	Policie! Poslouchej mě. Vylez ven s rukama nahoře!
-E66E9446	Jo! Tihle! Otočili se od rány!
+E66E9446	Jo! A je to! Dostali smyk!
 E6F848CC	Jaký na tom záleží, mě to sere.
 EA2D3A10	Říkala jsem dost. Už to nebudu opakovat.
 EB23CC9E	Dobře, vytvořte tu perimetr!
@@ -420,4 +420,4 @@ FE82A38D	Centrálo, já už toho mám dost. Do prdele...
 FEA4DAF2	Policie Watson Bay! Vzdáte se a vyjdete ven, ruce ukazujte, ať vidíme!
 FEAC4631	Jo, je to furry! Pošlete všechny, co máme!
 FF0EBD1E	Potvrzuju, máme tu vozidlo furryho. Pošli posily hned teď!
-FF6E9AEB	Jen nezdvíhej tu zbraň!
+FF6E9AEB	Tu zbraň nezvedej!

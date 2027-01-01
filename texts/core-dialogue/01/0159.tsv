@@ -7,7 +7,7 @@ AAFAF8BB	Ty malý hajzle!
 30E6A27C	Vidím naše podezřelé!
 592B0723	Buďte opatrní! Nemohou být daleko...
 89FD68C7	Jsou tu ještě někde! Tak pojď!
-5C92EBD2	Bože, m-mám těžkou situaci!
+5C92EBD2	Bože, při-přišpendlili mě!
 4E824FB1	Potřebuju pomoc! Přitlačili mě! Jsou všude kolem mě!
 4DA27CF4	Policie! Ukaž ruce!
 58D89360	Policie! Zůstaň stát!
@@ -38,8 +38,8 @@ F0E3BE9E	Nepohni se! Nepohni se!
 BDBF9C9B	Nehni se! Stůj v klidu!
 AE34FD6E	Ruce za záda!
 46BE1274	Možná jsem něco našel!
-78F4F6E1	Jen teď něco prověřuju, počkejte!
-1308C401	221 reaguje na výzvu.
+78F4F6E1	Něco prověřuju, čekejte!
+1308C401	221, vyrážím.
 218660FC	Centrálo, 221 se blíží k určenému místu.
 69257E76	Když neposlechneš, dostaneš elektrošok.
 E25B70CC	Dělej, co říkám, nebo dostaneš elektrošok!
@@ -70,7 +70,7 @@ D1C1CE80	Ty, ty, ty! Hej!
 AA9F799E	Ne ne, nezkoušej mě nasrat...
 4A7B9C8B	Slez odtud hned! Koukej!
 584A3828	Lehni! Rychle!
-AD99EDFA	221, potvrzuju, to jsou oni, jdu do akce.
+AD99EDFA	221, potvrzuju, že jsou to oni, zasahuju.
 B6D5006C	Potvrzuju, dispečere, tady máme podezřelý. Přibližuju se.
 30B3683F	Dobře, víš co? Dáš si moje speciální "je mi to úplně jedno" varování.
 C2F90CCC	Víš co? Právě jsem si rozmyslela, že mi na to kašle. O tebe se postará někdo jinej.
@@ -98,7 +98,7 @@ A3541F57	Zastav auto!
 A992FEB6	Nenuť nás za tebou chodit! Vzdej se teď!
 956C3D32	Ach, co se to kurva děje?
 5F3AD0D4	Počkej chvilku...
-8C985B25	Použijte taser na toho hajzla!
+8C985B25	Dejte tomu hajzlovi paralyzérem!
 9AD27799	Paralýza elektřinou! Rychle!
 9BE6FD2D	Zahoď tu zbraň! Hned!
 6A2D19BA	Polož zbraň! Polož!
@@ -109,7 +109,7 @@ A992FEB6	Nenuť nás za tebou chodit! Vzdej se teď!
 5A67EC44	Ztratila jsem ho z dohledu!
 49DA4B29	Nevidím!
 C03537DD	Ztratil jsem ho z dohledu!
-3A26070F	Dám ti elektriku! Fakt dám!
+3A26070F	Použiju paralyzér! Fakt!
 67CCE25C	Dostaneš elektrošok!
 B212769C	Dělej!
 58CF4413	Radši poslouchej!
@@ -132,7 +132,7 @@ FF5DAA14	Policie! Vzdáte se a vyjděte, ať vás vidíme!
 F66E89BA	Nevidím, nevidím!
 3EB59A2F	Nemám nic!
 007AD5F4	Jo, vidím to! Pošlete mi posádku.
-0E3D7179	Potvrdila jsem totožnost podezřelého!
+0E3D7179	Pozitivně jsem identifikovala podezřelého!
 19E2D3F1	Policie! Zahoď zbraň!
 4F353E95	Policie! Zbraň dolů! Teď hned!
 CCBFE150	Podezřelý utíká!
@@ -189,12 +189,12 @@ D31B6353	Ruce vzhůru!
 0D2EC1B4	Držte ho pevně!
 0DBB6DF7	Kde je ona?
 0DC7F810	Otočte se, jeďte jinudy!
-0EAB049B	Nepřidávej olej do ohně.
+0EAB049B	Nezhoršuj to.
 0FD469FC	Okamžitě polož to, tohle je poslední varování!
-108354B0	221. Připraven!
+108354B0	#. Můžeme na to!
 112E3BEC	Sheriffský úřad okrsku Lummox, potřebujeme s vámi mluvit.
 115728E1	Nemůžeš tady držet zbraň. Schovej jí.
-1400A917	Hop! Zatoč!
+1400A917	Otoč! Se!
 14C797CB	Wow. Velmi vtipné...
 14CCE33F	Policie! Hned začni mluvit!
 14DD6F2B	Ne. Ticho!
@@ -224,7 +224,7 @@ D31B6353	Ruce vzhůru!
 27B8D54A	Nesleduj policajta. To nás fakt sere...
 2A5F2A3F	Kde jsou moje posily? Kurva!
 2BB595EF	Zmizni z cesty! Jdeme!
-2C49C640	Jo, ještě jsem to neviděl, rozkoukám se.
+2C49C640	Zatím po něm ani stopa, porozhlídnu se tu.
 2CC53EAC	Bože, ne. Ne, tohle neudělám.
 2E4A8B8A	Centrálo, někdo nás už nějakou dobu sleduje...
 2E858228	221, pošlete posily! Hned!
@@ -238,7 +238,7 @@ D31B6353	Ruce vzhůru!
 38A0AE0F	Cože, promiň?
 38EC8B5B	Podezřelý opustil auto!
 395A2FD8	Vrátil ses, abys mě ještě víc nasral?
-39E18BB8	221 jsem tady!
+39E18BB8	221, na místě!
 3B50A948	Mmm, ne, dispečere.
 3B98A3A9	Viděl ho někdo?
 3BAC1C19	Koukej na ty ruce!
@@ -249,7 +249,7 @@ D31B6353	Ruce vzhůru!
 42588788	Hej! Zbraň, zbraň, zbraň!
 42E64DC7	Jasně...
 4477D471	Lehni si! Teď hned!
-45034576	Mmm, nesedí, ruším to.
+45034576	Mm, neshoduje se, nic.
 462B23D9	Dobře. Nový plán. Prostě všichni... jdou domů. Souhlas?
 46C2A490	Na místě je několik těl.
 475D3856	Víš co? Já tu nebudu riskovat krk. Kdepak.
@@ -261,10 +261,10 @@ D31B6353	Ruce vzhůru!
 4EB1D9CF	Poslední varování! Zahoď zbraň!
 4EDC47AC	Oni nepřestanou... oni nepřestanou!
 4EEBC5FB	Hej, hej, hrdino. Víš, co se tu dělo?
-51585A3A	Bingo. To sedí.
+51585A3A	Bingo. Mám shodu.
 5169D110	Centrálo, hlásím další zraněné.
-51D058A2	PIT manévr vyšel! Koukej, jak letěj!
-5533EC7A	Ahm, 221, dopravní nehoda, nic vážného.
+51D058A2	PIT manévr se povedl! Koukejte, jak letí!
+5533EC7A	Ehm, tady #, mám tu dopravní nehodu, nic velkého.
 553A693C	Nikde je nevidím!
 58785EFB	Do hajzlu. Tady spadl policajt!
 58D35258	Tady se tohle nesmí. Jděte ven.
@@ -273,7 +273,7 @@ D31B6353	Ruce vzhůru!
 622E5B7A	Hele, dispečere, tady máme pár raněných.
 62D453ED	Dobře, dobře, jděte dál.
 661C9CEF	Otoč se na mě.
-66760B1B	Obkličte tu teritorii!
+66760B1B	Uzavřete perimetr!
 674285A8	Kurva, máme tu dalšího!
 69282F75	Jdu za PIT! Uvolněte mi místo!
 699697BD	Dobře, tak fajn... Teď můžeš jít.
@@ -283,7 +283,7 @@ D31B6353	Ruce vzhůru!
 71399170	Netočte to, netočte... prostě jděte!
 7159E4F9	Palte! Palte!
 71626971	Udělej to znova!
-71C75BF3	221 na místě!
+71C75BF3	221, jsem na pozici!
 732D73FA	Přestaň! Střílím! Fakt střílím!
 73EB98AD	Ahoj.
 75140440	Ne! Nehýbej se!
@@ -292,11 +292,11 @@ D31B6353	Ruce vzhůru!
 794828D6	Drž zbraň dole!
 7A850F7F	Jestli nezastavíš, zastřelím tě!
 7ABC5183	Potřebuješ od nás něco?
-7BD7B8A2	Nevidíme naše podezřelé, 221...
+7BD7B8A2	Po podezřelých ani stopa, #...
 7CFE6EEF	Hej, můžem je všechny rovnou chytit?
 7D8414B9	Uznej to! Není kam utéct!
 7EA49BFD	Jo, jo, myslím, že na šoférinku máš. Jdeme.
-7ED56702	Zapomněl jsi jak mluvit?
+7ED56702	Došla ti řeč?
 7F81BE1C	Centrálo, můžete zopakovat popis?
 7F88F3D6	Vidím ho!
 8100CFF8	Můžu udělat PIT, dispečere, cesta volná?
@@ -322,10 +322,10 @@ D31B6353	Ruce vzhůru!
 917536BC	Hej! Tohle je fakt nelegální!
 91C2F856	Co ti lidi kurva berou...
 9226D459	221, podezřelá utíká pěšky!
-92ADE315	221 jede na místo!
+92ADE315	221, přijíždím na místo!
 93F94DC9	On je někde tady...
 94314EE6	Hej, hej, ty. M-můžeš říct, co se tady stalo?
-94363A72	Aha, nic nenacházím.
+94363A72	Jo, nic jsem nenašel.
 9448AD1C	Hele! Vypadni odtud hned!
 9475C915	Naložený náklad ukradený!
 9477CCDC	Ježišmarja, dispečere, máme problém...
@@ -361,7 +361,7 @@ BAFC16E0	Už mám dost, skončeme s tím.
 BB59ED05	Hele, dávej bacha...
 BB9F3CEE	Centrálo, možná vidím známýho podezřelýho.
 BE845E11	Jsi v pohodě?
-BFF7E7C2	Nevbíhej! Zastav se!
+BFF7E7C2	Přestaň utíkat! Stůj!
 C12B61D9	Sesedni z toho skútru, rychle!
 C4B75DCC	Polož zbraň! Polož ji!
 C4BE1563	Am, buď jsi šíleně opilej, nebo úplně debilní.
@@ -372,7 +372,7 @@ C7685BF5	Neváhejte! Je v kleštích!
 CA9EDE24	Hej, mluvím s tebou!
 CB546D70	Tohle je náš podezřelý, bez debat. Pojď ho zadržet.
 CD0E9F18	Hej, hej, hej! Přestaň utíkat. Co ti je?
-D2A34114	Nemůžu chytit podezřelýho!
+D2A34114	Na podezřelého nedosáhnu!
 D3E763BE	Má zbraň!
 D55136BC	Ne... Nedělej to. Schovej to.
 D61CEE98	Stůj! Ne, ne, ne, ne, ne, ne, ne, ne!
@@ -390,7 +390,7 @@ E1FF970F	Koukni dolů! Tam!
 E228A076	Sejmi ho!
 E237C365	Jen mě přestaň srát a nech mě dělat.
 E2BEBCD7	221 žádá o okamžitou posilu!
-E398E09D	Hodím oslepující!
+E398E09D	Házím zábleskáč!
 E42D6E9E	Pozor, zbraň!
 E4747C57	Hej! Nemůžeš blokovat cestu!
 E5895FA8	Hej, rychle potřebujeme pár policajtů.
@@ -406,7 +406,7 @@ F16CB63B	Ještě jsem ji neviděl!
 F28CA2DD	221, místo činu se rozšiřuje. Další na mé pozici.
 F3139130	Pozor, nůž!
 F3714059	Ty! Stůj!
-F403D636	Rozumím.
+F403D636	To chápu.
 F5239521	Sakra. Ztratila jsem podezřelýho z očí, rozhlídnu se.
 F60A04F2	Tam nahoře! To je náš pachatel!
 F60B66DD	Podezřelý změnil auto! Buďte v pozoru!

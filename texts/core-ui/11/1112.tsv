@@ -16,7 +16,7 @@ hash	text
 7B4FCE8E	Projevili jste agresivní chování. Policie bude informována.
 81DD18FF	Řidič ~1~
 820DB7EC	Přerušit cestu
-83933A45	Po spáchání zločinu nelze cestu přeskočit.
+83933A45	Po spáchání zločinu nejde cestu přeskočit.
 8BCD6FAC	Cíl nenalezen.
 9071FBFA	Pospěš si
 920259FD	Přeskočit jízdu
@@ -28,7 +28,7 @@ AED4144E	Kroupy
 BC22035F	Nastavit cíl cesty
 C1B97445	Pohni se! (~1$~)
 C920A15A	Potvrdit (~1$~)
-D34C72CE	Cestu nemůžeš přeskočit, když tě honí policajti.
+D34C72CE	Dokud tě hledá policie, nejde cestu přeskočit.
 DCB0BB0A	Řidič ~1~
 DFC30E54	Nesmíš vynechat cestu, když zrovna zvoní telefon.
 E4C54BF1	Otevři ~b~mapu~b~ v pauzovacím menu ~INPUT_FRONTEND_PAUSE~ a nastav cíl cesty.

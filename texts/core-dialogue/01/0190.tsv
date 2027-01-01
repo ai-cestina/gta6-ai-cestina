@@ -18,10 +18,10 @@ BC724B72	No tak. Mluv hlasitěji.
 40B65957	Zahoď tu zbraň, kurva!
 647FBA4B	Počkej! Pojďme si ještě promluvit.
 D7DBA101	Hej! Vzpomínáš si na mě?
-4822748B	Ukazuj ruce!
+4822748B	Ukažte ruce!
 33074A55	Ukaž ruce!
 E137F9D2	Kamion stojí! Uvízli jsme tady
-C78CC67C	Zasekli jsme se tady!
+C78CC67C	Tady jsme uvízli!
 6C33F901	Žádný nevidím!
 37050EA4	Nevidíme je!
 88EFC4AB	Všichni zpátky!
@@ -36,7 +36,7 @@ DD41141B	Nekomplikuj věci... v klidu...
 F3B5D647	Můžu nějak pomoct?
 55E7FB28	Ručičky vzhůru, do prdele!
 7271B47B	Ruce vzhůru!
-52295BCE	531, už jedu!
+52295BCE	531, na cestě!
 9A3C6BF3	531, jedu na místo. Zrychlete to.
 626DB70C	Španělsky: Hej! Policie!
 E2D237D3	Hej! Jo, ty!
@@ -114,9 +114,9 @@ FB4B24C3	Nevidím podezřelýho!
 88987968	Hele, můžeme si promluvit? Pojďme si promluvit.
 7ACBDDCB	Proberme si to tady chvilku. No tak.
 10A4399F	Zůstaň na místě! Nehýbej se!
-270C666F	Nehněte se!
+270C666F	Ani se nehni!
 C8269A16	Pošli posily! Hned teď!
-1B8D40E6	531, pošlete posily!
+1B8D40E6	531, pošlete nám posily!
 37D3BE22	Přestaň!
 429DD3B6	Přestaň utíkat!
 42FBC68E	Pozor, jsou ozbrojení!
@@ -199,7 +199,7 @@ BB78E618	Hej! Vypadni odsud!
 14BB65F2	531, jsem na místě činu, dispečinku!
 14C94E1F	Stahuju, tohle není náš člověk.
 15A392A1	Seňora, opusťte prostor. Jděte.
-15D60347	Použij taser! Teď!
+15D60347	Dej jim paralyzérem! Dělej!
 1634F774	Jen ne tenhle hajzl... Máme tu raněné, dispečinku. Pošlete pomoc.
 16444645	Hej! Nedělej to! Ani se neodvažuj!
 16AB792E	Hej, promluvme si chvilku, alespoň víš, co se tu děje?
@@ -208,12 +208,12 @@ BB78E618	Hej! Vypadni odsud!
 1A0EED6B	Podezřelý je dole!
 1D682843	Tam nahoře! Jsou tam!
 1E4DE89B	Musíš couvnout...
-1FD8A157	Jsou v záloze!
+1FD8A157	Jsou za krytem!
 1FDC7D35	Dělejte, co řeknou!
-1FFA281A	Tady 531, potvrzuju, přijel jsem.
+1FFA281A	Tady 531, potvrzuju příjezd.
 2009189B	Centrálo, tady jsou. Přibližuju se.
 21A5C61D	Policajt je zraněnej!
-21B21087	531, pošlete okamžitě SWAT!
+21B21087	531, pošlete sem SWAT, co nejdřív!
 22099396	Oye! Schovává se za krytem!
 22CCCB4A	Aha...
 23687410	Právě nastoupili do člunu!
@@ -265,7 +265,7 @@ BB78E618	Hej! Vypadni odsud!
 54B8370E	Oba podezřelí zmizeli, dispečinku...
 55EE5766	Španělsky: Obklopte budovu! Nikdo nesmí ven!
 57C3132E	Uvnitř je kouření zakázáno. Nehraj si na blbce.
-5A91EA85	Podezřelý má taser!
+5A91EA85	Podezřelý má paralyzér!
 5B44BEB2	Potřebuju okamžitě leteckou podporu!
 5FEEA458	Už je nevidím!
 6004336F	Španělsky: Hotovo. Jdeme.
@@ -308,7 +308,7 @@ BB78E618	Hej! Vypadni odsud!
 85B74E96	Dost už! Jdi! Pokračuj!
 8716D62C	Pečlivě ho sledujte!
 88A53DB7	Tohle je tvoje poslední šance!
-8B30B467	Přesedli do jinýho auta!
+8B30B467	Mají nové vozidlo!
 8BEB9971	Podezřelý na kole!
 8CD26834	Vzdávejte se hned, nebo to vytáhneme!
 8D932900	Když chytíme jednoho, chytíme i druhýho!
@@ -365,7 +365,7 @@ BEECBEDD	No tak. Musíš jít pryč.
 BF1F17C6	Mhm, jo, máme zraněnýho.
 BF35A958	Španělsky: Přestaňte! Vzdávám se!
 BFFAB6EE	Otoč se! Hned teď!
-C0F159EC	Hodím oslepující!
+C0F159EC	Házím zábleskáč!
 C2E3AF0A	Hoď zbraň! Teď hned!
 C3B9392B	Tu je plno mrtvol...
 C42C9E24	Prošli dveřma!
@@ -384,7 +384,7 @@ CC73DF1C	Španělsky: Pozor! Podezřelý má nůž!
 CD6B8A74	Teď hledám toho podezřelýho!
 CDB4F8BE	Policie! Vylezte ven s rukama nahoře!
 CE38D17C	Jdu dovnitř!
-D0B71A9A	531, jen malá bouračka. Nic vážnýho.
+D0B71A9A	531, jen malá autonehoda. Nic zlého.
 D2872CDB	Dejte si pozor na něj!
 D5B56460	Teď jsi vážně nasral!
 D616499A	Koukni, kdo je tady!
@@ -401,7 +401,7 @@ E7FA010D	Oheň! Oheň!
 EAE524EE	Zbraň! Zbraň!
 EC8B6762	Přikazuju ti vypadnout! Hned teď!
 EC9FCAD4	Ani náhodou, kvůli tomu umírat nebudu.
-EEC9A0B1	531, už jsem tady.
+EEC9A0B1	531, už jsem tu.
 EF89EFDF	Co to je za zvuk?
 F233C606	Negativní.
 F270FFA0	Sejmi ho!
@@ -409,7 +409,7 @@ F458235C	Někdo je vidí?
 F498518A	To je, jsi zatčenej, ukaž ruce.
 F5127FDC	Tady je člověk, co odpovídá popisu, dispečere.
 F53EB68F	Počkej... máš nějaký důvod babrat se do policejních záležitostí?
-F5ABA552	Uhněte, rychle.
+F5ABA552	Udělejte místo, no tak.
 F5C4D629	Nehýbej se!
 F71649BC	Centrálo, nic jsem nenašel.
 F85759C1	Dobře... Můžeš jít. Vypadni odsud.

@@ -1,2 +1,2 @@
 hash	text
-2D530E5D	Vyber si, kdy ukázat rozšířené titulky.~n~~n~Zapnuto: zobrazují se ~b~popisy tónu~b~, ~b~emoce~b~ a ~b~okolních~b~ zvuků.~n~~n~Emoce: zobrazuje jen ~b~popisy tónu~b~ a ~b~emocí~b~.~n~~n~Okolí: zobrazují se jen popisy okolních zvuků.~n~~n~Vypnuto: rozšířené titulky nejsou zobrazeny.
+2D530E5D	Vyber si, kdy se zobrazují popisy zvuků.~n~~n~Zapnuto: Popisuje ~b~tón~b~, ~b~emoce~b~ a zvuky ~b~prostředí~b~.~n~~n~Emoce: Popisuje jen ~b~tón~b~ a ~b~emoce~b~.~n~~n~Prostředí: Popisuje jen zvuky prostředí.~n~~n~Vypnuto: Popisy zvuků se nikdy nezobrazí.

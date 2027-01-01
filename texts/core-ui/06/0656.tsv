@@ -30,7 +30,7 @@ hash	text
 38EA033B	Opakovat (~1$~)
 459B294C	Nasedni zpátky na svou ~o~motorku~s~
 499814C8	2.
-4A24E91F	Minutý checkpoint
+4A24E91F	Vynechaný kontrolní bod
 516AF56C	24.
 521AA934	3.
 56BE1A7C	32.
@@ -53,7 +53,7 @@ hash	text
 8035758C	Marta „Bebé“
 8238E948	13.
 836686E4	15.
-8F946311	Diskvalifikace za ~1~ s.!
+8F946311	Diskvalifikace za ~1~ s!
 90410D8E	4.
 95AA6E19	+
 961B759A	20.
@@ -69,7 +69,7 @@ B700EF9D	26.
 BBD93AC7	27.
 BCA69940	7.
 BE270AB0	~1~%
-BE560C82	Odstranění je nevyhnutelné!
+BE560C82	Vyřazení je na spadnutí!
 BE82BA49	Vrať se do svého ~o~vozidla~s~
 C5B7F2D8	~1~
 C5EAF26B	10.
@@ -85,7 +85,7 @@ ED80801F	18.
 EE0E85A1	6.
 EE1C616F	Další závod
 EE2CC200	Vzdáno
-EE3E1891	~e~~1~~s~ Vyhozen!
+EE3E1891	~e~~1~~s~ vyřazen!
 EF25285C	Podržením ~INPUT_RACE_QUIT~ závod vzdáš.
 F1A3AEBD	MSEC: Drift
 F26B0E99	8.

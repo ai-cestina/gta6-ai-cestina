@@ -13,8 +13,8 @@ F6A88659	Ruce vzhůru!
 6FE62D1A	Cílím na pneumatiky!
 9714533A	Na zem, rychle!
 33E58CDE	Zůstaň ležet! Neklaď odpor!
-6F7FFBCB	Vidíte něco?
-5DB55836	Kdo je vidíte?
+6F7FFBCB	Vidí je někdo?
+5DB55836	Vidí je někdo?
 BDE71CFB	Ztratil jsem je z očí, ale jsou tam!
 ABA0786E	Viděl jsem je jít dovnitř!
 551F1A6F	Potřebuju pomoc! Kurva!
@@ -25,7 +25,7 @@ D8155349	Jdi pryč, hajzle!
 0A5837CE	Hned to polož!
 6C7BA46B	Zastav ten zasranej vůz hned!
 10F2ED5B	Zastav vozidlo! Stůj teď!
-C1153058	Centrálo, služební vůz se psem začíná hlášení.
+C1153058	Centrálo, psovod se psem je v akci.
 3A2FA283	Centrálo, služební pes puštěn. Opakuju, psi útočí.
 7DFA1D56	Říkal jsem, zastav se!
 6828F1B4	Okamžitě stůj!
@@ -95,13 +95,13 @@ E089E66C	Buďte opatrní!
 D998169B	Ruce... ruce!
 6C9F3408	Neběhej! Jen to zhoršíš!
 5AE59095	Hele, přestaň utíkat! Jen nás sereš!
-449280FA	Podezřelý prchá!
+449280FA	Podezřelý utíká!
 C4600093	Podezřelý se snaží utéct!
 897786BE	Přestaň se sakra bránit!
 04887F02	Přestaň se bránit!
 88B8FA11	Co to, sakra?
 1B8B9FB4	Pozor!
-30F369AE	Ukázat tlapy! Ukázat ty zasraný tlapy!
+30F369AE	Ukaž mi ty tlapky! Ukaž mi ty zasraný tlapky!
 54FAB1BC	Nehýbej se... Ukaž tlapy! Tlapy vzhůru!
 E582C9F7	Prosím?
 4FF21EB4	Vážně?
@@ -149,7 +149,7 @@ A80F85B2	Buďte v pozoru! Sledujte svoje sektory!
 8012F9E7	Teď potřebuju posily!
 71C35D48	Centrálo, potřebujeme rychle posilu!
 00531A76	Do prdele, podezřelý má elektrošok!
-00B072FE	Použijte taser teď!
+00B072FE	Dejte jim paralyzérem, hned!
 016CDC5F	Poseru! Ne!
 01B4CBA1	Do prdele! Centrála, ztratil jsem je. Kurva!
 04303946	Hej. Kurva, přestaň.
@@ -171,7 +171,7 @@ A80F85B2	Buďte v pozoru! Sledujte svoje sektory!
 0D5A3954	Někdo se chová divně. Buď náš podezřelý, nebo nějakej další hajzl, se kterým bude potřeba si poradit. Zjistím to.
 0EBECB8D	Nic moc. Pořád hledám podezřelého.
 1015DB14	Nechceš to... teď se vzdávej!
-11DE4049	Nic nevidím. Odjíždím.
+11DE4049	Nic tu není. Pojedu pryč.
 126AB8F4	Jo, to je on. Blížím se.
 138D237A	Otoč se! Hned teď!
 1416C90B	Centrálo! Pošlete leteckou posilu! Hned!
@@ -207,7 +207,7 @@ A80F85B2	Buďte v pozoru! Sledujte svoje sektory!
 338FADA3	Prostě drž hubu. Kurva.
 34B7DF15	Hele, potřebuju rychle posilu.
 35163537	No... Mám tě, ty furry děvko!
-35C20D58	Podezřelý prchá!
+35C20D58	Podezřelý utíká!
 35C4A93D	Je tam! Mám ji!
 35CE74F8	Chyťte jí ruce! Nedovolte jí nic vytáhnout!
 37EB48E6	Už to neopakuju! Hoď zbraň!
@@ -222,7 +222,7 @@ A80F85B2	Buďte v pozoru! Sledujte svoje sektory!
 43E05F58	Máte ho... znehybněte mu ruce!
 4527E375	Hej, spratku, jseš zpátky dělat další sračky?
 45C12B29	Hej! Koukej se otočit a zmizet!
-45E350F6	Akustická granátová rána!
+45E350F6	Omračující granát!
 481546E1	Centrálo, jsme na místě činu.
 494A08E5	Pošlete posily, hned teď!
 4951639A	Do prdele, běží!
@@ -232,7 +232,7 @@ A80F85B2	Buďte v pozoru! Sledujte svoje sektory!
 4C33FE3B	Jdou zezadu!
 4CD21DC1	Jen to zkus! Sundám tě!
 4DCC2014	Žádám o ukončení akce, Centrál... všechno hotovo...
-4E216059	Hej, tady nemáš co dělat.
+4E216059	Hej, sem se nesmí.
 4EE684C0	Centrálo, na místě jsou nějací zranění. Potřebujem rychle sanitku.
 4F179443	Slyšel jsem ještě horší věci. Věř mi.
 506C0687	Vidíš to?
@@ -297,7 +297,7 @@ A80F85B2	Buďte v pozoru! Sledujte svoje sektory!
 8A247427	No tak, takhle chodit nemůžeš, schovej to.
 8B048DEB	Budeme potřebovat trochu místa.
 8B0660E4	Jak chceš, jen začni se chovat normálně a problémy nebudou.
-8B0BFDD7	Centrálo, jsem tu!
+8B0BFDD7	Centrálo, na místě!
 8BE4B6DC	Centrálo, jsou tady! Začínám jednat...
 8BFCBA2B	Vzdáš se teď a budem shovívavý!
 8C4F04F8	Sakra. Do centrály, myslím, že tohle je mrtvola.
@@ -370,7 +370,7 @@ CD4965DC	Počkej, nevidíš, že tu policajti pracujou?
 CD867284	Couvej! Hned!
 CDCA85E1	Ruce vzhůru! Jsi zatčen!
 CE51AC76	Přestaň, jasný?
-CEC57B7A	Už používáš právo mlčet?
+CEC57B7A	Už se odvoláváš na pátej dodatek?
 CFAE59A0	Udělejte perimetr, rychle!
 D034925D	Jdeme na to! Jdeme na to!
 D0CD10F1	Musí tu být, není tak rychlá.
@@ -408,7 +408,7 @@ F7FFEC41	Co to sakra je? Odvážně mluvíš s policajtem.
 F884788F	Mám tě!
 FA84838A	Buďte ve střehu.
 FB243D14	Všem nám bude líp, když držíš hubu.
-FC3FB339	Nikam neuteče!
+FC3FB339	Ta zůstane, kde je!
 FC678B6D	Nevím. Promiň.
 FD2F4318	Slyšíš?
 FD949158	Jsem na místě, hledám toho chlápka.

@@ -1,15 +1,15 @@
 hash	text
 2A788A07	Co s nima uděláš?
-3CC12E98	Oni tě úplně ponižujou...
+3CC12E98	Vedle nich vypadáš fakt malej...
 25856FA7	Slyším tě...
 1356CB4A	Když tu je nějakej zatracenej drogový závislák...
 C884358E	Radši teď vylez ven...
 1BAA1269	Nějaký problém?
 60221B30	Máš problém?
 062BA91C	No tak. Co řekneš na svou obranu?
-F9870FD3	Řekni, co si myslíš. Poslechnem.
+F9870FD3	Řekni, co si myslíš, ať to slyšíme.
 B15A53D6	Jen se podívej... v našem zasraným městě...
-4E498E12	Jak to, že ten hajzl ještě nesedí?
+4E498E12	Jak to, že ta socka už není v base?
 B953AE24	Co to, sakra?
 A7960AA9	Hej, ty vole!
 37B6671D	Blbej zmrde!
@@ -33,16 +33,16 @@ D8AABD22	Už jsme se viděli? Nevyrazil jsem ti zuby? Vy chlapi jste mi všichni
 5068AF34	Dřív nebo později vyplave ven...
 438A9578	Hledejte dál...
 201CB22F	Čuráku!
-0FA61142	Jdi dočerta!
+0FA61142	Shoř v pekle!
 7DA4E33A	Vidíte je?
 32A94D44	Pozor. Tady je nějakej hajzl...
 08406CB6	Dávej bacha, kurva, člověče!
-DA7D1130	Zdržujete provoz!
+DA7D1130	Blokujete provoz!
 78829C87	Víte co, slečno. Přijďte si dobrovolně pomoct umývat auta, třeba příště pustíme.
 A2D0F123	Tvůj muž se teď asi fakt bojí o tebe...
 73B5671D	Už mě serou až na kost, vole...
 820B03C8	Kecy...
-975C2E6A	Všechno do prdele...
+975C2E6A	Kašlu na to...
 576C684F	Zasranej Randy, furt si ho honí...
 4996CCA4	Dobře, kde je ten hajzl?
 8275A5BF	Co si, kurva, myslíš, že děláš?
@@ -58,7 +58,7 @@ A2D0F123	Tvůj muž se teď asi fakt bojí o tebe...
 09B9D5BE	Přiblíž se k nim!
 0AA82714	Prostě přestaň!
 0AAA7128	Zavolejte chlapy!
-0B9E95DB	Už sem ani nevkroč!
+0B9E95DB	Už sem nikdy nevkroč!
 0C8FB2EB	Právě pili pivko nějací strážní. Napíšu jim, ať se vrátí...
 0D0D77FD	Co? Už jsem tě urazil?
 0D812382	Nečekají tě někde studené dlaždičky v cele?
@@ -67,7 +67,7 @@ A2D0F123	Tvůj muž se teď asi fakt bojí o tebe...
 0ED45EC6	Mohu se zeptat, co tu děláte?
 0F838BFB	Vypadni, kurva.
 0FB1D190	Perníkáři...
-1027E228	Našel jsem podezřelého!
+1027E228	Našel jsem pachatele!
 10ABF7C3	Neříkej!
 10F0B3D0	Dal jsem ti nabídku, akceptuj ji!
 1141816A	Dělej, srabe!
@@ -81,7 +81,7 @@ A2D0F123	Tvůj muž se teď asi fakt bojí o tebe...
 145D83FB	Ne... jdi. Teď!
 14EA5FB4	Policajti tady nehlídkujou, vole...
 15651CAF	Chyťte je!
-159FFAD5	Ó, ne, zase si zašel za toho rodera...
+159FFAD5	Tak to sis vybral špatnýho motorkáře...
 1601627A	Radši ho umlč. Budí ve mně pocit ohrožení.
 165D778E	No tak! Mám toho dost, kurva!
 16700F9C	Viděl jsem pohyb. Buďte ostražití.
@@ -110,13 +110,13 @@ A2D0F123	Tvůj muž se teď asi fakt bojí o tebe...
 28749E9D	Ššš, slyšíš?
 28960452	Hej... nakonec jsi to dal!
 28B4B5D4	Mhm, dobře...
-29A19E42	Poklusem, no tak.
+29A19E42	Poklusem v klus, no tak.
 2A5D4ACB	Fajn... Přeju příjemnou návštěvu. Doufám, že to brzo skončí.
 2C519657	Dobře... Pojďme si promluvit.
 2C5C5EC6	Víš, byl bys skvělej vězeň. Myslím, že by se ti tam líbilo...
-2CE3ACD4	Mohli jsme tomu předejít...
+2CE3ACD4	Nemuselo to dojít takhle daleko...
 2DE634F1	Měl bys mě fakt poslechnout. Pro tvoje dobro.
-2DEF1C9D	Cizí nesmí vstoupit.
+2DEF1C9D	Pro nečleny zakázáno.
 2E2D0831	Sundej ode mě ruce!
 2F4F923D	Tohle je mrtvola!
 30005330	Příště ti to řeknu, kurva...
@@ -130,7 +130,7 @@ A2D0F123	Tvůj muž se teď asi fakt bojí o tebe...
 325896EC	Teď jsem na řadě já, ty hajzle.
 32B255CC	Ženy mě prostě zbožňujou...
 34FD938C	Couvni, couvni!
-36ED9039	Jen abys věděl... jsi na dosah mý pěsti...
+36ED9039	Jen abys věděl... jsi na dosah pěsti...
 377D2A15	Ty si ze mě děláš prdel, kurva!
 37DFB2A0	Hej, hej, hej. Zmlkni. Poslouchej mě. Vypadni odsud, kurva.
 390B7272	Jak elegantní...
@@ -142,16 +142,16 @@ A2D0F123	Tvůj muž se teď asi fakt bojí o tebe...
 4030E455	Tady s takovejma věcma neprojdeš.
 41289A5E	Radši se zamysli nad sebou...
 4171D70A	Měj se na pozoru, hajzle!
-422D7E59	Chyťme je!
+422D7E59	Jdeme na ně!
 42880244	Nepouštěj ji!
 42BAA62F	Ještě víc sraček, kterých se musíme zbavit...
-43352C3B	Tady pro zákazníky není...
+43352C3B	Sem zákazníci nesmějí...
 433DBB03	Jsem zaneprázdněný.
 442FBAC2	Neoprávněně blokuješ silnici!
 467070D5	Uteč domů!
-46973EFE	Úder ze zálohy!
+46973EFE	Podpásovka!
 470F6B47	Tady není žádnej comedy klub. Zhejskni, kurva.
-4711CB29	Stání zakázáno, jeď dál.
+4711CB29	Zákaz parkování, jeďte dál.
 473553B7	Nikdo tě tady nezabil?
 47865A76	Hrát si tady na hluchýho ti nepomůže...
 478BE770	Radši se vzchop...
@@ -174,7 +174,7 @@ A2D0F123	Tvůj muž se teď asi fakt bojí o tebe...
 55361759	Konec! Nic tady nezbylo!
 55F753A5	Někdo spadl! Dávejte pozor!
 56A7F5F2	Pff, s tebou žádná sranda...
-56E8C14D	Hele, ti teda fakt potřebujou dávku.
+56E8C14D	Ti rozhodně potřebujou dávku.
 573ED170	Hej. Kdo ti dovolil mluvit?
 580C9BDF	Teď jsem tě dostal!
 580FA5C7	Co?
@@ -207,13 +207,13 @@ A2D0F123	Tvůj muž se teď asi fakt bojí o tebe...
 6D1B1B90	Už není kam utéct...
 6E54FD76	Tady.
 6EBD84EA	Brácho, brácho, brácho...
-6F4384E7	Slyšel jsi o právu bránit svůj dům? Tohle je můj hrad.
+6F4384E7	Slyšel jsi někdy o právu bránit svůj hrad? Tohle je můj hrad.
 6FAA77CA	Tady nic není...
 6FB1D680	Mhm...
 705624CF	Tady není Snapmatic, ty vole!
 70FCA605	Dobře, holka, tentokrát ti odpustím...
 71014BD3	Tak proč jste tady vůbec přišli?
-7255C1CB	Mlčí? Autista?
+7255C1CB	Je zticha? Má autismus?
 72B51DBC	Je hloupej, fakt úplně hloupej, co?
 73B2B537	Kdybych s tebou chtěl mluvit, už bych mluvil.
 740F747B	Máš rád ty divoký, co?
@@ -237,13 +237,13 @@ A2D0F123	Tvůj muž se teď asi fakt bojí o tebe...
 792C20FE	Koukni na tu socku...
 79B6F1DE	Co, kurva, chceš?
 7BBB27F5	Hej, ty vole! Už mám toho dost!
-7C076D1C	Vyjdeš odsud celej nebo na kusech. Ty si vyber.
+7C076D1C	Odejdeš v jednom kuse, nebo ve víc. Je to na tobě.
 7E4A5EA9	Myslím, že si teď rozumíme, ne? Mohl bys jít dál?
 7EAF9F77	Ty někdy zařveš?
 7FC0A547	Jasně, kašli na to, jdi do prdele!
 7FDE9E83	Promiňte... Co tady chcete?
-80A3C956	Holka je zpátky!
-80CFF38E	Chytáme toho parchanta!
+80A3C956	Malá dáma je zpátky!
+80CFF38E	Dostaneme toho hajzla!
 81AE1691	Zbláznila se...
 82A4106F	Oni odejdou, neboj se...
 84077CDC	Kde sakra mám vědět.
@@ -270,7 +270,7 @@ A2D0F123	Tvůj muž se teď asi fakt bojí o tebe...
 8F2AD8FC	No to je ale sračka!
 90791B0E	Ty jsi, kurva, nasraný?
 914D4990	Jestli budeš blbnout, budeš toho litovat...
-91F3DE0B	Mí lidi tě chytí!
+91F3DE0B	Moji kluci tě dostanou!
 938AB8C7	Vysvětli jí to... mluv jednodušeji!
 947F5D76	Místo je zabraný vetřelcem!
 94EE19B5	Buď chlap! Vylez sem!
@@ -316,7 +316,7 @@ A6A93EAC	Klid, jdu.
 A6F1A6AD	Kurva, z cesty!
 A7017E22	O, on se ti líbí...
 A79C45C0	Hajzl je sjetej...
-A7A94C4F	Hulibrku...
+A7A94C4F	Žrout ptáků...
 A7B9A39D	Radši zmizni, než překročím svou trpělivost...
 A7DBE5B1	Máte ráda bílé maso, paní?
 A8DCA149	Doufám, že teď trochu líp rozumíš našemu obvodu, paní. Jdi domů.
@@ -327,15 +327,15 @@ AB6ADCFC	Chyťte je!
 ADBA7FD5	Nemáš domov? Tak si najdi zasranou krabici, mě to kurva nezajímá...
 ADE309C1	Dobře... Ten zatracenej stát...
 AE117732	Kdo to ještě vidí?
-AEC61983	Kurvy!
+AEC61983	Kuřbuřti!
 AFE1E6C7	Nazdar!
 B01AE053	Vtipný.
 B0405633	Žádné flákání!
 B0BCAE84	Pozor.
-B1D4D488	Do prdele, ten psa sundal!
+B1D4D488	Sakra, psa vyřadili!
 B1F5DBA7	Myslíš, že to bude sranda?
 B358011A	Tak jdi. Stejně tu moc nezapadáš.
-B47CD28F	Je divně tichá. Ani jedno anglický slovo neumí, co?
+B47CD28F	Je hrozně tichá. Neumí ani slovo anglicky, co?
 B62C0639	Trvá to moc dlouho...
 B753E134	To tě tak posere, že bys z toho vstal až příští týden...
 B7DE6F75	Hej, pojď sem, probereme, koho budeš volit. Hlavně ať je to Henshaw...
@@ -343,10 +343,10 @@ B8A413EB	Kurva, vole! Jdi do prdele!
 B8E19339	Je tady vetřelec!
 B94BBB04	Kde se tu vůbec vzali?
 B9823C67	Hmm?
-BBBC0355	Nedrň ji.
+BBBC0355	Nesahej na ni.
 BBC6C47D	Utíkejte, stačí přeběhnout nejpomalejšího!
 BC6CA1DA	Viděl jsi? Můžu dělat, co chci.
-BC84A6A2	Co ten zmrd je, potetovanej, kurva?
+BC84A6A2	Na čem ta socka sakra jede?
 BC8704B2	Ustup!
 BCF5B6A3	Jaký na tom záleží! Jez kurva hovno!
 BDADB426	Srab...
@@ -354,7 +354,7 @@ BDBBA533	Normálně bych to neříkal, ale chápu, proč je s tebou...
 BDC93CD6	Tak jo...
 BEFF209B	Je čas!
 BF63BBF5	Vypadni do prdele!
-C03BB887	Naskakuju!
+C03BB887	Jdu do toho!
 C0B087BC	Co to kurva je?
 C0EF67F4	To si, kurva, piš.
 C16D0169	Ztratil jsem ho z dohledu!
@@ -379,7 +379,7 @@ D35637C5	Radši běž, dokud můžeš!
 D35ED4B3	Dovnitř! No tak! Pojď!
 D452BEFA	Později přinesu ty díly, jo? Skvělý.
 D47A1FD0	Ztratil jsem je z očí!
-D4B0DF0E	Do prdele, kolik kecáš. Zkus, kurva, trochu držet hubu.
+D4B0DF0E	Sakra, ty toho namluvíš. Zkus kurva využít právo nevypovídat.
 D5816E66	Kolikrát jste to kurva špatně zabočili?
 D62965B8	Myslíš, že se se mnou vypořádáš?
 D66B8A85	Dneska má policie dost práce i tak...
@@ -392,7 +392,7 @@ D785DA09	Hej! Vidím jednoho!
 D785EE86	Kde, sakra, se ta ztratila?
 D8D062DD	Dobře, dobře, můžeš jít. Prozatím.
 D91BAFBF	Můžeš hned, víc to rozjet...
-D924BF9D	Promiňte.
+D924BF9D	Ups.
 D9F37423	Kdo vám, blbečkové, dal tuhle adresu?
 DB6C9956	Kurva, nevidím je!
 DCB7B59D	No tak, toho zmrda najdem.
@@ -407,12 +407,12 @@ DFD062C5	Dobře, slečno, tady co uděláš: otočíš se, odjedeš z města, bu
 E05B6749	Nech mě.
 E089C72D	Co to kurva dělá?
 E1A5E2A8	Hej, ty hajzlíku!
-E1F44FEA	Sdílet znamená mít rád...
+E1F44FEA	Dělit se je hezké...
 E524B97A	Říkal jsem ti, ať pokračuješ.
 E5498F20	Tak jak se v tvým jazyce říká „vypadni“?
 E7554ED4	Asi je na něčem.
 E9659B23	Fajn.
-EA763B37	Z pohledu zákona ti došel tvůj hloupý čas. Zmizni.
+EA763B37	Podle zákona ti už sakra běží přesčas. Odejdi.
 EABC3C6D	Chceš kulku do zasraný hlavy?
 EAE8C896	Zákon je na naší straně... radši zmiz.
 EB32C49E	Ne, vy hajzlové, je čas zmizet!
@@ -430,11 +430,11 @@ EEFDF332	Slez mi z cesty, do prdele!
 EF0E6CE1	Ššš... Vidím to...
 EF864561	Chyťte ty hajzly!
 EF9827D2	Nebude to trvat dlouho! Pro tebe ne!
-EFD5C1CB	Myslel jsem, že jsi odešel?
+EFD5C1CB	Ty ještě nejsi pryč?
 F090B6D0	No no... Co tu, kurva, máme...
 F0B63D39	Všechno v pohodě, vem dalšího!
-F19F0F8B	Chytáš se vedlejších věcí...
-F26FC64A	Jo! Jen ujeď!
+F19F0F8B	Začínáš si se špatnýma lidma...
+F26FC64A	Jo! Táhni!
 F2AB2603	Ne. Vypadni.
 F3F7D5A3	A zas ty?
 F431F0A9	Dobře. Opravdu jsi to všechno promyslel?
@@ -455,7 +455,7 @@ F9F42396	Dobře. Už tu pusu neotvírej a možná se dneska dostaneš domů.
 F9FAB08A	Zastavte je!
 FA4255E9	Z tohohle baru neodejdou, jasný?
 FB4337B6	Máma na tebe čeká!
-FBC079D9	Hej, ty kokote, pospěš si!
+FBC079D9	Tak jdi, hajzle!
 FD66D706	Máme tu problém.
 FDD8F671	Je tady vetřelec!
 FF1F0CC3	No, takže si potřebujem promluvit, co?

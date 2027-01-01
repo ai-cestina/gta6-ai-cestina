@@ -13,7 +13,7 @@ A80AE738	V žádném případě!
 067C3046	Bože, sakra, ne! Zabij někoho jiného!
 FD4D1DE8	Počkej, já jsem jeden z dobrých!
 4FBD1F07	Palte!
-62544435	Střílej!
+62544435	Vystřílejte to!
 008BD36A	Pohyb, jdeme na to!
 126B7729	Vpřed, vpřed!
 6BE9F745	Kurva! Jsou tady!
@@ -42,7 +42,7 @@ A1259E05	Mám vizuál!
 C00D820C	Ruce za záda!
 B18AE507	Dej ruce, no tak!
 4DF70274	Vidí někdo podezřelého?
-C01166A7	Vidíte něco?
+C01166A7	Vidí je někdo?
 AD9C1D38	Ven z vozidla!
 7FA3C138	Vystup! Hned!
 BCA51F99	~sl:0:2.51~Zatím je klid. Líbí se mi to.~sl:0:4.4~Jednou jsem náhodou vypnul rádio a měl jsem nejlepší den v kariéře.~sl:0.41:4.23~Jezdil jsem a jedl s policejní slevou.~sl:0.07~Možná to dneska zase "náhodou" vypneme?
@@ -63,13 +63,13 @@ D2003A39	Hele... hele...
 94DD993A	No ty vole, to je kurva sračka, sračka, sračka...
 C2BFF4FE	Ježíši...
 623FCD9C	Utíkají!
-500E2939	Kurva, jeden prchá!
+500E2939	Sakra, jeden utíká!
 A3B4BC90	Ten pachatel je pořád tady, ne?
 AE0ED144	Buďte připravení, no tak...
 518462BF	Hej! Policie!
 66B38D1D	Hej! Zůstaň tam!
 4C6B7D7D	299, jedu tam směrem.
-15F11089	299 na cestě.
+15F11089	299, na cestě.
 FADE7346	Ty idiote!
 80B87EFC	Ty hajzle!
 6B346343	Co? Jo, čus...
@@ -151,7 +151,7 @@ BC498651	Tam, uvnitř!
 4373ACD9	Policie! Ukaž ruce!
 8606B6B5	Centrálo, myslím, že vidím našeho zločince...
 B8391B19	299, možná vidím našeho podezřelýho...
-7327FA89	Centrálo, kynologický tým je už na místě.
+7327FA89	Centrálo, psovod se psem je na místě v akci.
 45341EA2	299, služební pes vypuštěn.
 D7E8C3D1	Na co se to tady dívám?
 05521EA3	No a takovej úchyl...
@@ -177,7 +177,7 @@ D7E8C3D1	Na co se to tady dívám?
 07FE1DBF	Nevidím ho!
 08DDC562	Jaký máš problém, chceš tady odejít v poutech?
 0A358148	Hele, počkej, co?
-0B6D0E04	Nepokoušej se vystřelit!
+0B6D0E04	Tu zbraň nezvedej!
 0C9067BE	Jo, ty máš jen strach...
 0D09AE96	Nevidím je!
 0DEF57BA	Přestaň, slez ze mě!
@@ -196,7 +196,7 @@ D7E8C3D1	Na co se to tady dívám?
 185D13A9	Uf, Ježíši...
 190856AD	Moje výpověď proti jeho...
 19D94738	Panebože! Panebože!
-19D9ECAF	299, jsem tady!
+19D9ECAF	299, na místě!
 1A26EFF8	Jo, jo, nevadí, jen si dávej pozor, jo?
 1BA1B8BA	Dobře, bereme tenhle flek! Odteď to přebíráme my!
 1C1A287C	Sejmi ho!
@@ -241,7 +241,7 @@ D7E8C3D1	Na co se to tady dívám?
 37FEB49E	Prostě toho jednoho idiota nakopněte elektřinou!
 397DB65A	Teď je hledám!
 3A0E0709	Děkuju.
-3A4ADC65	Ech, co?
+3A4ADC65	Ách, co?
 3AD33FB1	Hm. Kurva...
 3B3E47D4	Pff, trapárna...
 3B3F1FB7	Střílí na mě! Nevím, kde jsou!
@@ -267,8 +267,8 @@ D7E8C3D1	Na co se to tady dívám?
 4663C083	Hej, pohyb! To je policejní rozkaz!
 4691A552	Nj, nevadí, měl jsi štěstí, že za chvíli začínám pauzu.
 47479A2B	Hned! Hoď to!
-489E854F	Ještě chviličku a chytnu tě!
-48AF4C74	Ty jsi ale vrazil do živýho...
+489E854F	Jsem kousek od toho, abych tě zatkl!
+48AF4C74	Au, tak to zabolelo...
 48ED4155	299, podezřelý běží pěšky.
 49FBBE34	Jé! Asi ses poranil. Teď můžeš jít.
 4A33DFEF	Jenom se snažím přežít den, aniž bych musel utíkat.
@@ -373,7 +373,7 @@ A3194DDB	Stáhni se teď!
 A41EACF0	Je čas se vzdát, vylez!
 A5E7A432	Hej, seš z motorky dolů!
 A63DED71	Slyšíš?
-A6ACC6C1	299 dorazilo na místo.
+A6ACC6C1	299, na místě.
 A6C06EA9	Odpověď záporná.
 A7085EFE	Hele! Překážení vyšetřování, urážka policajta. Nasbíráš tady spoustu obvinění.
 A8849488	Hej! Musíš okamžitě opustit oblast...
@@ -433,8 +433,8 @@ CF030E70	Zastav vozidlo!
 CF1C6E86	Centrálo... nemůžu, dispečere... Někdo je sportovec-zločinec nebo co...
 D0CA33AE	Odjeď s tím autem hned!
 D2910226	Hej! Tady se takhle nechovat nesmíš, jdi dál!
-D3523E90	Jeden odchází!
-D4F7D122	Přestupují do dalšího auta!
+D3523E90	Jeden vystupuje!
+D4F7D122	Mění vozidla!
 D549C916	Hej! Ticho!
 D5B83CCD	Hej, jdeme, musíme odsud zmizet...
 D63533C2	Vypni motor!
@@ -448,11 +448,11 @@ D9A2377B	Klid, všichni!
 D9A76382	Pane Bože, jsi v pořádku?
 DB2DC0E6	Policie Vice City! Přibližujte se s rukama nahoře, žádný kecy!
 DD0BE0C0	Ještě jednou, co to bylo... Odejdi od těla!
-DD43FE4B	Mažu poslední zprávu, dispečer...
+DD43FE4B	To poslední neberte v potaz, centrálo...
 DE350051	Do prdele, hej! Hej!
 DECD0B8A	Sakra! Kurva, zmrdové to mizí!
 DEDA9006	Když neposlechnete, bude to horší!
-E045E605	Napáchal jsi průser!
+E045E605	Posral jsi to!
 E1F421C6	Tohle je vážná věc, rušíš nám práci!
 E38C73EB	Podezřelej je v autě!
 E437A0FB	Kámo, jak to jde?
@@ -460,7 +460,7 @@ E49E5054	Buď okamžitě pryč, nebo tě zatkneme. Jiná možnost není.
 E4B01FBA	Dobře, co jsi říkal?
 E50EC7AB	Mm, jo...
 E5E5AD5B	Doufám, že ses jezdil naplno, dokud jsi mohl, protože teď už je konec!
-E5FBB7D4	Sakra, dostal jsem křeč! Fakt silnou, kurva!
+E5FBB7D4	Sakra, chytla mě křeč! Fakt silná, sakra!
 E68E6A7D	Policie Hamlety! Vzdávejte se a jděte pomalu s rukama nad hlavou!
 E6C86FA1	Tam!
 E70845EE	Dobře, jo, udělám to.

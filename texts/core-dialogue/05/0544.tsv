@@ -1,42 +1,42 @@
 hash	text
 20BFCE58	Hej, ty!
-437013BC	Hej! Ani krok dál!
-27A126A1	Hej, ty! Vloupal ses na vojenský území, musíš pryč!
-42EC5D37	Hej, sem nesmíš! Zmizni!
+437013BC	Hej! Zůstaň stát!
+27A126A1	Hej, ty! Tohle je vojenskej objekt, musíš odejít!
+42EC5D37	Hej, tady nemáš co dělat! Odejdi!
 B8C5D33F	Utíkaj!
-C97774A2	Cíl utíká!
-10AB6839	Polož tu zbraň!
+C97774A2	Cíl se snaží utéct!
+10AB6839	Polož zbraň!
 B65BB39B	Zahoď to! Hned!
-E8432A7A	Buďte připravení. Může se to zvrtat.
-F6E547BE	Nedávejte jim šanci...
-16EA0B77	Nepohni se, slyšíš mě?
-4D0F77C1	Nehýbej se, civilní!
+E8432A7A	Buďte připravení. Mohlo by se to zvrtnout.
+F6E547BE	Nedejte jim volnej úhel...
+16EA0B77	Ani se nehni, slyšíš?
+4D0F77C1	Ani se nehni, civile!
 C7C29BD5	Mám vizuál!
-F9807F50	Cíl zaměřen!
-5D7F5FCD	Sakra, cíl je tady, cíl tady!
+F9807F50	Vidím cíl!
+5D7F5FCD	Do prdele, cíl je tady, cíl je tady!
 6B40FB50	Hej! Hej! Sem!
-44613A10	Okamžitě opusť toto území!
-4A994680	Musíš okamžitě vyrazit! Jdeme!
+44613A10	Okamžitě opusť prostor!
+4A994680	Musíš okamžitě odejít! Běž!
 904F1887	Ty jo!
 FEC8F57D	Co to, kurva?
-C41FA056	Pohyb! Jdeme! Tady nesmíš být!
-7A910D3A	Jdi dál! Jen vojáci s průkazkou!
-EB40BC74	Zdá se, že ho vidím...
-FE91E316	Mám možný cíl, počkej...
-D939D322	Dělej, co ti řekneme, civile!
-C90632B7	Nebuď blbej! Prostě poslechni!
-DEEF94D9	Obcházím to z boku!
+C41FA056	Hni se! Dělej! Tady bejt nemůžeš!
+7A910D3A	Běž dál! Vstup jen pro vojáky s oprávněním!
+EB40BC74	Myslím, že je tu vidím...
+FE91E316	Možná vidím cíl, čekejte...
+D939D322	Dělej, co se ti říká, civile!
+C90632B7	Žádný blbosti! Prostě poslechni!
+DEEF94D9	Beru to z boku!
 18A40841	Obcházím z boku!
-D6D78EC8	Nevidím cíl!
+D6D78EC8	Cíl nevidím!
 F8B5D284	Nevidíme!
-564C0850	Jsem teď ve službě...
+564C0850	Teď mám službu...
 888FECD7	Nemůžu mluvit, musím se soustředit...
-580AD165	Hej! To je jen pro vojáky. Musíš zmizet!
-6DC4FCD9	Hej! Oblast je uzavřená! Okamžitě vypadni!
-164C936F	Sestřelte terč!
-849FF014	Střílej! Střílej!
-728D2768	Viděl jsem, jak tam vešli!
-0EFCE049	Ztratil jsem cíl z očí!
+580AD165	Hej! Vstup jen pro vojáky, musíš odejít!
+6DC4FCD9	Hej! Tohle je zakázaná zóna! Okamžitě odejdi!
+164C936F	Sejměte cíl!
+849FF014	Vystřílejte to, vystřílejte to!
+728D2768	Šli tam dovnitř, viděl jsem je!
+0EFCE049	Ztratil jsem tam cíl z dohledu!
 E65E567A	Cíl šel tím směrem!
 F01469E6	Tamtudy, tam!
 2ECCF697	Ztratil jsem cíl z dohledu!
@@ -75,7 +75,7 @@ F01469E6	Tamtudy, tam!
 6B878A26	Cíle se snaží utéct!
 6C59F4E8	Co je za... granát!
 745BDBEB	Útočím na cíle!
-74CBB555	Nic neřekneš? Vygumovaní civilové.
+74CBB555	Nic neřekneš? Civilové s mrtvým mozkem.
 796847CB	Jo, dobře. Už tohle znova nezkoušej.
 7D4BB63D	Budu střílet na pneumatiky!
 7EEB4AC7	Dobře, skončili jsme. Okamžitě zmiz a nebudu tě zadržovat.

@@ -32,7 +32,7 @@ F3940B53	Tady máme nespolupracujícího podezřelého, můžeme dostat víc pol
 215666D7	Žádám o posilu policajtů na naší pozici.
 93B2CB3A	Potřebujem víc kámošů na pozici, ať pomůžou s tím člověkem.
 A5F96FC7	442, na našem místě musí být víc lidí.
-ECE2FDF1	615 žádá o posily.
+ECE2FDF1	615, žádám další jednotky.
 DAA0596C	391, potřebujem tady víc jednotek.
 61A2AF06	Tělo na zem! Dělej!
 B35E5280	Polož to tělo!
@@ -56,15 +56,15 @@ DE9EB705	Musím jít, přikryjte mě!
 4BD56EA2	Podezřelý ve člunu.
 3908C909	Člověk ve člunu.
 DCBD106B	Podezřelý prchá z místa činu na člunu.
-3AE3CCBB	442, někdo v lodi.
+3AE3CCBB	442, podezřelý je na lodi.
 00205731	615, podezřelý teď utíká na člunu.
 EE74B3DA	391, podezřelý ujel z místa činu lodí.
 87BE159D	615, tady raněný civilista.
-3B987D6B	442, tady někdo potřebuje záchranku.
+3B987D6B	442, civilista potřebuje lékařskou pomoc.
 C86196FF	391, máme zraněnýho.
 FE0F825A	Centrálo, potřebujem sanitku.
 2C46DEC8	391, je tu zraněnej člověk.
-647BCF31	442, potřebuji záchranku.
+647BCF31	442, žádám lékařskou pomoc.
 72A96B8C	615, máme raněný, potřebujem pomoc.
 4709144C	Centrálo, potřebujem tu záchranku.
 554BB0D1	391, je tu zraněnej člověk.
@@ -78,17 +78,17 @@ FE0F825A	Centrálo, potřebujem sanitku.
 FFF7DE10	Tam, tam, chyťte je!
 00DA50D2	Jdou tam!
 F294B447	Tudy! Utíkají tamhle!
-F9432CAC	442, podezřelý teď ujíždí na vodním skútru.
-EE5D16E0	615, podezřelý teď ujíždí na vodním skútru.
-20A77B74	391, podezřelý teď utíká na vodním skútru.
+F9432CAC	442, podezřelý teď prchá na vodním skútru.
+EE5D16E0	615, podezřelý teď prchá na vodním skútru.
+20A77B74	391, podezřelý teď prchá na vodním skútru.
 A1BBFD9B	442, podezřelý teď jede na vodním skútru.
-341A2259	615, podezřelý teď na vodním skútru.
+341A2259	615, podezřelý je teď na vodním skútru.
 25388496	391, podezřelý ujíždí na vodním skútru.
-576EE902	Podezřelý právě na vodním skútru.
+576EE902	Podezřelý je teď na vodním skútru.
 791AAC5D	Podezřelý má vodní skútr.
 6EC597B3	Podezřelý na vodním skútru, opakuju, na vodním skútru.
 9053F6B3	391, vidím známky krádeže auta.
-143FFE89	615, podezřelý nastartoval auto napojením drátů.
+143FFE89	615, podezřelý možná nastartoval vozidlo přes dráty.
 E680A30B	Centrálo, hej, podezřelý možná ukradl auto.
 5D661F06	Vypadněte z týhle zóny!
 AFB5C3A4	Hej, ty! Vyhrab se odsud!
@@ -118,8 +118,8 @@ DB475614	A kurva.
 E8F9F179	Kurva, co se děje?
 6764D383	Hej, můžeš sem rychle přijít?
 1D0D3ED5	Hej, potřebuju tu pomoc.
-C56EA430	442, podezřelý na autě! Opakuju: podezřelý vylezl na auto.
-52EBBF24	615, někdo na autě! Opakuju: někdo vylezl na auto.
+C56EA430	442, podezřelý je na vozidle! Opakuju: podezřelý vylezl na vozidlo.
+52EBBF24	615, podezřelý je na vozidle! Opakuju: podezřelý vylezl na vozidlo.
 3B9D9088	391, podezřelý na vozidle! Opakuju: podezřelý na vozidle.
 AF2DF7AF	Podezřelý vyskočil na auto! Opakuju: podezřelý na autě.
 887CAA4D	Podezřelý právě naskočil do auta! Opakuju: podezřelý naskočil do auta.
@@ -131,15 +131,15 @@ FA5B1673	Dostaneš kulku! Zahoď to!
 E89372E4	Poslední šance, zahoď!
 DB7D58B8	Zahoď to, nebo zmáčknu spoušť!
 CD1EBBFB	Hoď to, nebo dostaneš kulku!
-5CBAC80D	442, několik zraněných, prosím sanitku.
+5CBAC80D	442, několik zraněných, žádám záchranku.
 848C17AF	615, pár lidí leží, potřebujem záchranku.
-3A5F0356	391, několik lidí leží, prosím záchranku.
+3A5F0356	391, několik zraněných, žádám záchranku.
 50192ECA	Několik lidí leží, pošli sanitku.
 1C21C6D8	Centrálo, mám pár zraněných, potřebujem mediky.
 2B8865A5	Máme pár zraněných, pošli sem záchranku!
-01359100	442, několik mrtvých, potřebuji záchranáře.
-1703BC9C	615, pár lidí leží, potřebujeme pomoc, opakuju, potřebujeme pomoc.
-EF03ECA1	391, místo události, pár zraněných, prosím sanitku.
+01359100	442, několik zraněných, potřebuju záchranku.
+1703BC9C	615, několik zraněných, potřebuju záchranku, opakuju, potřebuju záchranku.
+EF03ECA1	391, na místě několik zraněných, žádám záchranku.
 449C0482	Podezřelý vešel tam!
 5E79383C	Tam dovnitř!
 B059D61C	391, podezřelý má pistoli.
@@ -160,19 +160,19 @@ E91F0768	Tady je nebezpečno! Vypadni!
 71ED8EFD	Sleduj jeho ruce!
 4DDE46DF	Hlídej ho! Hlídej!
 3735B15E	Dobře, všichni jste zatčeni.
-ED761DE0	Dost, všichni do vězení.
+ED761DE0	Dobře, a dost, všichni půjdou sedět.
 1313EF89	Vidíš? Vidíš je?
 A13E8BEC	Kde jsou?
 AFB828DF	Kdo je má?
 EFAE773C	Negativní, dispečer.
 81689AAE	615, ne, to je mínus.
-932B3E33	391, moje odpověď zní ne.
+932B3E33	391, ode mě je to ne.
 A4FB61D3	442, negativní, opakuju, negativní.
 36AC0536	615, negativní.
 4CF4B1C7	391, negativní.
 5EB25542	615, negativní.
 707F78DC	442, ode mě ne.
-02F31DA9	391, záporná.
+02F31DA9	391, negativní.
 D307E2BD	Zůstaň tam, musíme si s tebou promluvit.
 A59507D8	Hej, uklidni se, jo? Potřebuju tě jen přivést na pokec.
 000885E9	Tady je policie! Vystup s rukama nad hlavou!
@@ -185,12 +185,12 @@ C1F1CFA6	442, vypadá to, že tu byla nějaká násilná akce.
 54A11A35	442, podezřelý utíká pěšky!
 46CD7E8E	615, podezřelý utíká pěšky!
 9F81AFFD	391, podezřelý utíká pěšky!
-80BB726D	Někdo utíká.
+80BB726D	Podezřelý utíká.
 BBF6E8E7	Cíl se snaží utéct.
-AD494B8C	Někdo utíká.
+AD494B8C	Podezřelý utíká.
 E6293D4B	442, člověk utíká pěšky z oblasti.
 C7F700E7	615, podezřelý na nohou, běží pěšky.
-02ABF650	391, podezřelý pěšák utíká z oblasti.
+02ABF650	391, podezřelý je pěšky a prchá z oblasti.
 AAA7A3B4	615, střelce nevidím!
 BC614727	391, nepodařilo se najít střelce!
 441EA775	Víš něco o tom, co se tady stalo?
@@ -214,7 +214,7 @@ A202A2E3	Hele, ohlas to, já tě kryju!
 3E458872	Centrálo, auto je prázdné.
 512B2E3D	442, auto je prázdné.
 481814BC	Uprchlík se hýbe, sakra, eee, na západ! Na západ!
-856D8F66	391, honím podezřelý, běží na západ!
+856D8F66	391, pronásleduju podezřelého, běží na západ!
 B3836B91	Centrálo, podezřelý chodí na západ!
 8D4C9569	Promiň, obtěžuješ tady lidi?
 A9F2CEB5	Hele, myslim, že už sis dnes nasral, tak stačí, ne?
@@ -222,21 +222,21 @@ A9F2CEB5	Hele, myslim, že už sis dnes nasral, tak stačí, ne?
 4AACB438	Nemuselo to takhle skončit. Teď jsi zatčenej.
 D3728B07	Tomu pánovi by bylo líp přestat.
 2B86BB2E	Co se s nim děje...
-1718E03D	442, mám zraněnýho, potřebuji sanitku.
+1718E03D	442, mám tu zraněného, potřebuju záchranku.
 016234D0	615, člověk leží, potřebuju rychlou.
-CF365075	391, člověk zraněn, potřeba mediků.
-E008F21A	Máme ležícího, prosím, zdravotníky na místo.
+CF365075	391, mám tu zraněného, potřebuju záchranku.
+E008F21A	Máme tu zraněného, žádáme záchranku na místo.
 AEB18F6C	Máme zraněnýho, pošlete záchranku.
-BB9F2947	Mám tady člověka, vole, volej sanitku.
-8A5CC6C3	442, raněnej člověk, potřebujem mediky.
+BB9F2947	Mám tu zraněného, pošlete záchranku.
+8A5CC6C3	442, mám tu zraněného, potřebuju záchranku.
 9731606C	615, člověk zraněnej, potřebujeme sanitku, opakuju, potřeba sanitky.
 85EA3DDE	391, na místě leží člověk, žádám o pomoc.
-FB518F63	391, tady mrtvý postižený.
-04E7A28F	615, hlásím mrtvého.
-F9E60C10	442, jeden mrtvej tady už je.
+FB518F63	391, mám tu mrtvou oběť.
+04E7A28F	615, hlásím mrtvého na místě.
+F9E60C10	442, mám tu jednoho mrtvého.
 083CA8BD	Centrálo, tady mrtvola.
 1D44D2CD	391, mám mrtvolu na místě.
-338EFF61	442, tady oběť, mrtvá na místě.
+338EFF61	442, mám tu oběť, po smrti.
 BC8491C6	615, tělo nalezeno, mrtvý na místě.
 CE37352B	Centrálo, tu máme mrtvolu, zemřela na místě.
 E8E56A87	Centrálo, tady mrtvola.
@@ -302,26 +302,26 @@ A89A823B	615, žádám posilu, máme ozbrojeného podezřelého.
 A71D7F3D	Myslím, že tu budem potřebovat posilu – podezřelý je ozbrojený.
 931E573F	Podezřelý je ozbrojenej, mohli bychom dostat podporu?
 81DBB4BA	Hej, pošli posily, podezřelý je ozbrojenej.
-034B75C0	391, má nasazenou masku.
+034B75C0	391, mají masku.
 D2E694FB	442, podezřelý v masce.
 C81E7F8F	Pozor, podezřelý v masce.
 45979BDB	Za rohem!
 0F2CAF02	Na druhé straně rohu.
 071C116A	Právě naskočil do auta!
 E46DCC0E	Jsou v autě!
-01414B09	442, lidi utíkají, honím je.
-E6F2166B	615, podezřelí utíkají, jedu za nima.
-59C9FC4D	391, podezřelý utíkaj, stíhám je.
+01414B09	442, podezřelí prchají, pronásleduju je.
+E6F2166B	615, podezřelí prchají, pronásleduju je.
+59C9FC4D	391, podezřelí prchají, pronásleduju je.
 481358E0	Podezřelí utíkají z okrsku.
-2F2B2710	Podezřelí utíkají, jdu za nimi.
+2F2B2710	Podezřelí prchají, pronásleduju je.
 1D8183BD	Podezřelí prchaj.
 2F0E26A2	442, podezřelí utíkají.
-22A40DCE	615, jedu, podezřelí utekli z místa činu.
-93B06FE5	391, podezřelý utíkaj, stíhám je.
+22A40DCE	615, pronásleduju je, podezřelí utekli z místa.
+93B06FE5	391, podezřelí prchají, pronásleduju je.
 C9A6DCA2	Můžeš ke mně přijít?
 D8C77ADF	Potřebuju pomoc!
 3EC09429	Tohle je soukromý pozemek, musíš vypadnout.
-04B7A010	Točíme se, jdeme.
+04B7A010	Balíme to, jdeme.
 534EF8B0	Pane, uklidněte se.
 FD25CC5F	Kamaráde, trochu zpomal, jo?
 9D54032F	Lehni si na zem, rychle!
@@ -359,15 +359,15 @@ D9C3628D	Wow, co se ti děje?
 F7BB9E79	Je to v pohodě? Něco není v pořádku?
 52CF8794	Promiň, máme info, že napadáš lidi.
 44056A00	Stůj! Máme hlášení o přepadení tady, a ty odpovídáš popisu.
-9107AF47	442, uzavři obvod!
-734973C7	615, stavíme bednu!
-FC9D0670	391, uzavři perimetr!
-0F2E2B92	Musíme tu uzavřít perimetr!
+9107AF47	442, zablokujte je!
+734973C7	615, zablokujte je!
+FC9D0670	391, zablokujte je!
+0F2E2B92	Musíme je tu zablokovat!
 2647D9C5	Musíme je zamknout do krabice!
-2AB9E2A9	Zastavte je!
+2AB9E2A9	Zablokujte je!
 F65679E3	442, jasný, postav bednu!
-C8049D40	615, stavíme bednu!
-1199306C	391, je třeba zavřít perimetr!
+C8049D40	615, zablokujte je!
+1199306C	391, musíme je zablokovat!
 62DE5CE2	Hele, zlato.
 5A2D4B80	Ahoj.
 A6C03623	Tak to udělej! Hoď zbraň!
@@ -381,7 +381,7 @@ D7BFA707	Sleduj ji!!
 FB2151A6	Poslouchej mě, drž tu zatracenou zbraň dole!
 5F3019C6	Nasměruješ na mě zbraň – budeš mrtvej!
 237C9ED1	391, hele, tady jsme našli svázanýho člověka.
-32F33DBE	442, máme zřejmě oběť v poutech.
+32F33DBE	442, máme tu asi oběť, je spoutaná.
 7C21D01A	Centrálo, tady civil, eee, vážně spoutanej.
 15B12AAD	Na zem, rychle!
 FB71F62F	K zemi!
@@ -414,7 +414,7 @@ FEB09AFB	Centrálo, eee, máme trochu problémů.
 14EFC779	391, jo, tady něco máme.
 4332A3FE	442, mám tu něco.
 316D0073	615, hlásím drobný narušení pořádku.
-453A2809	Centrálo, pozor, možná menší incident.
+453A2809	Centrálo, pozor, možná tu probíhá menší rušení pořádku.
 59AB3722	Hej, hej, hej, to chceš tu dělat chuligána?
 4A0897D9	Je tu nějaký problém?
 5B46BA55	Hej! Co to tu děláš?
@@ -426,7 +426,7 @@ B1691F27	Prostě - prostě zvedni ruce! Hej!
 17CCAFCA	Nevidím je!
 261E4C6D	Nevidím ho! Kurva...
 B289ED08	Ne!
-A06F48D3	No, to je fakt do breku!
+A06F48D3	No to je teda smutný!
 9110AA16	To je všechno, co máš?
 B0AF95BE	442, současná poloha podezřelého neznámá.
 DD806F5F	615, místo podezřelého neznámé.
@@ -436,10 +436,10 @@ C73A42D3	391, člověk utekl. Aktuální místo neznámé.
 92C6D9ED	Podezřívaný zmizel. Tady nic nemáme.
 447DBD58	442, osoba utekla. Poloha neznámá
 2B940B85	615, ztratili jsme podezřelého z dohledu. Nemáme nic.
-5D51EF00	391, aktuální poloha podezřelýho není známa, opakuju, poloha není známa.
+5D51EF00	391, současná poloha podezřelého není známa, opakuju, současná poloha není známa.
 0651AEB1	Leží na zemi!
 D642CE94	Na zem, na zem!
-808BA23E	442, podezřelý odjíždí letadlem.
+808BA23E	442, podezřelý prchá z místa v letadle.
 B6AE0E82	615, podezřelý utíká z místa činu letadlem.
 A4716A09	391, osoba utíká z místa činu letadlem.
 45A02C68	Podezřelý má letadlo.
@@ -477,7 +477,7 @@ FDA7DE41	Dobře.
 9C0F9B12	No... tak jo, ať je to.
 89ECFCC8	Tam nahoře!
 6BD8C0A0	Tam! Koukněte nahoru!
-5C93B867	391, podezřelý je těžce vyzbrojený.
+5C93B867	391, podezřelý má těžké zbraně.
 6B3ED5BD	Hej, podezřelý je dobře ozbrojenej.
 3E987C51	Centrálo, tady těžce ozbrojenej podezřelej.
 966FEE93	Poslouchej, je to policejní věc, jasný? Neplet se do toho.
@@ -489,7 +489,7 @@ A0C20337	No jasně, znáš pravidla. Vytrať se odsud.
 703DFD85	Podezřelý ukradl obrněný vůz.
 60475D98	Podezřelý řídí obrněný vůz.
 8E03390F	442, podezřelý ukradl obrněný vozidlo, opakuju, obrněný vozidlo.
-7BF514F3	615, podezřelý ve vozidle s pancéřováním, opakuji, vozidlo je pancéřované.
+7BF514F3	615, podezřelý má obrněné vozidlo, opakuju, vozidlo je obrněné.
 A9B3F070	391, podezřelý vzal pancéřovaný vůz, opakuji, podezřelý je v pancéřovaném autě.
 6FD55ABD	Kurva, teď potřebuju NOOSE!
 367C680C	Pošli NOOSE, pošli je okamžitě, do prdele!
@@ -502,28 +502,28 @@ AA642813	NOOSE musí sem okamžitě přijet!
 1EBFCC68	Podezřelý jde pěšky na jih!
 0CF228CD	442, podezřelý utíká na jih, sleduju ho!
 6ED16C8A	Centrálo, podezřelý běží pěšky na jih!
-9C445DA1	442, podezřelý utekli.
+9C445DA1	442, podezřelí utekli.
 1040459B	615, místo osoby neznámé.
 21FD6915	391, ztratili jsme osobu.
 F4A28E60	Ztratili jsme podezřelé.
 575D53D4	Podezřelí opustili čtvrť.
 DB685BEC	Vypadá to, že podezřelí jsou pryč.
 ED23FF63	442, podezřelí zmizeli, ztratili jsme je.
-BBDD1CD6	615, podezřelí opustili oblast.
-BE5521C6	391, místo pobytu neznámé.
+BBDD1CD6	615, podezřelí utekli z oblasti.
+BE5521C6	391, poloha podezřelých není známa.
 5C8048EE	Hej, kryj mě!
 E20753FA	Hýbu, zakryj mě!
 E9C1DB10	~sl:0:1.24~Nemáš co říct?~sl:0.47~Fakt mi nedáš víc důkazů proti sobě?
 A10DC9A9	No? Máš co říct?
 302E1138	Hledejte je, rozprchněte se!
 0E74CDBA	Musí být tady, rozejděte se!
-BAE3A284	442, jde 10-29.
+BAE3A284	442, probíhá tu 10-29.
 8CAAC613	615, 10-29 probíhá.
 18A4DE09	391, 10-29 probíhá.
 2261F183	Máme tu probíhající 10-29.
-F42B1516	Hlášení o zločinu 10-29.
+F42B1516	Hlásím probíhající 10-29.
 CDF4C8A6	10-29 probíhá.
-29C18036	442, jde 10-29.
+29C18036	442, probíhá tu 10-29.
 3B392325	615, hlásím probíhající 10-29.
 0D7E47B0	391, máme 10-29 v průběhu.
 B6FDEAB0	Ještě jeden střelec!
@@ -533,7 +533,7 @@ BDD44D9D	Vypadá to, že maj pušku.
 21DD15B1	Centrálo, podezřelý je ozbrojený puškou.
 BDDF448B	Centrálo, otevřené dveře, možný vloupání.
 DB547F75	391, tady otevřený dveře. Možná náš podezřelý.
-695A1B82	442, tady otevřený dveře. Kontroluju.
+695A1B82	442, mám tu otevřené dveře. Prověřuju to.
 11E868C2	Má zbraň!
 D146685B	Zbraň! Má zbraň!
 E7B54A66	Zasáhla jsem ho!
@@ -546,8 +546,8 @@ DFC53F95	Přestaň utíkat! Budu muset střílet!
 B00A598B	Vyčistěte oblast! Teď hned!
 B4486207	Tady nesmíš! Vrať se!
 CE984BEA	442, osoba – bílý muž, asi 178 cm.
-638275C4	615, podezřelý – běloch, asi 178 cm.
-71F212A3	391, podezřelej – bílý chlap, asi 178 cm.
+638275C4	615, podezřelý je muž, běloch, asi 178 cm.
+71F212A3	391, podezřelý je muž, běloch, asi 178 cm.
 87183CEF	442, osoba - běloch, střední postavy.
 957ED9BC	615, podezřelý – běloch, postava střední.
 0F0D4CD7	391, osoba – bílý muž, střední postavy.
@@ -568,7 +568,7 @@ B6CDCAEB	Tak dobře, takže...
 8BA7B5B7	Myslím, že je mám!
 955CC921	Myslím, že už vidím!
 A7216CAA	Vypadá to, že je vidím!
-CB87D350	391, prosím o leteckou podporu.
+CB87D350	391, žádám vrtulník.
 313E9EC0	442, budeme potřebovat podporu ze vzduchu.
 3EB439AB	615, žádám leteckou podporu.
 D561ACFE	Hoď zbraň! Hoď zbraň!
@@ -576,10 +576,10 @@ D561ACFE	Hoď zbraň! Hoď zbraň!
 B60A6E50	Zahoď to! Zahoď to hned teď!
 7AC00852	Taky ses takhle rozjížděl, když jsi byl mladší? Já teda nikdy...
 8D8EADEF	Radši vezmu kterýkoli z těch opilých idiotů než ty rodiče z minulýho týdne, ti byli fakt hrozný.
-38B0A61B	Dobře, vyrážíme!
+38B0A61B	Tak jo, pojďme se seskupit!
 27660386	Hej, přiveď ho sem!
 B03CE5A3	Křížová palba! Dávej pozor!
-9E19415C	Krycí palbu!
+9E19415C	Pozor na křížovou palbu!
 4E1F2169	Hej! Křížová palba!
 C0CD8137	Hej, stůj!
 D1762288	Hej, nehýbej se! Stůj!
@@ -612,14 +612,14 @@ BCF427BC	Okamžitě stůj!
 0BC6BBE0	Dobrý den, promiňte, vy... jste na cizím území. Víte to?
 F684915C	Čau, přišel jsem na výzvu kvůli nežádoucímu vetřelci. Zní to povědomě?
 0E425159	442, osoba vzala rukojmí.
-C08235DA	615, podezřelý drží rukojmí.
-B4101CF6	391, podezřelý drží rukojmí.
+C08235DA	615, podezřelý má rukojmí.
+B4101CF6	391, podezřelý má rukojmí.
 D6166102	Je tady situace s rukojmími.
 C96CC7AF	Osoba drží několik rukojmích.
 7B312B35	Podezřelý vzal rukojmí.
-8B00CAE0	442, právě drží rukojmí.
+8B00CAE0	442, podezřelý teď má rukojmí.
 3A3BA957	615, potvrzuji, podezřelý má rukojmí.
-2C650DAA	391, žádám instrukce, na místě rukojmí.
+2C650DAA	391, žádám instrukce, na místě jsou rukojmí.
 87D8E8A7	Dobře, NOOSE už jedou, jen je držte tam.
 9F2F1757	NOOSE se tam dostane, jen musíme počkat.
 0E9D8335	Nehni se! Nechci na tebe střílet.
@@ -640,14 +640,14 @@ B9A9C56D	391, ztratila jsem podezřelýho z dohledu, ale budu dál hledat.
 14086B06	Hej? Hej, blázne, říkám ti, zastav se.
 02374764	Poslouchej! Okamžitě stoj, jinak ti dám pouta.
 1AB55D32	391, máme podezřelýho, je zadržen.
-AD9782F0	442, hlásím: jednoho jsme zajistili.
-BF5F267F	615, pozor, zajali jsme podezřelého.
+AD9782F0	442, hlásím, že jsme někoho zadrželi.
+BF5F267F	615, pozor, provedli jsme zatčení.
 B44D9060	Centrálo, zatčení provedeno, podezřelý zadržen.
-C61333EB	391, zadržujeme podezřelého.
-D8ED599F	442, zatkla jsem jednoho člověka.
-EAA5FD10	615, tuhle jednu jsem vzala do vazby.
+C61333EB	391, zatýkáme podezřelého.
+D8ED599F	442, musela jsem tu někoho zadržet.
+EAA5FD10	615, mám tu někoho zadrženého.
 7B479E55	Centrálo, vracíme se, podezřelý zadržen.
-8DE9C399	Centrálo, hlásím, jedeme s jedním na služebnu.
+8DE9C399	Centrálo, pozor, jednoho vezeme na stanici.
 37951A20	Nelezte jim z očí!
 0AB5C062	Tam, vidím podezřelé!
 70EB4249	Hotovo, jsi zatčenej.
@@ -657,7 +657,7 @@ C3303F2D	Tady! Podívej na to.
 6C399141	Tady, něco jsem našel.
 8BE5A8B7	S dovolením.
 9A43C573	Bacha.
-A85E61A8	No tak, mohl by ses omluvit.
+A85E61A8	Tak pardon.
 A21BD527	Dobře teda.
 5CF022C7	Hej, hej! Velká chyba!
 7B405F67	Hej, co si sakra myslíš, že děláš?
@@ -685,7 +685,7 @@ C0722550	Sorry, teď ti nepomůžu.
 04DD3026	Hej, počkej chvíli.
 1E8673C0	391, potřebuju posily!
 104CD74D	615, žádám posily!
-EB148CDD	442, potřebuju rychle posily!
+EB148CDD	442, okamžitě potřebuju posily!
 54CB6049	Centrálo, pošlete posily, hned!
 D592E1D6	391, žádám o rychlou posilu!
 C755455B	615, pošlete posilu!
@@ -698,12 +698,12 @@ A39B527B	Uklouznula mi, nevidím ji!
 C4AE936C	Dobře, jednoho dole!
 9A003E10	Vypadá to, že někdo leží!
 2EBE93E9	442, pošlete sem hasiče-záchranáře.
-A32C7CC3	615, volej hasiče a záchranku.
+A32C7CC3	615, pošlete sem záchranku.
 78132691	391, pošlete sem hasiče
 65D9821E	Potřebuju hasiče na místě.
 DC966F9A	Volajte záchranku sem!
 CA51CB11	Pošli sem hasiče-záchranáře.
-8A32CAB8	442, pošlete tady sanitku.
+8A32CAB8	442, pošlete sem záchranku.
 9C726F37	615, prosím záchranku na místě.
 2B9F0D92	391, ať sem přijedou záchranáři.
 D0A5B9D2	Hej, tady nemůžeš parkovat.
@@ -716,7 +716,7 @@ DC6623BB	442, ztratil jsem podezřelé z očí, snažím se je najít.
 211E2D26	Podezřelí zmizeli, hledám v okolí.
 D72E3BAA	Nevím.
 9CB8C6BC	Může být.
-BA93A01E	Podezřelý na jih!
+BA93A01E	Podezřelý teď míří na jih!
 F1770DE0	Jedu na jih!
 1F31E955	Teď uháněj na jih!
 A877F850	615, máme zátaras připravenej před podezřelým.
@@ -733,13 +733,13 @@ E1C00442	Hej, no tak, jděte už, prosím vás.
 FB41C798	Je tam!
 E87C220D	Vidím ho tam!
 B8D8C394	391, budu tady potřebovat mediky.
-ABBEA960	615, tady potřebuju doktora.
+ABBEA960	615, potřebuju sem záchranku.
 9E160E0F	Centrálo, budu potřebovat hasiče-záchranáře.
-8F32F049	391, prosím rychlou pomoc!
-81FF55E2	442, potřebujem záchranku.
+8F32F049	391, okamžitě žádám zdravotníky.
+81FF55E2	442, potřebujeme lékařskou pomoc.
 75793CD6	615, můžete poslat záchranku?
 4732E046	Centrálo, pošlete sem hasiče a záchranáře, jo?
-38DD439B	391, tady potřebuju pomoc.
+38DD439B	391, potřebuju sem záchranku.
 2AC7A770	Centrálo, potřebuju tady mediky.
 2C6B40B8	Hej, musíte s tím vozidlem odjet.
 E2ACAD3C	Budeš muset tu mrchu odtáhnout.
@@ -747,16 +747,16 @@ E2ACAD3C	Budeš muset tu mrchu odtáhnout.
 C0143CB3	Hned vystup! Ven z vozidla, pohyb!
 AF569B38	Vylez z auta, do prdele!
 B7EEAE25	442, jsme silně pod palbou!
-C225C293	615, jsou na nás silně ostřelováni!
-ED6D1921	391, prudce na nás střílí!
+C225C293	615, jsme pod těžkou palbou!
+ED6D1921	391, jsme pod těžkou palbou!
 FFD9BDFA	442, silná palba, silná palba!
 ECFE1857	615, silná palba, hodně nás střílí!
-FEE6BC28	391, prudce na nás střílí!
+FEE6BC28	391, jsme pod těžkou palbou!
 0978D14C	Jsme pod těžkou palbou!
 1BCA75EF	Jsme pod těžkou palbou!
 25D78A09	Na místě je silná přestřelka!
 00D0495E	Člověče, tohle místo přes den vypadá úplně jinak.
-17627682	Mimochodem, v tý poslední místnosti nekontrolujou dokumenty. Snadná kořist.
+17627682	V tom posledním podniku nekontrolujou občanky, jen tak mezi náma. Lehká kořist.
 93691998	Hej, mám je tady!
 CD580D75	Tady to je!
 AF00D0C7	Jsou hned tady!
@@ -765,7 +765,7 @@ DB0328C3	Tady!
 8DA31711	Haló?
 4C7C08CF	442, jednotky v příjezdu – přibližujte se od východu.
 3D586A88	615, k zásahu se blíží jednotky z východu.
-28A64124	391, nechť všechny příjezdy jednotek přicházejí od východu.
+28A64124	391, všechny reagující jednotky ať se přiblíží z východní strany.
 AE684CA2	Pošli všechny jednotky na východní stranu.
 9DA2AB17	Všem příchozím skupinám: přibližte se od východu.
 8AF385B9	Přijíždějícím jednotkám – přibližte se od východu.
@@ -800,7 +800,7 @@ E5EEB4E4	Všichni pryč! Hned! Pohněte!
 6C33355B	Klid, ukaž ruce.
 D4E28F7A	442, ať zasahující jednotky přijedou z jihu.
 52A40B03	615, jednotky přijíždějící – přibližujte se od jihu.
-887676A7	391, všechny jednotky, co přicházejí, ať přicházejí od jihu.
+887676A7	391, všechny reagující jednotky ať se přiblíží z jižní strany.
 764FD25A	Pošli jednotky, co přijedou, na jih.
 2739342E	Všem skupinám, co přijížděj: přibližte se z jihu.
 A576B0A7	Varuj přicházející skupiny, že se blíží od jihu.
@@ -815,7 +815,7 @@ A2BCEDDC	391, žádám o leteckou podporu.
 5B91DF87	Potřebujeme tady co nejrychleji letectvo.
 D9B05BCE	442, můžeme dostat leteckou podporu?
 6E3584CE	615, potřebujem leteckou jednotku na místě události.
-7C002063	391, pošlete zde leteckou podporu.
+7C002063	391, pošlete sem vzdušnou podporu.
 84F9D51D	Neztratit je!
 4C25E362	Drž se jich!
 287F9C16	Tlačte na ně!
@@ -837,7 +837,7 @@ A931A5A6	Zastav auto.
 50046295	Podezřelý ujíždí na motorce.
 41EEC66A	Subjekt na motorce.
 8001C293	Suspekt utekl z oblasti na motorce.
-B27CA788	442, podezřelý na motorce opouští oblast.
+B27CA788	442, podezřelý má motorku a prchá z oblasti.
 63DA0A44	615, podezřelý na motorce, opakuju, podezřelý na motorce.
 9619EEC3	391, podezřelý jede na motorce a ujíždí.
 500DCEFB	391, mám tu pořádnýho kreténa. Žádám posily.
@@ -854,7 +854,7 @@ D198F59B	Zákony jsou zákony, kámo. Když nemáš čím zaplatit, prostě jde�
 BA13D8BA	Cože?
 CCDEFE50	Jo?
 385A1A81	Palte!
-AA227E14	Střílej!
+AA227E14	Vystřílejte to!
 ACCE87FF	Hele, běž za mnou.
 9A51E30A	Dobře, držte se pohromadě, všichni.
 89EA4D7B	Policie! Policie! Stůj!
@@ -870,17 +870,17 @@ FF9A2989	Střelba! Opakuju, střelba, střelba!
 63AE84DB	Jasně.
 8629C9C9	Jo.
 B803AD7C	Jasně.
-5CE13C5C	Centrálo, můžu udělat PIT manévr?
-2B00589B	Připraven k PIT manévru. Můžu je zastavit, nebo co?
-F54FD4EB	442, podezřelý ujíždí.
-A2FFB048	615, podezřelý utíká.
-D0650B16	391, podezřelý utíká.
+5CE13C5C	Centrálo, můžu na ně udělat PIT manévr?
+2B00589B	Jsem v pozici na PIT manévr. Dostanu je, můžu?
+F54FD4EB	442, podezřelý prchá.
+A2FFB048	615, podezřelý prchá.
+D0650B16	391, podezřelý prchá.
 068B7762	Podezřelý utíká z oblasti.
-E8793B42	Ten čurák utíká, jdu za ním!
+E8793B42	Podezřelý je na útěku, pronásleduju ho!
 FDFF664E	Cíl se hýbe!
-43CB71E5	442, podezřelý ujíždí.
-398E5D6B	615, podezřelý se pohybuje, stíhám ho.
-1F56A8FC	391, podezřelý utíká, stíhám ho.
+43CB71E5	442, podezřelý utíká.
+398E5D6B	615, podezřelý je v pohybu, pronásleduju ho.
+1F56A8FC	391, podezřelý prchá, pronásleduju ho.
 F37700DA	Dobře. Ale nenutíš mě zase sem přijít na pokec.
 4EE037AB	Dobře. Akorát se nezapletej do průserů.
 5CA1D32E	No tak dej si pozor, aby ses choval slušně.
@@ -891,11 +891,11 @@ F819E37F	442, místo činu, člověk s maskou.
 C9D706FA	615, na místě události někdo s maskou.
 1C62AC10	Centrálo, tady je člověk v masce.
 02294579	391, mám tu člověka k výslechu.
-145069C7	391, tady někde se motá jeden chlápek, půjdu ho vyslýchat.
+145069C7	391, někdo se tu potlouká, vyslechnu ho.
 EE9C9E60	Centrálo, podívám se, jestli ten člověk něco neví.
 F108A338	442, zeptám se na místě.
 C17B43CE	Mám tu jednoho, podívám se, co ví.
-DEAD7E32	615, tady si teď vyslechnu jednoho člověka.
+DEAD7E32	615, na místě někoho vyslechnu.
 3A18192A	391, tady je zaparkovaný auto, co odpovídá popisu podezřelýho.
 BC699DD3	Centrálo, zdá se, že nechali auto stát.
 DDBBE077	442, podezřelý opustil auto.
@@ -904,13 +904,13 @@ CFC5448A	615, vypadá to, že tu nechali svoje auto.
 05512FA1	Centrálo, tady je opuštěné auto, asi jejich.
 26E172C1	615, našla jsem podezřelý vůz, je prázdný.
 163ED17C	442, podezřelý opustil auto.
-42AAAA53	391, našla jsem podezřelý auto, uvnitř nic nevidím.
+42AAAA53	391, našla jsem vozidlo podezřelého, nikdo v něm není.
 FDA21FF3	Dej to tělo na zem!
 0750334F	Polož to tělo!
 ADE9DDF4	Jsi obklíčený, vyjdi s rukama nad hlavu!
 972FB080	Vzdáš se, nemáš kam utíkat!
 894914B3	Není kam utéct, slyšíš?
-3F982F05	Dej mu elektrošok!
+3F982F05	Dejte jim paralyzérem!
 2DA08B16	Dobře, spusťte na ně!
 AC1821A0	Vyndej ruce nad hlavu a opusť budovu!
 74A832BD	Hned se vzdej a vyjdi s rukama nahoře!
@@ -925,7 +925,7 @@ EB63DB9F	Už tě nebudu varovat! Hoď zbraň!
 10744082	Zastav to zatracený auto!
 02B6A507	Teď hned!
 26F12B60	391, tady máme opravdu špatnou viditelnost.
-21199FAD	442, pozor, špatná viditelnost.
+21199FAD	442, pozor, je špatná viditelnost.
 2EAB3AD0	615, tady nic nevidíme.
 E1E1A261	Kurva, kurva!
 2B9EB5DA	Hele, hele, hele, zastav, zastav!
@@ -949,14 +949,14 @@ AED0EBB0	Všude čisto!
 57E8A358	Kurva, ztratila jsem podezřelýho, musím ho najít.
 8291F8AA	Podezřelýho nevidím, ale zase ho najdu.
 EE6C26CF	442, podezřelý právě vyměnil vozidlo.
-DDB58562	615, podezřelý právě přestoupil do jiného auta.
+DDB58562	615, podezřelý právě vyměnil vozidlo.
 7FF3C9D0	391, podezřelý právě vyměnil vozidlo.
 71A62D35	Podezřelý přesedl do jiného auta.
-1B4E8087	Podezřelý přestoupil do jiného vozidla.
+1B4E8087	Podezřelý vyměnil vozidlo.
 8DFCE5E2	Osoba právě přesedla do jiného auta.
-C8A95B3E	442, podezřelý právě přestoupil do jiného auta.
+C8A95B3E	442, podezřelý právě vyměnil vozidlo.
 B75FB8AB	615, osoba právě přestoupila do jinýho auta.
-64441271	391, podezřelý právě přestoupil do jiného auta.
+64441271	391, podezřelý právě vyměnil vozidlo.
 DBAF403C	Policie, rozcházejte se!
 CDEDA4B9	Policie, dost!
 F6F31AF4	Jen to hoď, jo?
@@ -972,7 +972,7 @@ F6F31AF4	Jen to hoď, jo?
 90CCF09B	442, jsem na místě, vidím podezřelýho.
 A20E931E	615, jsem na místě, vidím podezřelýho.
 9D048916	Vidím tady podezřelého.
-F9785BC3	Centrálo, tady je velká akce, možná víc vražd.
+F9785BC3	Centrálo, je tu pěkná spoušť, nejspíš několik vražd.
 EB31BF36	615, tady jsou známky vraždy, možná i víc. Přibližuju se opatrně.
 CDF384BA	391, tady... tady je hodně krve, asi nedávno.
 6C278B8D	Co?
@@ -985,7 +985,7 @@ E2FECE80	Paní, musíte s tím popojet.
 D0D12A25	Paní, prosím, odtáhni to auto odsud.
 44BDFF5E	Policie!
 117C18DB	Hej, policie!
-2A4134D1	Neváhám na tebe použít paralyzér!
+2A4134D1	Klidně tě tím paralyzérem dostanu!
 1408085F	Byl jsi někdy sejmutý tímhle? Nechceš!
 A0F04127	391, tady máme člověka, celý v krvi.
 B2FEE544	442, tady jeden člověk je celý v krvi. Hodně krve.
@@ -1002,9 +1002,9 @@ D0F5F0E7	Víš co, pustím tě. Jen zmizni odsud, jasný?
 2DDC7187	Výstřely!
 FBA10D11	Střelba! Střelba!
 D08EB6ED	Máme tu střelbu!
-1E1CD208	442, výstřely!
-D826C61D	615, výstřely!
-E69062F0	391, střílení!
+1E1CD208	442, střelba!
+D826C61D	615, střelba!
+E69062F0	391, střelba!
 7571008C	Vpřed, vpřed!
 50523653	Přiblíž se k nim!
 B67AE157	Díky.
@@ -1031,7 +1031,7 @@ F1656F06	Dobře, díky. Můžeš jít.
 3425EABF	Zastav teď! Teď znamená teď!
 2EE5E047	Říkal jsem, zastav se!
 CBCA0133	Nech si to.
-4145EC25	Přestaňte s tím.
+4145EC25	S tím přestaň.
 551713C3	To nechci slyšet.
 CA3CFE11	Poslouchej, nemusíš mluvit, jen poslouchej.
 F0C36367	Přestaň! Hned teď, sakra!
@@ -1053,14 +1053,14 @@ ADC9F8C9	391, našel jsem vyražený okno.
 2E1A0BF1	615, tady, podezřelý nikde.
 437E36B9	Jsem tu, podezřelý nikde.
 0B8046BE	442 už jsem dorazil, ještě nevidím.
-1939E231	615, jsem tu, ještě nic nevidím.
+1939E231	615, na místě, zatím nic nevidím.
 E4C4793B	Po příjezdu zatím nic nevidím.
 E4E76DF4	Zase muškat elektřinou!
 70D585D2	Dej ještě jednou!
 7820932C	No tak, na zem!
 B35E09A6	Nebráň se!
 C495AC15	Dej sem ruce!
-B7B86531	Chceš dneska vyměnit směnu? Přísahám, s Diegem jsme se naposledy rozešli.
+B7B86531	Nechceš si dneska prohodit směnu? Přísahám, že já a Diego sakra končíme.
 A9F649AD	Takže... chceš nasměrovat pár turistů ze středozápadu na hlavní ulici?
 F04B3DC3	K zemi!
 B193C055	Nebráň se!
@@ -1071,15 +1071,15 @@ B193C055	Nebráň se!
 8F3B8D0C	Na to už je pozdě.
 513AAB1C	391, je tu ozbrojená osoba, budu ji sledovat.
 FEFC06A0	Centrálo, vypadá to, že na místě činu je někdo ozbrojený.
-6CDE6263	615, tady je jeden ozbrojenej.
+6CDE6263	615, mám tu někoho se zbraní.
 94A331F0	Pozor, tady někdo má zbraň.
-85965BA2	442, místo pobytu podezřelého neznámé.
+85965BA2	442, poloha podezřelého není známa.
 2CFD2A05	615, místo podezřelého neznámé.
-1AB0056B	391, podezřelý ujel.
+1AB0056B	391, podezřelý utekl.
 5188F31C	Ztratili jsme podezřelého.
-3F58CEBC	Někdo utekl z území.
+3F58CEBC	Podezřelý utekl z oblasti.
 5E198C4D	Pro dispečera 391, podezřelý zmizel.
-70EBB1F1	442, podezřelý uprchl.
+70EBB1F1	442, podezřelý utekl.
 83CD57B4	615, ztratili jsme podezřelého z dohledu.
 958A7B2E	391, místo výskytu podezřelýho momentálně neznámý.
 18AEA873	Můžeš jít.
@@ -1098,12 +1098,12 @@ AC8E4B10	Potřebuju posilu, do prdele, hned!
 5AF25FB8	Střelba! Výstřely... Do prdele, kde jsou?
 29B96B7A	Nehejbej se! Nedělej blbosti!
 BAD70DAF	Stůj tam! Stůj tam pořád!
-BF853E60	442, podezřelej zadržen.
+BF853E60	442, podezřelý zadržen.
 A324059E	615, podezřelý zadržen.
 930B656D	391, osoba zadržena.
 80CCC0F0	Podezřelý zadržený.
 768FAC76	Centrálo, podezřelý je zadržen.
-663A0BCB	Podezřelý je u mě.
+663A0BCB	Podezřelého mám tady.
 2D3919DE	442 zadržela jsem podezřelého.
 115DE228	615, osoba zadržena.
 07A4CEB6	391, osoba zadržena.
@@ -1141,20 +1141,20 @@ FF28FEF9	Vidíme aspoň jednoho z nich?
 F8FD089F	Ztratila jsem je z dohledu! Kurva!
 12A56D16	Super.
 A48190D0	Fajn.
-1A8AB6A6	391, mám tu neochotného jedince.
+1A8AB6A6	391, mám tu podezřelého, co nespolupracuje.
 24D7CB40	442, tady by někdo mohl dělat problémy.
 FFE8817E	615, tady člověk, co odmítá spolupracovat.
 116B2483	Centrálo, ten člověk nespolupracuje.
-1DEE1613	442 podezřelých zadrženo.
+1DEE1613	442, podezřelý zadržen.
 50E07BF7	615, podezřelý zadržen.
 E2F9A02B	391, podezřelý zadržen.
-2C20B280	Podezřelý je u mě.
+2C20B280	Podezřelého mám tady.
 1DE8160F	Centrálo, jsou zadržení.
 50AE7B9B	Podezřelý zadržený.
-4288DF50	442, podezřelý pod mým dohledem.
-632C2096	615, podezřelý je pod mou kontrolou.
-54ED8419	391, podezřelý je ve vazbě.
-EAB9308D	442, podezřelej zadržen.
+4288DF50	442, podezřelého mám zadrženého.
+632C2096	615, podezřelého mám zadrženého.
+54ED8419	391, podezřelého mám zadrženého.
+EAB9308D	442, podezřelý zadržen.
 DD9A9650	615, podezřelý zadržen.
 0F5BF9D2	391, osoba zadržena.
 022A5F6F	Podezřelý zadržený.
@@ -1164,7 +1164,7 @@ C488E42D	442, osoba se mnou.
 974489A9	615, podezřelý je u mě.
 C8FF6D1E	391, člověk se mnou.
 203A36C5	Nenech je uniknout!
-7276DB41	Nezmizeli do vzduchu!
+7276DB41	Přece se jen tak nevypařili!
 05939EDF	To nic není!
 2ED2F15D	Tady nikdo není!
 E9C0E736	Tady je klid!
@@ -1180,7 +1180,7 @@ C06E8024	~sl:0:2.41~Tamhle ten hotel – trojnásobná vražda...~sl:0.66~Ucho p
 54F6E77B	Sakra, teď na západ!
 3DDCB947	Jede na západ!
 0FA9DCE2	Teď jdeme na západ!
-6FD2AED1	Možnej kontakt...
+6FD2AED1	Možná je mám...
 7BDBC6E3	Něco by tu mohlo bejt, čekejte!
 DE437220	Kde je naše posila, do prdele?
 D4F95F8C	Umíráme tady, do prdele, kde je naše podpora?
@@ -1201,16 +1201,16 @@ C70995ED	442 centrále, tady končíme, 10-19.
 01C48B62	Tady končíme.
 2D3B66BC	442, osoba – španělsky mluvící žena, asi 165 cm.
 FB14826F	615, podezřelá – španělsky mluvící žena, asi 165 cm vysoká.
-46D819F5	391, podezřelá – Latina, asi 165 cm.
+46D819F5	391, podezřelá je žena, hispánka, asi 165 cm.
 1C87C555	442, osoba – Latinoameričanka.
 562338C3	615, osoba – žena španělskýho původu.
-2BDC6436	391, osoba – španělsky mluvící žena.
+2BDC6436	391, podezřelá je žena, hispánka.
 7370735D	Máme španělsky mluvící ženu střední výšky a postavy.
 493F1EFB	Žena španělskýho původu, střední postavy.
-952BB6D7	Osoba – žena španělského původu.
-340E7EF7	442, příchozí jednotky by měly přijet ze západu.
-2268DBAC	615, zásahovky, přibližujte se ze západu.
-C78F25FA	391, všechny přivolané jednotky – ze západní strany.
+952BB6D7	Podezřelá je žena, hispánka.
+340E7EF7	442, reagující jednotky ať se přiblíží ze západní strany.
+2268DBAC	615, reagující jednotky, přibližte se ze západní strany.
+C78F25FA	391, všechny reagující jednotky ať se přiblíží ze západní strany.
 B5D48285	Posílej posily na západ.
 0F5DB59A	Pro příjezdy skupin: nejlepší přístup je ze západu.
 FCA51029	Varujte příchozí hlídky, ať přijíždějí ze západu.
@@ -1239,17 +1239,17 @@ BDA767EE	Centrálo, podezřelý má zbraň.
 53807608	Zůstaň tam, kde jsi!
 07558722	Ne, ne, ukaž ruce!
 15A423BF	Musím vidět tvoje ruce!
-47CDCD1A	Vstupuješ na tenký led...
+47CDCD1A	Chodíš po tenkém ledě...
 71E52148	Tyhle lidi občas...
 FB3604F4	442, podezřelí utekli, místo neznámé.
-08F0A069	615, podezřelí se podařilo uprchnout, místo není známo.
+08F0A069	615, podezřelí utekli, jejich poloha není známa.
 1A43430E	391, ztratili jsme osobu.
 79EE825F	615 pro dispečera, ztratili jsme podezřelé z dohledu.
 8F99ADB5	Podezřelý opustili oblast. Aktuální místo neznámé.
 9D4F4920	Vypadá to, že podezřelí jsou pryč.
 C3079490	442, podezřelí zmizeli, ztratili jsme je.
-46449B88	615, podezřelí opustili oblast.
-55B1BA62	391, místo pobytu neznámé.
+46449B88	615, podezřelí utekli z oblasti.
+55B1BA62	391, poloha podezřelých není známa.
 F32DDA1A	Ovládni svůj vůz!
 1F7E327E	Hele, chceš pokutu?
 D8B22523	Poslouchej pozorně!
@@ -1282,11 +1282,11 @@ E2257F83	Hned! Hoď to!
 816827BE	No tak! Není to tak těžký!!
 99067166	Hej, musím si s tebou promluvit. V policejním autě.
 62C604E6	Hej, musíme si promluvit.
-2AC7EE04	Chceš dostat elektrický šok?
+2AC7EE04	Chceš dostat paralyzérem?
 6EDB762E	Za chvíli dostaneš elektrický šok, slyšíš?
 65D18A97	442, jednotky na příjezdu – přibližujte se ze severu.
 3F4CBD8A	615, nechte přijíždějící jednotky přijít ze severu.
-2D0318F7	391, ať všechny příjezdový jednotky jedou ze severu.
+2D0318F7	391, všechny reagující jednotky ať se přiblíží ze severní strany.
 546767BF	Pošli posily na severní stranu.
 4230C352	Pozor všem příjezdovým jednotkám: nejlepší je přijet ze severu.
 E58F0A10	Přijíždějící jednotky – přibližte se ze severu.
@@ -1326,13 +1326,13 @@ F717A2C4	Hoď ten nůž, do hajzlu!
 52455922	Polož ten nůž, do prdele!
 ABFBCA5D	442, tady jsem.
 BE3C6EDE	615 na místě.
-6144B4EC	391, přijíždím.
+6144B4EC	391, na místě.
 2B724948	Jsem tady.
 869A7F97	Jsem na místě.
-4ED11005	Při příjezdu.
-19FB265A	442, dorazil jsem na místo.
-045CFB1A	615, přijel jsem.
-377E6160	391, jsem na místě.
+4ED11005	Na místě.
+19FB265A	442, na místě.
+045CFB1A	615, na místě.
+377E6160	391, na místě.
 E97AE2A4	Nemůžete tu takhle mávat zbraněma!
 DB3C4627	Dej tu věc dolů, než se naštvu.
 88C6C11F	391, žádného podezřelýho nevidím, začínám hledat.
@@ -1349,15 +1349,15 @@ EB0D83AA	Další krok – zločin, myslím to vážně.
 CED9F426	Čau, jsi v pohodě?
 BD14509B	Je všechno v pohodě, zlato?
 B05DC271	442, pokusím se o PIT manévr!
-17058FC3	Teď udělám PIT!
+17058FC3	Teď jim dám PIT manévr!
 0C165C1A	442, něco se děje. Jdu to zkontrolovat.
-DE6600BA	615, něco není v pořádku, jdu se podívat.
+DE6600BA	615, něco tu nehraje, prověřuju to.
 2BEB8786	Podezřelý jde pěšky na sever!
 39BF232D	391, podezřelý jde pěšky na sever, stíhám!
 066BBC87	Centrálo, pronásleduji podezřelého pěšky na sever!
 F9EC7CDB	Rozcházejte se!
 106629CE	Odstup! Kvůli svý bezpečnosti!
-3B1128ED	391, kurva! Jsem tu sama, potřebuju podporu!
+3B1128ED	391, sakra! Jsem tu sama, potřebuju posily!
 71BA9643	Prosím! Vypadá to, že jsou všichni mrtvý!
 A07B73C4	321, všechny přivolané jednotky jsou vyřazené. Jestli mě už neuslyšíš... Kurva...
 2822A047	Za žádný prachy už nejedu na tu adresu. Hadům se vyhýbám.
@@ -1370,7 +1370,7 @@ F31D2103	Tak co je za problém?
 286B8B8F	Dobře, potřebuješ se uklidnit.
 D7E8B882	Ukaž ruce, do prdele!
 20D8CA65	Ruce vzhůru! Teď hned!
-2BC914FC	Musíme se rozprchnout.
+2BC914FC	Musíme se rozdělit.
 396BB041	Dobře, koukej tam.
 13672B84	442, podezřelý utíká z místa činu policejním autem.
 87BB142A	615, podezřelý utíká z místa činu policejním autem.
@@ -1380,7 +1380,7 @@ A70E52D0	Podezřelý má policejní auto.
 FB8E7BD3	Podezřelý ujel z místa činu policejním autem.
 E0BC462F	442, osoba si vzala policejní auto.
 8E2120FA	615, podezřelý utíká policejním autem.
-83A80C08	391, podezřelý ujel policajtským autem.
+83A80C08	391, podezřelý utekl v policejním vozidle.
 1057DD57	Ne, ne, zastav!
 3E9DB9E2	Stůj!
 BB3DA996	Hned stáhni auto!
@@ -1408,7 +1408,7 @@ F1F70DE3	Podezřelý ve vodě, opakuju, ve vodě.
 6421F23B	442, podezřelý právě skočil do vody.
 52954F42	615, osoba skočila do vody.
 0300B016	391, podezřelý skočil do vody.
-14A5D69C	Jen nezapomeň, že tu hlídáme dnem i nocí.
+14A5D69C	Jen nezapomeň, že jsme tu v kteroukoliv hodinu.
 4A79C247	A koukej, ať nemáš průšvih!
 E0036216	Střílí se, měj se na pozoru!
 CB4B389A	Kurva, střílejí!
@@ -1431,13 +1431,13 @@ BEF012A2	615, podezřelý na kole, opakuju, utíká na kole.
 EE61F185	391, podezřelý má kolo, ujíždí na kole.
 B6C8F7C0	Dobře, jsi zatčenej za nelegální vniknutí.
 A7F7DA1E	Hotovo, jsi zatčenej.
-A48F3D74	Ještě jednou zkusím PIT manévr!
-F5BE5FD1	Zase zkouším PIT manévr.
+A48F3D74	Jdu na další PIT manévr!
+F5BE5FD1	Zkouším PIT manévr znovu.
 4681246E	391, jdeme na jiné místo.
-35D38313	442, pokračuju v pohybu.
+35D38313	442, jedu dál.
 72F5FD57	615, tady je všechno v pohodě, jdeme dál.
 233FBD2B	442, tu nic není.
-CB358D14	615, tady klid.
+CB358D14	615, nic tu není.
 382566F6	391, tady nic.
 E9D0CA4A	Nemám co hlásit.
 DCAA2FFD	Zatím nic nemám.
@@ -1446,7 +1446,7 @@ EDD45255	442, tady nic nebylo.
 95422132	615, tady není co hlásit.
 8777859D	391, nic jsem nenašel.
 91E67258	391, tu někdo jedná... divně.
-BC8047B7	442, dole jeden chlápek vypadá podezřele.
+BC8047B7	442, někdo se mi tu nelíbí.
 CA1EE2F4	Tady je nějakej magor, budu se o něj starat.
 A6ED9C92	Centrálo, tady jeden... Vypadá to, že je trochu střízlivý nebo tak.
 B7520071	Zastav auto!
@@ -1510,9 +1510,9 @@ F782170B	Nehneš ani píď! Nehneš!
 2109A185	Odtud je nedohoním!
 213C0378	Daj ruce sem. Prostě to udělej, jasný?
 2156A81D	Nevypadá to, že bys hořel.
-220E6D4E	615, přijel jsem. Začínám pátrat.
+220E6D4E	615, na místě. Začínám pátrat.
 2221F23E	615, ztratila jsem podezřelé z dohledu, teď hledám.
-239876B3	391, možná jsem zahlídla našeho podezřelýho.
+239876B3	391, možná jsem zahlédla našeho podezřelého.
 2484A848	Mám ji, dispečere! Jdu dovnitř!
 24FBF7BA	Ty vole, to jsi chytrej, co?
 256873F2	VCPD! Ruce vzhůru!
@@ -1569,13 +1569,13 @@ F782170B	Nehneš ani píď! Nehneš!
 42FDA6B5	Hej! Nenuť mě střílet!
 441CA623	~sl:0:4.33~Teda hned tě napadne perník. Všechen perník.~sl:0:3.04~Ale ukázalo se, že to udělal střízlivej.~sl:0.29~Má na netu komunitu a všechno.
 44405E96	Hej! Ne! Kurva s tím!
-4443F907	Jsou zredukovaní!
+4443F907	Jsou zablokovaní!
 453C6646	Centrálo, můžu dostat popis toho auta?
 455BA383	Na. Ať na mě máš památku.
 47833D6D	Centrálo, potvrzeno, podezřelého jsme identifikovali.
 47DB627D	Podezřelej je v autě!
 47F21EB7	Povedlo se! Vozidlo podezřelého je zničený!
-486ADEFC	Vnikli k nám!
+486ADEFC	Vnikli sem!
 490B208D	Hej, tady nesmíš vstoupit.
 4965EE70	Ruce vzhůru!
 4A5C7872	Otoč se hned!
@@ -1603,7 +1603,7 @@ F782170B	Nehneš ani píď! Nehneš!
 57F7EF66	Baví tě s tím šermovat? Jen to netahej na lidi.
 586AD2DD	Hoď bleskem!
 58C6EC27	Tady jsou, podezřelý znovu utekl!
-5915420E	615, tady nehoda. Nic vážnýho.
+5915420E	615, mám tu nehodu. Nic moc dramatického.
 5969283E	Hej, hej, ne, musíš se otočit a jít.
 5A19A0BB	Vidím ho, přebíjí!
 5AA73AEC	K zemi!
@@ -1611,7 +1611,7 @@ F782170B	Nehneš ani píď! Nehneš!
 5C3A0E59	No, nevyšlo to, co?
 5C9D3B2F	Nízko, nízko, je na zemi!
 5CA7E1F6	Dobře, dost.
-5D1496F3	615, podezřelý právě začal klást odpor!
+5D1496F3	615, podezřelý začal být násilný!
 5DC39E3A	Otoč to auto! Teď hned!
 5EDA39FB	Super.
 5F4F01F3	Tady je mrtvola. Fakt mrtvá.
@@ -1619,7 +1619,7 @@ F782170B	Nehneš ani píď! Nehneš!
 61AB5442	Hej, je ozbrojená! Dávej na ni pozor!
 61B7EFE3	Vpřed, vpřed!
 620671D2	Tam! Vidím je!
-62162CC7	615, prosím SWAT hned!
+62162CC7	615, okamžitě žádám SWAT!
 62C3A916	Jo? Co chceš?
 637416CF	Kolik ti je?
 65BD6C14	Pane? Pane! Hele, odlož tu zbraň, pane.
@@ -1697,8 +1697,8 @@ F782170B	Nehneš ani píď! Nehneš!
 8EC62F5D	Ustup stranou. No tak.
 8F249F79	Držme ho tam, čekáme na posily.
 8F58FD6B	Brzy zkusí vyrazit, tak počkej.
-8FC67658	Maj‘ prdlej gumu!
-9000960C	615, potvrzuju, jsou tam nějací zranění.
+8FC67658	Praskla jim guma!
+9000960C	615, potvrzuju několik obětí.
 90299263	Pozor, má zbraň!
 9173264E	Myslíš, že je to k smíchu? Mně ne. Teď přestaň.
 920C2D7D	To neřeš.
@@ -1734,7 +1734,7 @@ F782170B	Nehneš ani píď! Nehneš!
 9EAC3C55	Podezřelý naskočil do toho vlaku!
 9EFDAD34	Prolomili se, ale podezřelého auto je totálně rozbitý!
 9F06C061	Centrálo, na místě jsou zranění, hned potřebujem záchranku!
-9FA4DB39	615, prosím okamžité posily!
+9FA4DB39	615, okamžitě žádám další jednotky!
 A037B2AF	Hej, viděl jsi někde něco, o čem bys chtěl mluvit?
 A089F4F4	Ach, víš...
 A0C9F134	Díky...
@@ -1760,9 +1760,9 @@ AD5C4F35	Podezřelý se blíží!
 ADA4D284	Posily brzy přijedou, jen ji držte pod tlakem.
 AE1AED65	Podezřelý je tam dole!
 AE3DC1A7	Dobrá, můžeš jít. Hezký den.
-AE54C09D	Sakra, vyběhli z auta!
+AE54C09D	Kriste, oni sakra vyskočili z vozidla!
 AEA7D5E8	Nech toho.
-AEC837A9	Narazím do nich!
+AEC837A9	Narážím do nich!
 B1574749	To jsou oni! Jdeme!
 B212C784	Podezřelý zranil služebního psa. Střílet!
 B3E2F6A9	Hele, tady nesmíš utíkat. Kde myslíš, že jsi?
@@ -1789,10 +1789,10 @@ BED92BE4	Chceš, aby pes silněji kousal? Přestaň se bránit!
 BEEDC64D	Hledám!
 BF19F14D	Podezřelý má zbraň!
 BFF882FE	~sl:0:2.67~Vypadá to, že tentokrát někoho dostal do kómatu.~sl:0.47:1.49~Psychiatři se ho snažili vzít,~sl:0~ale říkala jsem – nenechte se plést jeho hovadinami, zase ne.
-C022FE78	615, nemyslím, že je stihnu dohonit!
+C022FE78	615, asi jim nestačím!
 C0D108F0	Přijel jsem na místo činu, žádám o aktuální informace, příjem.
 C2087BB2	To jsi mi teda projevil! Měj hezkej den, jo?
-C26DF659	391, křižovatka úplně zablokovaná.
+C26DF659	391, křižovatka je celá zablokovaná.
 C2B701C8	Mám je! Teď je zpomalím!
 C2D692B3	~sl:0:0.91~Hej...~sl:0.9~Jo, vím, že jsi to ty.
 C2F4482C	Couvni.
@@ -1836,7 +1836,7 @@ D6438360	Říkám naposledy – zmiz!
 D7695EDF	Centrálo, můžeme jim střílet do pneumatik?
 D8AD1B9A	Co se právě stalo?
 D8E40685	Hej! Poslouchej mě, musíš jít!
-DD6C4C33	Průstřel zadní pneu mám!
+DD6C4C33	Mám jednu zadní pneumatiku!
 DDDD4C01	Něco vidíš?
 DE93A742	Dispečere, nic jsem nenašel. Můžeme skončit?
 DEA83C5F	Je s tebou konec! Konec!
@@ -1882,13 +1882,13 @@ F7751AAC	Povedlo se trefit přední pneumatiku!
 F823B389	Pustím tě s výstrahou. Ale radši už žádný další blbosti od tebe.
 F9441153	Centrálo, zdá se, že zpomalují!
 F94EEBF5	Jo, jak chceš.
-F961AFE4	615, jedu tam. Už jsem skoro na místě.
+F961AFE4	615, už jedu. Mířím na místo.
 F9A96E75	Musím ti napsat pokutu. Když budeš fňukat, bude jen vyšší.
 F9AC9E91	Přistup s rukama nahoře! Je čas se vzdát!
-FA06F19C	442, blokáda na dálnici je připravená.
+FA06F19C	442, zátaras na dálnici je připravený.
 FB21470D	Paralyzér! Pozor!
 FB77FE1E	Trefila jsem, ale pořád utíkaj!
-FC0E88E9	Zavři perimetr! Drž je uvnitř!
+FC0E88E9	Zablokujte je! Držte je uvnitř!
 FC1F9A59	Já tě položím!
 FD760B2A	To říkáš?
 FEC83EED	Hej, říkala jsem ti, že 4th Street Carl je zase v hledáčku kamer?

@@ -67,15 +67,15 @@ DEB1136D	Zastav se, nebo budeš zastaven!
 06DD8867	Do prdele, vidím ho!
 A595C5D5	Hej, ty!
 A7FAF2B9	Centrálo, potřebujem okamžitě posily!
-7A34172C	695 žádá rychlou posilu!
-3965DF4D	Nevidím!
-5CB525EB	Nevidím nikoho.
+7A34172C	695, žádám okamžité posily!
+3965DF4D	Nevidím je!
+5CB525EB	Podezřelého nevidím.
 801C4D38	Nehýbej se!
-B0F02EDF	Nevrťte! Stůjte klidně!
+B0F02EDF	Ani hnout! Stůj v klidu!
 91025F37	Policie! Zahoď zbraň!
 DAC4F2BB	Policie! Polož zbraň!
 F00046CA	Výstřely!
-DDCAA25F	Palby! Slyším palby!
+DDCAA25F	Střelba, máme tu střelbu!
 CDD50274	Kámo, střílí! Střílí!
 1D787587	Přestaň hned!
 52B2DFFB	Přestaň! Přestaň!
@@ -125,7 +125,7 @@ ED308300	695, kde je posila? Jsem tu jak terč, kurva!
 4E546A0F	Jděte dál. Jděte dál. Slyšel jste mě.
 409DCEA2	Tak pojďte! Kupředu!
 C7C60396	Může bejt líp. Soustřeď se.
-4D7D0EFE	Zdálo se mi, že jsi trochu zakymácel?
+4D7D0EFE	To ses mi trochu zapotácel?
 AF444DE9	Rozcházejte se! Všichni ven!
 01A9F2B7	Všichni zpátky! Musíte se stáhnout!
 630D294E	Pachatel je ozbrojený. Buďte ostražití.
@@ -142,7 +142,7 @@ A47AA705	Pohybujte se vpřed! Pohybujte se!
 7659447C	Stůj. Nehni se!
 6C0125BA	Dobře. Dobře. Nehýbej se.
 59A68105	Dobře. Teď mi, kurva, zůstaň hezky na místě.
-521F023D	Proříznu jim pneu!
+521F023D	Prostřelím jim pneumatiky!
 40A6DF4D	Střílej jim do gum!
 A344BB09	Tohle se stane, když porušíš pravidla.
 F91F66BD	Já jen dělám svou práci. A mimochodem, dělám ji fakt dobře.
@@ -163,9 +163,9 @@ B33D0E21	Couvni!
 00E63F87	A dost! Zatýkám tě!
 0298949F	Podezřelý má zbraň!
 03599689	Ahoj!
-04190FCA	Hej! Elektrošok! Má elektrošok!
+04190FCA	Hej! Paralyzér! To je paralyzér!
 04C50E0E	Centrálo, na místě je několik zraněných.
-05153F80	Místo je prázdné, dispečere. Hledala jsem všude.
+05153F80	Na místě je klid, centrálo. Věřte mi, hledala jsem všude.
 053FCF81	Ne, dost! Hned přestaňte!
 0583A554	Nemáš co říct? Dobře. Tak ať to tak zůstane.
 06BDAAA1	Držte ho tam! Máme ho!
@@ -182,7 +182,7 @@ B33D0E21	Couvni!
 0FFDF630	Hňupe...
 112E8554	Držte je v kleštích!
 13443DC3	Dobře. Teď je to místo zločinu, je čas jít.
-137057EF	Vidím ho!
+137057EF	Mám ho na dohled!
 14FC349F	Tady nesmíš být, rozumíš?
 1643AE7A	Pane, víte, že tady zůstat nesmíte. No tak.
 168E4E80	Zabiju tě!
@@ -195,9 +195,9 @@ B33D0E21	Couvni!
 1E2B12A9	Za tuhle blbost jít za mříže...
 1E5C528F	Co to, sakra, děláš?
 1E751540	Hm, ustál jsi to. Asi jsi takovej pořád.
-1E858538	695, hlásím opravdový odpad, dispečere.
+1E858538	695, vezu pár fakt pěknejch šmejdů, centrálo.
 1F5BA87B	Plýtváš veřejným časem a zdroji. Jdi dál.
-204A7260	Vidím ji!
+204A7260	Mám ji na dohled!
 2147A6F2	Jak to jde?
 22DC7F5D	695 taky na místě.
 23EFD766	Hej! Odstraňte to vozidlo!
@@ -218,7 +218,7 @@ B33D0E21	Couvni!
 2CBCEA09	Pane, budeme si muset popovídat, co se tady dělo.
 2D0BCF9F	Ztratila jsem ji z dohledu!
 2E2C7797	Můžeš jít. Ale pamatuj: vždycky tě sleduju.
-308AE2EA	695, urgentně potřebujem speciální jednotku!
+308AE2EA	695, okamžitě potřebujeme SWAT!
 31D11FA5	Tady potřebujem posilu z policie!
 3201C642	695, na místě činu!
 32E03382	Hned se odtáhni od těla!
@@ -246,11 +246,11 @@ B33D0E21	Couvni!
 459C12A5	Vzali náklad!
 4667D055	Policie? Potřebujeme pomoc v TSS. Někdo tu dělá problémy.
 466ADB42	Pozor na její ruce!
-47AF9FFF	Tak povídej všechno.
+47AF9FFF	Tak jo, vybij se.
 4AD87E3D	Hej! Dispečer, nevidim nic.
 4C481B6F	Žádáme tě hezky, jasný? Tak poslechni.
 4C98FA1C	Slez z motorky hned.
-4CFDAD86	695 přijel.
+4CFDAD86	695, na místě.
 4D1EB877	Je tu další!
 4E3C8030	Co? Co to bylo?
 4F4EBF75	Poslední výstraha! Zmizni odsud!
@@ -259,7 +259,7 @@ B33D0E21	Couvni!
 54B5D179	Na místě činu sleduju toho týpka.
 563524D1	Aha! Věděla jsem, že tě najdu!
 58B426DD	Jen pomyslete, že tu zbraň použiju, a hned jsem u vás.
-58CB35AB	Ne, jakože ne.
+58CB35AB	Ne, negativní.
 5930440E	Budu se bránit!
 5A158E30	Letí oslnivá!
 5ACF9362	Bože, tady je velká autonehoda. Asi budeme potřebovat mediky a odtahovky.
@@ -332,7 +332,7 @@ B33D0E21	Couvni!
 937E2C45	Hlásím dopravní nehodu. Závažný zranění nejsou.
 956451AF	Na zem.
 97BEE27F	Dobře, tak jo!
-97DD2A56	Chvilku... Překážíš policajtce v plnění služby!
+97DD2A56	Moment- Bráníte policistce ve výkonu služby!
 989E8EF8	Hej! Odhoďte zbraň hned!
 98A5BF60	Vystup teď!
 9E89626C	Je přitlačený!
@@ -349,7 +349,7 @@ A74320AB	Promiň, nevím.
 A78FB7B3	Potvrzuju.
 A7C2597C	Je odvaha zase dorazit.
 A7DB6C76	Může něco podniknout. Buď opatrnej!
-A8797E0C	695, chodec utíká!
+A8797E0C	695, podezřelý prchá pěšky!
 A8AB9BEB	Tam nemůžeš!
 A9BDCC34	Co jsi říkal? Zopakuj to.
 A9C04B86	Otoč se, kurva!
@@ -385,7 +385,7 @@ C1DD2E46	Nepojezdíme s tím kamionem! Zůstaneme stát na místě!
 C25897CA	Jdu dovnitř!
 C2A9AA9F	Policie! Vystupujte hned s rukama nahoře!
 C2C98500	Co je s tebou, kurva?
-C2DBC095	Dveře vyraženy!
+C2DBC095	Dveře jsou proražený!
 C4A87CF6	Střílej na něj!
 C5B885DF	Kdo je tenhle chlap?
 C8DD0D68	Hej... hej! Dneska to tak nepůjde. No tak, jedem na stanici.
@@ -408,14 +408,14 @@ D7B71B67	Potvrzeno. To jsou naši podezřelí, dispečer.
 D86FFF34	Potvrzuju, jsou to oni! Jdu dovnitř!
 D88C469A	Podezřelý právě naskočil na kolo!
 D9104429	Hej, vy tam! Pojďte se mnou!
-DA46A90C	695, potřebuji urgentní leteckou podporu!
+DA46A90C	695, okamžitě žádám vzdušnou podporu!
 DA475E0D	Ztratila jsem ho z dohledu!
 DA89E9E5	Centrálo, můžu dostat policejní posily k TSS?
 DB6DDEA8	Tak proč sakra skrýváš identitu pod tou maskou?
-DCDC941D	695, možná vidím auto spojené s tímhle případem.
+DCDC941D	695, možná vidím hledané vozidlo.
 DD21E716	Bože, půjdeš sedět na hodně dlouho!
 DF299E33	Jděte z cesty, hned teď!
-DF91C744	695, podezřelý už je pryč. Povolit ukončení pátrání?
+DF91C744	695, pachatel je dávno pryč. Můžu to zabalit?
 E07957D5	Centrálo, zase zmizeli...
 E0C2D0C7	Hej! Hej! Vzdávám se, jo? Jste teď kurva na sebe hrdí?
 E1301507	Hele, zastav ten vůz!
@@ -438,7 +438,7 @@ EC0A3221	Hele, poslouchej... ty to nechceš, a já už stejně makám přesčas.
 ED475F6C	Hej! Slez odtamtud!
 ED7BEAE1	Snad ti to bude ponaučením. Klidně si to zarámuj.
 ED9E6FF0	Všechno v pořádku?
-EFE63995	Zařídíme to!
+EFE63995	Uklidíme to tu!
 F03AD136	Nevěřím jim! Oči na stopkách!
 F08EF8C3	Vidíte ho někdo?
 F090EEFA	Potřebujete ještě něco, eee?

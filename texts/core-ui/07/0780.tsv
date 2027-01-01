@@ -1,14 +1,14 @@
 hash	text
 0324F29B	Podržením ~INPUT_VEH_QUICK_ABILITY_TAP~ zapni nitro ~BLIP_STYLE_VEHICLE_STAT_BST_ON~
 07BDEBD2	Hotovost
-12AAE35A	Auto zůstalo stát.
+12AAE35A	Auto zůstalo opuštěné.
 15E963D8	Setřes motorkáře z ~e~Final Chapter~s~
 1BEB51CD	Uteč z ~o~budovy~s~
 2411BDC1	Ianova motorka zničena.
 2892F147	Nasedni na ~o~krosku~s~
 2E856F50	Ricky zemřel.
 32071BBE	Ian zemřel.
-357401B9	Lucia zůstala sama.
+357401B9	Lucia zůstala opuštěná.
 382C917E	Nasedej do ~o~auta~s~
 3BC7DAE0	Billy zůstal sám.
 429A36E8	Samova motorka zničena.
@@ -34,7 +34,7 @@ DF2A1CC7	Brittney zemřela.
 DFA849CC	Jason zemřel.
 E165A331	Lucia zemřela.
 E2A2E796	Jdi na ~o~závodní dráhu~s~
-ED6B16DF	Auto zničeno.
+ED6B16DF	Auto je zničené.
 F060B069	Vrať se k ~o~Billymu~s~
 F5027A4A	Zneškodni ~o~zaměstnance~s~
 F5566E2F	Jdi za ~o~Lucií~s~

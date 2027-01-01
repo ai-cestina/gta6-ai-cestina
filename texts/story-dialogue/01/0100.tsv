@@ -3,7 +3,7 @@ hash	text
 0069F765	Přestaň! Jen... jen přestaň! Nedělej to!
 00BD4777	Říkala jsem to!
 03BB9A9F	Promiňte! S těma blbostma běžte ven.
-0564042C	Promiň? Tak, e… vypadni? Fakt, no tak.
+0564042C	Promiň? Takže, ehm... odejdeš? Myslím to vážně, jdeme.
 058C787A	Počkej... tam nesmíš.
 05B77230	Díky!
 05DFB205	Ty... prostě s tím přestaň! Co to sakra je?
@@ -28,16 +28,16 @@ hash	text
 28F81F89	Jak tohle nesnáším...
 2D0A9695	Loserský sračky...
 311C1764	Uf, tohle zapneš na cokoliv a funguje to...
-333348B2	To jsi chtěl? Máš věci s policií?
+333348B2	Tohle chceš? Mít co do činění s policií?
 3370F1EF	Opravdu to nemusíš dělat.
 339AC3E3	Jo, jo, cokoliv! Platí!
-3402727F	Nemůžu uvěřit, že mám po tomhle jít do práce...
+3402727F	Nemůžu uvěřit, že po tomhle musím do práce...
 37B975AC	Jo? Něco chceš?
 3830E900	Haló? Sklo neprůstřelný!
 393B6FD4	Couvni!
 3E371D1D	Ne... jasně...
 3FA364A4	Totální kurva...
-4002A3BF	Zavolám policajty! Jo, i s posledním dechem tě pošlu do basy.
+4002A3BF	Zavolám policajty! Jo, i posledním dechem tě pošlu do basy.
 41A8BFE9	Hele, potřebuju trochu prostoru, jasný?
 42C9F9C6	Momentík.
 43296F2F	Ty kurva kokote!
@@ -48,7 +48,7 @@ hash	text
 4C568061	Ne, dneska ne.
 4EF034F8	Vážně! Vypadni odsud!
 4F665334	Jo... mezi náma je konec, jasný?
-51624F3C	Vzal jsi všechno! Paráda! Teď můžeš jít!
+51624F3C	Máš všechno! Dobrá práce! Teď můžeš jít!
 517F6AF1	Dostřelili mě! Bože můj!
 518BB488	Pojďte dál.
 51B17F3E	Ne! Vypadni ode mě, fakt!
@@ -61,21 +61,21 @@ hash	text
 575C98DB	Haló, 911? Díky bohu, přepadli mě! Pomozte!
 57977996	Užij si to.
 58102D4A	Panebože, přestaň!
-5999D40F	~sl:0:2.39~Haló, pane policajte? Právě se tady děje přepadení!~sl:0.08:1.38~Právě teď!~sl:0.65~Mhm. Pospěšte!
+5999D40F	~sl:0:2.39~Haló, strážníku? Mám tu loupež!~sl:0.08:1.38~Zrovna teď!~sl:0.65~Jo. Pospěšte si!
 61532440	Opovaž se mě ignorovat!
 63256E58	Dobře... co?
-65698DED	Jo... Tady vzadu opravdu nesmíš být.
+65698DED	Jo... Tady vzadu rozhodně nemáš co dělat.
 664A5546	Au! Nesahej na mě!
 66937BE6	Fajn! Tak jdeme na to!
-6964253D	Dobře, dobře, co? Co... co vůbec chceš?
+6964253D	Dobře, dobře, co je? Co... co vůbec chceš?
 69CBF7FF	Jasně, počkej!
 6A1A301B	Chvilku, hned tam budu.
 6AE9DC5E	Au! To je doslova napadení!
-6B565686	Takže, ehm, půjdu, nevadí ti to, že?
+6B565686	Takže, ehm, já půjdu a tobě to nebude vadit. Že jo?
 6B8AE0D3	Lehni si, sakra!
 6CF49267	Nech si čas. Nikam neuteču.
 6DC00A95	Schovej zbraň... už to neopakuju.
-70186E5D	Jo, u nás platí jen hotově. Bankomat je támhle.
+70186E5D	No jo, bereme jen hotovost. Hned tady máme bankomat.
 7142E871	Jdi do prdele!
 7263B050	Fakt faktů potřebuji nový job...
 726F8736	Musíš jít.
@@ -122,8 +122,8 @@ B9BDFD30	No dovol.
 BB24F935	Ne! Ty mi nebudeš říkat, co mám dělat!
 BBBCE765	Sežer si to, hajzle!
 BE2C9BF3	Dobře...
-BE8D76F3	J-já tady nemám hotovost... N-promiň, ale vůbec mě to nesere.
-BEFC6A16	Prosím! Prosím! Nedělej to! Já... mám potenciál a všechno!
+BE8D76F3	J-j-já tu hotovost nemám... P-promiň, nepromiň.
+BEFC6A16	Prosím! Prosím! Nedělej to! Já... já mám potenciál a tak!
 C0723405	~sl:7.79:5.25~Bolí to... aau... fakt to nesnáším...
 C602780E	Peněženku, prostě si vezmi!
 CC739E03	Počkej, počkej.
@@ -133,9 +133,9 @@ D03F84FD	Proboha... ne...
 D23B09D4	Oh, skvěle. Jsi zpět.
 D274C498	Můžeš toho nechat?
 D43B8EA8	Tento flek mě už vážně sere.
-D575B780	Seriózně? Policajti se s tebou dobře vypořádají, přísahám.
-D6E52C27	Přestaň s těma sračkama, nebo zavolám policajty! Fakt!
-D797869D	Do prdele, už to dělat nebudem.
+D575B780	Vážně? Policajti se o tebe postaraj, přísahám.
+D6E52C27	Přestaň s tím, nebo zavolám policajty! Vážně!
+D797869D	To teda ne, tohle už znova dělat nebudeme.
 D8FF5048	Žij si svůj život...
 DC347B6B	Díky, asi...
 DC3ECDFE	Ách! Jdi do prdele!
@@ -143,7 +143,7 @@ DD6472FB	Mohl bys ustoupit?
 DE42E2C1	Dobře, mám z toho už plný zuby.
 E1C74A17	Hej! Hej! Kde je moje ochranka?
 E3B469A2	Aha... Tady máš přísně zakázáno.
-E5220AAD	Víš co? Fakt nestojíš ani za můj čas.
+E5220AAD	Víš co? Vlastně mi ani nestojíš za čas.
 E60F25E7	Eh... co na tom záleží.
 E69FF296	Zřejmě...
 E6DBDAF9	Em, tak...
@@ -166,4 +166,4 @@ F7FCAE3E	Můžete poslat policajty?
 FB277634	Hej, hej... Tam nemůžeš být.
 FD8BE702	Jéžišmarja!
 FF4EBB8D	Ne, ne, stejně musíš zmizet.
-FF957B9D	Páni, z takový blízkosti fakt vidím ten tvůj blbej výraz ve tváři.
+FF957B9D	Páni, takhle zblízka fakt vidím, jak blbě se tváříš.

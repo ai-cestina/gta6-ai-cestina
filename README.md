@@ -63,9 +63,9 @@ Po spuštění se na 20 sekund ukáže proužek s verzí, počtem textů a adres
 Základ je anglický originál. Samotná angličtina ale často neřekne, kdo mluví, ke komu a co přesně myslí, proto se porovnává s dalšími jazykovými verzemi hry:
 
 - **polština**: hlavně význam a tón, protože má k češtině blízko,
-- **ruština, španělština a francouzština**: rod mluvčího a oslovené osoby a sporné významy.
+- **ruština, španělština, francouzština, italština a portugalština**: rod mluvčího a oslovené osoby a sporné významy.
 
-Texty procházejí umělou inteligencí po celých tabulkách, řádek po řádku, aby seděly i souvislosti mezi větami. K tomu se čtou texty zaznamenané přímo při hraní, v pořadí, v jakém ve hře zazní. Drží se přitom [pravidel stylu](CONTRIBUTING.md) a [slovníčku](SLOVNICEK.md), například:
+Texty procházejí umělou inteligencí po celých tabulkách a rozhovorech, řádek po řádku, aby seděly i souvislosti mezi větami. K tomu se čtou texty zaznamenané přímo při hraní, v pořadí, v jakém ve hře zazní. Drží se přitom [pravidel stylu](CONTRIBUTING.md) a [slovníčku](SLOVNICEK.md), například:
 
 - lidé na ulici mluví obecnou češtinou, úřady a personál spisovně a vykají,
 - věty, které můžou zaznít k Jasonovi i Lucii, jsou bez rodu,
@@ -77,24 +77,27 @@ Nakonec se automaticky kontrolují značky pro tlačítka, barvy a časování. 
 ### Kdo co přeložil
 
 <!-- stats -->
-Stav k 31. 12. 2026, celkem 558 637 textů. Každý je započítaný jednou, podle toho, odkud je jeho dnešní znění:
+Stav k 1. 1. 2027, celkem 558 637 textů. Každý je započítaný jednou, podle toho, odkud je jeho dnešní znění:
 
 | Čí je dnešní znění | Jak vzniklo | Textů | Podíl |
 |---|---|---:|---:|
-| Claude Opus 5.5 a 5.6 | čtení celé tabulky v souvislostech, srovnání s angličtinou a polštinou, u sporných vět i s ruštinou, španělštinou a francouzštinou | 105 947 | 19,0 % |
-| Claude Opus 5.5 a 5.6 | oprava jednotlivých vět, které našla kontrola menším modelem, pravopisem, čtením textů zaznamenaných ve hře nebo hledáním podobných chyb | 83 826 | 15,0 % |
-| Claude Opus 5.5 a 5.6 | hromadné pravidlo, hlavně rod u Lucie a jednotná jména | 21 750 | 3,9 % |
-| Claude Opus 5.5 a 5.6 | nový překlad textů, které v prvním překladu chyběly | 2 061 | 0,4 % |
-| Qwen 4 (35B, místní) | návrh opravy po jednotlivých větách podle angličtiny, polštiny a ruštiny, schválený Claudem | 16 830 | 3,0 % |
-| první překlad (model neznámý) | přečtený s celou tabulkou a ponechaný beze změny | 26 363 | 4,7 % |
-| první překlad (model neznámý) | zatím nepřečtený v souvislostech, tady je chyb nejvíc | 301 860 | 54,0 % |
+| Claude Opus 5.5 a 5.6 | čtení celé tabulky v souvislostech, srovnání s angličtinou a polštinou, u sporných vět i s ruštinou, španělštinou a francouzštinou | 104 686 | 18,7 % |
+| Claude Opus 5.6 | čtení celých rozhovorů, úkolů, zpráv, nabídek a pouličních hlášek řádek po řádku, kde to jde, v pořadí, v jakém ve hře zazní, u sporných vět podle dalších jazyků | 131 654 | 23,6 % |
+| Claude Opus 5.5 a 5.6 | oprava jednotlivých vět, které našla kontrola menším modelem, pravopisem, čtením textů zaznamenaných ve hře nebo hledáním podobných chyb | 60 233 | 10,8 % |
+| Claude Opus 5.5 a 5.6 | hromadné pravidlo, hlavně rod u Lucie a jednotná jména | 15 920 | 2,8 % |
+| Claude Opus 5.5 a 5.6 | nový překlad textů, které v prvním překladu chyběly | 1 672 | 0,3 % |
+| Qwen 4 (35B, místní) | návrh opravy po jednotlivých větách podle angličtiny, polštiny a ruštiny, schválený Claudem | 11 076 | 2,0 % |
+| první překlad (model neznámý) | přečtený v souvislostech a ponechaný beze změny | 33 788 | 6,0 % |
+| první překlad (model neznámý) | zatím nepřečtený v souvislostech, tady je chyb nejvíc | 199 608 | 35,7 % |
 
-V souvislostech je zatím přečteno 343 z 1 227 tabulek, tedy 140 970 textů (25 %).
+V souvislostech je zatím přečteno 343 z 1 227 tabulek, tedy 140 970 textů (25 %). Mimo ně je po celých rozhovorech přečteno dalších 95 289 textů (17 %).
 <!-- /stats -->
 
 ## Aktualizace
 
 Spusť nový instalátor, nebo přepiš oba soubory novými.
+
+**Verze 1.1.0 mění i samotný modul.** Tlačítko ve hře aktualizuje jen texty, takže pro nový `cs_hook.dll` použij instalátor, ZIP nebo svůj launcher. Hlavně když hraješ přes Darner: se starším modulem v jeho nabídce pauzy chybí vlastní položky (třeba achievementy), od verze 1.1.0 zůstanou.
 
 Pokud máš mod z ViceLauncheru, můžeš ho aktualizovat i tam.
 
@@ -136,6 +139,7 @@ Pak tam vznikne `cs_hook.log`. Modul verze 1.0.2 a starší místo toho potřebu
 | V logu je | Co to znamená |
 |---|---|
 | `hooks: 1 ok, 2 ok` | Modul se ve hře zapojil správně. |
+| `hooks: 1 later, 2 ok` | Totéž v Darneru: první část se zapojí, až se hra rozběhne. Pak v logu přibude `hook 1 ok`. |
 | `the game code was not found` | Jiná verze hry. Je potřeba novější vydání překladu. |
 | `CONFLICT: ...` | Stejné místo ve hře mění i jiný modul. Log uvádí který, nech jen jeden. |
 | `built without game data` | Zkušební sestavení, které do hry nezasahuje. Stáhni si vydání z **Releases**. |
@@ -159,6 +163,8 @@ hash=1
 
 Když do stejné části přidáš `logtexts=1`, modul zapíše texty v pořadí, v jakém si o ně hra řekla. Hodí se to, když chceš vidět celý rozhovor za sebou. Vedle `cs_hook.dll` vznikne při každém spuštění nový soubor `cs_texts_….log` s časem, kódem a textem. Text, který je pořád na obrazovce, je v něm jen jednou. Pomlčka před textem znamená, že v překladu není. Ve verzi 1.0.2 se tohle nastavení jmenovalo `log=1`.
 
+Od verze 1.1.0 ukáže `changed=1` ve stejné části hvězdičku před každým textem, který je nový nebo se změnil od předchozího vydání, třeba `*Můžeš řídit?`. Jde to zapnout i spolu s `hash=1`, pak je vidět `*[0B7C21D4] …`. Se zapnutým `logtexts=1` je hvězdička i v záznamu.
+
 ## Pro vývojáře
 
 - `texts/`: české texty, jeden soubor na tabulku hry. Anglické texty tu nejsou.
@@ -175,11 +181,12 @@ Unofficial Czech translation of the GTA 6 texts for PC: menus, subtitles, dialog
 **All of the texts are translated**, over 558,000; only street names, brands, names and codes stay English. They were not all made by the same model, so the quality varies.
 
 - The translation is made with AI and corrected against the other language versions of the game. Part of it comes from weaker models and has not been checked in detail yet.
-- How it is made: the English original is compared with the Polish, Russian, Spanish and French versions of the game to get the meaning, tone and gender right, following fixed style rules and a glossary. Texts recorded while playing are also read in the order they appear in the game. About a fifth of the texts has been read this way so far; about a third has been changed in some way since the first translation. The table under "Kdo co přeložil" counts the texts by model and method.
+- How it is made: the English original is compared with the Polish, Russian, Spanish, French, Italian and Portuguese versions of the game to get the meaning, tone and gender right, following fixed style rules and a glossary. Texts recorded while playing are also read in the order they appear in the game. About two fifths of the texts have been read in context so far; more than half have been changed in some way since the first translation. The table under "Kdo co přeložil" counts the texts by model and method.
 - Install: run `gta6-ai-cestina-setup-v….exe` from the [latest release](https://github.com/ai-cestina/gta6-ai-cestina/releases/latest) and tick your ports. It is not signed, so Windows may warn you. Or put `cs_hook.dll` and `cs_ui.bin` from the ZIP side by side in the folder your port loads DLL mods from, or add the ZIP in ViceLauncher. In AmericasLauncher, open **Mods**, then **Browse Portwatch mods**, search for `czech` and choose the file `cs_hook.dll`; it downloads the texts itself. Keep the game's text language set to **English**.
-- Found a mistake? Put `hash=1` under `[debug]` in `cs_hook.ini` (since 1.0.2) and the game shows a code before every text; search this repository for it. `logtexts=1` writes the texts to a file in the order the game asks for them (in 1.0.2 it was called `log=1`).
+- Found a mistake? Put `hash=1` under `[debug]` in `cs_hook.ini` (since 1.0.2) and the game shows a code before every text; search this repository for it. `logtexts=1` writes the texts to a file in the order the game asks for them (in 1.0.2 it was called `log=1`). `changed=1` (since 1.1.0) puts a star before every text that is new or changed since the previous release.
 - Something does not work? Put `log=1` under `[debug]` in `cs_hook.ini` and the module writes `cs_hook.log` next to itself (1.0.2 and older: an empty file `cs_log.txt` instead).
 - Remove: use the installer, or delete the two files. No game file is changed, and this repository contains none.
+- Playing through Darner? Use the module from 1.1.0 or newer. Older ones made Darner's own items in the pause menu disappear. The button in the game updates only the texts, so install the new `cs_hook.dll` with the installer, the ZIP or your launcher.
 - Unknown game version: the module changes nothing.
 - Network: if `cs_ui.bin` is missing, a released module downloads it once from this repository and starts using it right away. It also looks for newer texts once per game start, but installs them only after you click the button or press the hotkey. Since 1.0.3 the new texts are used right away, though a restart is still recommended. `check=0` in `cs_hook.ini` turns the network off completely.
 - The source of the module is in `src/`. Only the data describing the game version (`game_sites.h`) is not public; without it the module builds but changes nothing.

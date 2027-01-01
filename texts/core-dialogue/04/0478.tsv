@@ -37,7 +37,7 @@ EA996558	Zastav vozidlo!
 D971E0CD	Máme problémy?
 CBDB45A0	Chceš si zavařit? O to jde?
 6373075A	433, okamžitě tu potřebujeme posily!
-71C1A3F7	433, prosím o rychlou posilu!
+71C1A3F7	433, žádám okamžité posily!
 444FC6A6	Policie! Stůj!
 521A623B	Policie! Ani se, kurva, nehni!
 C8FD9B3F	Hej! Policie!
@@ -150,7 +150,7 @@ BB1DDB21	Teď, když chceš pořád dýchat, ani krok.
 05AA4153	Centrálo, kde je to posílení?
 05BFFBD6	Opatrně, něco má!
 06D89875	Počkej, přerušuješ. Co je tak důležitý?
-08A7060F	Zase zaujímám pozici na PIT manévr...
+08A7060F	Jdu znovu do pozice na PIT manévr...
 09BC0A2B	Poslouchej, kámo, je čas jít dál, tak jo...
 0B0BDAB6	Promiňte, paní? Co se tady děje?
 0CD482EB	Och, takže jsi hňup. Dobře vědět.
@@ -160,7 +160,7 @@ BB1DDB21	Teď, když chceš pořád dýchat, ani krok.
 115FF28B	Proč obcházíš mě z boku?
 167B6022	Prosím, couvni o pár kroků...
 174B55AC	Vidím našeho podezřelého! Přibližuju se!
-1834312E	Všichni okamžitě pryč, nebo využijeme tvrdších metod!
+1834312E	Musíte všichni okamžitě vyjít, nebo situaci vyostříme!
 199C7F52	433, připraven!
 1A30AEC9	Ehm, hej.
 1A5378E3	Podezřelý se skrývá!
@@ -192,13 +192,13 @@ BB1DDB21	Teď, když chceš pořád dýchat, ani krok.
 3CC284B8	Hlídejte všechny východy!
 3D22C12B	Věděl jsem, že se ještě ukážeš!
 3E9F1E9E	Do prdele, Centrale, ztratil jsem je z očí...
-3F19B8BF	Pššt, jak chceš, ty hajzle...
+3F19B8BF	Pch, to je fuk, hajzle...
 3F712704	Zlikvidujte ji! Zlikvidujte!
-40DB220D	Snažím se udělat PIT manévr!
+40DB220D	Zkouším PIT manévr!
 4141B2BD	Hej, hej! Vzdal se od těla! Hned!
 430C7157	Stůj! Neběž!
 431C612F	Připravení na rvačku! Jdeme na to!
-443B2214	Potvrzena totožnost podezřelýho! Přibližuju se...
+443B2214	Podezřelý identifikován! Jdu zasáhnout...
 450A0257	Hele, lež!
 452F8F0D	Co to, kurva... co děláš?
 4565F1FD	Zablokujte to! Nikdo dovnitř ani ven!
@@ -235,10 +235,10 @@ BB1DDB21	Teď, když chceš pořád dýchat, ani krok.
 611B6122	Centrálo... Musím se stáhnout...
 6262B05D	Zvláštní. Ale buď ostražitej, jasný?
 62B6A9A5	Stůj! To je rozkaz!
-63A79262	Podezřelýho nevidim. Pořád hledám!
+63A79262	Po našem chlapovi ani stopa. Hledám dál!
 64F400B8	Nůž! Nůž!
 65195091	Hej, jak se vede?
-655ECEEA	Na zem, ty svini!
+655ECEEA	K zemi, hajzle!
 66707E26	433, podezřelý se pohybuje!
 6853E46D	Dobře, zloději času, jsem zaneprázdněný, takže tě pustím jen s varováním.
 68C405B6	Obcházím z boku!
@@ -272,7 +272,7 @@ BB1DDB21	Teď, když chceš pořád dýchat, ani krok.
 8443093D	Odstraňte tu káru odsud hned teď!
 84ACE4AF	Prostě se vzdávej! Můžu ti udělat mnohem hůř, víš...
 84E396F6	Hej, přestaň! Přestaň!
-84EFB7C3	Nepotvrzeno, dispečerské.
+84EFB7C3	Negativní, centrálo.
 85402671	Hej, co tady? Proč se motáte?
 879C93E5	Fajn, sere mi to, chvíli za volant nesedneš. Jdeme.
 896D8D92	Zadržte mu ruce!
@@ -296,13 +296,13 @@ BB1DDB21	Teď, když chceš pořád dýchat, ani krok.
 9AF8591D	Dost! Ruce vzhůru, hned teď!
 9B1650E0	Hej, kámo, můžeš mi říct, co se tady děje?
 9C77FCAA	Musíš zmizet! To je rozkaz policie!
-9EA1CE0E	433, na místě je mrtvola...
+9EA1CE0E	433, máme na místě oběť...
 9EC7014B	Hotovo, skončil jsi! Ven!
 9EEF771C	Máme je pod palcem!
 9F1730FC	433, prosím o další hlídky!
 9F294273	Zůstaň stát!
 A035CA70	Co, nemáš co říct?
-A115A054	Nepřestávají, prostě nepřestávají!
+A115A054	Nezastavujou, nezastavujou!
 A12482C3	Jsem na pozici.
 A17D5F0F	Ještě jednou, ještě jednou!
 A316FAD0	Stůj! Couvej!
@@ -316,7 +316,7 @@ B22B692A	433, tady jeden divnej... může bejt náš podezřelý, zkontroluju to
 B4282199	433, potřebujem vzdušnou podporu, pošlete okamžitě vrtulník!
 B5DBE7D8	Jsi v cestě policajtovi, musíš ustoupit! Teď hned!
 B69B9B55	Ztratil jsem ho z očí!
-B6C1005A	Tady 433, vidím možnou furry hrozbu. Kontroluju...
+B6C1005A	433, možná vidím kožíškovou hrozbu. Potvrdím to...
 B6F32B36	Něco vidím!
 B726F4B3	Podezřelý je na zasraným kole!
 B953F4E5	Chytil jsem tě, ty furry zmrde!
@@ -324,9 +324,9 @@ B9F54A56	Zmlkni!
 BC7D9D66	Do přestřelky se tady nepouštíme... Jdu pryč...
 BD14CBFE	Potřebuju, abys odtamtud slezl!
 BDC31942	Musíte odejít a vzdát se!
-BE1AAF11	PIT manévr vyšel, vyšel! Podezřelý ztrácí kontrolu nad autem!
+BE1AAF11	PIT manévr se povedl, povedl! Podezřelý ztrácí kontrolu nad vozidlem!
 BE6AE79F	Nenuť nás, abychom použili přísnější metody, jasný?
-BF2D0F69	Tento auto je v hajzlu! Zasekl jsem se!
+BF2D0F69	Tahle mašina je v háji! Uvízli jsme tu!
 BF4E613B	Jo, jo, jak chceš. Buď problémem někoho jinýho.
 BF7A77A1	Policie! Co se děje? Můžu kvůli tomu všechny zavřít!
 C0345D9D	Jestli okamžitě neodejdeš z toho území, budu tě muset zadržet!
@@ -346,7 +346,7 @@ CB77DA58	Vidíte ho někdo?
 CC063448	Umíš s tímhle zacházet? Jen nedrž nataženou zbraň a bude klid.
 CCA149DC	Je čas, abys zmizel do prdele!
 CE073120	Podezřelý ve vlaku! Na další zastávku, rychle!
-CE7A5AB9	433, zraněnej na místě. Pošlete paramediky.
+CE7A5AB9	433, mám na místě zraněného. Pošlete záchranku.
 CFC41998	Musíš s tím pohnout!
 CFEECB83	Hej, tohle nebyla žádost! Okamžitě opusť území!
 D2E0E6EB	Ustup, prosím...
@@ -355,7 +355,7 @@ D48EE688	Ježíši Kriste, kurva! Zastav tady, šílenče!
 D4C6CFFC	Co jsi právě řekl? Fakt mě chceš urážet?
 D4DD2AAC	Policie! Co to, do prdele, děláš?
 D60C10AF	Přestaňte střílet, přestaňte střílet, vzdávám se!
-D7143124	433, potřebuji SWAT, pomoc!
+D7143124	433, žádám pomoc SWAT!
 D8400E36	Držte ho! No tak!
 D8E9B4A9	Dost! Musíš přestat!
 D9340204	Nepřátelsky naladěnej, civile? Máme tě zatknout?
@@ -377,9 +377,9 @@ E67B4D08	Prohledám tohle území!
 E78F3F16	Centrálo, už nevidím. Začínám pátrat po teritoriu.
 EA030F10	Centrálo, vypadá to, že nás někdo sleduje...
 EA5CDA0E	Našel jsem ho! Vidím!
-EB03ADB7	433, jsem tu. Začínám prohlídku...
+EB03ADB7	433, na místě. Začínám obhlídku...
 EB743F6C	Zbraň, zbraň, zbraň!
-EBD0CDA0	Prolomili naši ochranu! Opakuju, ochrana prolomená!
+EBD0CDA0	Vnikli sem! Opakuju, vnikli sem!
 EC6EC9D2	10-4, jasně, centrale.
 ECC9491D	Prostor uzavřen! Okamžitě vyjděte s rukama nahoře!
 EF1DA9A1	Do prdele... Vidím furryho, centrálo!
@@ -391,19 +391,19 @@ F23D8AF3	Vozidlo přesně odpovídá popisu, Centrale. Přibližuju se, navazuju
 F36BF668	Centrálo, nevidím už žádnýho podezřelýho. Začínám hledat.
 F38E3580	Slyšel jsi, kurva?
 F5EFD864	Jdeme, jdeme, jdeme!
-F6A40668	433, přijel jsem!
+F6A40668	433, na místě!
 F6A7A58D	Promiň! Tady je zakázaná zóna...
 F6BDA49E	Na co ta maska? Vypadáš podezřele.
-F75F7B0A	Zamkli jsme ho do kouta! Nepovolujte!
+F75F7B0A	Zablokovali jsme ho! Nepolevujte!
 F879A1D8	Rozšiřte pátrání, mohli se rozejít!
 F8A1C725	433, furry potvrzen, furry hrozba u mě! Posílejte další hlídky! Jdu to zastavit!
 F8D05424	Přestaň blábolit, hajzle, tady nesmíš! Vypadni odsud!
 F9784EDE	Uf! Centrálko... zase nevidim nic!
 F9CA9FE9	Nehýbej se!
-FA401663	433, podezřelý je agresivní!
+FA401663	433, podezřelý je nepřátelský!
 FAFB1F24	Hej! Co jsem ti říkal? Co jsem ti říkal? Pojď se mnou!
 FB4D27FE	Jak chceš... sleduju tě, hajzle.
 FBE889F9	Zmizni teď hned, jinak ti to kurva špatně skončí!
-FC2FF91B	Srazím tě k zemi, ani nemrkneš...
+FC2FF91B	Oddělám tě bez rozmýšlení...
 FCD97C55	Policie! Máš jen jednu možnost! Vyjdi z budovy s rukama nahoru!
 FD2217FE	Podezřelý nahoře!

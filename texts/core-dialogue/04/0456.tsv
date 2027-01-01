@@ -67,8 +67,8 @@ C9880F3D	Kurva, policajt je zasažen!
 73EEA694	Kdo ho vidí?
 98D46636	Hej, ty!
 877DC389	Hej! Ty tam!
-1094317D	748, připravenej, jak jen to jde!
-7270753C	748, připravenej!
+1094317D	748, lepší už to nebude, můžeme!
+7270753C	748, u mě můžeme!
 3B43299F	Cílím na pneumatiky!
 A00EF32D	Prostřelím ti gumy!
 1966D548	Uvidíme se...
@@ -107,7 +107,7 @@ D828C4C6	Ukazuj ty zasraný ruce!
 7C9F4370	Vidím to!
 60B91B4E	Zbraň! Mají něco!
 CFE0799B	Pozor, zbraň! Dejte si bacha!
-1D3CA354	Ty vole! Ani se nehneš!
+1D3CA354	A sakra! Stůj!
 C246ED66	Mám tě!
 94936CA4	Hej! Tady nesmíš, musíš jít pryč!
 8256C82B	Wow, hej, tohle je střežený území, tady seš nežádanej!
@@ -141,11 +141,11 @@ F73E8ACB	Použiju ten zasranej paralyzér!
 58F0CE2A	Dělej, jak říkám, nebo použiju paralyzér!
 F6C6129A	Ruce! Ukaž mi ruce!
 2670F1EF	Zůstaň tam, kde jsi! Nehýbej se!
-D3A0157F	Jestli chceš podat stížnost, tak běž, mně je to jedno...
+D3A0157F	Jestli to chceš napadnout, prosím, mně je to jedno...
 C5DCF9F9	Mohl jsi dostat jen napomenutí, ale chováš se jako hajzl. Takže v podstatě dostáváš pokutu za to, že jsi hajzl.
 C10A139E	Policie! Zůstaň, kde jsi!
 0A742671	Policie!
-3EA8A94A	Neuklízejte se, jdeme na to!
+3EA8A94A	Nepolevuj, no tak!
 914E4E98	Sleduj pohyb!
 3FD340E8	Čau, co se dneska děje, hm? Pojďme pokecat...
 3216A56F	Hej, pardon! Můžem si na chvilku promluvit?
@@ -191,7 +191,7 @@ E1B4EAAC	Zpátky, zpátky! Couvej!
 22C8BCC4	Dobře, drž ruce podél těla a zvedni jednu nohu...
 22CD8B29	Viděl ji nějakej?
 2306CCB2	Podezřelý odchází!
-24424056	Jsou v záloze!
+24424056	Jsou za krytem!
 260C9A8C	Centrálo, možná vidím hledané vozidlo...
 28CE1429	Slyšíš to?
 2B5E7F83	Do prdele... Centrálo, policista k zemi! Kurva, je mrtvej.
@@ -206,7 +206,7 @@ E1B4EAAC	Zpátky, zpátky! Couvej!
 37223F13	Nějak si věříš, co? Říkat takový sračky policajtovi!
 3B722EC8	Utíkají!
 3C89491A	Otoč se!
-3E877437	748, ruším, nesedí.
+3E877437	748, ruším to, neshoduje se.
 3E881585	Tady je zraněnej policajt!
 3F0BA0C6	Jestli nezastavíš, střelím!
 3F7A0849	Nechali auto!
@@ -248,7 +248,7 @@ E1B4EAAC	Zpátky, zpátky! Couvej!
 5BB54379	Zajdi do prdele! Hned teď!
 5C32C026	Ještě jednou!
 5C58D1AA	Ztratila jsem je z očí!
-5CB0A62B	Akustická granátová rána!
+5CB0A62B	Omračující granát!
 5D48B4E1	Pusť ho!
 5D9E240C	748, na místě!
 5F7CB427	Do prdele! Zase utekli, Centrale!
@@ -267,7 +267,7 @@ E1B4EAAC	Zpátky, zpátky! Couvej!
 66E7CAA5	Radši ten krám nech v pouzdru, slyšíš?
 66F34C87	Koukejte dolů! Podezřelý je tam dole!
 682CBF36	Ty jo, hej, zastav!
-6A166078	Kde sakra je to posílení?
+6A166078	Kde jsou ty zasraný posily?
 6C5D0A8F	Je blízko, jo?
 6C963CB7	Promiň, tady je to zakázaný.
 6CA2EC94	Uzavřete oblast! Zajistěte je!
@@ -275,7 +275,7 @@ E1B4EAAC	Zpátky, zpátky! Couvej!
 6D4DDFA6	Vidím ji!
 6E20C9DB	Kurva, centrálo, mám tady toho zasranýho furryho!
 6E3771E0	Né, takový sračky tady neberem, jdi ven...
-6E6719C2	Snažíš se přejet policajta? Zbláznil ses?
+6E6719C2	Snažíš se přejet policajta? Hráblo ti?
 7012CE03	Jen mrknu, co tu máš. Radši mi řekni, jestli tam není něco, co bych měla vědět...
 7024CB9D	Zahoď to! Hned to zahoď!
 71A2A4D3	Už od tebe mám dost! Prostě jdi dál.
@@ -294,7 +294,7 @@ E1B4EAAC	Zpátky, zpátky! Couvej!
 7CDFA5D0	Otoč se. Na mě. Pojď dál.
 7E47008E	Opatrně, má zbraň!
 7F06A44C	Dost těch sraček, jo? Vypadni odsud!
-817D8411	Vnikli! Vnikli!
+817D8411	Vnikli sem! Vnikli sem!
 81B92809	Zablokovali jsme ho, nepolevujte!
 84E87DAB	Je to jedno, prostě se vzchop...
 8694FAC7	No to je kurva neslušný...
@@ -306,13 +306,13 @@ E1B4EAAC	Zpátky, zpátky! Couvej!
 8AB741F5	Ech, co tentokrát chceš?
 8AF5CD0B	Podezřelý v metru! Do prdele, kam to jede?
 8B112AF9	Ruším, Centrale. To není náš podezřelý.
-8CEAF731	Dobře, zablokujem to!
+8CEAF731	Tak jo, zablokujte je!
 8DDCDF76	Sejmi ji!
 8E356452	Centrálo, místo zločinu je větší, než jsme čekali!
 8EF81C60	Jo, potvrzeno...
 8F362476	Jo, to jsou naši podezřelí. Přibližuji se, Centrálo...
 90A6B398	Jestli bude potřeba, použijem sílu!
-915D9BB7	Centrálo, jsem připravenej na PIT manévr! Smím?
+915D9BB7	Centrálo, jsem v pozici na PIT manévr! Můžu?
 931E30AB	Policie! Žádný sračky, všichni slyšíte?!
 939E3822	Nebudu to opakovat, zmiz!
 960E337D	Podezřelý se kryje!
@@ -329,7 +329,7 @@ E1B4EAAC	Zpátky, zpátky! Couvej!
 A02D7E07	Kurva! Dispečer, ukradli nám náklaďák!
 A0B6C73D	K zemi!
 A0C5B03E	Zahoď ten nůž!
-A1B80D68	748, rychle dokončeme tuhle věc!
+A1B80D68	748, ať to máme za sebou!
 A396BF19	748, jsem na místě činu. Podívejme se, co máme...
 A3EBA246	Sakra, nemůžu je zastihnout!
 A4386A44	Vyrazte, jdeme!
@@ -389,12 +389,12 @@ CDB91F10	Centrálo, tady jsou ještě zranění!
 CE110CC6	Hej, hej, zpátky! Tudy se nesmí...
 CFBE5A02	748, potřebujem leteckou podporu! Pošlete posádku z nebe!
 D11012B3	Centrálo... toho hajzla nedostaneme... končím... potřebuju se napít...
-D1F6D45E	Ježíš, vůbec nestaví!
+D1F6D45E	Ježíši, oni nezpomalujou!
 D2133A6F	Zůstaň tam, kde jsi. Nepohybuj se!
 D2AB7093	Dobře, pořádek, díky, že jste spolupracovali. Je čas jít.
 D3DBB94A	Viděl ho někdo?
 D42BC78C	748, z nich nikoho nevidím, centrálo...
-D521CD07	Nepotvrzeno, dispečerské.
+D521CD07	Negativní, centrálo.
 D672EF16	Zbraň! Má zbraň!
 D6BD5D8F	Centrálo, možná vidím podezřelýho. Počkej...
 D6E3B531	Vypadá to na dopravní nehodu...
@@ -415,7 +415,7 @@ EF205B1F	Dobře... zkurvenče...
 EF503BE4	Zatím je nevidím... ještě je hledám...
 EFB8C161	Hej, jak se máš?
 F0F3362F	Podezřelý na kole! Neblbni!
-F1A1AC5C	Bez váhání to udělám, hajzle...
+F1A1AC5C	Nebudu se rozmýšlet, hajzle...
 F2084FED	Cože, ty prostě... nebudeš mluvit?
 F2C4853F	Ustupte kurva z cesty!
 F5E2C6ED	Něco vidím!

@@ -1,14 +1,14 @@
 hash	text
-E8BFF3E1	~b~Rodgers Ranch & Shooting Range~b~ ~1b~ má šest tematických střelnic, kde si můžeš otestovat přesnost.
-DDDDDE1D	Získej medaile a vyhraj odměny plněním výzev v každé střelnici.
-0C16BA8E	Zbraně si můžeš půjčit za poplatek nebo použít svoje, jestli vyhovují střelnici.
-FB591913	Netrefení ti sníží skóre. Použij ~b~bojové soustředění~b~, abys viděl cíle a zaměřil se.
-8B81CEB2	~b~Griffinova střelnice~b~ ~1b~ má šest tratí "běž a střílej", kde si otestuješ svoje schopnosti.
-99506A4F	Můžeš cvičit ve ~b~střelnici na volný režim střelby~1b~~b~ a zkusit si zbraně vlastním tempem.
-9301DDA6	Rychle a přesně zvládni výzvy, abys dostal medaile a odměny.
-A04C783B	Strefuj ~b~do hlav~b~ – tak zkrátíš čas a zlepšíš výsledek.
+E8BFF3E1	~b~Střelnice Rodgers Ranch & Shooting Range~b~ ~1b~ má šest tematických stanovišť, kde si můžeš vyzkoušet mušku.
+DDDDDE1D	Plň výzvy na jednotlivých stanovištích a získej medaile a odměny.
+0C16BA8E	Zbraně si můžeš za poplatek půjčit, nebo použít vlastní, pokud se na dané stanoviště hodí.
+FB591913	Chybné střely ovlivní tvé skóre. Zapni ~b~bojové soustředění~b~ pro zvýraznění cílů a přesné zamíření.
+8B81CEB2	~b~Střelnice Griffin~b~ ~1b~ má šest akčních tratí, kde si můžeš vyzkoušet své schopnosti.
+99506A4F	Na ~b~stanovišti volné střelby ~1b~~b~ si můžeš vyzkoušet zbraně vlastním tempem.
+9301DDA6	Plň výzvy rychle a přesně a získej medaile a odměny.
+A04C783B	~b~Zásahy do hlavy~b~ ti zkrátí čas a zlepší konečný výsledek.
 37D3A74B	S ~b~bojovým soustředěním~b~ srovnej mušku a tref cíl.
-462D43FE	Drž trasu a trefuj všechny terče v sekci, aby sis nevysloužil pokuty.
+462D43FE	Drž se trati a zasáhni všechny cíle v úseku, ať nedostaneš penalizaci.
 0926E22B	Nejlepší skóre
 12C3C3B2	Střelnice – Vila
 1423E659	Nejlepší čas
@@ -21,7 +21,7 @@ A04C783B	Strefuj ~b~do hlav~b~ – tak zkrátíš čas a zlepšíš výsledek.
 4E5132B2	Samopal
 57C699AE	Střelnice – Lov
 5D31D685	Bronz
-5FAB6170	Střelnice pro fízly a gaunery
+5FAB6170	Střelnice – Policajti a zloději
 5FF4D909	Kup si u prodavače ~BLIP_AMBIENT_STORE_GUN~ vstupní povolení a můžeš využívat služby v ~1~.
 626B8500	Pokročilý
 67B7F2ED	Zahraj si ~1~ ~2b~, aby ses to odemkl.
@@ -46,7 +46,7 @@ D723816E	Třída
 D94FF550	Střelnice – Zombie
 DCE5965A	Taktická puška
 DF3E2DF0	Nováček
-EA3221C4	Střelnice na smyčky
+EA3221C4	Střelnice – Smyčka
 EDD85356	Odemčeno ~1~ ~2b~.
 EF5EFB2A	S optikou
 F6138091	~1~

@@ -1,42 +1,42 @@
 hash	text
 742E8C5B	Staří lidé
 A25868AE	Karikatura
-1711186A	Jdi do svého ~o~bytu~s~
+1711186A	Jdi do ~o~bytu~s~
 1B0C6C8B	Opusť oblast
 1B0FD453	Neznámý
 1DE1C43A	Zaparkuj ~o~před bankou~s~
-212B1938	Jdi k další ~o~pobočce Fleeca~s~
+212B1938	Jeď k další ~o~pobočce Fleeca~s~
 218F3AB5	Promluv si s ~o~Andreou~s~
 22711816	Vejdi do ~o~banky~s~
 28981354	Vykraď ~o~banku~s~
 3C1971E3	Strážný
-3C552D77	Řidič na útěku
+3C552D77	Řidič únikového vozu
 46A3BAFA	Předat tašku
 4CBC4D76	Vyber ~o~dvě masky~s~
-54D10CA4	Podrž ~INPUT_SHOW_SWITCH_CHARACTER~ a řekni partnerovi, ať počká ve vozidle.
-54FCE8E1	Raul zrušil úkol.
-5B8141BF	Podrž ~INPUT_SHOW_SWITCH_CHARACTER~ a rozděl se s partnerem.
+54D10CA4	Podržením ~INPUT_SHOW_SWITCH_CHARACTER~ řekneš partnerovi, ať počká ve vozidle.
+54FCE8E1	Raul akci zrušil.
+5B8141BF	Podržením ~INPUT_SHOW_SWITCH_CHARACTER~ se od partnera oddělíš.
 5DB6D722	Rozdělit se
 604B819C	Rušička barvicích patron
-63E1B3BB	Řekni kámošovi, ať počká
+63E1B3BB	Říct partnerovi, ať počká
 753E2109	Vybrat masky
-776076AB	Podrž a pusť ~INPUT_SHOW_SWITCH_CHARACTER~ a předej tašky partnerovi.
-86B0FD21	Podrž ~INPUT_SHOW_SWITCH_CHARACTER~ a předej tašky partnerovi.
-86D4EC05	Úkol
+776076AB	Podržením a uvolněním ~INPUT_SHOW_SWITCH_CHARACTER~ předáš tašky partnerovi.
+86B0FD21	Podržením ~INPUT_SHOW_SWITCH_CHARACTER~ předáš tašky partnerovi.
+86D4EC05	Cíl
 8CF67B5D	Zaměstnanec
 91961EE9	Masky
-AEA4FA89	Vezmi ~o~rušičku barvicích náloží~s~
+AEA4FA89	Seber ~o~rušičku barvicích patron~s~
 AFFE531C	Opusť banku
-B00C491A	Dej zbraň
+B00C491A	Předat zbraň
 B32E0377	Zákazník
 BE2A9251	Trezory lze otevřít zadáním kódu nebo použitím lepicích bomb.
 BE9D6D7F	Otevři ~o~dveře~s~
 C17F2CB8	Odejdi z ~o~plánovací místnosti~s~
 C2EFD0A2	Když míříš na strážné, podržením ~INPUT_INTERACT_NEG~ je zastrašíš a přiměješ, aby se vzdali.
 CAE62586	Promluv si s ~o~Karimem~s~
-DFC74D6D	Podrž a pusť ~INPUT_SHOW_SWITCH_CHARACTER~ a předej partnerovi dlouhou zbraň, kterou máš v ruce.
-E7E6C6C6	Podrž ~INPUT_SHOW_SWITCH_CHARACTER~ a předej partnerovi dlouhou zbraň, kterou máš v ruce.
-EEA29A22	Jdi do ~o~Fleeca Bank~s~
+DFC74D6D	Podržením a uvolněním ~INPUT_SHOW_SWITCH_CHARACTER~ předáš partnerovi dlouhou zbraň, kterou máš v ruce.
+E7E6C6C6	Podržením ~INPUT_SHOW_SWITCH_CHARACTER~ předáš partnerovi dlouhou zbraň, kterou máš v ruce.
+EEA29A22	Jeď do ~o~banky Fleeca~s~
 F4E495AC	Mluvit
-F506F7FF	Podrž a pusť ~INPUT_SHOW_SWITCH_CHARACTER~ a rozděl se s partnerem.
-FDD47D74	Podrž a pusť ~INPUT_SHOW_SWITCH_CHARACTER~ a řekni partnerovi, ať počká ve vozidle.
+F506F7FF	Podržením a uvolněním ~INPUT_SHOW_SWITCH_CHARACTER~ se od partnera oddělíš.
+FDD47D74	Podržením a uvolněním ~INPUT_SHOW_SWITCH_CHARACTER~ řekneš partnerovi, ať počká ve vozidle.

@@ -4,13 +4,13 @@ hash	text
 012BADBD	Hej, hej! Stůj!
 01E3BCB5	Rozumím!
 02AAD108	Když mluvím, odpovídáš. Jasný?
-0EFEB683	Vloupal jsi se, okamžitě odejdi, jinak budeš zatčen!
+0EFEB683	Vstup na cizí pozemek! Okamžitě odejdi, nebo tě zadržíme!
 10E1A725	Užij si vazbu.
 12A70AEE	Máme povolení k palbě! Posíláme to!
 14069187	Tamtudy, tam!
 1705C557	Nepohni se! Nepohni se!
 17D21B29	Kontakt! Zazněly výstřely!
-1AC67326	Mám povolení považovat tě za hrozbu! Okamžitě odejdi!
+1AC67326	Mám povolení jednat s tebou jako s hrozbou! Okamžitě odejdi!
 1D9F5BA6	Je zasaženej! Dostali jednoho z našich!
 1ED29FBE	Hej! Okamžitě zmiz!
 22CC982C	Na misi se s takovýma sračkama nikdo nesere...
@@ -21,14 +21,14 @@ hash	text
 2F0C1664	Máme problém?
 31BF217E	Ztratil jsem cíl z dohledu!
 35DFA037	Potřebuju tu posily!
-3619351E	Máme cílovo vozidlo, cíl je pořád tady.
+3619351E	Máme vozidlo cíle, cíl je pořád venku.
 372BBE3E	Okamžitě s tím přestaň!
 377DE00F	Obklíčili jsme tě! Vzdávej se!
 38694640	Kryju tě!
 38AFB632	Na pozici!
 3F0D8B6D	Zablokujte! Zajistěte bezpečnost území!
 3F40245C	Co? Co tady děláš?
-4007FF72	Uvědomuješ si, s kým teď mluvíš?
+4007FF72	Uvědomuješ si vůbec, s kým teď mluvíš?
 4220B704	Lehni si!
 43199824	Počkej, co?
 44151383	Spadnul! Potřebujem doktora!
@@ -71,24 +71,24 @@ hash	text
 9456D131	Kurva, kurva, nemůžu se k nim dostat!
 946A507F	Obcházím z boku!
 959F5B3C	Do prdele!
-95CFC741	Stále jsou tady! Musíme zajistit bezpečí území!
+95CFC741	Pořád tu někde jsou! Musíme zajistit oblast!
 96379185	Neodporuj!
 99303FAB	Poslední šance na únik... Jdi teď!
 997D9954	Cíl vypadá zraněně!
 9A9D4BAA	Nepřítel na nás střílí!
 9F6F5642	A kurva!
 A3C29588	To je dobře. Teď už jdeme...
-A40FA7DF	Stůj, jinak tě zatknu.
+A40FA7DF	Musíš zastavit, nebo tě zadržím.
 A56707FE	Hej... ani krok dál!
 A5CC5C13	Dávej pozor, kam jdeš...
 A7402C30	Cíl nastoupil do auta!
 A8456F39	Mám tě! Všechno je v pohodě! Téměř všechno!
 AEB35DA5	Ách!
-B0FF3B8C	Bože... máme zraněnýho! Máme zraněnýho!
+B0FF3B8C	Bože... máme tu raněnýho! Máme raněnýho!
 B17506FC	Zpátky! Vzdalte se!
 B2E8507E	Vlož ji do pouzdra, nebo tě zastřelím!
 B2EB8F48	Postupujte, jdeme!
-B73B9E8E	Nikdy se nehni! Mám povolení tě zastřelit!
+B73B9E8E	Nehýbej se! Mám povolení tě zneškodnit!
 B92D8404	Hele, co?
 B9F28044	Musíš dělat, co ti říkáme.
 BC786898	Hej.
@@ -99,12 +99,12 @@ C649EE08	Co je to tentokrát?
 C653A77A	Hej, ne! Stůj!
 C9E325C5	Možná jsem viděl podezřelýho...
 CA24B5C5	Tady hrozí nebezpečí, čekej...
-CB2183EB	Za tohle bychom je mohli rovnou zabít...
-CDF93FCD	Nevím, co ti je, ale tady to nejde.
+CB2183EB	Za tohle by mělo bejt dovolený je složit...
+CDF93FCD	Nevím, co je s tebou, ale tohle tu dělat nemůžeš.
 CE2CBB40	Začínám!
 CE8CA167	Cíl utíká!
 CF99BB06	Vylez ven! Hned!
-D18AAA8B	Počkej... Nesnáším, když mě někdo přeruší, víš?
+D18AAA8B	Moment... nemám rád, když mě někdo přerušuje, jasný?
 D3B3C1B3	Cíl brzy spadne!
 D4572E3A	Ukaž ruce!
 D475B6A4	Jo?

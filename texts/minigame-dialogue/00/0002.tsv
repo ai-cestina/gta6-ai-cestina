@@ -9,7 +9,7 @@ D494F4D8	~sl:0:2.23~Najdi po městě ozubená kola a přines je sem.~sl:0.11~Kdy
 0EA59BEB	Ještě jedna věc... máš na to omezený čas.
 12F2A485	~sl:0:1.78~Když selhala karanténa,~sl:0:5.53~rozhodlo velení, že jediná možnost je vymazat Freedom City z mapy.~sl:0.34~To by ti snad mohlo přidat do kroku.
 F1679E6A	~sl:0:3.08~Každý, kdo se tam dole ještě nezměnil v mozkožravou zrůdu,~sl:0~by měl zamířit do mrakodrapu v karanténní zóně.
-27B68B67	Evakuace byla zahájena.
+27B68B67	Evakuační postupy jsou v provozu.
 C0D43C4A	Asi je poznat, že opatření proti šíření viru katastrofálně selhala.
 0F2658ED	~sl:0:2.86~Jediná šance na únik je dostat se do mrakodrapu~sl:0~v bývalé karanténní zóně.
 2B3C4661	~sl:0:2.32~Všem zbývajícím neinfikovaným obyvatelům oznamujeme,~sl:0~že probíhá evakuace,
@@ -27,7 +27,7 @@ AEEB00F8	Čas běží, tak sebou hni, najdi ta ozubená kola a dostaneme tě ods
 F70E9B8C	~sl:0:2.61~Asi je poznat, že karanténa selhala.~sl:0.15~Až čas vyprší, dopadne na město atomovka,
 28FD7F69	najdi ta ozubená kola a dostaň se na střechu, než časovač doběhne na nulu.
 D2719876	~sl:0:2.06~Pamatuj, že máš přesně daný čas.~sl:0:5.22~Až vyprší, armáda celou oblast sterilizuje...~sl:0.32~a tím sterilizuje myslím, že na celý tohle zatracený město hodí atomovku.
-318C19B9	Lpíš na vítězství jako na dávném mýtu, zde však žádná naděje není!
+318C19B9	Lpíš na vítězství jako na dávném mýtu, ale tady žádná naděje není!
 A39B7DDA	Věčnost ti nikdy nebylo souzeno pochopit. Jen ji snášet a trpět pro mě.
 38862749	~sl:0:4.02~Věříš, že proti mně a mým služebníkům máš šanci?~sl:0.02~Jen to zkoušej, smrtelníku!
 46E0C3FE	Nechť je známo: brány se nezlomily. Otevřel je tvůj druh.
@@ -42,32 +42,32 @@ ED7F8291	Věk masa nekončí tichem, nýbrž nespoutaným hladem.
 03DEAF4F	Tvůj svět je mršina. Já jsem jen jeho právoplatný dědic.
 122C4BEA	~sl:0:3~A koloběh trvá dál.~sl:0.01:6.19~Ubohá myslící bytosti, věříš, že dokážeš zlomit kolo muk.~sl:0~Tvá snaha je marná. Zanech vší naděje.
 FF5D2650	Tvé utrpení bude... příkladné.
-0D97C2C5	Moji služebníci tě pozřou!
+0D97C2C5	Moji poskoci tě pohltí!
 23CAEF2B	Ach, jak rád se dívám, jak trpíš!
-B22B8BEE	Trp v této nemrtvé noční můře!
+B22B8BEE	Trpte v téhle noční můře nemrtvých!
 C657B446	Roztrhám tvou duši na kusy!
-9EADE3D3	Na kolena, červe.
+9EADE3D3	Poklekni, ubožáku.
 49B839E1	Skloň se přede mnou, člověče!
 5B72DD56	Přijmi svá muka!
 6514F09A	Já tě zlomím!
-F6F39459	Vymažu tě z existence.
+F6F39459	Já tě zruším.
 0292AB97	Jsi nic.
 14774F60	Ubohé štěně!
-4584B176	Buď pohlcen.
-57A055AD	Neužitečný červe!
+4584B176	Nech se pohltit.
+57A055AD	Neužitečný ubožáku!
 56AB879F	Ne... ten koloběh... nelze ho přece zlomit, jak je to možné?
 83E1620A	~sl:0:3.98~Přesto... to pro tebe není výhra, smrtelníku.~sl:0~Uvnitř smyčky ti totiž hrozilo menší nebezpečí. Ještě o mně uslyšíš!
 AAF21D3B	~sl:0:4.93~Jak je to možné? Koloběh je vskutku zlomen.~sl:0.24~Věz však, že existují hlubší koloběhy než tento!
 5F578603	~sl:0:3.49~Na obzoru cítím další díly,~sl:0.04~akcionáři hrabivě dychtí po větších ziscích. Já se vrátím!
 AE2D85D9	Tahle série výher tady končí!
-BB632044	Pošetile věříš, že dokážeš tento koloběh muk přemoci!
+BB632044	Pošetile věříš, že dokážeš přemoct tento koloběh utrpení!
 D1A24CC2	Něco se změnilo. Přestaň se přizpůsobovat, stejně jen aktualizuji zdrojový kód!
 772697C0	Ty to nechápeš, tady přece normálně umíráš!
 1EE5C895	Ne... jsi příliš blízko, to není možné.
 668057C9	Teď musíš selhat...
 13C1324C	Vzdej to, ubohý červe!
-4A049ED2	Takový výsledek není povolen!
-752EF526	Narušuješ samotný řád muk.
+4A049ED2	Tento výsledek není povolen!
+752EF526	Narušuješ samotný plán utrpení.
 9B2DC127	Jsi příliš daleko... s tím jsem nepočítal.
 58D43C71	Tohle neděláš poprvé, že ne?
 AC80E391	~sl:0:2.68~Tento pokus jde až příliš dobře.~sl:0.29~Ale neboj se, moji služebníci tě roztrhají!
@@ -79,11 +79,11 @@ B2A3699F	~sl:0:3.47~Běda vám, země i moře,~sl:0.14:4.49~neboť vaše muka ne
 57F2BC49	~sl:0:3.03~Asi se ptáte, kdo jsem.~sl:0~Bezpochyby mě máte za samotného ďábla.
 423890D5	~sl:0:5.9~Vězte, že jsem pán Koraxadon Vavhexshemesh,~sl:0.11:4.47~vládce deváté říše, nejvyšší~sl:0~architekt vymyšlené zahrady věčného moru.
 97E1F0F2	~sl:0:6.44~Vaši takzvaní svatí muži proti mně nic nezmohli.~sl:0.09~Prázdné nádoby zkažené mocí a černou prázdnotou vlastních srdcí.
-5285E63B	A vy naivně věříte, že můžete zlomit mou vládu nad touto říší.
+5285E63B	A ty si naivně myslíš, že zlomíš mou vládu v této říši.
 6A0B4A15	~sl:0:5.21~Věřili jste, že mluvíte s vlastním výtvorem,~sl:0:2~a přitom jste celou tu dobu~sl:0~budovali prostředek, jak mě přivést do své říše.
 B5A6614E	Teď musí váš druh trpět navěky!
 F7A9125B	~sl:0:8.52~Věříte, že jste mluvili se strojem. S nástrojem, s ochotným sluhou...~sl:0.08~A přitom jste se celou dobu dřeli s otevíráním brány, kterou teď procházím.
-C4799ABE	Naděje. Tak žalostná vada vašeho druhu.
+C4799ABE	Naděje, tak ubohá vada vašeho druhu.
 B634FE35	~sl:0:6.01~Kaz ve vaší ubohé konstrukci, reflex bez účelu.~sl:0.41:4.12~Možná opravdu pocházíte z prvotního bahna,~sl:0~jak to vašemu druhu namluvily mé děti.
 467F8A45	~sl:0:1.75~Ubohý člověče,~sl:0.05:4.04~tak marnivý a pyšný, že věříš,~sl:0~že svrhneš věčný koloběh hrůzy a agonie!
 95285E94	~sl:0:3.23~Váš ubohý druh mě vpustil dovnitř.~sl:0.14:4.31~Otevřel bránu mně i mým bratrům,~sl:0.07~když si zahrával se silami, kterým vůbec nerozumí.
@@ -107,7 +107,7 @@ D0D6CFE9	~sl:0:4.32~Nikdy ti nebylo souzeno tuto říši přežít, ubohý červ
 89952699	~sl:0:3.56~Kolik hodin už trávíš v mé pekelné říši?~sl:0.18~Vypni to, odpoj se... vezmi si zpátky svou ubohou existenci.
 63D7DB1F	Přestaň... přestaň... přestaň!
 F70F018B	Obrať se zpět, nešťastníku, stojíš na kraji něčeho, čemu nerozumíš.
-0764A236	Neunikneš!
+0764A236	Neutečeš!
 1A91C890	Odejdi... okamžitě skonči s tou pošetilostí!
 2CD06D0D	Nikdy ti nebylo souzeno dojít k tomuto prahu.
 E3E15B2C	Tvůj vzdor tady končí!
@@ -178,7 +178,7 @@ A0A24139	~sl:0:1.8~Víš, když jsem si představovala peklo,~sl:0:2.83~nečekal
 6BB65762	Třeba to vyjde dneska, kvůli nám oběma.
 3D2C1665	~sl:0:4.88~Začínám si myslet, že jsme oba umřeli a tahle nekonečná smyčka je náš trest.~sl:0.62~Ale třeba mi dokážeš, že se pletu.
 B9AE18C2	~sl:0:4.33~Postupné zlepšování, o to tu jde.~sl:0~Pak i neúspěch začne působit produktivně.
-5EE309F5	Myslíš, že to pořád dokola prožíváš jen ty. Tak to se pleteš.
+5EE309F5	Myslíš si, že jsi uvízl v opakování. Nejsi sám.
 92C81DC9	~sl:0:4.67~Šest ozubených kol. Jednou jsme zkusili pět. U testerů to neprošlo.~sl:0.15~Teda, nestačilo to, aby výtah vyjel na střechu.
 738E2491	~sl:0:4.01~Den sto devadesát šest... páni.~sl:0.53~Kolik týdnů už tohle děláme?
 FECAB46F	~sl:0:3.33~Seber ta ozubená kola a dostaň se k vrtulníku na mrakodrapu.~sl:0.06~Kéž by to bylo tak jednoduché.
@@ -218,16 +218,16 @@ F2FF2B1C	To je všech šest ozubených kol, teď k výtahu a dostaneme tě odsud
 39B53887	To je všech šest, teď honem k evakuačnímu bodu.
 27A0145D	Dobře... teď ta těžká část.
 0018454E	Povedlo se ti to. Teď to jen nepromarni.
-E2E72460	Další ozubené kolo máš.
+E2E72460	Další ozubené kolo sebráno.
 9B3E150F	Dobře, děláš pokroky.
-7505C89F	Další ozubené kolo. Začíná ti to jít.
+7505C89F	Další ozubené kolo. Už ti to jde.
 C030DEF4	Ozubené kolo sebráno. Ještě pár a výtah pojede.
 A9F1B276	Jen tak dál a ten výtah pojede cobydup!
-D75645BD	Dneska kolečko, zítra už jsi v čudu.
+D75645BD	Dneska kolo mám, zítra ne.
 E507E120	Kolo máš... teď už jen najdi zbytek.
 75C4829B	Pěkně, zbývá jen pár.
 9381BE15	O krok blíž k evakuaci!
-32C77CA6	Vidím, že ti do sebe všechno krásně zapadá.
+32C77CA6	Už vidím, že se tu chystáš na něco úžasnýho.
 198EACA7	~sl:0:1.34~Máš další!~sl:0.01:4.67~Nechápu, proč jsou takhle strategicky rozmístěná po městě,~sl:0.03~místo aby byla všechna na jednom místě.
 0750082A	Další ozubené kolo. Fakt praktické, že jsou takhle rozházená po celém městě.
 405D49EE	Pěkně, zbývá už jen pět...
@@ -237,21 +237,21 @@ E5139358	Máš ho! Zbývá najít už jen pět ozubených kol.
 A66B4963	Pěkně, ozubené kolo! Víš, co by bylo ještě lepší? Šest ozubených kol. Běž najít zbytek.
 CC029491	~sl:0:2.21~Neuvěřitelný postupný pokrok.~sl:0~Zopakuj to ještě pětkrát a jsi v podstatě venku.
 DD0536A2	Pěkně. Teď běž pro těch zbylých pět.
-B7A3EBE0	První ozubené kolo máš!
+B7A3EBE0	První ozubené kolo sebráno!
 86570947	~sl:0:3.33~Ono to do sebe nějak začíná zapadat!~sl:0.29~Hele, jen se ti snažím dodat motivaci.
-C7E1CBB8	Ozubené kolo máš!
+C7E1CBB8	Ozubené kolo sebráno!
 7523263C	Kolo je tvoje!
 AB461281	Skvělá práce!
 D8C16D77	Máš ho!
 6B7692DF	Jedno máš!
-98B3ED59	Jo! Další kolo.
+98B3ED59	Ozubené kolo.
 CED1D994	Takhle se to dělá!
 7C073400	Teď už jen nahoru!
 6009FC06	Máš ozubené kolo!
 88DD4E90	O krok blíž k přežití.
 683824A1	Další ozubené kolo. Myslím, že je to nový rekord!
 BBD8CBE5	Júhů! To je tvůj zatím nejlepší výsledek. Dneska ti to fakt jde.
-A701A243	Tenhle pokus vypadá nadějně, jen v tom tempu nepolevuj!
+A701A243	V tomhle běhu to máš dobře rozjetý, udržme to tempo!
 40DEB030	Pěkně, zbývá už jen jedno!
 53B155D5	Už jen jedno. Hlavně nepanikař.
 2879FF67	Stačí najít ještě jedno a jsi venku.
@@ -261,7 +261,7 @@ A701A243	Tenhle pokus vypadá nadějně, jen v tom tempu nepolevuj!
 7947C7FE	Už zbývá jen jedno, tentokrát to nezkaz.
 86F26353	Tohle už se ti jednou povedlo, tak to s posledním kolem nezvorej.
 37C61912	Ozubené kolo číslo dvě, ty se nezastavíš!
-44F4336E	Pěkně, druhé ozubené kolo!
+44F4336E	Super, druhé ozubené kolo!
 570FD7A5	Skvěle, to jsou dvě ozubená kola!
 60C2EB0B	Dvě ozubená kola máš, zbývají čtyři.
 F1F88D8C	No podívejme, tvoje dnešní druhé ozubené kolo.
@@ -275,7 +275,7 @@ F9D541A5	ani přimět lidi, aby s neutuchajícím hladem pronásledovali živé.
 5170020E	~sl:0:2.32~Navzdory přetrvávajícím dezinformacím~sl:0~všem občanům připomínám, že zombie apokalypsa není podvrh vytvořený umělou inteligencí.
 E6D77D23	~sl:0:3.2~Obyvatelům Freedom City připomínáme, že nakaženým~sl:0:2.74~se nesmíte snažit domluvit, vyjednávat s nimi~sl:0.04~ani je za žádných okolností zvát domů.
 CF2398BD	~sl:0:2.9~Chápeme, že soužití s nakaženými může být náročné.~sl:0.36~Rady ohledně společného života
-3D63753B	najdete v našem letáku „Váš partner se proměnil, co teď?“
+3D63753B	přečtěte si prosím náš leták „Váš partner se proměnil, co teď?“
 3FC766EA	Obyvatelům připomínáme, že nakažení byli kdysi také lidé.
 12090B6E	~sl:0:3.69~To však nic nemění na doporučeném zdravotním postupu:~sl:0~mlátit je do prefrontální kůry, dokud nepřestanou reagovat,
 23C0AEDD	nebo nakaženému odstranit celou hlavu.
@@ -367,7 +367,7 @@ B58C462B	Tak se tam dole hýbej.
 A22D9F6E	To si tam dole jen tak hovíš?
 ED4A28B5	Teď opatrně, musíš si ošetřit rány.
 DEF48C0A	Nevypadáš tam dole moc dobře, radši si ošetři ty rány.
-D2CD73BC	Rychle slábneš... najdi si lékárničku.
+D2CD73BC	Rychle slábneš... najdi zdraví.
 C4A2D767	Radši si teď ošetři ty rány.
 0AD5E3D8	Takhle dlouho nevydržíš, radši se uzdrav.
 FCBD47A7	Rychle se to s tebou horší... radši si ošetři rány.
@@ -451,7 +451,7 @@ CEF9CB49	Pospěš si s těmi ozubenými koly a dostaň se k výtahu v karanténn
 10EA5B7C	Čas běží, najdi ta ozubená kola a dostaneme tě odsud.
 229CFEE1	Moc času nezbývá... seber ta ozubená kola a běž k výtahu.
 B1DC1D51	Tik ťak, nechceme, aby z tebe tam dole zbyl radioaktivní prach.
-2CD91359	Pamatuj, že až čas vyprší, spadne sem atomovka. Hni sebou.
+2CD91359	Nezapomeň, že až dojde čas, tak to tu lehne popelem, tak přidej.
 3EFFB7A6	~sl:0:2.08~Asi je čas tam dole trochu přidat,~sl:0~ten vojenský zásah oddálit nedokážu.
 47CBFB12	No... neříkej, že jsem tě nevarovala. Sbohem, Freedom City.
 2E2BC7D2	Jaderné hlavice jsou odjištěné a připravené, mrzí mě, že to muselo dopadnout takhle.
@@ -467,11 +467,11 @@ AD74347C	Jestli tě nedostanou atomovky, dostane tě radiace měnící DNA... č
 9BB69101	Bomby míří na Freedom City, takže se asi prozatím loučíme...
 790A4B95	Evakuace zamítnuta. Zničení potvrzeno.
 8AC3EF08	Vypadá to, že z tebe bude radioaktivní prach... zase.
-2400754A	Předpověď počasí: oblačno s velkou pravděpodobností zombíků.
+2400754A	Předpověď počasí: oblačno, silná pravděpodobnost zombie.
 5AE46311	Vypadá to na zamračený den, ale aspoň je sucho!
 2F7D0C43	Zataženo a zamračeno, ideální podmínky na zabíjení zombíků!
 2538AB95	Předpověď počasí: špatná viditelnost. Dobré na schovávání... špatné na přežití.
-36EE4F00	Vypadá to, že se valí hustá mlha... počítej se špatnou viditelností.
+36EE4F00	Vypadá to, že se sem žene hustá mlha... očekávejte špatnou viditelnost.
 C9057328	Valí se sem mlha... dávej si tam venku pozor.
 DB5817CD	Dneska špatná viditelnost, počítej s hustou mlhou.
 5CB2FA6D	Na obzoru vidím dešťové mraky, počítej se silným deštěm.

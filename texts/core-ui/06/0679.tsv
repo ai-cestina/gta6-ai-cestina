@@ -17,7 +17,7 @@ A46D75B7	9.
 06219C78	~b~INSTINKT PŘEŽITÍ~b~
 0718B827	SKÓRE:
 07430C7C	~b~SPECIALISTA NA PISTOLE~b~
-07DE0151	Natrvalo získáš +1 nové losování.
+07DE0151	Natrvalo získáš +1 přelosování.
 083F3FD7	~b~VÝŽIVOVÝ PORADCE~b~
 08B5C982	Při stání:~n~~b~Poškození zbraně~b~~n~~1~% > ~2~%
 08C02E1A	~b~666 REŽIM~b~
@@ -117,7 +117,7 @@ A46D75B7	9.
 681F880E	~b~VYBAVENÝ~b~
 69CF0A97	~b~KLID SNIPERA~b~
 6BD646DD	~b~PROFI BĚŽEC~b~
-6CE2BCAD	Odečte ~1~ s z~n~~b~odpočtu evakuace~b~.
+6CE2BCAD	Odečte ~1~ s z~n~~b~evakuačního odpočtu~b~.
 6E922A25	Přebytečné poškození zasáhne i okolní nepřátele~n~~1~% > ~2~%
 6EA61D0C	Každou 7. úroveň získáš 2 výhody.
 70A98F1B	Získej ~b~ozubené kolo ~BLIP_ARCADE_SURVIVOR_PICKUP_GEAR~~b~
@@ -204,7 +204,7 @@ C2B68544	~b~Regenerace životů~b~~n~~1~% > ~2~%
 C43A5BB3	Získáš ~b~těžký kulomet~b~~n~na ~1~ s.
 C4C174EC	~b~SPECIALISTA NA DLOUHÉ ZBRANĚ~b~
 C55BB211	~b~AZBESTOVÁ VESTA~b~
-C5C98C24	Vždy v úvodní nabídce ~b~výhod~b~.~n~Výrazně zvyšuje obtížnost.
+C5C98C24	Vždy v úvodním výběru ~b~výhod~b~.~n~Výrazně zvyšuje obtížnost.
 C6FD38C9	Na začátku každé hry si vyber ~b~výhodu~b~.
 C8E4A1A1	Zblízka způsobíš o ~1~% větší poškození, ale na dálku o ~2~% menší.
 CC751BD9	~b~EXTRA ŽIVOTY~b~
