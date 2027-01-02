@@ -6,14 +6,14 @@ AAD28DEE	Ukaž tlapy, nebo ti je ustřelím!
 2B51E09C	Ruce vzhůru!
 01AF8D58	Ruce vzhůru!
 E06DFFA0	Polož zbraň na zem, kurva!
-F0909FE5	Hoď to! Hoď to, kurva!
-DCB68CE9	Policie, polož zbraň!
+F0909FE5	Zahoď to! Kurva, zahoď to!
+DCB68CE9	Policie! Zahoď zbraň!
 D4E07D39	Policie, položte tu zasranou zbraň!
 2B6A5909	Hej, policie!
-5DA73D82	Hej, ty, zastav!
+5DA73D82	Ty, stůj!
 4E9E597E	Promiňte, můžete se mnou na chvíli promluvit?
 9C38F4B2	Hej, chci s tebou promluvit chviličku.
-9DBCE313	Vidí někdo podezřelého?
+9DBCE313	Má někdo vizuální kontakt?
 901F47D8	Vidí je někdo?
 58044BC0	Všichni pryč.
 6D7B76AE	Všichni ustupte, prosím.
@@ -26,10 +26,10 @@ F85C48D7	Policie, ani hnout!
 290104F5	Hej! Hej!
 6CBE5247	Hej, mám na tebe pár otázek. A na ně potřebuješ mít pouta.
 0B348F35	Pojďme si promluvit, ano? Do hlídkového auta.
-E2CC3717	Nevpínej se! Ukaž ruce!
-9DF6AD6D	Ruce! Ukazuj ruce!
+E2CC3717	Nehýbej se! Ukaž ruce!
+9DF6AD6D	Ruce! Ukaž mi ty ruce!
 F8530FBF	Ven z vozidla!
-BCC0189A	Vystup teď!
+BCC0189A	Ven, hned!
 CD2B92F6	Nevidím je, pozor.
 889609CC	Už je nevidím, rozhlížejte se.
 7DB5AFBC	Dobře, super, dělej dál, co říkám...
@@ -44,16 +44,16 @@ D71E7887	Jsi v pohodě?
 055FD50D	Jsi v pořádku?
 A2EDBDF1	Vpřed!
 93F21FFA	Tlačte dopředu!
-A09EB307	Stůj! Stůj, sakra!
+A09EB307	Přestaň! Kurva, přestaň!
 8F68109A	Budeš litovat. Přestaň!
 05093705	Stůj, jinak použiju taser!
 89273F3F	Poslouchej, jinak použiju ten zasraný paralyzér!
 73F32041	Nehýbej se!
-662B84B2	Stůj, kde stojíš!
-FC7AA1A1	Výstřely!
-F1D88C5D	Střílejí! Výstřely!
+662B84B2	Zůstaň stát, kde jsi!
+FC7AA1A1	Střelba!
+F1D88C5D	Střílej! Střelba!
 282678F8	Střelba! Opakuju, střelba!
-71C27D7A	Policajt je zraněnej!
+71C27D7A	Strážník zraněnej!
 437420DE	Policajt postřelenej!
 0B94335F	Budeš mi dělat problémy?
 DCF2561C	Co to děláte? Už kvůli vám nechci další průšvihy.
@@ -64,39 +64,39 @@ E898B777	Všude čisto!
 1DFCDDE0	Co to, kurva, je?
 2B1C781F	Dobře?
 22C95D76	Zastav vozidlo!
-B7928706	Stůj, zasranče! Hned!
+B7928706	Kurva, přestaň! Hned!
 6FCEBEBC	Hej, kde sakra je moje zasraná podpora? Chcete, abych tu skončil?
 7D765A0B	Potřebuju pomoc, hned!
 90EC73F5	A kurva!
 82A5D768	Co to, kurva?
 69362489	Do prdele!
-71936471	Nehýbej se! Ani hnout!
-805501F4	Nebráň se! Zůstaň tam!
-D1CF7B63	Jdou tam!
-C01557EF	Támhle! Oni tam jdou!
-0283509A	Mám kontakt!
-CC386405	Chytil jsem je! Právě tam!
+71936471	Nehejbej se! Ani hnout!
+805501F4	Neklaď odpor! Zůstaň tam!
+D1CF7B63	Jdou támhle!
+C01557EF	Támhle! Míří tamtudy!
+0283509A	Vidím je!
+CC386405	Mám je! Přímo tam!
 D1A619AC	K zemi, kurva!
-25D4C208	Lehni si! Teď hned!
-D7D2563F	Promiň, tady nesmíš bejt!
+25D4C208	K zemi, hned!
+D7D2563F	Promiňte, tady bejt nemůžete!
 E612F2C0	Hej, musíš jít!
-03BE4BB1	Rozcházejte se!
-1572EF1A	Stáhněte se!
+03BE4BB1	Vykliďte to tu!
+1572EF1A	Ustupte!
 C9B21DAD	Zbraň! Vytáhli zbraně!
 F76FF928	Bacha na tu zbraň!
-C84B6F1E	Myslím, že jsem něco viděla!
+C84B6F1E	Asi tam něco je!
 EB92B5AC	Počkej, počkej, přísahám, že jsem něco viděla.
 26B7B82C	Vyjděte na otevřený prostor! Přibližujte se klidně!
-190B1CD3	Žádné náhlé pohyby!
-64C09401	Dobře, dobře, klid... všechno v pohodě...
+190B1CD3	Žádný prudký pohyby!
+64C09401	Dobře, dobře, jen klid... dobrý...
 94727364	Poslouchej, stejně nechci papíry vyplňovat...
 F9834725	231, fakt potřebuju posilu! Rychle!
 5D040E25	Potřebuju posily hned! Kurva!
-869DB7D5	Přestaň se sakra bránit!
-9ED6E847	Nekladte odpor! Nekladte odpor!
-9B86D36B	Kurva!
+869DB7D5	Přestaň klást odpor, kurva!
+9ED6E847	Přestaň klást odpor! Přestaň klást odpor!
+9B86D36B	Hou, kurva!
 E8576D0B	A kurva!
-1EC5DFCF	Promiň! Tam nesmíš!
+1EC5DFCF	Promiňte! Tam bejt nemůžete!
 28FEF441	Hej, ty, vypadni odsud!
 52483614	Běhají kolem nás v kruzích!
 2498DAB2	Cítíte se jako blbci? Protože oni z nás dělají ještě větší blbce...
@@ -104,37 +104,37 @@ E8576D0B	A kurva!
 72E96524	Zmizeli. Co tu, kurva, vůbec děláme?
 C1D1C48E	Střílím do pneumatik!
 CF936011	Pokusím se prorazit pneumatiky.
-741FB35D	Policie! Stůj!
-89B5DE89	Hej! Stůj, kde stojíš!
-BB73478D	Hoď zbraň, hajzle!
-A851A14A	Hod tu zasranou zbraň hned teď!
-F8342EE5	Dej ruce!
-025D4333	Nepohybuj rukama!
-368F9922	Blbá děvka!
-48CE3D9F	Ty, kokote!
+741FB35D	Policie! Ani hnout!
+89B5DE89	Hej! Zůstaň, kde jsi!
+BB73478D	Zahoď zbraň, hajzle!
+A851A14A	Zahoď tu zasranou zbraň, hned!
+F8342EE5	Dej mi ruce!
+025D4333	Nehejbej rukama!
+368F9922	Blbá mrcho!
+48CE3D9F	Ty čuráku!
 9D46C7CB	Rozejděte se, no tak.
 AFBCECB7	No tak, pojďte dál.
 E9BE514E	Prosím, pokračujte dál.
 F77F6CD0	Dobře...
-FE4AFABB	Už ji nevidím.
+FE4AFABB	Už je nevidím.
 EFDD5DE0	Nevidím podezřelého.
-0C4752D5	Přestaň hned!
+0C4752D5	Okamžitě přestaň!
 DF18F879	Stůj!
-96056A36	Kurva! Jsou tady!
-A48B8742	Sakra! Hej! Tady! Tady!
+96056A36	Ty vole! Jsou tady!
+A48B8742	Kurva! Hej! Tady! Přímo tady!
 BF08D948	Zahoď to! No tak! Zahoď to!
-CCD6F4E4	Polož zbraň! Do toho!
+CCD6F4E4	Zahoď zbraň! Dělej!
 7BA9DFCE	Hej, tady je policajt, nehni se!
 89C17BFD	Policie, ani hnout!
 80610290	231, jsem tu pod šílenou palbou!
 54E5AB9A	Nemůžu se pohnout, hned mě zabijou, kurva, pomozte!
 89F806BB	Utíkaj!
 E32EB92B	Utekli pěšky!
-EBC04B80	Nehýbej se! Zůstaň na místě!
-327E58FB	Nepohni se! Nepohni se, do prdele!
-438AC7EF	Hej! Zastav! Zastav vozidlo!
+EBC04B80	Nehejbej se! Zůstaň, kde jsi!
+327E58FB	Ani hnout! Ani hnout, kurva!
+438AC7EF	Hej! Přestaň! Zastav vozidlo!
 7B983809	Stůj!
-99D8C3C1	Jdi do prdele!
+99D8C3C1	Co takhle vypadnout!
 AB9F674E	Vypadni odsud, kurva!
 29DEC526	Co ti je? Nevidíš ten znak?
 5BAA28C0	Ty vole, jsi zatčenej!
@@ -144,35 +144,35 @@ FAA5521D	Praštím tě elektrickým proudem tak, že ani nezamrkáš!
 7D8ED7FA	Chytím ten zatracenej elektrošok!
 C2DCB747	Couvni!
 AF6D1068	Zpátky!
-0BA32B4D	Tohle není moc chytré!
+0BA32B4D	To není chytrý!
 32D2F9A8	Prosím, přestaň!
 58E17E75	Stůj, poslední šance!
 471BDAEA	Poslední šance zastavit se, poslouchej!
 77C567D5	Ztratila jsem podezřelého z očí!
 0A328CB1	Nevidím podezřelýho!
-93FCB379	Hej! Hej!
+93FCB379	Hej! Haló!
 1358322E	Ty!
 36E923A9	Nemůžu se pohnout, kurva! Pálej do mě bez přestávky!
 A500FFCB	Sakra, nemůžu se pohnout! Střílej moc rychle, kurva!
-CD1F4D0F	Kurva, ztratili jsme je!
+CD1F4D0F	Kurva, jsou uvnitř a nevidím je!
 184FE373	Jsou tam! Viděla jsem, jak vešli!
-7E57C7E7	Promiň, jsem v práci.
-4442D3BA	Teď makám.
+7E57C7E7	Pardon, jsem ve službě.
+4442D3BA	Teď mám práci.
 3096EE91	Zatím.
-FE630A2A	Dobře, vraťme se k tomu svinstvu.
-0225E111	Jo, jasně.
+FE630A2A	Dobře, zpátky k těm kravinám.
+0225E111	Tak to teda jo.
 028BBF76	Hej, stůj!
 035E2B4E	Centrálo, možná tu něco mám.
-055854E4	Tohle s tebou neudělám.
-07C0FDA1	Stůj! Otoč se, kurva!
-0819BB41	Jo. A co víc?
+055854E4	Tohle s tebou řešit nebudu.
+07C0FDA1	Přestaň! Otoč se, kurva!
+0819BB41	Jo. O to jde?
 08B3FD76	Centrálo, někdo mi ukradl patrolovací auto!
 0C1CE08F	Ty se do toho nepleť!
-0F698C64	Hm, dobře...
+0F698C64	Hm... tak jo...
 0FE14EF0	Centrálo! Našla jsem toho zasranýho furryho!
 100C384A	Podezřelý vyměnil vozidlo! Zkouší úplně všechno!
-10BF2CC6	Nedohoním je!
-130E9E52	Sakra, myslím, že zmizeli!
+10BF2CC6	Nedostanu se k nim!
+130E9E52	Sakra, asi jsou pryč!
 15E3E2C3	Už jsem moc starej na takovýhle kraviny, abych šel bručet.
 1897C9DA	Máme dalšího podezřelého!
 199785A4	Rozumím.
@@ -182,7 +182,7 @@ FE630A2A	Dobře, vraťme se k tomu svinstvu.
 1E71ABF5	Už přeháníš, jdeme.
 1FCD45BD	Pokračuj v provokaci a nasadím ti pouta!
 2066AEB7	Centrálo, myslím, že utekli. Můžeme ukončit pátrání?
-2221BC15	Právě jsi napadl policajta!
+2221BC15	Právě jsi napadl strážníka!
 22F1FEF3	Opravdu nás donutíš tě zatknout?
 237B2609	Naštěstí oni nic nepotřebovali.
 23A53C70	Děje se tam něco?
@@ -192,11 +192,11 @@ FE630A2A	Dobře, vraťme se k tomu svinstvu.
 2B7371E0	Jo, v pohodě.
 2DBB3056	Hej, někdo viděl, co se tu stalo?
 2DBD345F	Přestaň, nebo ti nasadím pouta!
-2F3A9F12	Drž zbraň dole!
-2FBAE1A8	Hej, co se tady děje?
+2F3A9F12	Nezvedej tu zbraň!
+2FBAE1A8	Hej, co se tu děje?
 3003467D	Koukej na mě!
 31E4A7BA	Aha.
-329DAFEE	Polož ten nůž, do prdele!
+329DAFEE	Polož ten zasranej nůž!
 337F7B77	Centrálo, utíkají!
 36947ABA	Pohni se, nebo dostaneš pokutu!
 36B21959	Jo, tady je, už se blížím!
@@ -206,36 +206,36 @@ FE630A2A	Dobře, vraťme se k tomu svinstvu.
 3ADDAAFC	Vozidlo právě srazilo policajta!
 3AFFE855	Na zem!
 3BC138D4	Čím víc kecáš, tím víc si škodíš, kurva! Drž hubu.
-3BF04467	Hele! Policie! Co tady, kurva, děláš?
+3BF04467	Hej! Policie! Co tu, kurva, děláš?
 3C95C0DB	Buď opatrnej s timhle, jo?
 3EFFE19C	Zbraň! Kurva, zbraň!
 3FD2D687	Makáme. Vždycky je co dělat.
-4175605A	Co děláš? Poslouchej, co říkám!
+4175605A	Co to děláš? Musíš poslouchat!
 421D9CE0	Promiň, víš, kde vlastně jseš?
 4246F437	Centrálo, ztratili jsme je z dohledu, kurva! Hrajou si tu se mnou!
 424F9496	Prosím, já ty lidi ani nemám rád. Vemte si můj odznak, vemte si moje auto, končím.
 42732683	Baví tě hrát si s policajtama?
 45E531D0	Hej, viděl jsi, co se tu stalo?
 46381195	Prosím, schovejte to a opusťte prostor!
-47B67878	Hej, nech ji bejt!
-49505FA3	Kurva, operátore, vidím podezřelýho!
+47B67878	Hou, nech ji bejt!
+49505FA3	A kurva, centrálo, vidím podezřelýho!
 4989F35E	Tak jo, ruce za záda, nezkomplikuje to věc.
 49D51FF5	Uklidněte se, nebo vás zadržím!
 4A24295C	No tak, hned vystup z vozidla!
-4B985395	Sakra, zase je tref!
-4D7A753A	Kurva, zbraň! Ona má zbraň!
+4B985395	Kurva, dejte mu ještě jednu!
+4D7A753A	Kurva, to je zbraň! Má zbraň!
 4DE54A15	Dobře, co teď...
-4DE58DCF	Hej, nedotýkej se ho!
-4E093834	Dej elektrošok!
+4DE58DCF	Hej, na něj nesahej!
+4E093834	Dejte mu elektrošok!
 5065B8A9	No tak, podezřelý na kole!
-51FF0AB3	No tak! Na zem!
-52E99B64	Policie! Vypadněte! Ukažte ruce!
+51FF0AB3	No tak! K zemi!
+52E99B64	Policie! Vylez! Ukažte ruce!
 52F42A54	Negativní, centrálo.
 53C639FD	Slečno, jdeme.
-53ECD6B0	Em, co tam děláte?
-551193EB	Musíš se, kurva, hnout!
-5684D9D0	To je všechno, dál nic neřeknu! Ven!
-57C293FA	Jo, potvrzuju.
+53ECD6B0	Ehm, co tam děláš?
+551193EB	Musíš, kurva, uhnout!
+5684D9D0	Už ti to říkat nebudu! Ven!
+57C293FA	Ano, potvrzuju.
 59353CF0	Proč to natáčíš?
 59853D6B	Přestaň utíkat!
 5A29B25A	Zase to samý? Co chceš?
@@ -244,14 +244,14 @@ FE630A2A	Dobře, vraťme se k tomu svinstvu.
 5DD684B6	Prosím, pokračujte dál, tady je teď místo činu.
 5DDC408D	Zhluboka se nadechni a dej se dohromady.
 5EAAEDB7	Kurva, 231, všechny jsem ztratila... Budu pokračovat v hledání...
-5EE105D1	Zastav se, nebo střelím!
+5EE105D1	Přestaň utíkat, nebo střelím!
 5F174741	Podezřelý odchází!
 60419753	Hej!
 606D13D2	Měli bychom zadržet tu svini.
 60BF179B	Policie! Tak! Ruce nahoru! Vzdej se teď, ať to skončí!
-60F6ED79	Nepohni se, do prdele!
+60F6ED79	Ani hnout, kurva!
 63D510FB	Tak to ne, jak sis ustlala, tak si lehni.
-64E4287D	Nehýbej se, nebo vystřelím! Nepřeháním!
+64E4287D	Ani hnout, nebo střelím! Já si nehraju!
 65DB1210	Hej! Podezřelí právě vycházejí ven!
 669777F5	Ahoj.
 66F37D3A	Utekla!
@@ -263,7 +263,7 @@ FE630A2A	Dobře, vraťme se k tomu svinstvu.
 6DA0EAF4	Fakt bys nám měl poslouchat.
 6E54381F	Ne, na silnici nemáš co dělat.
 6ED603AF	Nehýbej se!
-6F10E289	Sleduju tě.
+6F10E289	Vidím tě.
 700B482E	Odstup kurva od toho těla!
 7019325F	Dobře, potvrzeno. Jdu po ní!
 70D9CF9D	Centrálo, ruším, nejsou to oni.
@@ -276,41 +276,41 @@ FE630A2A	Dobře, vraťme se k tomu svinstvu.
 76A998DB	231, to jsou ty samý. Blížím se.
 784D9540	Zkus radši držet hubu, kurva.
 7890E4E8	Centrálo! Střílejí na mě, fakt netuším odkud, kurva!
-791C9722	Podezřelý běží pěšky!
-7A52832C	Hej! Lehni, kurva!
+791C9722	Podezřelý je pěšky!
+7A52832C	Hej! K zemi, kurva!
 7B435748	Couvni, nebo na tebe použiju paralyzér!
-7BA572F4	Co se tady děje?
-7CB35EE2	Jo, nevím. Zeptej se někoho jinýho.
+7BA572F4	Co se tu děje?
+7CB35EE2	Jo, nevím. Zeptej se někoho jiného.
 7CF7352B	Vidím tě, ty kurvo!
-7F5951E8	Je ozbrojený!
-7F5A9245	Hele, seru na to...
-7F63F228	Sesedni ze skútru!
+7F5951E8	Drží zbraň!
+7F5A9245	Vole, seru na to...
+7F63F228	Slez z toho skútru!
 802FB265	Co, kurva, chceš?
-80BC169D	Musíš zmizet, vole! Rychle pryč z tý zóny!
+80BC169D	Musíš, kurva, jít! No tak, opusť prostor!
 80FD5BE4	Znám pár lidí v base, co by si s tebou pořádně užili.
 814C385D	Do prdele! Centrale, podezřelý je agresivní!
 8269AD75	Hej! Máš něco s hlavou? Ruce vzhůru!
-846F05DC	Ty jsi fakt blbá, ne?
+846F05DC	Ó! Hrabe ti, kurva?
 84BB3C95	Pod maskou se asi potíš. Proč si ji nesundáš?
-84C5E9E6	Jsou v autě!
+84C5E9E6	Jsou ve vozidle!
 850C0F1F	Jdi do prdele, debile!
 86FB27BF	Víckrát o to nebudu prosit! Zmizni, nebo tě spoutám!
-874AC29A	Hej, všichni.
+874AC29A	Čau, lidi.
 88499E8A	Seriózně? Můžeme už skončit, kurva?
 88DF938E	Přistupte sem na vteřinku, prosím, důstojník.
 892CD5A8	231, totožnost potvrzena! Sakra! Zasahuju!
 89518F50	Už se těším, až na tebe narazím ve vězení!
 8C4B438C	Skoč z cesty, nebo tě budu muset zatknout!
-8DE1632D	Kurva, dávej pozor, elektrošok!
+8DE1632D	Kurva, bacha na ten paralyzér!
 8DF64104	Co to má být za tón? Chceš pouta?
-8E7CD12C	Už nebudu žádat! Hoď zbraň, hned!
+8E7CD12C	Už se neptám! Zahoď zbraň, hned!
 8FC65047	Už ho nevidím!
 9195087C	Díky.
-921AB688	Do prdele! Furry! Tam!
-92CBC10D	Nezahrávej si s náma, kurva! Ruce nahoru!
+921AB688	A kurva! Furry! Přímo tam!
+92CBC10D	Kurva si s námi nezahrávej! Ruce nahoru!
 94D448F9	Centrálo, zdá se, že tu je to auto, který odpovídá popisu.
 9545682A	Tak jdeme dál!
-95509E4E	Bože! Co jsi to, kurva, provedl?
+95509E4E	Panebože! Co to kurva děláš?
 967D7596	Kurva, 231, myslím, že vidím podezřelýho.
 975DBB2C	To myslíš vážně?
 988E1CCC	Co se děje?
@@ -328,11 +328,11 @@ A01324D7	Haló?
 A01E4F35	No tak, přestaň už.
 A1E48B84	Tak lehce neujedeš.
 A213212E	Jsou na lodi! Do prdele, já tam nebudu plavat!
-A3119F55	Dost! A teď zmiz odsud!
+A3119F55	Nech toho! A teď odsud vypadni!
 A433E931	Jo, přesně tak.
-A52A01B0	Centrálo, i já je vidím.
+A52A01B0	Centrálo, taky je vidím.
 A593F484	Jo, jasně.
-A63231FE	Stáhněte se!
+A63231FE	Ustupte!
 A6FEB627	Jo, rozhodně.
 A957B70E	Poslední varování, vyhoď to!
 A9839EFB	Centrálo, zrušte ten výjezd.
@@ -347,18 +347,18 @@ B1822766	Jo, našla jsem tě, kurva!
 B1990BD7	Poslouchej, s tímhle se s tebou hádat nebudu.
 B383D8B5	Centrálo, předávám tenhle případ. Mám toho dost, pošlete někoho jinýho.
 B428080B	Tak tohle už dneska myslím stačí.
-B43AE498	Hej, slyšel jsi to, jo?
+B43AE498	Hej, slyšíš to taky, že jo?
 B50C1CD3	Kretén.
 B545B54C	Jsem na službě. Měj hezkej den.
-B658DC2B	Ó, já tě zmlátím!
-B70910C0	Musíš odejít. Jdi.
+B658DC2B	Já tě rozmlátím!
+B70910C0	Musíš odejít! Běž.
 B73423DC	Ne, myslím, že tam jsou!
-B7CF4A4C	Jaký máš sakra problém?
+B7CF4A4C	Co máš, kurva, za problém?
 B8F0C071	Vážně? Sakra! Teď ti budu muset nasadit pouta, vyplnit celý ten zasraný papírák...
 B915F49C	Vylez a půjde to mnohem hladčeji!
 B99F976A	Centrálo! Potřebuju okamžitě posily, do prdele! Pro mě je konec! Nechci umřít!
-BC262927	Musíš vypadnout! Pohněte se!
-BCFCF057	Co jim je?
+BC262927	Musíš odejít! Uhni!
+BCFCF057	Co s nima je?
 BD394FC4	Už jsi ho chytil? Už jsi, že jo?
 BDACD44A	Co říkáš?
 BDBEDC31	Jestli to není nic urgentního, dovol nám makat.
@@ -368,7 +368,7 @@ BFA68595	Jen zkus dělat blbosti. Elektrošok už mám připravenej.
 BFCFFA75	Držte ji! Nenechte ji utéct!
 C008DA8D	Co, kurva, chceš? Proč mě následuješ...
 C083144C	Hej! Stůj! Promluvíme si ještě jednou!
-C15D0E22	Stůj! Kurva! Prosím!
+C15D0E22	Přestaň! Kurva! Prosím!
 C3B95F03	Jo.
 C7CC6D8B	Tu sračku si nech pro svého právníka...
 C8AA7883	Centrálo, jsou to oni, přibližuju se.
@@ -381,7 +381,7 @@ CE71295D	Co je se tebou, sakra?
 CF0F86D6	Poslouchej, co říkáme, a odhoď zbraň, hajzle!
 CF530782	Vypni motor!
 CF924687	Otoč se, kurva!
-CFA1A790	Pane, pokračujte dál.
+CFA1A790	Pane, jdi dál.
 CFF089EE	Stůj, nebo vystřelím!
 D08D3222	Ježíši, dispečere, myslím, že tu mám furryho!
 D0ADFF0B	Mluvím s tebou.
@@ -397,8 +397,8 @@ D9230BE5	Hej, pane, víte, co se tu stalo?
 DBDD95F2	Dobře, teď tě musím zatknout. Jestli chceš být podezřelý, tak s tebou taky tak budu jednat.
 DE34E7D9	Potřebuješ něco?
 DF4AA151	231, připomeň, jaké je to vozidlo? Zdá se mi, že ho vidím.
-DF6BAF15	Kam, kurva, zmizeli?
-DFB7ECF5	Sesedni z kola!
+DF6BAF15	Kam, sakra, šli?
+DFB7ECF5	Slez z tý motorky!
 E0D5FBC7	Kámo, jsi v pořádku?
 E1DDC241	Dělej! Polož to na zem!
 E1E16FA7	Vidíš tu zkurvenou zbraň, co?
@@ -406,15 +406,15 @@ E485439E	Co se děje? Proč unášíš lidi?
 E679CDD4	Kurva! Hej! Policie! Všichni jste, kurva, podezřelí!
 E6B55196	Počkej... nevidíš, že mluvím?
 E6CCF498	Bacha.
-E73FA214	Zabiju tě!
-E7945578	Všichni v pohodě?
+E73FA214	Já tě zabiju!
+E7945578	Jsou všichni v pořádku?
 E7D68AA2	Dobře, dost, jdi!
-E9C9D314	Co to, do prdele, chceš udělat?
+E9C9D314	O co se, sakra, snažíš?
 EA991AD1	Víš, kolik sraček budu muset projít, než dostanu nový? Měla bych tě za to chytit!
 EB184945	Centrálo, tady je všechno v pohodě, nic vážnýho.
-EDF4FF99	Odstraň to auto! Hned!
+EDF4FF99	S tím vozidlem musíš odjet! Hned!
 EF92A3E2	Zkurvený hajzle! Utekli! Utíkají pěšky!
-F05035E2	Zastav hned teď! Vrať se!
+F05035E2	Okamžitě přestaň! Ustup!
 F2141CAB	Počkejte, já furt myslím, že tam jsou oni!
 F2FCA0D3	Jo.
 F486647C	Vypadni, do prdele!

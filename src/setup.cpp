@@ -162,6 +162,7 @@ constexpr Rule kRules[] = {
     {L"suspect-classic.exe", L"Suspect", nullptr},
     {L"victory-amd.exe", L"Victory", nullptr},
     {L"larp.exe", L"Larp", nullptr},
+    {L"cnf.exe", L"CNF", nullptr},
     {L"MiniXS.exe", L"MiniXS", L"larp\\mods"},
     {L"darner.exe", L"Darner", L"darner\\mods"},
     {L"coroq-engine.exe", L"Coroq", L"Coroq\\mods"},
@@ -195,8 +196,11 @@ bool Match(const std::wstring& dir, const wchar_t* file, Port& out) {
             if (IsFile(Join(Parent(dir), file))) return false;  // a second copy inside the port, for example in "native"
             // The larp family has its program in "bin" and the mods one level up.
             const std::wstring home = Same(Leaf(dir), L"bin") && Same(r.exe, L"larp.exe") ? Parent(dir) : dir;
-            const std::wstring folder = Same(Leaf(home), L"app") ? Leaf(Parent(home)) : Leaf(home);  // ViceLauncher: <port>\app
+            const std::wstring port = Same(Leaf(dir), L"bin") ? Parent(dir) : home;  // CNF 2.0 has the mods in "bin" too
+            const std::wstring folder = Same(Leaf(port), L"app") ? Leaf(Parent(port)) : Leaf(port);  // ViceLauncher: <port>\app
             out = {SameName(folder, r.name) || folder.ends_with(L':') ? r.name : std::wstring(r.name) + L" (" + folder + L")", Join(home, L"mods")};
+            // CNF 2.0 loads no mods by itself. cnf-loader is an avrt.dll beside it.
+            if (Same(r.exe, L"cnf.exe") && !IsFile(Join(dir, L"avrt.dll"))) out.name += L", chybí cnf-loader";
         }
         return true;
     }

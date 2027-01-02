@@ -15,15 +15,15 @@ AB4C88AC	Vozidlo je znehybněno...
 9EBAC217	Řidiči i pasažéři, vystupujte z vozidla.
 F2ADB669	Cíl vylezl z člunu.
 3AB0C66E	Cíl opustil loď.
-7CF4A12F	Uděláš to hned. Teď hned.
-8F4245CA	Dělejte, co vám řeknem. Hned teď.
+7CF4A12F	Udělej to, hned. Okamžitě.
+8F4245CA	Dělej, co ti řeknu. Hned.
 C6BCB52A	Musíš to udělat hned teď.
 D6FB1E57	Cíl je na padáku. Pořád ho vidím.
-C2CDF5FD	Cíl je pod padákem.
+C2CDF5FD	Cíl je pod stromy.
 CE3565AA	Rozumím, přecházíme na těsný okruh. Jsme připraveni.
 3666B60B	Rozumíme. Jezdíme dokola. Jsme připravení.
-7135FEC2	Ne. Záporně.
-408F1D75	Negativní.
+7135FEC2	Ne, negativní.
+408F1D75	Ne.
 206D5611	Vidím pár cílů.
 77008332	Vidím terče.
 888E264D	Cíle v pohybu mám na dohled.
@@ -40,7 +40,7 @@ B76C2369	Vidím to, půjdu níž...
 03D310C4	Cíl ztrácí výšku.
 E91A32EA	Rozumím. Zahajuju návrat na základnu...
 963F8D36	Rozumím. Vracíme se na základnu. Nabíráme kurz...
-60B777B3	Ztratil jsem cíl z očí.
+60B777B3	Ztratil jsem cíl z dohledu.
 4CE3D00C	Ztratili jsme je z dohledu.
 96E0BB84	Do prdele!
 88B31F29	A kurva, a kurva!
@@ -52,7 +52,7 @@ E91A32EA	Rozumím. Zahajuju návrat na základnu...
 479D79C3	Vytvořte odstup.
 E7CA0D34	Cíl vidím znovu.
 F18C20B8	Zase vidíme cíl.
-95626856	Zase vidím pohybující se cíl.
+95626856	Zase vidím ten pohybující se cíl.
 767C7A46	Několik nepřátelských střelců. Vidíte je?
 84EB9724	Přerušuju, přerušuju. Na nás střílí z několika stran. Vidí tu někdo střelce?
 42F17A33	Všem stanicím, nestíháme. Ztratili jsme sledovanou osobu.
@@ -67,7 +67,7 @@ A35B0369	Musíme zvětšit odstup!
 5DB366A5	Vidíme cíl.
 4FF64B2B	Máme je. Vidím to.
 C7ADBA06	Okamžitě zastavte. Máme povolení zasáhnout.
-BA851FB5	Máme povolení střílet. Nepohybujte se.
+BA851FB5	Můžeme zasáhnout. Ani hnout.
 AA6AD0EC	Řidiči, hned vystupujte z vozu.
 BC257461	Řidiči, ihned vystupte z vozidla.
 977DE429	Potřebujeme naléhavě protiletadlovou palbu na toho nepřítele!
@@ -80,9 +80,9 @@ BF489868	Sleduju cíl v pohybu.
 2A138271	Jdu výš, pokusím se to vidět...
 378AF44B	Přistaňte letadlo, jinak začneme střílet.
 F0C1E6B6	Přistaňte s letounem. Máme povolení zahájit palbu.
-505D9D0B	Co se tady děje?
+505D9D0B	Co se děje?
 5E0A3864	Ó, sakra...
-66E1CA13	Do prdele...
+66E1CA13	Ty vole...
 A4EC55D8	Ještě tě vidíme.
 5291311F	Cíl je pořád vidět.
 DFD17912	Držíme se jich.
@@ -98,14 +98,14 @@ E483FAC1	Potvrzuju.
 4D4A424D	Ještě vidím. Sleduju, kam cíl přistane...
 3E22A3FE	Hledám, kde cíl přistane...
 BEA8E078	Střílejí na nás, musíme ustoupit.
-9CEA9CFC	Pod palbou. Zvyšuju odstup.
+9CEA9CFC	Nepřítel po nás střílí. Zvětšuju odstup.
 E3B6AA93	Střílí po nás, musíme ustoupit.
 6EE1F596	Srazíme je k zemi...
 5CAB5129	Jsme připravení. Volná palba...
 1284BCDD	Připravte se, začínáme...
 0025181E	Jdeme dovnitř...
 597AAA29	Zastav teď. Zastav hned tady.
-9D0F3151	Nehýbejte se. Nehýbejte se.
+9D0F3151	Ani hnout! Ani hnout.
 DC90767A	Pilote, vstoupil jste do zakázaného vzdušného prostoru. Změňte kurz. Okamžitě opusťte oblast.
 F732ABBE	Pilote, vlétáte do omezeného vzdušného prostoru. Změňte kurz na jedna osm nula.
 EB19E8EB	Všichni zastavte na místě. Nepohybujte se.
@@ -121,9 +121,9 @@ FCF9E8E5	Rozumím.
 3F221A6A	Přecházíme na těsný okruh, hledáme cíl...
 5159BED9	Objedu to tu, zkusím získat vizuál...
 1CAD772D	Zasahujeme proti nepříteli.
-0E575A81	Začínáme.
+0E575A81	Jdu na to.
 BE401AFC	Už je to skoro hotový.
-EC8E7798	Tohle si vezmeme.
+EC8E7798	Tohohle si vezmem my.
 DA55D327	Cíl brzy padne.
 04AA5C0E	Vyskoč z auta.
 1319F8ED	Okamžitě vystupte z vozidla.
@@ -134,11 +134,11 @@ FA9F415B	Vidím to. Cíl v dohledu.
 0CEBE5F4	Cíl v pohybu máme na dohled.
 A0EBDC4E	Všem stanicím, odpojuju se...
 AB85F182	Musíme se odpojit...
-65E65BDF	Zůstaň tam. Není kam utíkat.
+65E65BDF	Zůstaň tam. Není kam utýct.
 E7AADF66	Okamžitě se zastav. Nemáš kam jít.
 EFD239DF	Přerušuju, přerušuju, jsme pod hustou palbou. Nevidím střelce.
 765046D9	Někdo do mě střílí pořádně. Někdo to vidí?
-DFD9B37C	Všem hlídkám, skrz infračervenou kameru vidíme cíl před pozemními jednotkami.
+DFD9B37C	Všem jednotkám, na infračervené vidíme cíl před pozemními jednotkami.
 95731EB0	Všem postům: v termovizi máme cíl přímo před pozemními jednotkami.
 C346FA57	Pozemní jednotky, mám cíl na infračerveném zobrazení přímo před vámi.
 BE8809C4	Cíl opustil vozidlo.
@@ -153,14 +153,14 @@ CF8502DA	Uf! Dýl nevydržím!
 C5B1EF2C	Už to nevydržím! Klesáme!
 1C6BE022	Loď je poškozená.
 F3338DB6	Loďka s cílem poškozená.
-C622C041	Cílův stroj je poškozenej...
+C622C041	Letoun cíle je poškozený...
 BF4C3294	Vidím velké poškození letadla cíle...
 5750EC67	Všichni to musíte teď udělat.
 259508F0	Všichni musíte poslouchat.
-34DB277C	Všichni dělejte, co vám bylo řečeno.
+34DB277C	Dělej, co ti říkám. Všichni.
 662C456B	Přerušujem spojení, střelí na nás nepřítel. Vidíte něco?
 62BD3E8D	Na všech postech: ostřelují nás. Vidí někdo střelce?
-4D76A59A	Uf, trefil mě, kurva!
+4D76A59A	Ách, kurva, trefili mě!
 7EC80840	Sakra, trefila mě...
 024DDD77	Cíl ztracen. Hledání končím. Jdu zpátky na základnu.
 03ABA2EA	Cíl se pohybuje na sever.
@@ -172,14 +172,14 @@ BF4C3294	Vidím velké poškození letadla cíle...
 1A153322	Vypadá to, že cíl je zaseknutý.
 1A42F547	V takovém počasí nic nevidíme.
 1C8D5592	Všechno máme. Lítáme k aktivnímu střelci.
-3B671C2B	Cíl nastoupil do auta.
+3B671C2B	Cíl nastoupil do vozidla.
 3B835DCE	Pro celé oddíly, cíl je bílý chlap.
 3DA52964	Na cestě ze západu.
 42CE4D92	Potřebuju tu pomoc.
 4783A959	Dejte vědět, co se děje. Co to tam dole děláte?
 4926D473	Cíl má tank. Cíl má tank.
-4BF7D55F	Cíl pod mostem.
-4CA7B389	Přibližujeme se od jihu, dispečinku.
+4BF7D55F	Cíl je pod mostem.
+4CA7B389	Na cestě z jihu, centrálo.
 4D81EB4A	Všem stanicím, cíl nevidíme, budeme muset zvětšit odstup.
 565AE90D	Nastupují do Lazera.
 59525B5E	Někdo viděl, odkud to přišlo?

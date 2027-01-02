@@ -1280,7 +1280,9 @@ Places PlaceBanner(long cx, long cy, Extra extra) {
     return {{x, y, width - button, h}, {x + width - button, y, button, h}};
 }
 
-HWND CreateBannerWindow(const wchar_t* name, WNDPROC proc, DWORD style) {
+// The banner windows need an owner: CNF 2.0 draws the game into the first visible window of the process
+// that has none. It would take the banner, and end when the banner closes.
+HWND CreateBannerWindow(const wchar_t* name, WNDPROC proc, DWORD style, HWND owner) {
     WNDCLASSW wc{};
     wc.lpfnWndProc = proc;
     wc.hInstance = g_self;
@@ -1288,7 +1290,7 @@ HWND CreateBannerWindow(const wchar_t* name, WNDPROC proc, DWORD style) {
     wc.lpszClassName = name;
     RegisterClassW(&wc);
     HWND w = CreateWindowExW(WS_EX_LAYERED | WS_EX_NOACTIVATE | WS_EX_TOOLWINDOW | WS_EX_TOPMOST | style,
-                             name, L"", WS_POPUP, 0, 0, 10, 10, nullptr, nullptr, g_self, nullptr);
+                             name, L"", WS_POPUP, 0, 0, 10, 10, owner, nullptr, g_self, nullptr);
     if (w) SetLayeredWindowAttributes(w, 0, 215, LWA_ALPHA);
     return w;
 }
@@ -1296,9 +1298,14 @@ HWND CreateBannerWindow(const wchar_t* name, WNDPROC proc, DWORD style) {
 void ShowBanner() {
     g_bannerText = BannerText();
     SetThreadDpiAwarenessContext(DPI_AWARENESS_CONTEXT_PER_MONITOR_AWARE_V2);
-    HWND w = CreateBannerWindow(kBannerClass, BannerProc, WS_EX_TRANSPARENT);
-    if (!w) return Log("banner: cannot create window (error %lu)", GetLastError());
-    HWND button = CreateBannerWindow(kButtonClass, ButtonProc, WS_EX_TRANSPARENT);
+    HWND owner = CreateWindowExW(WS_EX_NOACTIVATE | WS_EX_TOOLWINDOW, L"STATIC", L"", WS_POPUP, 0, 0, 0, 0, nullptr, nullptr, g_self, nullptr);  // never shown
+    HWND w = owner ? CreateBannerWindow(kBannerClass, BannerProc, WS_EX_TRANSPARENT, owner) : nullptr;
+    if (!w) {
+        Log("banner: cannot create window (error %lu)", GetLastError());
+        if (owner) DestroyWindow(owner);
+        return;
+    }
+    HWND button = CreateBannerWindow(kButtonClass, ButtonProc, WS_EX_TRANSPARENT, owner);
     constexpr DWORD kTick = 100;
     DWORD shown = 0;
     bool everShown = false, offered = false, hotkey = false;
@@ -1369,6 +1376,7 @@ void ShowBanner() {
     if (!everShown) Log("banner: the game window never came to the front");
     if (button) DestroyWindow(button);  // also gives the hotkey back
     DestroyWindow(w);
+    DestroyWindow(owner);
     UnregisterClassW(kButtonClass, g_self);
     UnregisterClassW(kBannerClass, g_self);
 }
